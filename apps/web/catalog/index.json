@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:39:23.952852+00:00",
+  "generated_at": "2026-11-28T19:39:48.253959+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -95247,11 +95247,11 @@
       "icon_url": "https://avatars.githubusercontent.com/u/193025872?v=4",
       "repository_url": "https://github.com/gelenmedya/rustyfiles",
       "github_repo_id": "1449695486",
-      "source_updated_at": "2026-11-28T10:41:07Z",
+      "source_updated_at": "2026-11-28T19:13:59Z",
       "homepage_url": "https://rustyfiles.com",
       "owner": "gelenmedya",
       "default_branch": "main",
-      "source_commit_sha": "c8aa206151203e90e6c0c3bc3657829cc12c96c1",
+      "source_commit_sha": "af6974588a5879044f36826979da410acf37971c",
       "license_text": "MIT License\n\nCopyright (c) 2026 Özer Güzel (gelenmedya)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -95283,10 +95283,10 @@
         "windows-11",
         "windows-explorer"
       ],
-      "latest_version": "v1.0.2",
-      "release_url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.0.2",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gelenmedya-rustyfiles-v1.0.2",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gelenmedya-rustyfiles-v1.0.2/THIRD-PARTY-NOTICE-gelenmedya-rustyfiles.txt",
+      "latest_version": "v1.0.3",
+      "release_url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.0.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gelenmedya-rustyfiles-v1.0.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gelenmedya-rustyfiles-v1.0.3/THIRD-PARTY-NOTICE-gelenmedya-rustyfiles.txt",
       "artifacts": [
         {
           "id": "ca92a2c76423af9bce442316eae561565761f3243ddba566c3cf1a5a798da179",
@@ -95440,6 +95440,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gelenmedya-rustyfiles-v1.0.2/rustyfiles-win-Setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gelenmedya-rustyfiles-v1.0.2"
+        },
+        {
+          "id": "474294050d69492ceb7fcf95606efd10561a7d68ecb0afdacbffeb30d2ccf0be",
+          "filename": "rustyfiles-mac-arm64.dmg",
+          "original_filename": "rustyfiles-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.0.3",
+          "size_bytes": 18150783,
+          "sha256": "474294050d69492ceb7fcf95606efd10561a7d68ecb0afdacbffeb30d2ccf0be",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gelenmedya-rustyfiles-v1.0.3/rustyfiles-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gelenmedya-rustyfiles-v1.0.3"
+        },
+        {
+          "id": "69120a59725fb0898ea3328dfd6bd26426462492ad24dd703103929441f9de22",
+          "filename": "rustyfiles-win-arm64-Setup.exe",
+          "original_filename": "rustyfiles-win-arm64-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v1.0.3",
+          "size_bytes": 46923727,
+          "sha256": "69120a59725fb0898ea3328dfd6bd26426462492ad24dd703103929441f9de22",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gelenmedya-rustyfiles-v1.0.3/rustyfiles-win-arm64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gelenmedya-rustyfiles-v1.0.3"
+        },
+        {
+          "id": "d267e26cd78bbd8de58427b82c822fd471bf5622eac2a32c06d0eb02556b13e1",
+          "filename": "rustyfiles-win-Setup.exe",
+          "original_filename": "rustyfiles-win-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.0.3",
+          "size_bytes": 49923201,
+          "sha256": "d267e26cd78bbd8de58427b82c822fd471bf5622eac2a32c06d0eb02556b13e1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gelenmedya-rustyfiles-v1.0.3/rustyfiles-win-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gelenmedya-rustyfiles-v1.0.3"
         }
       ],
       "platforms": [
