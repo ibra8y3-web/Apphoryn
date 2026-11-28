@@ -34932,7 +34932,19 @@
       "latest_version": "v0.4.4",
       "release_url": "https://github.com/kylebolton/Exiter/releases/tag/v0.4.4",
       "platforms": [],
-      "project_status": "source_available"
+      "project_status": "source_available",
+      "build_attempts": [
+        {
+          "git_ref": "1fda887246527e2d480a9661606b1ab2888eae0f",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-11-28T22:09:51.130096+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
+      ]
     },
     {
       "id": "samsmith-msft-ez-azfw-manager",
