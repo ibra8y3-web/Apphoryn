@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T21:39:33.585991+00:00",
+  "generated_at": "2026-11-28T21:40:05.471070+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -43471,10 +43471,28 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kitsupanic-grapplehook-v0.3.1/Grapplehook_0.3.1_aarch64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kitsupanic-grapplehook-v0.3.1"
+        },
+        {
+          "id": "ead07b952ac8ec2e578777856b875060bfbff8c4d396ad403e900590342dae8d",
+          "filename": "Grapplehook_0.3.1_x64-setup.exe",
+          "original_filename": "Grapplehook_0.3.1_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.1",
+          "size_bytes": 3747903,
+          "sha256": "ead07b952ac8ec2e578777856b875060bfbff8c4d396ad403e900590342dae8d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kitsupanic-grapplehook-v0.3.1/Grapplehook_0.3.1_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kitsupanic-grapplehook-v0.3.1"
         }
       ],
       "platforms": [
-        "macos"
+        "macos",
+        "windows"
       ]
     },
     {
