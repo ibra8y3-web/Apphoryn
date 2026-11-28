@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T22:05:15.947152+00:00",
+  "generated_at": "2026-11-28T22:05:30.293762+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -89215,6 +89215,53 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "plainhub-plain-desktop",
+      "slug": "plainhub-plain-desktop",
+      "artifacts": [],
+      "name": "plain-desktop",
+      "summary": "The desktop app and web ui for PlainApp to manage your phone data.",
+      "description": "The desktop app and web ui for PlainApp to manage your phone data.",
+      "translations": {
+        "en": {
+          "summary": "The desktop app and web ui for PlainApp to manage your phone data.",
+          "description": "The desktop app and web ui for PlainApp to manage your phone data."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/plainhub/plain-desktop/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/plainhub/plain-desktop",
+      "github_repo_id": "625828165",
+      "source_updated_at": "2026-11-28T09:25:15Z",
+      "homepage_url": "https://plainapp.app",
+      "owner": "plainhub",
+      "default_branch": "main",
+      "source_commit_sha": "2ebde8c29bc7e931fec16565109c12d661415ca9",
+      "license_text": "MIT License\n\nCopyright (c) 2023 ismartcoding\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "encrypted",
+        "plain-app",
+        "rust",
+        "tauri-app",
+        "typescript",
+        "vuejs"
+      ],
+      "latest_version": "v0.1.12",
+      "release_url": "https://github.com/plainhub/plain-desktop/releases/tag/v0.1.12",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "ispikers-plaivo",
