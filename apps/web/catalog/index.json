@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:42:43.359481+00:00",
+  "generated_at": "2026-11-28T20:43:10.340377+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -44164,7 +44164,7 @@
       "homepage_url": "https://github.com/abushanab-net/HarnessManager/releases/latest",
       "owner": "abushanab-net",
       "default_branch": "develop",
-      "source_commit_sha": "083f3abb233035f09c1831e835ee0846e07b596c",
+      "source_commit_sha": "ad1250914f958d8385a61d0356bbb685ff17711f",
       "license_text": "MIT License\n\nCopyright (c) 2026 abushanab-net\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -44196,10 +44196,10 @@
         "usage-tracker",
         "windows"
       ],
-      "latest_version": "v1.13.5",
-      "release_url": "https://github.com/abushanab-net/HarnessManager/releases/tag/v1.13.5",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.13.5",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.13.5/THIRD-PARTY-NOTICE-abushanab-net-harnessmanager.txt",
+      "latest_version": "v1.14.0",
+      "release_url": "https://github.com/abushanab-net/HarnessManager/releases/tag/v1.14.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.14.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.14.0/THIRD-PARTY-NOTICE-abushanab-net-harnessmanager.txt",
       "artifacts": [
         {
           "id": "273166f7acfddf193aa79df1f42af50265de4f41fcb4a0d94a7c93428d93a3a9",
@@ -44455,6 +44455,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.13.5/Harness.Manager_1.13.5_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.13.5"
+        },
+        {
+          "id": "4f0c6d3de91c1c6c06a0d33bb2ee3618e2f4df40cbbd48e17afd809f0adfa47a",
+          "filename": "Harness.Manager_1.14.0_aarch64.dmg",
+          "original_filename": "Harness.Manager_1.14.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.14.0",
+          "size_bytes": 18401150,
+          "sha256": "4f0c6d3de91c1c6c06a0d33bb2ee3618e2f4df40cbbd48e17afd809f0adfa47a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.14.0/Harness.Manager_1.14.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.14.0"
+        },
+        {
+          "id": "f12d8dab11054fd5b2c757bbdd719cb5ff4144f08898f40107fd19f25b279e60",
+          "filename": "Harness.Manager_1.14.0_amd64.AppImage",
+          "original_filename": "Harness.Manager_1.14.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.14.0",
+          "size_bytes": 98593272,
+          "sha256": "f12d8dab11054fd5b2c757bbdd719cb5ff4144f08898f40107fd19f25b279e60",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.14.0/Harness.Manager_1.14.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.14.0"
+        },
+        {
+          "id": "517b3367c6b332cd0be635613ed3336fdd19754d3efa62d03f12b1578bd26794",
+          "filename": "Harness.Manager_1.14.0_amd64.deb",
+          "original_filename": "Harness.Manager_1.14.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.14.0",
+          "size_bytes": 21967952,
+          "sha256": "517b3367c6b332cd0be635613ed3336fdd19754d3efa62d03f12b1578bd26794",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.14.0/Harness.Manager_1.14.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.14.0"
+        },
+        {
+          "id": "447b7ffaeba878375dbe5ffd467011282cd4586697a5b1614d6b75c38f61f793",
+          "filename": "Harness.Manager_1.14.0_x64-setup.exe",
+          "original_filename": "Harness.Manager_1.14.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.14.0",
+          "size_bytes": 12791270,
+          "sha256": "447b7ffaeba878375dbe5ffd467011282cd4586697a5b1614d6b75c38f61f793",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abushanab-net-harnessmanager-v1.14.0/Harness.Manager_1.14.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abushanab-net-harnessmanager-v1.14.0"
         }
       ],
       "platforms": [
