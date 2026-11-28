@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:51:58.477937+00:00",
+  "generated_at": "2026-11-28T19:52:28.480090+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -87279,11 +87279,11 @@
       "icon_url": "https://raw.githubusercontent.com/php-programmist/PiWright/main/build/icon.png",
       "repository_url": "https://github.com/php-programmist/PiWright",
       "github_repo_id": "1466456233",
-      "source_updated_at": "2026-11-25T08:26:15Z",
+      "source_updated_at": "2026-11-28T13:11:32Z",
       "homepage_url": null,
       "owner": "php-programmist",
       "default_branch": "main",
-      "source_commit_sha": "0cadf02c1eb114f2fbebdb33c99073da70203e1f",
+      "source_commit_sha": "d1fa54b1fc789c8ef6bf24e3360c2b1ea5802565",
       "license_text": "MIT License\n\nCopyright (c) 2026 php-programmist\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -87306,10 +87306,10 @@
         "typescript",
         "windows"
       ],
-      "latest_version": "v0.6.2",
-      "release_url": "https://github.com/php-programmist/PiWright/releases/tag/v0.6.2",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-php-programmist-piwright-v0.6.2",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-php-programmist-piwright-v0.6.2/THIRD-PARTY-NOTICE-php-programmist-piwright.txt",
+      "latest_version": "v0.7.0",
+      "release_url": "https://github.com/php-programmist/PiWright/releases/tag/v0.7.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-php-programmist-piwright-v0.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-php-programmist-piwright-v0.7.0/THIRD-PARTY-NOTICE-php-programmist-piwright.txt",
       "artifacts": [
         {
           "id": "7fb3e72ea90582c100bd75e4c23993caba67f6bc2fe34434738406e58974d0b8",
@@ -87446,6 +87446,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-php-programmist-piwright-v0.6.2/PiWright-0.6.2.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-php-programmist-piwright-v0.6.2"
+        },
+        {
+          "id": "43653ec638ec207f81a4cbd488f7aacdc35da7371080b53a9514d7a65c4aeb1a",
+          "filename": "PiWright-0.7.0.AppImage",
+          "original_filename": "PiWright-0.7.0.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 135889925,
+          "sha256": "43653ec638ec207f81a4cbd488f7aacdc35da7371080b53a9514d7a65c4aeb1a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-php-programmist-piwright-v0.7.0/PiWright-0.7.0.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-php-programmist-piwright-v0.7.0"
+        },
+        {
+          "id": "bc239349810b30c546d4ee41bbc967c34ba3e2d7476575e71eb7786cd59b7cbc",
+          "filename": "PiWright-0.7.0.deb",
+          "original_filename": "PiWright-0.7.0.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 108706064,
+          "sha256": "bc239349810b30c546d4ee41bbc967c34ba3e2d7476575e71eb7786cd59b7cbc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-php-programmist-piwright-v0.7.0/PiWright-0.7.0.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-php-programmist-piwright-v0.7.0"
+        },
+        {
+          "id": "4d3642a590d64c5cc058864f9e17357ee9369ff320d56b6c898c2a0ca3d616d4",
+          "filename": "PiWright-0.7.0.exe",
+          "original_filename": "PiWright-0.7.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 134718173,
+          "sha256": "4d3642a590d64c5cc058864f9e17357ee9369ff320d56b6c898c2a0ca3d616d4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-php-programmist-piwright-v0.7.0/PiWright-0.7.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-php-programmist-piwright-v0.7.0"
         }
       ],
       "platforms": [
