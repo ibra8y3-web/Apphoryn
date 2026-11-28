@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T21:21:25.523989+00:00",
+  "generated_at": "2026-11-28T21:22:13.502150+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -28779,7 +28779,7 @@
       "homepage_url": "https://drop.stacktao.cn/",
       "owner": "StackTao",
       "default_branch": "main",
-      "source_commit_sha": "468ee1d85c4caee8483d9e77a992fece19b41a71",
+      "source_commit_sha": "c1a9c34d57fab04875d2f1d118d797c6bda891c2",
       "license_text": "MIT License\n\nCopyright (c) 2026 StackTao\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -28800,10 +28800,10 @@
         "rust",
         "self-hosted"
       ],
-      "latest_version": "v0.1.11",
-      "release_url": "https://github.com/StackTao/DropDrawer/releases/tag/v0.1.11",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.11",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.11/THIRD-PARTY-NOTICE-stacktao-dropdrawer.txt",
+      "latest_version": "v0.1.12",
+      "release_url": "https://github.com/StackTao/DropDrawer/releases/tag/v0.1.12",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.12",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.12/THIRD-PARTY-NOTICE-stacktao-dropdrawer.txt",
       "artifacts": [
         {
           "id": "dc7b5fd24ae98ff2ada71b78b80b959593962a0d057ea82817ca9e25ad19aae3",
@@ -28991,6 +28991,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.11/DropDrawer-Windows-x64-Setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.11"
+        },
+        {
+          "id": "a5e8d28553959f090e2538041677ffdc3136d4737fa340cbcb83298278c5913f",
+          "filename": "DropDrawer-Android-arm64.apk",
+          "original_filename": "DropDrawer-Android-arm64.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "arm64",
+          "version": "v0.1.12",
+          "size_bytes": 45430372,
+          "sha256": "a5e8d28553959f090e2538041677ffdc3136d4737fa340cbcb83298278c5913f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "eb000a99410b97c73103ed135406b096470120333b0ebbb4e10be1fc5b08f040",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.12/DropDrawer-Android-arm64.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.12"
+        },
+        {
+          "id": "0cea92ab67617a8045d81ff61c68146f67bbff3c108c8fb653d72cd7fbeb4e56",
+          "filename": "DropDrawer-Android-universal.apk",
+          "original_filename": "DropDrawer-Android-universal.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "universal",
+          "version": "v0.1.12",
+          "size_bytes": 78165439,
+          "sha256": "0cea92ab67617a8045d81ff61c68146f67bbff3c108c8fb653d72cd7fbeb4e56",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "eb000a99410b97c73103ed135406b096470120333b0ebbb4e10be1fc5b08f040",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.12/DropDrawer-Android-universal.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.12"
+        },
+        {
+          "id": "56c0d01ff1af4ed617684d1b1865acc93741822f3c12b74fdff7c1d9de71c45f",
+          "filename": "DropDrawer-macOS-arm64.dmg",
+          "original_filename": "DropDrawer-macOS-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.12",
+          "size_bytes": 23715798,
+          "sha256": "56c0d01ff1af4ed617684d1b1865acc93741822f3c12b74fdff7c1d9de71c45f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.12/DropDrawer-macOS-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.12"
+        },
+        {
+          "id": "3765d3b19cc1c65c8a867fa03e1980adb0f20581daead61d1e115e91bfa4ceac",
+          "filename": "DropDrawer-Windows-x64-Setup.exe",
+          "original_filename": "DropDrawer-Windows-x64-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.12",
+          "size_bytes": 18102459,
+          "sha256": "3765d3b19cc1c65c8a867fa03e1980adb0f20581daead61d1e115e91bfa4ceac",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stacktao-dropdrawer-v0.1.12/DropDrawer-Windows-x64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stacktao-dropdrawer-v0.1.12"
         }
       ],
       "platforms": [
