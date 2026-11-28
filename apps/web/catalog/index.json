@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T21:01:44.714214+00:00",
+  "generated_at": "2026-11-28T21:02:15.118009+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -108614,7 +108614,59 @@
     {
       "id": "selvakumaresra-superwhatsapp",
       "slug": "selvakumaresra-superwhatsapp",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "83cdb363638430ced231249d29f6dc954f77ef3b5dadb292b3d268445c096f85",
+          "filename": "superwhatsapp-v0.21.1-beta.15-aarch64-pc-windows-msvc.msi",
+          "original_filename": "superwhatsapp-v0.21.1-beta.15-aarch64-pc-windows-msvc.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "arm64",
+          "version": "v0.21.1-beta.15",
+          "size_bytes": 28028928,
+          "sha256": "83cdb363638430ced231249d29f6dc954f77ef3b5dadb292b3d268445c096f85",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15/superwhatsapp-v0.21.1-beta.15-aarch64-pc-windows-msvc.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15"
+        },
+        {
+          "id": "d1ada1b2ecf22049800e68826f627a2a57e920c498bdd43c97a8dd71a0c2ccab",
+          "filename": "superwhatsapp-v0.21.1-beta.15-macos-universal.dmg",
+          "original_filename": "superwhatsapp-v0.21.1-beta.15-macos-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.21.1-beta.15",
+          "size_bytes": 73845738,
+          "sha256": "d1ada1b2ecf22049800e68826f627a2a57e920c498bdd43c97a8dd71a0c2ccab",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15/superwhatsapp-v0.21.1-beta.15-macos-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15"
+        },
+        {
+          "id": "9f023d68c8106bde101b5b3681a16e4c87511891ded71b0febdfb2f43d646ba3",
+          "filename": "superwhatsapp-v0.21.1-beta.15-x86_64-pc-windows-msvc.msi",
+          "original_filename": "superwhatsapp-v0.21.1-beta.15-x86_64-pc-windows-msvc.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.21.1-beta.15",
+          "size_bytes": 30023680,
+          "sha256": "9f023d68c8106bde101b5b3681a16e4c87511891ded71b0febdfb2f43d646ba3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15/superwhatsapp-v0.21.1-beta.15-x86_64-pc-windows-msvc.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15"
+        }
+      ],
       "name": "superwhatsapp",
       "summary": "SuperWhatsapp: a fast desktop WhatsApp app with Znga, a proactive AI agent that spots what needs you, briefs you and drafts replies in your voice. macOS, Windows, Linux.",
       "description": "SuperWhatsapp: a fast desktop WhatsApp app with Znga, a proactive AI agent that spots what needs you, briefs you and drafts replies in your voice. macOS, Windows, Linux.",
@@ -108635,7 +108687,7 @@
       "homepage_url": "https://selvakumaresra.github.io/superwhatsapp/",
       "owner": "selvakumarEsra",
       "default_branch": "main",
-      "source_commit_sha": "42bb474445ae1a95e1028eff6de9508d97b8957d",
+      "source_commit_sha": "184f44539ded92fdbd3ac4a91eb3721bded5be1c",
       "license_text": "MIT License\n\nCopyright (c) 2026 Selvakumar Esra\nCopyright (c) 2026 Carmine Paolino\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -108652,10 +108704,15 @@
         "rust",
         "whatsapp"
       ],
-      "latest_version": null,
-      "release_url": null,
-      "platforms": [],
-      "project_status": "source_available"
+      "latest_version": "v0.21.1-beta.15",
+      "release_url": "https://github.com/selvakumarEsra/superwhatsapp/releases/tag/v0.21.1-beta.15",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-selvakumaresra-superwhatsapp-v0.21.1-beta.15/THIRD-PARTY-NOTICE-selvakumaresra-superwhatsapp.txt"
     },
     {
       "id": "ixinortyan-suzuemojy-android",
