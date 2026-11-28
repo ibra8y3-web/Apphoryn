@@ -117263,7 +117263,19 @@
       "latest_version": "v0.1.0",
       "release_url": "https://github.com/JustlyAI/ultimate-hub/releases/tag/v0.1.0",
       "platforms": [],
-      "project_status": "source_available"
+      "project_status": "source_available",
+      "build_attempts": [
+        {
+          "git_ref": "8e2d66f0f9e13b3d679406bf6cecca705bc95662",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-11-28T22:04:49.526136+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
+      ]
     },
     {
       "id": "riyadmondol2006-unsendvault",
