@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T22:05:04.305651+00:00",
+  "generated_at": "2026-11-28T22:05:15.947152+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -38292,6 +38292,60 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "xity4uu-a11y-folklore-crm",
+      "slug": "xity4uu-a11y-folklore-crm",
+      "artifacts": [],
+      "name": "folklore-crm",
+      "summary": "Plain-text Markdown CRM backed by Git. Edit a contact in VS Code or Tauri and commit the change.",
+      "description": "Plain-text Markdown CRM backed by Git. Edit a contact in VS Code or Tauri and commit the change.",
+      "translations": {
+        "en": {
+          "summary": "Plain-text Markdown CRM backed by Git. Edit a contact in VS Code or Tauri and commit the change.",
+          "description": "Plain-text Markdown CRM backed by Git. Edit a contact in VS Code or Tauri and commit the change."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/xity4uu-a11y/folklore-crm/main/src-tauri/icons/icon.svg",
+      "repository_url": "https://github.com/xity4uu-a11y/folklore-crm",
+      "github_repo_id": "1470735649",
+      "source_updated_at": "2026-11-25T14:16:54Z",
+      "homepage_url": null,
+      "owner": "xity4uu-a11y",
+      "default_branch": "main",
+      "source_commit_sha": "a949ceed1bebc8299ffc79b2bb6e2c033cb6c806",
+      "license_text": "MIT License\n\nCopyright (c) 2026 xity4uu-a11y\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "crm",
+        "desktop-app",
+        "git",
+        "hubspot-alternative",
+        "local-first",
+        "markdown",
+        "open-source",
+        "plain-text",
+        "privacy",
+        "react",
+        "rust",
+        "self-hosted",
+        "tauri",
+        "typescript"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/xity4uu-a11y/folklore-crm/releases/tag/v1.0.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "lorenzovngl-foodexpirationdates",
