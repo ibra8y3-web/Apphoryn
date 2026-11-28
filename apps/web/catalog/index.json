@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:52:28.480090+00:00",
+  "generated_at": "2026-11-28T19:56:29.228426+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -122797,7 +122797,7 @@
       "homepage_url": null,
       "owner": "loerei",
       "default_branch": "main",
-      "source_commit_sha": "858a108bc084be63c1f03d750e49c096ae8706b7",
+      "source_commit_sha": "faf7a445a7f02ffbf1ea481005655be494746067",
       "license_text": "MIT License\n\nCopyright (c) 2026 loerei\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -122818,10 +122818,10 @@
         "savegame-editor",
         "windows"
       ],
-      "latest_version": "v2.3.0",
-      "release_url": "https://github.com/loerei/YumeShelf/releases/tag/v2.3.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loerei-yumeshelf-v2.3.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loerei-yumeshelf-v2.3.0/THIRD-PARTY-NOTICE-loerei-yumeshelf.txt",
+      "latest_version": "v2.3.2",
+      "release_url": "https://github.com/loerei/YumeShelf/releases/tag/v2.3.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loerei-yumeshelf-v2.3.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loerei-yumeshelf-v2.3.2/THIRD-PARTY-NOTICE-loerei-yumeshelf.txt",
       "artifacts": [
         {
           "id": "98feee1fa38936a9f41f71b670b230d1c85e13463942d0db616d3f547f1fddcf",
@@ -122924,6 +122924,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loerei-yumeshelf-v2.3.0/YumeShelf-Setup-2.3.0.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loerei-yumeshelf-v2.3.0"
+        },
+        {
+          "id": "9d5e534a464f1d76a9d05d4dc463e0c147cc2727a39723e32b6ff70278310d21",
+          "filename": "YumeShelf-2.3.2.AppImage",
+          "original_filename": "YumeShelf-2.3.2.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v2.3.2",
+          "size_bytes": 128611094,
+          "sha256": "9d5e534a464f1d76a9d05d4dc463e0c147cc2727a39723e32b6ff70278310d21",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loerei-yumeshelf-v2.3.2/YumeShelf-2.3.2.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loerei-yumeshelf-v2.3.2"
+        },
+        {
+          "id": "fb913594c64882c30229b72565aeb7abc927b4db8f7c856d49f305170fbaf018",
+          "filename": "YumeShelf-2.3.2.dmg",
+          "original_filename": "YumeShelf-2.3.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.3.2",
+          "size_bytes": 195998809,
+          "sha256": "fb913594c64882c30229b72565aeb7abc927b4db8f7c856d49f305170fbaf018",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loerei-yumeshelf-v2.3.2/YumeShelf-2.3.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loerei-yumeshelf-v2.3.2"
+        },
+        {
+          "id": "f3307069cf19020ac0a926dd1ed752a07c75aab055200f186307fb22a3b23b9a",
+          "filename": "YumeShelf-Setup-2.3.2.exe",
+          "original_filename": "YumeShelf-Setup-2.3.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.3.2",
+          "size_bytes": 165465012,
+          "sha256": "f3307069cf19020ac0a926dd1ed752a07c75aab055200f186307fb22a3b23b9a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loerei-yumeshelf-v2.3.2/YumeShelf-Setup-2.3.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loerei-yumeshelf-v2.3.2"
         }
       ],
       "platforms": [
