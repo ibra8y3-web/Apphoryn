@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T22:04:39.576238+00:00",
+  "generated_at": "2026-11-28T22:05:04.305651+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -9763,6 +9763,66 @@
       "platforms": [
         "windows"
       ]
+    },
+    {
+      "id": "goldloli-asrbox",
+      "slug": "goldloli-asrbox",
+      "artifacts": [],
+      "name": "asrbox",
+      "summary": "Local-first transcription and subtitle workspace with 26 local ASR models (Whisper, FunASR, Qwen3-ASR, Granite Speech 5.0, etc.), Windows CUDA acceleration, macOS/Windows desktop apps, Docker/Web deployment, and LLM subtitle proofreading. 本",
+      "description": "Local-first transcription and subtitle workspace with 26 local ASR models (Whisper, FunASR, Qwen3-ASR, Granite Speech 5.0, etc.), Windows CUDA acceleration, macOS/Windows desktop apps, Docker/Web deployment, and LLM subtitle proofreading. 本地优先的音视频转写与字幕工作台：26 个本地 ASR 模型、Windows CUDA 加速、macOS/Windows 桌面端与 Docker/Web 部署、LLM 字幕核对。",
+      "translations": {
+        "en": {
+          "summary": "Local-first transcription and subtitle workspace with 26 local ASR models (Whisper, FunASR, Qwen3-ASR, Granite Speech 5.0, etc.), Windows CUDA acceleration, macOS/Windows desktop apps, Docker/Web deployment, and LLM subtitle proofreading. 本",
+          "description": "Local-first transcription and subtitle workspace with 26 local ASR models (Whisper, FunASR, Qwen3-ASR, Granite Speech 5.0, etc.), Windows CUDA acceleration, macOS/Windows desktop apps, Docker/Web deployment, and LLM subtitle proofreading. 本地优先的音视频转写与字幕工作台：26 个本地 ASR 模型、Windows CUDA 加速、macOS/Windows 桌面端与 Docker/Web 部署、LLM 字幕核对。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Goldloli/asrbox/main/tauri/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Goldloli/asrbox",
+      "github_repo_id": "1279880220",
+      "source_updated_at": "2026-11-24T14:03:49Z",
+      "homepage_url": "https://asrbox.xiaokatake.com/",
+      "owner": "Goldloli",
+      "default_branch": "main",
+      "source_commit_sha": "a06b43c467d5603a7c460519ebfc52830c89c5f9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Goldloli\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "ai",
+      "topics": [
+        "asr",
+        "cuda",
+        "desktop-app",
+        "docker",
+        "faster-whisper",
+        "funasr",
+        "granite-speech",
+        "local-first",
+        "macos",
+        "multilingual",
+        "openai-compatible",
+        "speaker-diarization",
+        "speech-recognition",
+        "subtitle-editing",
+        "subtitle-generator",
+        "subtitle-proofreading",
+        "subtitles",
+        "transcription",
+        "whisper",
+        "windows"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/Goldloli/asrbox/releases/tag/v0.4.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "hafij-deu-astra-player-android",
