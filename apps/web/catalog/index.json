@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:57:11.193106+00:00",
+  "generated_at": "2026-11-28T19:58:00.149555+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -45297,7 +45297,7 @@
       "homepage_url": null,
       "owner": "ojbkxc",
       "default_branch": "main",
-      "source_commit_sha": "0dab4da905b859be10d81914dbd5629223b89a57",
+      "source_commit_sha": "0cd9d8b6366d701c381cfaf49cec93826386593a",
       "license_text": "MIT License\n\nCopyright (c) 2026 ojbkxc\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -45318,10 +45318,10 @@
         "wasapi",
         "windows"
       ],
-      "latest_version": null,
-      "release_url": null,
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ojbkxc-hint-v1.1.86",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ojbkxc-hint-v1.1.86/THIRD-PARTY-NOTICE-ojbkxc-hint.txt",
+      "latest_version": "v1.1.100",
+      "release_url": "https://github.com/ojbkxc/hint/releases/tag/v1.1.100",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ojbkxc-hint-v1.1.100",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ojbkxc-hint-v1.1.100/THIRD-PARTY-NOTICE-ojbkxc-hint.txt",
       "artifacts": [
         {
           "id": "cf739c445c94bebda3bb9d08a26524b1abc78c6dad74b39315df3d9230f338b6",
@@ -45492,6 +45492,40 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ojbkxc-hint-v1.1.86/hint_1.1.86_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ojbkxc-hint-v1.1.86"
+        },
+        {
+          "id": "3b180ec67996f8931c7bc3135b9718e78528debb32b191efe2738f9d8d3f5337",
+          "filename": "hint.exe",
+          "original_filename": "hint.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.1.100",
+          "size_bytes": 30655488,
+          "sha256": "3b180ec67996f8931c7bc3135b9718e78528debb32b191efe2738f9d8d3f5337",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ojbkxc-hint-v1.1.100/hint.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ojbkxc-hint-v1.1.100"
+        },
+        {
+          "id": "fb2ee87b9a4e9f2d29d2ee9f185e6d8a2d679fc3a207873409b3e5f5979322a6",
+          "filename": "hint_1.1.100_x64-setup.exe",
+          "original_filename": "hint_1.1.100_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.1.100",
+          "size_bytes": 8845743,
+          "sha256": "fb2ee87b9a4e9f2d29d2ee9f185e6d8a2d679fc3a207873409b3e5f5979322a6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ojbkxc-hint-v1.1.100/hint_1.1.100_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ojbkxc-hint-v1.1.100"
         }
       ],
       "platforms": [
