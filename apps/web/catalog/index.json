@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:09:15.017517+00:00",
+  "generated_at": "2026-11-28T19:09:56.320200+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -22473,7 +22473,7 @@
       "homepage_url": "https://neuralnomadsai.github.io/CodeNomad/",
       "owner": "NeuralNomadsAI",
       "default_branch": "dev",
-      "source_commit_sha": "4038c882998642a32be236a1c6e131ead99572c6",
+      "source_commit_sha": "fe2abf089464bf61726abb069023248fd7bfd193",
       "license_text": "MIT License\n\nCopyright (c) 2025-2026 CodeNomad contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -22497,10 +22497,10 @@
         "tauri",
         "typescript"
       ],
-      "latest_version": "v1.1.0",
-      "release_url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v1.1.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neuralnomadsai-codenomad-v1.1.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neuralnomadsai-codenomad-v1.1.0/THIRD-PARTY-NOTICE-neuralnomadsai-codenomad.txt",
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neuralnomadsai-codenomad-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neuralnomadsai-codenomad-v1.2.0/THIRD-PARTY-NOTICE-neuralnomadsai-codenomad.txt",
       "artifacts": [
         {
           "id": "9f48704217c0760e63acf6869874963dbafa66fb719dcfbfa777297c7f509bbd",
@@ -22552,6 +22552,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neuralnomadsai-codenomad-v1.1.0/CodeNomad-Tauri-windows-x64-1.1.0.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neuralnomadsai-codenomad-v1.1.0"
+        },
+        {
+          "id": "beb4c2db40630b5da4e3f99316dd0d3e03bebb8a43369c0487fbd7e00ff37e9b",
+          "filename": "CodeNomad-Electron-linux-x64-1.2.0.deb",
+          "original_filename": "CodeNomad-Electron-linux-x64-1.2.0.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.2.0",
+          "size_bytes": 178622548,
+          "sha256": "beb4c2db40630b5da4e3f99316dd0d3e03bebb8a43369c0487fbd7e00ff37e9b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neuralnomadsai-codenomad-v1.2.0/CodeNomad-Electron-linux-x64-1.2.0.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neuralnomadsai-codenomad-v1.2.0"
+        },
+        {
+          "id": "385a06be4035eceffc37a5584c3ec118a88702d11f63a8a27de9663f21572d08",
+          "filename": "CodeNomad-Tauri-linux-x64-1.2.0.AppImage",
+          "original_filename": "CodeNomad-Tauri-linux-x64-1.2.0.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.2.0",
+          "size_bytes": 229386744,
+          "sha256": "385a06be4035eceffc37a5584c3ec118a88702d11f63a8a27de9663f21572d08",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neuralnomadsai-codenomad-v1.2.0/CodeNomad-Tauri-linux-x64-1.2.0.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neuralnomadsai-codenomad-v1.2.0"
+        },
+        {
+          "id": "8951bb7c87fb20993be8d7d4df5330620a46c5e8e0fd83552f0c8c856f5f30bd",
+          "filename": "CodeNomad-Tauri-windows-x64-1.2.0.exe",
+          "original_filename": "CodeNomad-Tauri-windows-x64-1.2.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.2.0",
+          "size_bytes": 100949389,
+          "sha256": "8951bb7c87fb20993be8d7d4df5330620a46c5e8e0fd83552f0c8c856f5f30bd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neuralnomadsai-codenomad-v1.2.0/CodeNomad-Tauri-windows-x64-1.2.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neuralnomadsai-codenomad-v1.2.0"
         }
       ],
       "platforms": [
