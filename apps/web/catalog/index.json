@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:42:28.867568+00:00",
+  "generated_at": "2026-11-28T19:46:22.693578+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -26208,7 +26208,7 @@
       "homepage_url": "https://desktop-buddy-demo.netlify.app/",
       "owner": "AlexandraMoldovan95",
       "default_branch": "main",
-      "source_commit_sha": "9dc7b9f2dbbf14c929a0c312d1889df9246750d9",
+      "source_commit_sha": "c0fd45cf4ea80376e1c049b2b852194e5b0aa9b7",
       "license_text": "MIT License\n\nCopyright (c) 2026 Alexandra Moldovan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -26225,10 +26225,10 @@
         "productivity",
         "windows"
       ],
-      "latest_version": "v1.16.1",
-      "release_url": "https://github.com/AlexandraMoldovan95/desktop-buddy/releases/tag/v1.16.1",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.1",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.1/THIRD-PARTY-NOTICE-alexandramoldovan95-desktop-buddy.txt",
+      "latest_version": "v1.16.2",
+      "release_url": "https://github.com/AlexandraMoldovan95/desktop-buddy/releases/tag/v1.16.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.2/THIRD-PARTY-NOTICE-alexandramoldovan95-desktop-buddy.txt",
       "artifacts": [
         {
           "id": "649bea2677bd54c37373bf3c223447bdb1fbcf8ec31206150ade071e8b4db81f",
@@ -26246,6 +26246,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.1/Desktop.Buddy.Portfolio.Setup.1.16.1.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.1"
+        },
+        {
+          "id": "bd43991403c1f90411a35d5bbc7db812c572e74ea1f11f76de7af9b85d8a7d90",
+          "filename": "Desktop.Buddy.Portfolio.Setup.1.16.2.exe",
+          "original_filename": "Desktop.Buddy.Portfolio.Setup.1.16.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.16.2",
+          "size_bytes": 112084684,
+          "sha256": "bd43991403c1f90411a35d5bbc7db812c572e74ea1f11f76de7af9b85d8a7d90",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.2/Desktop.Buddy.Portfolio.Setup.1.16.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexandramoldovan95-desktop-buddy-v1.16.2"
         }
       ],
       "platforms": [
