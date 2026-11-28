@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:54:20.270792+00:00",
+  "generated_at": "2026-11-28T18:54:33.684206+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -65108,17 +65108,19 @@
       "id": "vu4ll-monedsa",
       "slug": "vu4ll-monedsa",
       "name": "monedsa",
-      "summary": "Monedsa is an Android income and expense tracker with categories, multi-currency support, reports, themes, and a React Native/Node.js stack.",
-      "description": "Monedsa is a mobile application for tracking income and expenses on Android. The repository includes a React Native frontend and a Node.js/Express backend using MongoDB, JWT authentication, and Argon2 password hashing. Features include adding, editing, and deleting transactions, custom color-coded categories, balance calculation, filtering and sorting, multi-language support (English, Turkish, Dutch), multiple currencies, and dark/light themes. The README documents build and run steps for the Android app and backend. It also warns that the Monedsa server will shut down on 20 December 2026 and describes Monedsa 2.0 as a fully offline version with optional Google Drive backup; users are advised to export data from 1.6 before the shutdown.",
+      "summary": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely.",
+      "description": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely.",
       "translations": {
-        "en": "Monedsa is an Android income and expense tracker with categories, multi-currency support, reports, themes, and a React Native/Node.js stack.",
-        "ar": "Monedsa تطبيق أندرويد لتتبع الدخل والمصروفات، مع فئات متعددة العملات وتقارير وسمات، مبني بـ React Native وNode.js."
+        "en": {
+          "summary": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely.",
+          "description": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely."
+        }
       },
       "description_translations": {
         "en": "Monedsa is a mobile application for tracking income and expenses on Android. The repository includes a React Native frontend and a Node.js/Express backend using MongoDB, JWT authentication, and Argon2 password hashing. Features include adding, editing, and deleting transactions, custom color-coded categories, balance calculation, filtering and sorting, multi-language support (English, Turkish, Dutch), multiple currencies, and dark/light themes. The README documents build and run steps for the Android app and backend. It also warns that the Monedsa server will shut down on 20 December 2026 and describes Monedsa 2.0 as a fully offline version with optional Google Drive backup; users are advised to export data from 1.6 before the shutdown.",
         "ar": "Monedsa تطبيق جوال لتتبع الدخل والمصروفات على أجهزة أندرويد. يتضمن المستودع واجهة أمامية مبنية بـ React Native وخادمًا خلفيًا يستخدم Node.js وExpress وMongoDB، مع مصادقة JWT وتجزئة كلمات المرور عبر Argon2. تشمل الميزات إضافة المعاملات وتعديلها وحذفها، وفئات مخصصة بألوان، وحساب الرصيد، والتصفية والفرز، ودعم عدة لغات (الإنجليزية والتركية والهولندية)، وعملات متعددة، وسمات داكنة وفاتحة. توثق ملفات README خطوات البناء والتشغيل لتطبيق أندرويد والخادم. تحذر أيضًا من إيقاف خادم Monedsa في 20 ديسمبر 2026، وتصف Monedsa 2.0 كإصدار يعمل دون اتصال بالكامل مع نسخ احتياطي اختياري إلى Google Drive؛ ويُنصح المستخدمون بتصدير بياناتهم من الإصدار 1.6 قبل الإيقاف."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/Vu4ll/monedsa/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
@@ -65134,8 +65136,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "End-user Android application with documented React Native/Android build and run instructions, plus backend setup instructions.",
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
       "project_status": "installable",
       "category": "other",
       "topics": [
