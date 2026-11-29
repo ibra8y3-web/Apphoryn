@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:40:35.814931+00:00",
+  "generated_at": "2026-11-29T11:40:57.606317+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -71344,7 +71344,7 @@
       "homepage_url": "https://github.com/projectGloria/Mutatio/releases",
       "owner": "projectGloria",
       "default_branch": "main",
-      "source_commit_sha": "7bbee3d814ddcce27c96bd55912922dc4d7aae4a",
+      "source_commit_sha": "8ed90d43a7a9ed8290972d6d9b927d1b1a033ddc",
       "license_text": "MIT License\n\nCopyright (c) 2026 Mutatio Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -71368,10 +71368,10 @@
         "windows-customization",
         "windows-rs"
       ],
-      "latest_version": "v1.1.3",
-      "release_url": "https://github.com/projectGloria/Mutatio/releases/tag/v1.1.3",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-mutatio-v1.1.3",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-mutatio-v1.1.3/THIRD-PARTY-NOTICE-projectgloria-mutatio.txt",
+      "latest_version": "v1.1.5",
+      "release_url": "https://github.com/projectGloria/Mutatio/releases/tag/v1.1.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-mutatio-v1.1.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-mutatio-v1.1.5/THIRD-PARTY-NOTICE-projectgloria-mutatio.txt",
       "artifacts": [
         {
           "id": "b7e4fb270e972bde97f2d069a544f3c3d454b8536f96824adc0f4d0c8e4e8f4d",
@@ -71389,6 +71389,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-mutatio-v1.1.3/Mutatio_1.1.3_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-mutatio-v1.1.3"
+        },
+        {
+          "id": "4019445779227e8085fc1bf3cd395ff6147b53f19bef4915c144ad61a37df006",
+          "filename": "Mutatio_1.1.5_x64-setup.exe",
+          "original_filename": "Mutatio_1.1.5_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.1.5",
+          "size_bytes": 2720160,
+          "sha256": "4019445779227e8085fc1bf3cd395ff6147b53f19bef4915c144ad61a37df006",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-mutatio-v1.1.5/Mutatio_1.1.5_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-mutatio-v1.1.5"
         }
       ],
       "platforms": [
