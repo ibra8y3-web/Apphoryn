@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:53:37.899029+00:00",
+  "generated_at": "2026-11-29T23:54:06.651577+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -141226,6 +141226,149 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "migueltvms-speaker-volume-bridge",
+      "slug": "migueltvms-speaker-volume-bridge",
+      "name": "speaker-volume-bridge",
+      "summary": "A local-network bridge that synchronizes Sonos volume and mute state with the system output device.",
+      "description": "A local-network bridge that synchronizes Sonos volume and mute state with the system output device.",
+      "translations": {
+        "en": {
+          "summary": "A local-network bridge that synchronizes Sonos volume and mute state with the system output device.",
+          "description": "A local-network bridge that synchronizes Sonos volume and mute state with the system output device."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/MiguelTVMS/speaker-volume-bridge/develop/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/MiguelTVMS/speaker-volume-bridge",
+      "github_repo_id": "1324182434",
+      "source_updated_at": "2026-11-23T17:31:35Z",
+      "homepage_url": "https://svb.miguel.ms/",
+      "owner": "MiguelTVMS",
+      "default_branch": "develop",
+      "source_commit_sha": "128bfabb91047362a25c30c7a15d70e1eb7f5207",
+      "license_text": "MIT License\n\nCopyright (c) 2026 João Miguel Tabosa Vaz Marques Silva\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "gena",
+        "linux-app",
+        "linux-desktop",
+        "macos-app",
+        "rust",
+        "sonos",
+        "tauri",
+        "upnp",
+        "volume-control",
+        "windows-app"
+      ],
+      "latest_version": "v1.9.1",
+      "release_url": "https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.9.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1/THIRD-PARTY-NOTICE-migueltvms-speaker-volume-bridge.txt",
+      "artifacts": [
+        {
+          "id": "f07ad27926919133384f96f126703d6becf2eb24e8239faadc7699a769ca5a7f",
+          "filename": "speaker-volume-bridge-linux-arm64.deb",
+          "original_filename": "speaker-volume-bridge-linux-arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v1.9.1",
+          "size_bytes": 8685666,
+          "sha256": "f07ad27926919133384f96f126703d6becf2eb24e8239faadc7699a769ca5a7f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1/speaker-volume-bridge-linux-arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1"
+        },
+        {
+          "id": "c57975207a556f1c782bac22fb4400e9d1b03989eeb9cb5ae712406289ad936e",
+          "filename": "speaker-volume-bridge-linux-x64.deb",
+          "original_filename": "speaker-volume-bridge-linux-x64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.9.1",
+          "size_bytes": 8606682,
+          "sha256": "c57975207a556f1c782bac22fb4400e9d1b03989eeb9cb5ae712406289ad936e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1/speaker-volume-bridge-linux-x64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1"
+        },
+        {
+          "id": "24ebacd3441ef3ed1732806c6422e5f1988ab8f4e3d8f0bfcf6ead71fec20ed8",
+          "filename": "speaker-volume-bridge-macos.dmg",
+          "original_filename": "speaker-volume-bridge-macos.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.9.1",
+          "size_bytes": 6236038,
+          "sha256": "24ebacd3441ef3ed1732806c6422e5f1988ab8f4e3d8f0bfcf6ead71fec20ed8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1/speaker-volume-bridge-macos.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1"
+        },
+        {
+          "id": "635fb972bf8f374aef76adf8c321983c759085d2ea5c9171998f798bd498c6bf",
+          "filename": "speaker-volume-bridge-windows-arm64-unsigned.exe",
+          "original_filename": "speaker-volume-bridge-windows-arm64-unsigned.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v1.9.1",
+          "size_bytes": 3864673,
+          "sha256": "635fb972bf8f374aef76adf8c321983c759085d2ea5c9171998f798bd498c6bf",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1/speaker-volume-bridge-windows-arm64-unsigned.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1"
+        },
+        {
+          "id": "28ba8a43b1b0b5af92abb96a7fcfb70839b5b1b56b00835609805c79189e14e0",
+          "filename": "speaker-volume-bridge-windows-x64-unsigned.exe",
+          "original_filename": "speaker-volume-bridge-windows-x64-unsigned.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.9.1",
+          "size_bytes": 4219540,
+          "sha256": "28ba8a43b1b0b5af92abb96a7fcfb70839b5b1b56b00835609805c79189e14e0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1/speaker-volume-bridge-windows-x64-unsigned.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-migueltvms-speaker-volume-bridge-v1.9.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
