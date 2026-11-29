@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:19:22.502240+00:00",
+  "generated_at": "2026-11-29T12:20:01.751880+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -45501,7 +45501,7 @@
       "icon_url": "https://raw.githubusercontent.com/kitsupanic/Grapplehook/main/src-tauri/icons/icon.png",
       "repository_url": "https://github.com/kitsupanic/Grapplehook",
       "github_repo_id": "1464484116",
-      "source_updated_at": "2026-11-22T17:06:46Z",
+      "source_updated_at": "2026-11-29T06:51:31Z",
       "homepage_url": "https://grapplehook.app",
       "owner": "kitsupanic",
       "default_branch": "main",
@@ -45562,9 +45562,27 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kitsupanic-grapplehook-v0.3.1/Grapplehook_0.3.1_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kitsupanic-grapplehook-v0.3.1"
+        },
+        {
+          "id": "a9af4ec44e80ea11a47c90e937e31da5f2a680e86d32677541849efcf532534d",
+          "filename": "Grapplehook_0.3.1_amd64.AppImage",
+          "original_filename": "Grapplehook_0.3.1_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.3.1",
+          "size_bytes": 85228024,
+          "sha256": "a9af4ec44e80ea11a47c90e937e31da5f2a680e86d32677541849efcf532534d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kitsupanic-grapplehook-v0.3.1/Grapplehook_0.3.1_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kitsupanic-grapplehook-v0.3.1"
         }
       ],
       "platforms": [
+        "linux",
         "macos",
         "windows"
       ]
