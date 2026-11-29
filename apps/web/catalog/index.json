@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:37:57.210041+00:00",
+  "generated_at": "2026-11-29T19:38:19.399853+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -51025,6 +51025,83 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "mine1178-goutoujunshi-assistant",
+      "slug": "mine1178-goutoujunshi-assistant",
+      "name": "goutoujunshi-assistant",
+      "summary": "开源 Windows AI 恋爱话术助手：聊天导入、对象档案、话术库、热键唤起，支持 OpenAI/DeepSeek，本地优先。",
+      "description": "开源 Windows AI 恋爱话术助手：聊天导入、对象档案、话术库、热键唤起，支持 OpenAI/DeepSeek，本地优先。",
+      "translations": {
+        "en": {
+          "summary": "开源 Windows AI 恋爱话术助手：聊天导入、对象档案、话术库、热键唤起，支持 OpenAI/DeepSeek，本地优先。",
+          "description": "开源 Windows AI 恋爱话术助手：聊天导入、对象档案、话术库、热键唤起，支持 OpenAI/DeepSeek，本地优先。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/130850629?v=4",
+      "repository_url": "https://github.com/Mine1178/goutoujunshi-assistant",
+      "github_repo_id": "1471781784",
+      "source_updated_at": "2026-11-26T00:07:29Z",
+      "homepage_url": "https://github.com/Mine1178/goutoujunshi-assistant/releases/latest",
+      "owner": "Mine1178",
+      "default_branch": "main",
+      "source_commit_sha": "84cc18796c896ae4ced68a2eda121fa5c722fac6",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mine1178\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "ai-assistant",
+        "dating",
+        "deepseek",
+        "desktop-app",
+        "goutoujunshi",
+        "llm",
+        "mit-license",
+        "openai",
+        "privacy",
+        "pyinstaller",
+        "python",
+        "relationship",
+        "tkinter",
+        "wechat",
+        "windows"
+      ],
+      "latest_version": "v2.5",
+      "release_url": "https://github.com/Mine1178/goutoujunshi-assistant/releases/tag/v2.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mine1178-goutoujunshi-assistant-v2.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mine1178-goutoujunshi-assistant-v2.5/THIRD-PARTY-NOTICE-mine1178-goutoujunshi-assistant.txt",
+      "artifacts": [
+        {
+          "id": "6493f4ae91736a04dc54aa51d0c1918ac70f3f5f2f41af18d83fc4b80c7356d0",
+          "filename": "GoutouJunshi_Setup_v2.5.exe",
+          "original_filename": "GoutouJunshi_Setup_v2.5.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.5",
+          "size_bytes": 16866986,
+          "sha256": "6493f4ae91736a04dc54aa51d0c1918ac70f3f5f2f41af18d83fc4b80c7356d0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mine1178-goutoujunshi-assistant-v2.5/GoutouJunshi_Setup_v2.5.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mine1178-goutoujunshi-assistant-v2.5"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
