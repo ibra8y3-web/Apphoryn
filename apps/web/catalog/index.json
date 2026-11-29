@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:29:12.483254+00:00",
+  "generated_at": "2026-11-29T00:29:36.954572+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -55324,15 +55324,15 @@
       "slug": "kanzick-kozu",
       "artifacts": [],
       "name": "Kozu",
-      "summary": "Kozu is an Android music player for osu! built with Kotlin and Jetpack Compose, offering catalogue browsing, playback, library tools, and osu!mania support.",
-      "description": "Kozu is a standalone Android application for listening to osu! music without launching the game. It supports searching the osu! beatmap catalogue, browsing ranked, loved, and trending maps, background playback, queues, shuffle/repeat/autoplay, crossfade, equalizer, downloads, playlists, history, and optional osu! profile integration. It also includes local osu!mania chart play, .osz import/export, osu!lazer library integration, themes, and English/Vietnamese UI. The README documents Android 9+ support, APK release variants, and a Gradle build path using Android Studio and JDK 17. Kozu is an independent fan project under GPL-3.0 and does not host beatmaps, audio, or artwork.",
+      "summary": "Kozu is an Android music player for osu! built with Kotlin and Jetpack Compose, offering catalogue browsing, playback, library tools, osu!lazer imports, and Mania mode.",
+      "description": "Kozu is a standalone Android application for listening to osu! music without launching the game. Built in Kotlin with Jetpack Compose and Material 3, it supports Android 9 and newer. Users can search the osu! beatmap catalogue, browse ranked, loved, trending, new, and spotlight maps, and play full songs through enabled public mirrors or preview-only audio. The app includes background playback, queue controls, shuffle, repeat, autoplay, crossfade, equalizer presets, and loudness controls. It also provides liked songs, playlists, downloads, listening history, statistics, themes, and English/Vietnamese localization. Kozu can import .osz archives, read an osu!lazer library, convert lazer collections into playlists, export beatmaps, and play local osu!mania charts with scores and history. Optional osu! sign-in connects profile data; guest browsing, streaming, and downloads are supported. The project is GPL-3.0 licensed and documents an Android Studio/Gradle build path using JDK 17 or newer.",
       "translations": {
-        "en": "Kozu is an Android music player for osu! built with Kotlin and Jetpack Compose, offering catalogue browsing, playback, library tools, and osu!mania support.",
-        "ar": "Kozu مشغّل موسيقى لنظام Android مخصّص لـ osu!، مبني بلغة Kotlin وJetpack Compose، ويتيح تصفّح الكتالوج والتشغيل وأدوات المكتبة ودعم osu!mania."
+        "en": "Kozu is an Android music player for osu! built with Kotlin and Jetpack Compose, offering catalogue browsing, playback, library tools, osu!lazer imports, and Mania mode.",
+        "ar": "Kozu تطبيق أندرويد لتشغيل موسيقى osu!، مكتوب بـ Kotlin وJetpack Compose، ويتيح تصفح الكتالوج والتشغيل وأدوات المكتبة واستيراد osu!lazer ووضع Mania."
       },
       "description_translations": {
-        "en": "Kozu is a standalone Android application for listening to osu! music without launching the game. It supports searching the osu! beatmap catalogue, browsing ranked, loved, and trending maps, background playback, queues, shuffle/repeat/autoplay, crossfade, equalizer, downloads, playlists, history, and optional osu! profile integration. It also includes local osu!mania chart play, .osz import/export, osu!lazer library integration, themes, and English/Vietnamese UI. The README documents Android 9+ support, APK release variants, and a Gradle build path using Android Studio and JDK 17. Kozu is an independent fan project under GPL-3.0 and does not host beatmaps, audio, or artwork.",
-        "ar": "Kozu تطبيق Android مستقل للاستماع إلى موسيقى osu! دون تشغيل اللعبة. يدعم البحث في كتالوج خرائط osu!، وتصفّح الخرائط المصنّفة والمحبوبة والرائجة، والتشغيل في الخلفية، وقوائم الانتظار، والخلط والتكرار والتشغيل التلقائي، والانتقال التدريجي بين المقاطع، ومعادل الصوت، والتنزيلات، وقوائم التشغيل، والسجل، والتكامل الاختياري مع ملف osu! الشخصي. يتضمّن أيضًا تشغيل خرائط osu!mania المحلية، واستيراد/تصدير ملفات .osz، والتكامل مع مكتبة osu!lazer، والسمات، وواجهة بالإنجليزية والفيتنامية. توثّق الوثيقة دعم Android 9+، وإصدارات APK، ومسار بناء Gradle باستخدام Android Studio وJDK 17. Kozu مشروع من إنشاء المعجبين ومستقل بموجب GPL-3.0، ولا يستضيف الخرائط أو الصوت أو الأعمال الفنية."
+        "en": "Kozu is a standalone Android application for listening to osu! music without launching the game. Built in Kotlin with Jetpack Compose and Material 3, it supports Android 9 and newer. Users can search the osu! beatmap catalogue, browse ranked, loved, trending, new, and spotlight maps, and play full songs through enabled public mirrors or preview-only audio. The app includes background playback, queue controls, shuffle, repeat, autoplay, crossfade, equalizer presets, and loudness controls. It also provides liked songs, playlists, downloads, listening history, statistics, themes, and English/Vietnamese localization. Kozu can import .osz archives, read an osu!lazer library, convert lazer collections into playlists, export beatmaps, and play local osu!mania charts with scores and history. Optional osu! sign-in connects profile data; guest browsing, streaming, and downloads are supported. The project is GPL-3.0 licensed and documents an Android Studio/Gradle build path using JDK 17 or newer.",
+        "ar": "Kozu تطبيق أندرويد مستقل للاستماع إلى موسيقى osu! دون تشغيل اللعبة. بُني بلغة Kotlin مع Jetpack Compose وMaterial 3، ويدعم Android 9 وما أحدث. يتيح البحث في كتالوج خرائط osu!، وتصفح الخرائط Ranked وLoved والرائجة والجديدة وSpotlight، وتشغيل الأغاني الكاملة عبر مرايا عامة مفعّلة أو تشغيل المعاينات فقط. يشمل التشغيل في الخلفية والتحكم بقائمة الانتظار والخلط والتكرار والتشغيل التلقائي والتلاشي المتقاطع ومعادل الصوت وإعداداته وأدوات الجهارة. كما يوفر الأغاني المفضلة وقوائم التشغيل والتنزيلات وسجل الاستماع والإحصاءات والسمات، وواجهة بالإنجليزية والفيتنامية. يستورد Kozu أرشيفات .osz، ويقرأ مكتبة osu!lazer، ويحوّل مجموعات lazer إلى قوائم تشغيل، ويصدّر الخرائط، ويشغّل خرائط osu!mania المحلية مع النتائج والسجل. تسجيل الدخول إلى osu! اختياري لربط بيانات الملف الشخصي، مع دعم التصفح والبث والتنزيل للزوار. المشروع مرخّص بموجب GPL-3.0 ويوثّق مسار بناء عبر Android Studio وGradle باستخدام JDK 17 أو أحدث."
       },
       "translation_status": "complete",
       "ai_provider": "openrouter",
@@ -55351,7 +55351,7 @@
       "project_kind": "application",
       "build_recommended": true,
       "classification_source": "ai",
-      "classification_reason": "Standalone Android end-user music player with a documented Gradle build path (./gradlew assembleDebug) and Android Studio/JDK 17 requirements.",
+      "classification_reason": "Standalone Android end-user music player application with documented Gradle/Android Studio build instructions and JDK 17 requirement.",
       "category": "multimedia",
       "topics": [
         "android-app",
