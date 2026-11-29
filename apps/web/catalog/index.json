@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:08:31.533216+00:00",
+  "generated_at": "2026-11-29T20:08:53.125412+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -45699,6 +45699,63 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "jannskiee-floe",
+      "slug": "jannskiee-floe",
+      "artifacts": [],
+      "name": "floe",
+      "summary": "Encrypted P2P file transfer in the browser, on the desktop, and in the CLI. No accounts, no uploads, no file storage.",
+      "description": "Encrypted P2P file transfer in the browser, on the desktop, and in the CLI. No accounts, no uploads, no file storage.",
+      "translations": {
+        "en": {
+          "summary": "Encrypted P2P file transfer in the browser, on the desktop, and in the CLI. No accounts, no uploads, no file storage.",
+          "description": "Encrypted P2P file transfer in the browser, on the desktop, and in the CLI. No accounts, no uploads, no file storage."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/jannskiee/floe/main/client/app/icon.svg",
+      "repository_url": "https://github.com/jannskiee/floe",
+      "github_repo_id": "1134743137",
+      "source_updated_at": "2026-11-28T16:31:16Z",
+      "homepage_url": "https://floe.one",
+      "owner": "jannskiee",
+      "default_branch": "main",
+      "source_commit_sha": "3eda74f5f38b2ac9bcd1a3976b164dba99afc240",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Jan Carlo Paredes\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "desktop-app",
+        "encryption",
+        "file-sharing",
+        "file-transfer",
+        "golang",
+        "nextjs",
+        "nodejs",
+        "open-source",
+        "p2p",
+        "peer-to-peer",
+        "privacy",
+        "react",
+        "socket-io",
+        "typescript",
+        "wails",
+        "webrtc",
+        "windows"
+      ],
+      "latest_version": "v1.12.8",
+      "release_url": "https://github.com/jannskiee/floe/releases/tag/v1.12.8",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "polete-bermejo-floord",
