@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:19:57.550424+00:00",
+  "generated_at": "2026-11-29T00:20:29.218465+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -38253,19 +38253,17 @@
       "id": "flulwh-folio",
       "slug": "flulwh-folio",
       "name": "folio",
-      "summary": "极简沉浸式电子书阅读器：Electron + React 桌面端 + Kotlin/Compose Android 客户端，局域网同步阅读进度与痕迹",
-      "description": "极简沉浸式电子书阅读器：Electron + React 桌面端 + Kotlin/Compose Android 客户端，局域网同步阅读进度与痕迹",
+      "summary": "Folio is a minimal immersive ebook reader: an Electron + React desktop app for Windows and a native Kotlin/Compose Android client, syncing reading progress and marks over the local network.",
+      "description": "Folio is a minimal, immersive ebook reader distributed as a Windows desktop app (Electron + React) and a native Android client (Kotlin + Jetpack Compose). The bookshelf is the home screen; the interface stays restrained, with a toolbar that fades out as you scroll and adjustable Chinese typography.\n\nDesktop features include importing .txt/.md (with encoding detection), .epub and .pdf via foliate-js and pdf.js, and .cbz/.zip comics; virtual scrolling for very long books; regex-based chapter detection; a table-of-contents drawer; bookmarks, highlights and notes anchored to paragraph indices; full-book search; auto-scroll; font and layout settings; and a built-in font store. A LAN panel (Node's built-in http, no dependencies) lets phones read the same bookshelf in a browser, and the Android app caches book text locally for offline reading, syncing progress and marks by newest updatedAt.\n\nOptional Legado book sources enable cloud reading. MIT licensed; data stays local.",
       "translations": {
-        "en": {
-          "summary": "极简沉浸式电子书阅读器：Electron + React 桌面端 + Kotlin/Compose Android 客户端，局域网同步阅读进度与痕迹",
-          "description": "极简沉浸式电子书阅读器：Electron + React 桌面端 + Kotlin/Compose Android 客户端，局域网同步阅读进度与痕迹"
-        }
+        "en": "Folio is a minimal immersive ebook reader: an Electron + React desktop app for Windows and a native Kotlin/Compose Android client, syncing reading progress and marks over the local network.",
+        "ar": "فوليو قارئ كتب إلكترونية بسيط وغامر: تطبيق سطح مكتب لويندوز مبني بـ Electron وReact، وعميل أندرويد أصلي بـ Kotlin وCompose، يزامن تقدّم القراءة والعلامات عبر الشبكة المحلية."
       },
       "description_translations": {
-        "en": "Folio is a minimalist, immersive ebook reader built with Electron + React for the desktop (Windows 10/11 x64) and a native Kotlin + Compose client for Android (8.0+). The bookshelf is the home screen, with restrained typography, a clean interface, and toolbars that fade on scroll. It imports local .txt/.md (with encoding detection), .epub (via foliate-js), .pdf (via pdf.js), and .cbz/.zip comics. The reader offers virtual scrolling, regex chapter detection, a table of contents, bookmarks/highlights/notes anchored to paragraphs, full-book search, paragraph-anchored progress saving, auto-scroll, adjustable typography, custom and bundled open-source Chinese fonts, and themes. A zero-dependency LAN panel lets phones read via browser, while the Android client caches books offline and syncs progress and marks bidirectionally (newest updatedAt wins). Optional Legado book sources enable cloud reading; Folio hosts no servers. Data stays local. MIT licensed.",
-        "ar": "Folio قارئ كتب إلكترونية بسيط وتفاعلي، مبني باستخدام Electron وReact لتطبيق سطح المكتب (Windows 10/11 x64) وبعميل أصلي مكتوب بـ Kotlin وCompose لأندرويد (8.0+). رفّ الكتب هو الشاشة الرئيسية، مع تنسيق طباعي هادئ وواجهة نظيفة وأشرطة أدوات تتلاشى عند التمرير. يستورد الملفات المحلية بصيغ ‎.txt و‎.md (مع كشف الترميز)، و‎.epub (عبر foliate-js)، و‎.pdf (عبر pdf.js)، والقصص المصوّرة ‎.cbz و‎.zip. يوفّر القارئ تمريرًا افتراضيًا، وتعرّف الفصول بقواعد منتظمة، وفهرس محتويات، وعلامات مرجعية وتظليلات وملاحظات مثبّتة على الفقرات، وبحثًا في كامل الكتاب، وحفظًا للتقدّم مرتبطًا بالفقرات، وتمريرًا تلقائيًا، وتنسيقًا طباعيًا قابلًا للتعديل، وخطوطًا صينية مخصّصة ومُضمّنة مفتوحة المصدر، وسِمات. تتيح لوحة شبكة محلية بلا أي اعتماديات قراءة الكتب من الهاتف عبر المتصفح، بينما يخزّن عميل أندرويد الكتب دون اتصال ويزامن التقدّم والعلامات بشكل ثنائي الاتجاه (الأحدث updatedAt هو الفائز). تتيح مصادر كتب Legado الاختيارية القراءة السحابية؛ ولا يستضيف Folio أي خوادم. تبقى البيانات محلية. الترخيص MIT."
+        "en": "Folio is a minimal, immersive ebook reader distributed as a Windows desktop app (Electron + React) and a native Android client (Kotlin + Jetpack Compose). The bookshelf is the home screen; the interface stays restrained, with a toolbar that fades out as you scroll and adjustable Chinese typography.\n\nDesktop features include importing .txt/.md (with encoding detection), .epub and .pdf via foliate-js and pdf.js, and .cbz/.zip comics; virtual scrolling for very long books; regex-based chapter detection; a table-of-contents drawer; bookmarks, highlights and notes anchored to paragraph indices; full-book search; auto-scroll; font and layout settings; and a built-in font store. A LAN panel (Node's built-in http, no dependencies) lets phones read the same bookshelf in a browser, and the Android app caches book text locally for offline reading, syncing progress and marks by newest updatedAt.\n\nOptional Legado book sources enable cloud reading. MIT licensed; data stays local.",
+        "ar": "فوليو قارئ كتب إلكترونية بسيط وتفاعلي، يُوزَّع كتطبيق سطح مكتب لويندوز (Electron + React) وعميل أندرويد أصلي (Kotlin + Jetpack Compose). رفّ الكتب هو الشاشة الرئيسية، والواجهة مقتصدة: شريط أدوات يتلاشى مع التمرير، وتنسيق طباعي صيني قابل للتعديل.\n\nتتضمن نسخة سطح المكتب استيراد ملفات ‎.txt و‎.md (مع التعرّف على الترميز)، و‎.epub و‎.pdf عبر foliate-js وpdf.js، وكتب الرسوم ‎.cbz و‎.zip؛ والتمرير الافتراضي للكتب الطويلة جدًا؛ والتعرّف على الفصول بقواعد نمطية (regex)؛ ودرج جدول المحتويات؛ والعلامات المرجعية والتظليل والملاحظات المرتبطة بفهارس الفقرات؛ والبحث في كامل الكتاب؛ والتمرير التلقائي؛ وإعدادات الخط والتخطيط؛ ومتجر خطوط مدمج. تتيح لوحة الشبكة المحلية (باستخدام http المدمج في Node دون أي اعتماديات) قراءة رف الكتب نفسه من متصفح الهاتف، ويخزّن تطبيق أندرويد نص الكتب محليًا للقراءة دون اتصال، مع مزامنة التقدّم والعلامات وفق الأحدث updatedAt.\n\nوتتيح مصادر كتب Legado الاختيارية القراءة السحابية. الترخيص MIT، والبيانات تبقى محلية."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/flulwh/folio/main/build/icon.png",
@@ -38279,10 +38277,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 Folio contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "unknown",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user application: the README documents installable Windows artifacts (NSIS setup, portable exe, zip) and an Android APK, with reproducible build paths (npm run build for Windows outputs, ./gradlew assembleDebug for the Android client) and CI workflows. It is not a library, framework, service, or documentation project.",
       "project_status": "installable",
       "category": "other",
       "topics": [
