@@ -75,6 +75,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           APPHORYN_AI_SERVICE_URL: 'https://apphoryn-production.up.railway.app'
+          # Scout's import database and downloaded packages are runner-local scratch only.
+          # The catalog, cursor, retry queue and published Release assets remain authoritative.
+          APPHORYN_STORAGE: ${{ runner.temp }}/apphoryn-scout-storage
+          APPHORYN_DATABASE: ${{ runner.temp }}/apphoryn-scout.sqlite3
+          APPHORYN_SCOUT_MIN_FREE_BYTES: '2147483648'
           # No artificial per-import delay. Upstream API limits use retry/backoff.
           APPHORYN_IMPORT_INTERVAL_SECONDS: '0'
           APPHORYN_TRANSLATION_INTERVAL_SECONDS: '1'
