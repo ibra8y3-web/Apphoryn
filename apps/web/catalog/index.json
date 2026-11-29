@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T22:58:38.289914+00:00",
+  "generated_at": "2026-11-29T22:59:04.652200+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -10010,6 +10010,148 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "orcaryn-apargon",
+      "slug": "orcaryn-apargon",
+      "name": "Apargon",
+      "summary": "Create desktop apps with any AI, for macOS, Windows, and Linux.",
+      "description": "Create desktop apps with any AI, for macOS, Windows, and Linux.",
+      "translations": {
+        "en": {
+          "summary": "Create desktop apps with any AI, for macOS, Windows, and Linux.",
+          "description": "Create desktop apps with any AI, for macOS, Windows, and Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Orcaryn/Apargon/main/assets/icon.svg",
+      "repository_url": "https://github.com/Orcaryn/Apargon",
+      "github_repo_id": "1431886621",
+      "source_updated_at": "2026-11-29T19:13:19Z",
+      "homepage_url": "https://apargon.com",
+      "owner": "Orcaryn",
+      "default_branch": "main",
+      "source_commit_sha": "9739dbcbc3b83f8aab70bb0e8737851b3bdbfb51",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Orcaryn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "desktop",
+        "desktop-app",
+        "electron",
+        "local-first",
+        "peronal",
+        "peronalapp",
+        "personal-app",
+        "personal-software",
+        "sandbox",
+        "security"
+      ],
+      "latest_version": "v0.8.0",
+      "release_url": "https://github.com/Orcaryn/Apargon/releases/tag/v0.8.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orcaryn-apargon-v0.8.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orcaryn-apargon-v0.8.0/THIRD-PARTY-NOTICE-orcaryn-apargon.txt",
+      "artifacts": [
+        {
+          "id": "617e2c7605bd0db5441eb09a62c90520ee2384298ebc819bfcefb29e8d2c0e0a",
+          "filename": "Apargon-arm64.dmg",
+          "original_filename": "Apargon-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.8.0",
+          "size_bytes": 120480269,
+          "sha256": "617e2c7605bd0db5441eb09a62c90520ee2384298ebc819bfcefb29e8d2c0e0a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orcaryn-apargon-v0.8.0/Apargon-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orcaryn-apargon-v0.8.0"
+        },
+        {
+          "id": "8476b18bcd44585530b6653d512d276281d667ad68b413805aa060d72f8f37da",
+          "filename": "Apargon-arm64.exe",
+          "original_filename": "Apargon-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v0.8.0",
+          "size_bytes": 118601327,
+          "sha256": "8476b18bcd44585530b6653d512d276281d667ad68b413805aa060d72f8f37da",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orcaryn-apargon-v0.8.0/Apargon-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orcaryn-apargon-v0.8.0"
+        },
+        {
+          "id": "8e5e251641c2dd2e7e332570ecff635bdb60f68cd36629d88fc93da470873bfb",
+          "filename": "Apargon-x64.dmg",
+          "original_filename": "Apargon-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.8.0",
+          "size_bytes": 127828748,
+          "sha256": "8e5e251641c2dd2e7e332570ecff635bdb60f68cd36629d88fc93da470873bfb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orcaryn-apargon-v0.8.0/Apargon-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orcaryn-apargon-v0.8.0"
+        },
+        {
+          "id": "b294aad8449a879c6232c65b7d16757276b6489173ac32d89bb3e9ec850379f3",
+          "filename": "Apargon-x64.exe",
+          "original_filename": "Apargon-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.8.0",
+          "size_bytes": 124789205,
+          "sha256": "b294aad8449a879c6232c65b7d16757276b6489173ac32d89bb3e9ec850379f3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orcaryn-apargon-v0.8.0/Apargon-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orcaryn-apargon-v0.8.0"
+        },
+        {
+          "id": "91b783361ef3d1cbd026cadd304f09dc97c98eb68587ea8f9ae34e7837096751",
+          "filename": "apargon_amd64.deb",
+          "original_filename": "apargon_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.8.0",
+          "size_bytes": 101736164,
+          "sha256": "91b783361ef3d1cbd026cadd304f09dc97c98eb68587ea8f9ae34e7837096751",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orcaryn-apargon-v0.8.0/apargon_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orcaryn-apargon-v0.8.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
