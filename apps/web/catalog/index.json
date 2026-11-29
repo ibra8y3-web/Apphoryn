@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:20:29.218465+00:00",
+  "generated_at": "2026-11-29T00:20:53.669994+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -36803,19 +36803,17 @@
       "id": "lag129-ferret",
       "slug": "lag129-ferret",
       "name": "Ferret",
-      "summary": "Lightweight Mastodon Client for Android",
-      "description": "Lightweight Mastodon Client for Android",
+      "summary": "Ferret is a lightweight Mastodon and Misskey client for Android, built with Kotlin and Jetpack Compose, offering timeline, profile, emoji/reaction display, and search.",
+      "description": "Ferret is a lightweight client application for Android that connects to Mastodon, a decentralized social networking service, and offers partial support for Misskey. It aims for a simple interface focused on displaying emojis and reactions.\n\nImplemented features include:\n- Timeline display (Mastodon / Misskey)\n- Profile display (Mastodon / Misskey)\n- Emoji and reaction display (Mastodon)\n- Search (Mastodon)\n\nIt is built with Kotlin, Jetpack Compose and Material 3 for the UI, Navigation 3 for screen transitions, Koin for dependency injection, Ktor for HTTP communication, Room and DataStore for persistence, Coil 3 for image loading, and Ksoup for HTML parsing. Performance is improved with Baseline Profiles, and testing uses Kotest and MockK. Requires Android API 30+. Released under the MIT license.",
       "translations": {
-        "en": {
-          "summary": "Lightweight Mastodon Client for Android",
-          "description": "Lightweight Mastodon Client for Android"
-        }
+        "en": "Ferret is a lightweight Mastodon and Misskey client for Android, built with Kotlin and Jetpack Compose, offering timeline, profile, emoji/reaction display, and search.",
+        "ar": "فيريت هو عميل خفيف لكل من Mastodon وMisskey على نظام Android، مبني باستخدام Kotlin وJetpack Compose، ويضم عرض الخط الزمني والملفات الشخصية والرموز التعبيرية والتفاعلات والبحث."
       },
       "description_translations": {
-        "en": "Ferret is a lightweight Android application for Mastodon, a decentralized social networking service. It also supports some Misskey operations. The app aims for a simple interface that can display emojis and reactions. Implemented features include timeline viewing for Mastodon and Misskey, profile viewing for Mastodon and Misskey, emoji and reaction display for Mastodon, and search for Mastodon. It is written in Kotlin and uses Jetpack Compose, Material 3, Navigation 3, Koin, Ktor, Room, DataStore, Coil 3, Ksoup, Baseline Profile, Kotest, and MockK. The project is MIT licensed and targets Android API 30+.",
-        "ar": "فيريت هو تطبيق أندرويد خفيف لعميل ماستودون، وهو خدمة شبكة اجتماعية لامركزية. ويدعم أيضًا بعض عمليات ميسكي. يهدف التطبيق إلى توفير واجهة بسيطة قادرة على عرض الرموز التعبيرية والتفاعلات. تتضمن الميزات المنفذة عرض الجدول الزمني لماستودون وميسكي، وعرض الملف الشخصي لماستودون وميسكي، وعرض الرموز التعبيرية والتفاعلات لماستودون، والبحث في ماستودون. كُتب التطبيق بلغة Kotlin ويستخدم Jetpack Compose وMaterial 3 وNavigation 3 وKoin وKtor وRoom وDataStore وCoil 3 وKsoup وBaseline Profile وKotest وMockK. المشروع مرخص بموجب ترخيص MIT ويستهدف Android API 30+."
+        "en": "Ferret is a lightweight client application for Android that connects to Mastodon, a decentralized social networking service, and offers partial support for Misskey. It aims for a simple interface focused on displaying emojis and reactions.\n\nImplemented features include:\n- Timeline display (Mastodon / Misskey)\n- Profile display (Mastodon / Misskey)\n- Emoji and reaction display (Mastodon)\n- Search (Mastodon)\n\nIt is built with Kotlin, Jetpack Compose and Material 3 for the UI, Navigation 3 for screen transitions, Koin for dependency injection, Ktor for HTTP communication, Room and DataStore for persistence, Coil 3 for image loading, and Ksoup for HTML parsing. Performance is improved with Baseline Profiles, and testing uses Kotest and MockK. Requires Android API 30+. Released under the MIT license.",
+        "ar": "فيريت هو تطبيق عميل خفيف لنظام Android يتصل بشبكة Mastodon، وهي خدمة تواصل اجتماعي لامركزية، ويقدم دعمًا جزئيًا لمنصة Misskey. يهدف إلى توفير واجهة بسيطة تركز على عرض الرموز التعبيرية والتفاعلات.\n\nتتضمن الميزات المنفذة ما يلي:\n- عرض الخط الزمني (Mastodon / Misskey)\n- عرض الملف الشخصي (Mastodon / Misskey)\n- عرض الرموز التعبيرية والتفاعلات (Mastodon)\n- البحث (Mastodon)\n\nمبني باستخدام Kotlin وJetpack Compose وMaterial 3 للواجهة، وNavigation 3 للتنقل بين الشاشات، وKoin للحقن التبعي، وKtor للاتصال عبر HTTP، وRoom وDataStore لحفظ البيانات، وCoil 3 لتحميل الصور، وKsoup لتحليل HTML. يتم تحسين الأداء باستخدام Baseline Profiles، وتستخدم الاختبارات Kotest وMockK. يتطلب Android API 30 أو أحدث. صدر تحت ترخيص MIT."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/lag129/Ferret/main/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
@@ -36829,10 +36827,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 lag129\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "unknown",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Ferret is a standalone end-user Android application (a Mastodon/Misskey client) written in Kotlin with Jetpack Compose. The repository shows a standard Android project structure and an Android CI GitHub Actions workflow (Build Status badge), which is evidence of a supported build path, so build_recommended is set to true.",
       "project_status": "installable",
       "category": "other",
       "topics": [
