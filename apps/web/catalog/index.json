@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:36:11.915090+00:00",
+  "generated_at": "2026-11-29T07:36:28.682238+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -51769,17 +51769,19 @@
       "id": "sj14apps-jsonlist",
       "slug": "sj14apps-jsonlist",
       "name": "JsonList",
-      "summary": "Material You Android app for previewing JSON from a file or URL in a user-friendly list format, with split view and dynamic colors.",
-      "description": "JsonList is a Material You Android application for previewing JSON from a file or URL in a user-friendly list format. It features a split view that displays the raw JSON string alongside the list representation simultaneously, and supports dynamic colors that adapt to your Material Design preferences. JsonList is available on Google Play, F-Droid, and IzzyOnDroid, and the latest APK can be downloaded from the Releases section. A desktop app is coming soon.",
+      "summary": "Material You Android app for previewing JSON from a file or URL in a user-friendly list format",
+      "description": "Material You Android app for previewing JSON from a file or URL in a user-friendly list format",
       "translations": {
-        "en": "Material You Android app for previewing JSON from a file or URL in a user-friendly list format, with split view and dynamic colors.",
-        "ar": "تطبيق أندرويد بتصميم Material You لمعاينة محتوى JSON من ملف أو رابط ضمن تنسيق قائمة سهل الاستخدام، مع عرض مقسوم وألوان ديناميكية."
+        "en": {
+          "summary": "Material You Android app for previewing JSON from a file or URL in a user-friendly list format",
+          "description": "Material You Android app for previewing JSON from a file or URL in a user-friendly list format"
+        }
       },
       "description_translations": {
         "en": "JsonList is a Material You Android application for previewing JSON from a file or URL in a user-friendly list format. It features a split view that displays the raw JSON string alongside the list representation simultaneously, and supports dynamic colors that adapt to your Material Design preferences. JsonList is available on Google Play, F-Droid, and IzzyOnDroid, and the latest APK can be downloaded from the Releases section. A desktop app is coming soon.",
         "ar": "JsonList هو تطبيق أندرويد بتصميم Material You يتيح معاينة محتوى JSON من ملف أو رابط ضمن تنسيق قائمة سهل الاستخدام. يتضمن ميزة العرض المقسوم التي تعرض سلسلة JSON الخام إلى جانب تمثيل القائمة في الوقت نفسه، ويدعم الألوان الديناميكية المتوافقة مع تفضيلاتك في Material Design. يتوفر JsonList على Google Play وF-Droid وIzzyOnDroid، ويمكن تنزيل أحدث ملف APK من قسم الإصدارات. تطبيق سطح المكتب قادم قريبًا."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/SJ14Apps/JsonList/master/app/src/main/res/mipmap-hdpi/ic_launcher.png",
@@ -51795,8 +51797,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "The repository describes a standalone Material You Android app for end users to preview JSON, distributed via Google Play, F-Droid, IzzyOnDroid, and APK releases, which is evidence of a supported build path. This makes it an end-user application and suitable for automatic source-build attempts.",
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
       "project_status": "installable",
       "category": "developer",
       "topics": [
