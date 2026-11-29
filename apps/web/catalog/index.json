@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:07:56.912108+00:00",
+  "generated_at": "2026-11-29T17:11:08.352409+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -120634,7 +120634,59 @@
     {
       "id": "researchforumonline-talktoai-code",
       "slug": "researchforumonline-talktoai-code",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "8d0035b7a861108292689c1a1967bc9f0c49dbe20a9ff4962a75179b8185c5f1",
+          "filename": "TalkToAi-Code-9.1.2-Linux-x86_64.AppImage",
+          "original_filename": "TalkToAi-Code-9.1.2-Linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v9.1.2",
+          "size_bytes": 151792120,
+          "sha256": "8d0035b7a861108292689c1a1967bc9f0c49dbe20a9ff4962a75179b8185c5f1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-researchforumonline-talktoai-code-v9.1.2/TalkToAi-Code-9.1.2-Linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-researchforumonline-talktoai-code-v9.1.2"
+        },
+        {
+          "id": "922aa2ee90138fd548546ec4aef404e25bee21cc81bc9968857a01ea51f6ebc3",
+          "filename": "TalkToAi-Code-9.1.2-macOS-arm64.dmg",
+          "original_filename": "TalkToAi-Code-9.1.2-macOS-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v9.1.2",
+          "size_bytes": 118275565,
+          "sha256": "922aa2ee90138fd548546ec4aef404e25bee21cc81bc9968857a01ea51f6ebc3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-researchforumonline-talktoai-code-v9.1.2/TalkToAi-Code-9.1.2-macOS-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-researchforumonline-talktoai-code-v9.1.2"
+        },
+        {
+          "id": "4120d434f12ebe6f436ffeaea00f3d6e7c97532177646b6a2811c10eb0ae12f2",
+          "filename": "TalkToAi-Code-9.1.2-Windows-Setup.exe",
+          "original_filename": "TalkToAi-Code-9.1.2-Windows-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v9.1.2",
+          "size_bytes": 171163595,
+          "sha256": "4120d434f12ebe6f436ffeaea00f3d6e7c97532177646b6a2811c10eb0ae12f2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-researchforumonline-talktoai-code-v9.1.2/TalkToAi-Code-9.1.2-Windows-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-researchforumonline-talktoai-code-v9.1.2"
+        }
+      ],
       "name": "TalkToAi-Code",
       "summary": "Local AI for conversations, coding, and games on Windows, macOS, and Linux. Use Ollama or your own AI provider.",
       "description": "Local AI for conversations, coding, and games on Windows, macOS, and Linux. Use Ollama or your own AI provider.",
@@ -120676,8 +120728,14 @@
       ],
       "latest_version": "v9.1.2",
       "release_url": "https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.1.2",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-researchforumonline-talktoai-code-v9.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-researchforumonline-talktoai-code-v9.1.2/THIRD-PARTY-NOTICE-researchforumonline-talktoai-code.txt"
     },
     {
       "id": "iamandelib-tally-android",
