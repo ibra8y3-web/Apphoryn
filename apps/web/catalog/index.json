@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:51:22.334505+00:00",
+  "generated_at": "2026-11-29T12:52:06.330964+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -61745,7 +61745,59 @@
     {
       "id": "7sh1d0w7x-linux-doctor",
       "slug": "7sh1d0w7x-linux-doctor",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "251581322d4b37a6c88fea80b7b94321e97e8b24aa758bd74167f503882e482a",
+          "filename": "linux-doctor-0.9.0-x86_64.AppImage",
+          "original_filename": "linux-doctor-0.9.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 156072440,
+          "sha256": "251581322d4b37a6c88fea80b7b94321e97e8b24aa758bd74167f503882e482a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0/linux-doctor-0.9.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0"
+        },
+        {
+          "id": "7adce05bdfdfa716876d1f1ecc8f43ea767ff238104a89774eb61b84e1b9a127",
+          "filename": "Linux.Doctor-0.9.0-1.x86_64.rpm",
+          "original_filename": "Linux.Doctor-0.9.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 51629836,
+          "sha256": "7adce05bdfdfa716876d1f1ecc8f43ea767ff238104a89774eb61b84e1b9a127",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0/Linux.Doctor-0.9.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0"
+        },
+        {
+          "id": "59f24bba5355db8e7ecbab9879bf2a3f8c4dceebb9d2b39c1a4179dc4081ef02",
+          "filename": "Linux.Doctor_0.9.0_amd64.deb",
+          "original_filename": "Linux.Doctor_0.9.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 51608322,
+          "sha256": "59f24bba5355db8e7ecbab9879bf2a3f8c4dceebb9d2b39c1a4179dc4081ef02",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0/Linux.Doctor_0.9.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0"
+        }
+      ],
       "name": "linux-doctor",
       "summary": "Read-only health checks for your Linux system — finds real problems, explains them, and tells you how to fix them.",
       "description": "Read-only health checks for your Linux system — finds real problems, explains them, and tells you how to fix them.",
@@ -61799,8 +61851,12 @@
       ],
       "latest_version": "v0.9.0",
       "release_url": "https://github.com/7sh1d0w7x/linux-doctor/releases/tag/v0.9.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0/THIRD-PARTY-NOTICE-7sh1d0w7x-linux-doctor.txt"
     },
     {
       "id": "foehammer1987-liquiflux",
