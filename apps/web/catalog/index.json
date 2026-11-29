@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:23:13.262107+00:00",
+  "generated_at": "2026-11-29T17:24:20.895517+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11198,6 +11198,111 @@
       "release_url": "https://github.com/Goldloli/asrbox/releases/tag/v0.4.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "d3ara1n-asterism",
+      "slug": "d3ara1n-asterism",
+      "name": "asterism",
+      "summary": "A desktop workbench for agents, resources, and work in progress",
+      "description": "A desktop workbench for agents, resources, and work in progress",
+      "translations": {
+        "en": {
+          "summary": "A desktop workbench for agents, resources, and work in progress",
+          "description": "A desktop workbench for agents, resources, and work in progress"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/d3ara1n/asterism/main/website/public/favicon.svg",
+      "repository_url": "https://github.com/d3ara1n/asterism",
+      "github_repo_id": "1407758424",
+      "source_updated_at": "2026-11-24T06:52:24Z",
+      "homepage_url": "https://asterism.dearain.dev",
+      "owner": "d3ara1n",
+      "default_branch": "main",
+      "source_commit_sha": "95656293f9a1ef73e0c4117f1071ef32ca06d14d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Chien Zhang\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "agent-workbench",
+        "ai-agent",
+        "desktop-app",
+        "electron",
+        "llm",
+        "react",
+        "typescript"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/d3ara1n/asterism/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-d3ara1n-asterism-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-d3ara1n-asterism-v1.0.0/THIRD-PARTY-NOTICE-d3ara1n-asterism.txt",
+      "artifacts": [
+        {
+          "id": "81eb161f8a71304b9b758610729c07247c4549fed3dba53703d56d6ccc137917",
+          "filename": "Asterism-linux-x86_64.AppImage",
+          "original_filename": "Asterism-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 230217538,
+          "sha256": "81eb161f8a71304b9b758610729c07247c4549fed3dba53703d56d6ccc137917",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-d3ara1n-asterism-v1.0.0/Asterism-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-d3ara1n-asterism-v1.0.0"
+        },
+        {
+          "id": "e87f569b304c7fe1fda9ec099d69a7b89ec4b84e052d01d68920d77776eb0731",
+          "filename": "Asterism-mac-arm64.dmg",
+          "original_filename": "Asterism-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.0.0",
+          "size_bytes": 223088748,
+          "sha256": "e87f569b304c7fe1fda9ec099d69a7b89ec4b84e052d01d68920d77776eb0731",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-d3ara1n-asterism-v1.0.0/Asterism-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-d3ara1n-asterism-v1.0.0"
+        },
+        {
+          "id": "9234b45e720a651dda79540945bb731619c5e26423fbc08bb30d5fbb083d1883",
+          "filename": "Asterism-win-x64.exe",
+          "original_filename": "Asterism-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 171862514,
+          "sha256": "9234b45e720a651dda79540945bb731619c5e26423fbc08bb30d5fbb083d1883",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-d3ara1n-asterism-v1.0.0/Asterism-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-d3ara1n-asterism-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
     },
     {
       "id": "hafij-deu-astra-player-android",
