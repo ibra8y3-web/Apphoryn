@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:42:53.932220+00:00",
+  "generated_at": "2026-11-29T23:43:16.045198+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -39074,6 +39074,90 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "souma-kazuya-droidpad",
+      "slug": "souma-kazuya-droidpad",
+      "name": "Droidpad",
+      "summary": "This app is a personal project to run locally and keep everything on the PC itself since not that many gamepads have Linux compatibility",
+      "description": "This app is a personal project to run locally and keep everything on the PC itself since not that many gamepads have Linux compatibility",
+      "translations": {
+        "en": {
+          "summary": "This app is a personal project to run locally and keep everything on the PC itself since not that many gamepads have Linux compatibility",
+          "description": "This app is a personal project to run locally and keep everything on the PC itself since not that many gamepads have Linux compatibility"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Souma-Kazuya/Droidpad/main/android-app/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/Souma-Kazuya/Droidpad",
+      "github_repo_id": "1449075241",
+      "source_updated_at": "2026-11-15T06:04:44Z",
+      "homepage_url": null,
+      "owner": "Souma-Kazuya",
+      "default_branch": "main",
+      "source_commit_sha": "28638951ae0291f111af0104042165fab7ca0c45",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shubhankar-Kulkarni\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "foss",
+        "gamepad",
+        "linux-app",
+        "virtualkeyboard"
+      ],
+      "latest_version": "v1.0.6",
+      "release_url": "https://github.com/Souma-Kazuya/Droidpad/releases/tag/v1.0.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-souma-kazuya-droidpad-v1.0.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-souma-kazuya-droidpad-v1.0.6/THIRD-PARTY-NOTICE-souma-kazuya-droidpad.txt",
+      "artifacts": [
+        {
+          "id": "dabc74c54a609b38b52910657558c162b6766fc538db7c6ee1c9db61fa5f5321",
+          "filename": "DroidPad-x86_64.AppImage",
+          "original_filename": "DroidPad-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.0.6",
+          "size_bytes": 13089272,
+          "sha256": "dabc74c54a609b38b52910657558c162b6766fc538db7c6ee1c9db61fa5f5321",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-souma-kazuya-droidpad-v1.0.6/DroidPad-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-souma-kazuya-droidpad-v1.0.6"
+        },
+        {
+          "id": "386543605dae6dec776f0d6dc320f1438e1111a60b9f54c9373c98f052ccd56e",
+          "filename": "droidpad.apk",
+          "original_filename": "droidpad.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.0.6",
+          "size_bytes": 11152936,
+          "sha256": "386543605dae6dec776f0d6dc320f1438e1111a60b9f54c9373c98f052ccd56e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "2b2fa579a4b1b9fee8bc44bfd2fea0225d9608fc26e9b0b5ad905f36d8ba6e60",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-souma-kazuya-droidpad-v1.0.6/droidpad.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-souma-kazuya-droidpad-v1.0.6"
+        }
+      ],
+      "platforms": [
+        "android",
+        "linux"
       ]
     },
     {
