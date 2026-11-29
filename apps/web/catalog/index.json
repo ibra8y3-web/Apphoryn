@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:10:28.688586+00:00",
+  "generated_at": "2026-11-29T20:12:09.360226+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -37380,6 +37380,133 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "richardguancn-dyworker",
+      "slug": "richardguancn-dyworker",
+      "name": "dyworker",
+      "summary": "本地运行的 AI 数字员工桌面端：工作区任务拆解、工具调用、长期记忆、定时计划与 IM 消息渠道，支持 DeepSeek 等多模型接入（Electron + React + TypeScript）",
+      "description": "本地运行的 AI 数字员工桌面端：工作区任务拆解、工具调用、长期记忆、定时计划与 IM 消息渠道，支持 DeepSeek 等多模型接入（Electron + React + TypeScript）",
+      "translations": {
+        "en": {
+          "summary": "本地运行的 AI 数字员工桌面端：工作区任务拆解、工具调用、长期记忆、定时计划与 IM 消息渠道，支持 DeepSeek 等多模型接入（Electron + React + TypeScript）",
+          "description": "本地运行的 AI 数字员工桌面端：工作区任务拆解、工具调用、长期记忆、定时计划与 IM 消息渠道，支持 DeepSeek 等多模型接入（Electron + React + TypeScript）"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/richardguancn/dyworker/main/builtin-plugins/curated/plugin-creator/0.1.28/assets/logo.png",
+      "repository_url": "https://github.com/richardguancn/dyworker",
+      "github_repo_id": "1318365056",
+      "source_updated_at": "2026-11-12T09:48:22Z",
+      "homepage_url": "https://www.maquesoft.com",
+      "owner": "richardguancn",
+      "default_branch": "main",
+      "source_commit_sha": "5ed9ba7ff415f7c3488c67c712f45eeca2afc569",
+      "license_text": "MIT License\n\nCopyright (c) 2026 DYWorker Team\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "agent-harness",
+        "ai-agent",
+        "deepseek",
+        "desktop-app",
+        "digital-employee",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "react",
+        "tool-calling",
+        "typescript"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/richardguancn/dyworker/releases/tag/v0.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-richardguancn-dyworker-v0.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-richardguancn-dyworker-v0.4.1/THIRD-PARTY-NOTICE-richardguancn-dyworker.txt",
+      "artifacts": [
+        {
+          "id": "5a24f5de564476504d1e2dc48b3057a02f6ad1ea89f6f74b47c4c62da65b1aee",
+          "filename": "dyworker-0.4.1-arm64.deb",
+          "original_filename": "dyworker-0.4.1-arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.4.1",
+          "size_bytes": 459243056,
+          "sha256": "5a24f5de564476504d1e2dc48b3057a02f6ad1ea89f6f74b47c4c62da65b1aee",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-richardguancn-dyworker-v0.4.1/dyworker-0.4.1-arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-richardguancn-dyworker-v0.4.1"
+        },
+        {
+          "id": "b37690736f9a12bf512dc0b8ab1e4210fa65e3e9a58576eb3ca607a2beaa5997",
+          "filename": "dyworker-0.4.1-arm64.dmg",
+          "original_filename": "dyworker-0.4.1-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.4.1",
+          "size_bytes": 272045218,
+          "sha256": "b37690736f9a12bf512dc0b8ab1e4210fa65e3e9a58576eb3ca607a2beaa5997",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-richardguancn-dyworker-v0.4.1/dyworker-0.4.1-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-richardguancn-dyworker-v0.4.1"
+        },
+        {
+          "id": "b6bcfb8015fa86e34cb94daa6eee479242cf2502cc74997becef67a4814da1ba",
+          "filename": "dyworker-0.4.1-windows-x64-setup.exe",
+          "original_filename": "dyworker-0.4.1-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.4.1",
+          "size_bytes": 477459707,
+          "sha256": "b6bcfb8015fa86e34cb94daa6eee479242cf2502cc74997becef67a4814da1ba",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-richardguancn-dyworker-v0.4.1/dyworker-0.4.1-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-richardguancn-dyworker-v0.4.1"
+        },
+        {
+          "id": "7b821041602a966281cc3be1ffd37978b590a27d7e902721d97bc8ba00a5fe02",
+          "filename": "dyworker-0.4.1-x64.dmg",
+          "original_filename": "dyworker-0.4.1-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.4.1",
+          "size_bytes": 292314871,
+          "sha256": "7b821041602a966281cc3be1ffd37978b590a27d7e902721d97bc8ba00a5fe02",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-richardguancn-dyworker-v0.4.1/dyworker-0.4.1-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-richardguancn-dyworker-v0.4.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
