@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:12:09.360226+00:00",
+  "generated_at": "2026-11-29T20:12:37.057099+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -16669,6 +16669,90 @@
       "release_url": "https://github.com/zimpoi9527-creator/bigfish-unzip/releases/tag/v1.2.4",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "jmiao11-bili-music",
+      "slug": "jmiao11-bili-music",
+      "name": "bili-music",
+      "summary": "Bili Music 是一个基于 Tauri v2 + Rust的桌面音乐播放器，把 B 站音乐区当作曲库来听歌。",
+      "description": "Bili Music 是一个基于 Tauri v2 + Rust的桌面音乐播放器，把 B 站音乐区当作曲库来听歌。",
+      "translations": {
+        "en": {
+          "summary": "Bili Music 是一个基于 Tauri v2 + Rust的桌面音乐播放器，把 B 站音乐区当作曲库来听歌。",
+          "description": "Bili Music 是一个基于 Tauri v2 + Rust的桌面音乐播放器，把 B 站音乐区当作曲库来听歌。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Jmiao11/bili-music/master/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Jmiao11/bili-music",
+      "github_repo_id": "1281978518",
+      "source_updated_at": "2026-11-28T08:41:42Z",
+      "homepage_url": null,
+      "owner": "Jmiao11",
+      "default_branch": "master",
+      "source_commit_sha": "4ba24178dd8626fc1322cf38a296b731ecf650a0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Jmiao11\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "bilibili",
+        "desktop-app",
+        "music-player",
+        "rust",
+        "tauri"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/Jmiao11/bili-music/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jmiao11-bili-music-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jmiao11-bili-music-v1.1.0/THIRD-PARTY-NOTICE-jmiao11-bili-music.txt",
+      "artifacts": [
+        {
+          "id": "7133975895fcb03569a1740cb57037444bdc5618a0b3e7fc9b60b25a821ca424",
+          "filename": "Bili-Music-v1.1.0-macos-arm64.dmg",
+          "original_filename": "Bili-Music-v1.1.0-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.1.0",
+          "size_bytes": 14179429,
+          "sha256": "7133975895fcb03569a1740cb57037444bdc5618a0b3e7fc9b60b25a821ca424",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jmiao11-bili-music-v1.1.0/Bili-Music-v1.1.0-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jmiao11-bili-music-v1.1.0"
+        },
+        {
+          "id": "7630e9aa64309e3e9d50be69e232422daae23dc6eee0826c39bfc45e8a22ac8b",
+          "filename": "Bili-Music-v1.1.0-macos-x64.dmg",
+          "original_filename": "Bili-Music-v1.1.0-macos-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.1.0",
+          "size_bytes": 14766837,
+          "sha256": "7630e9aa64309e3e9d50be69e232422daae23dc6eee0826c39bfc45e8a22ac8b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jmiao11-bili-music-v1.1.0/Bili-Music-v1.1.0-macos-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jmiao11-bili-music-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "itsvicoc-bilibili-downloader",
