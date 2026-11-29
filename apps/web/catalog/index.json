@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:28:08.964092+00:00",
+  "generated_at": "2026-11-29T07:28:27.571716+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -114316,17 +114316,19 @@
       "id": "denissteinhorst-thor-back-button-hero",
       "slug": "denissteinhorst-thor-back-button-hero",
       "name": "thor-back-button-hero",
-      "summary": "Free, open-source Android app for the AYN Thor handheld: remap Back, shoulder buttons, D-pad and sticks to launch apps, switch screens, screenshot, record and more. No root needed.",
-      "description": "Back Button Hero is a free, open-source Android app (Kotlin) for the AYN Thor dual-screen gaming handheld. It uses an accessibility service and needs no root to remap the Back button's single tap, double tap, tap-then-hold and hold gestures, plus the L1/L2/R1/R2 shoulder buttons, face buttons, Home/Start/Select, D-pad and analog stick directions. Each can run actions such as launching apps, Home/Back/Recents, a bottom-screen app switcher, swapping the top and bottom apps, screenshots, video recording, macros, gyro steering, volume and brightness, media control, controller focus, closing or restarting apps, power/standby, status overlay, Do Not Disturb, AYN performance/fan/refresh-rate controls and system settings pages. Nothing is assigned by default. Some actions (macros, press-button, gyro, hiding toasts) require AYN's root service. Releases are downloadable and the project is FOSS.",
+      "summary": "Back Button Hero - a customizable back-button utility for the AYN Thor Android handheld.",
+      "description": "Back Button Hero - a customizable back-button utility for the AYN Thor Android handheld.",
       "translations": {
-        "en": "Free, open-source Android app for the AYN Thor handheld: remap Back, shoulder buttons, D-pad and sticks to launch apps, switch screens, screenshot, record and more. No root needed.",
-        "ar": "تطبيق أندرويد مجاني ومفتوح المصدر لجهاز AYN Thor المحمول: يتيح إعادة تعيين زر الرجوع وأزرار الأكتاف وD-pad والعصي لإطلاق التطبيقات وتبديل الشاشات والتقاط لقطات الشاشة والتسجيل وغير ذلك، دون الحاجة إلى صلاحيات الروت."
+        "en": {
+          "summary": "Back Button Hero - a customizable back-button utility for the AYN Thor Android handheld.",
+          "description": "Back Button Hero - a customizable back-button utility for the AYN Thor Android handheld."
+        }
       },
       "description_translations": {
         "en": "Back Button Hero is a free, open-source Android app (Kotlin) for the AYN Thor dual-screen gaming handheld. It uses an accessibility service and needs no root to remap the Back button's single tap, double tap, tap-then-hold and hold gestures, plus the L1/L2/R1/R2 shoulder buttons, face buttons, Home/Start/Select, D-pad and analog stick directions. Each can run actions such as launching apps, Home/Back/Recents, a bottom-screen app switcher, swapping the top and bottom apps, screenshots, video recording, macros, gyro steering, volume and brightness, media control, controller focus, closing or restarting apps, power/standby, status overlay, Do Not Disturb, AYN performance/fan/refresh-rate controls and system settings pages. Nothing is assigned by default. Some actions (macros, press-button, gyro, hiding toasts) require AYN's root service. Releases are downloadable and the project is FOSS.",
         "ar": "Back Button Hero تطبيق أندرويد مجاني ومفتوح المصدر (بلغة Kotlin) لجهاز AYN Thor المحمول ذي الشاشتين. يستخدم خدمة إمكانية الوصول ولا يحتاج إلى صلاحيات الروت لإعادة تعيين إيماءات زر الرجوع (نقرة واحدة، نقرتان، نقرة ثم ضغط مطوّل، وضغط مطوّل)، وأزرار الأكتاف L1/L2/R1/R2 وأزرار الوجه ومفاتيح Home/Start/Select واتجاهات D-pad والعصي. ويمكن لكل منها تنفيذ إجراءات مثل إطلاق التطبيقات، وHome/Back/Recents، ومبدّل التطبيقات على الشاشة السفلية، وتبديل تطبيقي الشاشتين العلوية والسفلية، ولقطات الشاشة، وتسجيل الفيديو، والماكرو، والتحكم بالجيروسكوب، ومستوى الصوت والسطوع، والتحكم بالوسائط، وتركيز وحدة التحكم، وإغلاق التطبيقات أو إعادة تشغيلها، وقائمة الطاقة/الاستعداد، وطبقة الحالة، ووضع عدم الإزعاج، وإعدادات AYN للأداء والمروحة ومعدل التحديث، وصفحات إعدادات النظام. لا يتم تعيين أي إجراء افتراضيًا. بعض الإجراءات (الماكرو، والضغط على الأزرار، والجيروسكوب، وإخفاء الإشعارات المنبثقة) تتطلب خدمة الروت الخاصة بـ AYN. تتوفر الإصدارات للتنزيل، والمشروع مفتوح المصدر."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/denissteinhorst/thor-back-button-hero/main/site/assets/icon.png",
@@ -114340,10 +114342,10 @@
       "license_text": "BSD Zero Clause License\n\nCopyright (c) 2026 Denis Steinhorst\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n",
       "license_spdx": "0BSD",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone end-user Android application written in Kotlin, distributed as downloadable releases with CI, release and license badges in the README; it is a utility app rather than a library, framework or service, and the repository shows evidence of a supported build/release path.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "system",
       "topics": [
