@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:22:01.031046+00:00",
+  "generated_at": "2026-11-29T17:23:13.262107+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -64133,7 +64133,59 @@
     {
       "id": "netease-youdao-lobsterai",
       "slug": "netease-youdao-lobsterai",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "735750a8e26005ff713baa2cfc42d994b01a1a34b8859d69dd7ca275b625c5f2",
+          "filename": "LobsterAI--mac-arm64.dmg",
+          "original_filename": "LobsterAI--mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "2026.11.27",
+          "size_bytes": 315591903,
+          "sha256": "735750a8e26005ff713baa2cfc42d994b01a1a34b8859d69dd7ca275b625c5f2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-netease-youdao-lobsterai-2026.11.27/LobsterAI--mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-netease-youdao-lobsterai-2026.11.27"
+        },
+        {
+          "id": "5b545cc99fca51fa8d6e12e9f1ec9accebe8e9119e63d476dbc5ac76a078eb9a",
+          "filename": "LobsterAI--mac-x64.dmg",
+          "original_filename": "LobsterAI--mac-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "2026.11.27",
+          "size_bytes": 323482325,
+          "sha256": "5b545cc99fca51fa8d6e12e9f1ec9accebe8e9119e63d476dbc5ac76a078eb9a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-netease-youdao-lobsterai-2026.11.27/LobsterAI--mac-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-netease-youdao-lobsterai-2026.11.27"
+        },
+        {
+          "id": "65d6c3e5fa9bcc884b47b7461e25ee064fac0b3689afc48a50404a14713a69e8",
+          "filename": "LobsterAI--win-x64.exe",
+          "original_filename": "LobsterAI--win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "2026.11.27",
+          "size_bytes": 256880744,
+          "sha256": "65d6c3e5fa9bcc884b47b7461e25ee064fac0b3689afc48a50404a14713a69e8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-netease-youdao-lobsterai-2026.11.27/LobsterAI--win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-netease-youdao-lobsterai-2026.11.27"
+        }
+      ],
       "name": "LobsterAI",
       "summary": "Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research. Built on OpenClaw; runs tools on your real desktop and takes commands from your phone via WeChat, Feishu, DingTalk & Telegram.",
       "description": "Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research. Built on OpenClaw; runs tools on your real desktop and takes commands from your phone via WeChat, Feishu, DingTalk & Telegram.",
@@ -64184,8 +64236,11 @@
       ],
       "latest_version": "2026.11.27",
       "release_url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.27",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "a3a2aad72ed705edae00e8fa921176ab171db39e",
@@ -64197,7 +64252,9 @@
           "requested_at": "2026-11-27T23:49:01.985884+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-netease-youdao-lobsterai-2026.11.27",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-netease-youdao-lobsterai-2026.11.27/THIRD-PARTY-NOTICE-netease-youdao-lobsterai.txt"
     },
     {
       "id": "cholletflorentin-local-ia-runner",
