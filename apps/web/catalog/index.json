@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:56:39.684965+00:00",
+  "generated_at": "2026-11-29T21:57:00.686586+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -86986,6 +86986,62 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "mikeholp87-msi-control-linux",
+      "slug": "mikeholp87-msi-control-linux",
+      "artifacts": [],
+      "name": "msi-control-linux",
+      "summary": "Rust and GTK4 hardware and power monitor for MSI NUC mini PCs on Linux: sensors, CPU and GPU state, RAPL power, NVMe SMART health. Read-only diagnostics.",
+      "description": "Rust and GTK4 hardware and power monitor for MSI NUC mini PCs on Linux: sensors, CPU and GPU state, RAPL power, NVMe SMART health. Read-only diagnostics.",
+      "translations": {
+        "en": {
+          "summary": "Rust and GTK4 hardware and power monitor for MSI NUC mini PCs on Linux: sensors, CPU and GPU state, RAPL power, NVMe SMART health. Read-only diagnostics.",
+          "description": "Rust and GTK4 hardware and power monitor for MSI NUC mini PCs on Linux: sensors, CPU and GPU state, RAPL power, NVMe SMART health. Read-only diagnostics."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mikeholp87/msi-control-linux/main/docs/nuc-control-icon.svg",
+      "repository_url": "https://github.com/mikeholp87/msi-control-linux",
+      "github_repo_id": "1447719404",
+      "source_updated_at": "2026-11-23T08:06:06Z",
+      "homepage_url": "https://mikeholp87.github.io/msi-control-linux/",
+      "owner": "mikeholp87",
+      "default_branch": "main",
+      "source_commit_sha": "402f05b1713a047e0c025aa7c69101d30f39227a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mike Holp\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "debian",
+        "debian-linux",
+        "debian-packages",
+        "gtk4",
+        "hardware-control",
+        "hardware-monitor",
+        "linux",
+        "linux-app",
+        "linux-kernel",
+        "mini-pc",
+        "msi",
+        "nuc",
+        "nvme",
+        "open-source",
+        "power-monitor",
+        "rust"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "d8349565-multitool-office-next",
