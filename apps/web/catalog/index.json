@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:21:48.390305+00:00",
+  "generated_at": "2026-11-29T18:22:04.700548+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -26799,6 +26799,51 @@
         "linux",
         "windows"
       ]
+    },
+    {
+      "id": "manouselis-codex-auto-resume",
+      "slug": "manouselis-codex-auto-resume",
+      "artifacts": [],
+      "name": "codex-auto-resume",
+      "summary": "Local companion for resuming explicitly armed Codex conversations after included usage resets.",
+      "description": "Local companion for resuming explicitly armed Codex conversations after included usage resets.",
+      "translations": {
+        "en": {
+          "summary": "Local companion for resuming explicitly armed Codex conversations after included usage resets.",
+          "description": "Local companion for resuming explicitly armed Codex conversations after included usage resets."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Manouselis/codex-auto-resume/main/auto_resume/assets/icon.png",
+      "repository_url": "https://github.com/Manouselis/codex-auto-resume",
+      "github_repo_id": "1430291885",
+      "source_updated_at": "2026-11-25T12:48:18Z",
+      "homepage_url": "https://manouselis.github.io/codex-auto-resume/",
+      "owner": "Manouselis",
+      "default_branch": "main",
+      "source_commit_sha": "cf3b784c212587919d09acc5b0152a75051e049b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Codex Auto-Resume contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "auto-resume",
+        "codex",
+        "codex-desktop",
+        "desktop-app",
+        "usage-limits"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "x4nth055-codingfleet-desktop",
