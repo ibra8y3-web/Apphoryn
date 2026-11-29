@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:31:34.739780+00:00",
+  "generated_at": "2026-11-29T07:31:48.786587+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -46367,17 +46367,19 @@
       "id": "jack3344wong-hermes-android-client",
       "slug": "jack3344wong-hermes-android-client",
       "name": "hermes-android-client",
-      "summary": "A standalone Android client for self-hosted Hermes Agent servers, offering streaming chat, project sessions, file transfer, model switching, and skills via a Compose UI.",
-      "description": "Hermes Android Client is a standalone Android app that connects to your own self-hosted Hermes Agent server. It ships with no preset servers, accounts, or keys—you configure the server address, credentials, and working directory yourself. Features include streaming chat with stop and session refresh, native Markdown rendering (tables, code blocks, links), project-based conversations, file browsing with upload/download (up to 100 MiB per file), model and thinking-intensity selection, and access to server-installed skills via '/'. The UI is in Chinese with light/dark/system themes, three color schemes, and adjustable message font size. Credentials are stored encrypted via Android Keystore (EncryptedSharedPreferences, AES256); allowBackup is disabled and no telemetry is collected. Requires Android 8.0+ (API 26) and a Hermes Dashboard with basic auth over HTTPS. Built with Kotlin 2.0.21 and Jetpack Compose Material 3; MIT licensed. Independent project, not affiliated with Nous Research.",
+      "summary": "Hermes Agent 的安卓客户端：连接自己的 Hermes 服务器，聊天、项目、文件与模型切换",
+      "description": "Hermes Agent 的安卓客户端：连接自己的 Hermes 服务器，聊天、项目、文件与模型切换",
       "translations": {
-        "en": "A standalone Android client for self-hosted Hermes Agent servers, offering streaming chat, project sessions, file transfer, model switching, and skills via a Compose UI.",
-        "ar": "عميل أندرويد مستقل يتصل بخادم Hermes Agent مستضاف ذاتيًا، يوفر محادثة متدفقة وجلسات مشاريع ونقل ملفات وتبديل النماذج والمهارات عبر واجهة Compose."
+        "en": {
+          "summary": "Hermes Agent 的安卓客户端：连接自己的 Hermes 服务器，聊天、项目、文件与模型切换",
+          "description": "Hermes Agent 的安卓客户端：连接自己的 Hermes 服务器，聊天、项目、文件与模型切换"
+        }
       },
       "description_translations": {
         "en": "Hermes Android Client is a standalone Android app that connects to your own self-hosted Hermes Agent server. It ships with no preset servers, accounts, or keys—you configure the server address, credentials, and working directory yourself. Features include streaming chat with stop and session refresh, native Markdown rendering (tables, code blocks, links), project-based conversations, file browsing with upload/download (up to 100 MiB per file), model and thinking-intensity selection, and access to server-installed skills via '/'. The UI is in Chinese with light/dark/system themes, three color schemes, and adjustable message font size. Credentials are stored encrypted via Android Keystore (EncryptedSharedPreferences, AES256); allowBackup is disabled and no telemetry is collected. Requires Android 8.0+ (API 26) and a Hermes Dashboard with basic auth over HTTPS. Built with Kotlin 2.0.21 and Jetpack Compose Material 3; MIT licensed. Independent project, not affiliated with Nous Research.",
         "ar": "عميل Hermes لأندرويد هو تطبيق أندرويد مستقل يتصل بخادم Hermes Agent المستضاف ذاتيًا الخاص بك. لا يتضمن أي خوادم أو حسابات أو مفاتيح مُعدّة مسبقًا؛ بل تقوم أنت بتهيئة عنوان الخادم وبيانات الاعتماد ومجلد العمل بنفسك. تتضمن الميزات محادثة متدفقة مع الإيقاف وتحديث الجلسة، وعرض Markdown أصلي (جداول، كتل شيفرة، روابط)، ومحادثات قائمة على المشاريع، وتصفح الملفات مع الرفع والتنزيل (حتى 100 ميبيبايت لكل ملف)، واختيار النموذج وشدة التفكير، والوصول إلى المهارات المثبتة على الخادم عبر '/'. الواجهة باللغة الصينية مع سمات فاتحة وداكنة وحسب النظام، وثلاث مجموعات ألوان، وحجم خط رسائل قابل للتعديل. تُخزَّن بيانات الاعتماد مشفّرة عبر Android Keystore (EncryptedSharedPreferences، AES256)، مع تعطيل allowBackup وعدم جمع أي بيانات قياس. يتطلب أندرويد 8.0 أو أحدث (API 26) ولوحة Hermes Dashboard مع مصادقة أساسية عبر HTTPS. مبني باستخدام Kotlin 2.0.21 وJetpack Compose Material 3، ومرخّص بموجب MIT. مشروع مستقل غير تابع لـ Nous Research."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/jack3344wong/hermes-android-client/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
@@ -46391,10 +46393,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 Hermes Android contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "This is a standalone Android end-user application (a client app connecting to a self-hosted server), not a library, framework, or developer tool. The README documents a complete, supported build path—JDK 17, Android SDK Platform 34, Build Tools 34.0.0, a pinned Gradle 8.9 wrapper, and assembleDebug/assembleRelease tasks that produce installable APKs—so automatic source-build is recommended.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "ai",
       "topics": [
