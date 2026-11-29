@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:52:26.569614+00:00",
+  "generated_at": "2026-11-29T16:57:17.325210+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -136719,7 +136719,93 @@
     {
       "id": "rosmengheang-zli",
       "slug": "rosmengheang-zli",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "c5ad8f17caf28e563ad28d75f9b8d7355ce431cf9aed7a49faf0fd6434573356",
+          "filename": "ZLI-0.1.17-linux-amd64.deb",
+          "original_filename": "ZLI-0.1.17-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.17",
+          "size_bytes": 107756000,
+          "sha256": "c5ad8f17caf28e563ad28d75f9b8d7355ce431cf9aed7a49faf0fd6434573356",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rosmengheang-zli-v0.1.17/ZLI-0.1.17-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rosmengheang-zli-v0.1.17"
+        },
+        {
+          "id": "141d57154f07fa368a71055f95933c894b0f1b5688ecba9be744a69da322f495",
+          "filename": "ZLI-0.1.17-linux-x86_64.AppImage",
+          "original_filename": "ZLI-0.1.17-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.17",
+          "size_bytes": 136846919,
+          "sha256": "141d57154f07fa368a71055f95933c894b0f1b5688ecba9be744a69da322f495",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rosmengheang-zli-v0.1.17/ZLI-0.1.17-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rosmengheang-zli-v0.1.17"
+        },
+        {
+          "id": "817ad959837794813bf8ad0f00727ca2e119b291426b90cd070d8499b8c387f3",
+          "filename": "ZLI-0.1.17-linux-x86_64.rpm",
+          "original_filename": "ZLI-0.1.17-linux-x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.1.17",
+          "size_bytes": 93510390,
+          "sha256": "817ad959837794813bf8ad0f00727ca2e119b291426b90cd070d8499b8c387f3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rosmengheang-zli-v0.1.17/ZLI-0.1.17-linux-x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rosmengheang-zli-v0.1.17"
+        },
+        {
+          "id": "0d66a20be095f00e812b16737d56f177810efa80ce9dd1bfe1eb0aa0ac8effba",
+          "filename": "ZLI-0.1.17-mac-arm64.dmg",
+          "original_filename": "ZLI-0.1.17-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.17",
+          "size_bytes": 141729875,
+          "sha256": "0d66a20be095f00e812b16737d56f177810efa80ce9dd1bfe1eb0aa0ac8effba",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rosmengheang-zli-v0.1.17/ZLI-0.1.17-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rosmengheang-zli-v0.1.17"
+        },
+        {
+          "id": "fbec6065964bc572f1553cbe178352c45422a4fbee7e78b8ba062a9e47a2aa8b",
+          "filename": "ZLI-0.1.17-win-x64.exe",
+          "original_filename": "ZLI-0.1.17-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.17",
+          "size_bytes": 131756821,
+          "sha256": "fbec6065964bc572f1553cbe178352c45422a4fbee7e78b8ba062a9e47a2aa8b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rosmengheang-zli-v0.1.17/ZLI-0.1.17-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rosmengheang-zli-v0.1.17"
+        }
+      ],
       "name": "ZLI",
       "summary": "Desktop workspace for AI coding agents — Git worktrees, terminals, and review in one place.",
       "description": "Desktop workspace for AI coding agents — Git worktrees, terminals, and review in one place.",
@@ -136762,8 +136848,14 @@
       ],
       "latest_version": "v0.1.17",
       "release_url": "https://github.com/RosMengHeang/ZLI/releases/tag/v0.1.17",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rosmengheang-zli-v0.1.17",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rosmengheang-zli-v0.1.17/THIRD-PARTY-NOTICE-rosmengheang-zli.txt"
     },
     {
       "id": "eyupio-zoomies",
