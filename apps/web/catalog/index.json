@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:49:10.322636+00:00",
+  "generated_at": "2026-11-29T17:50:16.225038+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -27624,6 +27624,74 @@
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-build-8821e7efe2ca4f8f57cb7ae255c0b6465141beb5/macos-Coppice-0.1.0-mac-arm64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fertile-org-coppice-build-8821e7efe2ca4f8f57cb7ae255c0b6465141beb5",
           "build_ref": "8821e7efe2ca4f8f57cb7ae255c0b6465141beb5"
+        },
+        {
+          "id": "c315aaedfc90aa1e7f6c0f6a59b9d6c647ea299f95086fde1e4032a59cbf5e4d",
+          "filename": "Coppice-0.1.13-linux-amd64.deb",
+          "original_filename": "Coppice-0.1.13-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.13",
+          "size_bytes": 121387288,
+          "sha256": "c315aaedfc90aa1e7f6c0f6a59b9d6c647ea299f95086fde1e4032a59cbf5e4d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-v0.1.13/Coppice-0.1.13-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fertile-org-coppice-v0.1.13"
+        },
+        {
+          "id": "e7d3921b5c0cc73ce71538e0fd7ed3e65fa583791d4962005204aea229d84436",
+          "filename": "Coppice-0.1.13-linux-arm64.deb",
+          "original_filename": "Coppice-0.1.13-linux-arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.1.13",
+          "size_bytes": 114554736,
+          "sha256": "e7d3921b5c0cc73ce71538e0fd7ed3e65fa583791d4962005204aea229d84436",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-v0.1.13/Coppice-0.1.13-linux-arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fertile-org-coppice-v0.1.13"
+        },
+        {
+          "id": "19312f59035833a0099bbf1e0303eaf09cb79fb572fbebb1065466280ad83788",
+          "filename": "Coppice-0.1.13-mac-arm64.dmg",
+          "original_filename": "Coppice-0.1.13-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.13",
+          "size_bytes": 134508319,
+          "sha256": "19312f59035833a0099bbf1e0303eaf09cb79fb572fbebb1065466280ad83788",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-v0.1.13/Coppice-0.1.13-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fertile-org-coppice-v0.1.13"
+        },
+        {
+          "id": "a0d6df01ac16520db98f4b53342ed3e2cf73d466cda57c67d2a4e91e0cd9e6d7",
+          "filename": "Coppice-0.1.13-mac-x64.dmg",
+          "original_filename": "Coppice-0.1.13-mac-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.1.13",
+          "size_bytes": 141780578,
+          "sha256": "a0d6df01ac16520db98f4b53342ed3e2cf73d466cda57c67d2a4e91e0cd9e6d7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-v0.1.13/Coppice-0.1.13-mac-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fertile-org-coppice-v0.1.13"
         }
       ],
       "name": "coppice",
@@ -27688,10 +27756,11 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ],
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-build-8821e7efe2ca4f8f57cb7ae255c0b6465141beb5/THIRD-PARTY-NOTICE-fertile-org-coppice.txt",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fertile-org-coppice-v0.1.13/THIRD-PARTY-NOTICE-fertile-org-coppice.txt",
       "build_refs": [
         "8821e7efe2ca4f8f57cb7ae255c0b6465141beb5"
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fertile-org-coppice-v0.1.13"
     },
     {
       "id": "coreply-coreply",
