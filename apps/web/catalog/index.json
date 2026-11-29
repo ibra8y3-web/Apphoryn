@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:00:14.904996+00:00",
+  "generated_at": "2026-11-29T20:00:44.866110+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66605,6 +66605,84 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "l1vein-kotone",
+      "slug": "l1vein-kotone",
+      "name": "kotone",
+      "summary": "🎤 游戏玩家的 Windows 桌面语音输入工具 — 按住热键说话，本地流式转写，松开一键发送到游戏聊天框。Tauri 2 + Rust + sherpa-onnx，识别全程本机完成。",
+      "description": "🎤 游戏玩家的 Windows 桌面语音输入工具 — 按住热键说话，本地流式转写，松开一键发送到游戏聊天框。Tauri 2 + Rust + sherpa-onnx，识别全程本机完成。",
+      "translations": {
+        "en": {
+          "summary": "🎤 游戏玩家的 Windows 桌面语音输入工具 — 按住热键说话，本地流式转写，松开一键发送到游戏聊天框。Tauri 2 + Rust + sherpa-onnx，识别全程本机完成。",
+          "description": "🎤 游戏玩家的 Windows 桌面语音输入工具 — 按住热键说话，本地流式转写，松开一键发送到游戏聊天框。Tauri 2 + Rust + sherpa-onnx，识别全程本机完成。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/l1veIn/kotone/main/apps/desktop/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/l1veIn/kotone",
+      "github_repo_id": "1309802735",
+      "source_updated_at": "2026-11-29T16:54:31Z",
+      "homepage_url": "https://kotone-voice.pages.dev",
+      "owner": "l1veIn",
+      "default_branch": "main",
+      "source_commit_sha": "397611c1a97725e501b3eb24aed9db3e74d72f51",
+      "license_text": "MIT License\n\nCopyright (c) 2026 l1veIn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "chinese",
+        "desktop-app",
+        "gamers",
+        "gaming",
+        "league-of-legends",
+        "local-first",
+        "rust",
+        "sherpa-onnx",
+        "speech-to-text",
+        "stt",
+        "svelte",
+        "tauri",
+        "valorant",
+        "voice-input",
+        "voice-typing",
+        "windows"
+      ],
+      "latest_version": "v0.1.14",
+      "release_url": "https://github.com/l1veIn/kotone/releases/tag/v0.1.14",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-l1vein-kotone-v0.1.14",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-l1vein-kotone-v0.1.14/THIRD-PARTY-NOTICE-l1vein-kotone.txt",
+      "artifacts": [
+        {
+          "id": "e0883c8aa46c8f2ab90f6c74e20252c9eab801b3f514958ab3b08b94091d0ee0",
+          "filename": "Kotone_0.1.14_x64-setup.exe",
+          "original_filename": "Kotone_0.1.14_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.14",
+          "size_bytes": 14767794,
+          "sha256": "e0883c8aa46c8f2ab90f6c74e20252c9eab801b3f514958ab3b08b94091d0ee0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-l1vein-kotone-v0.1.14/Kotone_0.1.14_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-l1vein-kotone-v0.1.14"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
