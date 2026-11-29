@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:09:51.211813+00:00",
+  "generated_at": "2026-11-29T12:10:37.634927+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -65141,6 +65141,98 @@
       "release_url": "https://github.com/Proffware/MASS-PORTAL/releases/tag/EUS-4.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "jessethegreat6190-masstxt",
+      "slug": "jessethegreat6190-masstxt",
+      "name": "MassTxt",
+      "summary": "Offline Windows bulk SMS desktop app. Send via USB GSM modem or Android phone, manage contacts/groups/templates, schedule messages, and send Flash SMS (Class 0). No gateway fees.",
+      "description": "Offline Windows bulk SMS desktop app. Send via USB GSM modem or Android phone, manage contacts/groups/templates, schedule messages, and send Flash SMS (Class 0). No gateway fees.",
+      "translations": {
+        "en": {
+          "summary": "Offline Windows bulk SMS desktop app. Send via USB GSM modem or Android phone, manage contacts/groups/templates, schedule messages, and send Flash SMS (Class 0). No gateway fees.",
+          "description": "Offline Windows bulk SMS desktop app. Send via USB GSM modem or Android phone, manage contacts/groups/templates, schedule messages, and send Flash SMS (Class 0). No gateway fees."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/jessethegreat6190/MassTxt/main/assets/icon.png",
+      "repository_url": "https://github.com/jessethegreat6190/MassTxt",
+      "github_repo_id": "1191342951",
+      "source_updated_at": "2026-11-23T09:46:31Z",
+      "homepage_url": null,
+      "owner": "jessethegreat6190",
+      "default_branch": "main",
+      "source_commit_sha": "1376c77c157a65b017cc7e976c00ba41af2ea444",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MassTxt\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "adb",
+        "bulk-sms",
+        "class-0",
+        "contact-manager",
+        "desktop-app",
+        "electron",
+        "flash-sms",
+        "gsm-modem",
+        "offline",
+        "portable",
+        "serialport",
+        "sms",
+        "windows"
+      ],
+      "latest_version": "v2.2.0",
+      "release_url": "https://github.com/jessethegreat6190/MassTxt/releases/tag/v2.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jessethegreat6190-masstxt-v2.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jessethegreat6190-masstxt-v2.2.0/THIRD-PARTY-NOTICE-jessethegreat6190-masstxt.txt",
+      "artifacts": [
+        {
+          "id": "77b30573cd871d9521dce640d6be764e8bad729aedb9c217602e59a4ccedd26c",
+          "filename": "MassTxt-Portable.exe",
+          "original_filename": "MassTxt-Portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.2.0",
+          "size_bytes": 79809619,
+          "sha256": "77b30573cd871d9521dce640d6be764e8bad729aedb9c217602e59a4ccedd26c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jessethegreat6190-masstxt-v2.2.0/MassTxt-Portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jessethegreat6190-masstxt-v2.2.0"
+        },
+        {
+          "id": "73785009d16ac0baa330baa823f2133bdb97149d982e41c18fe761e211a525c6",
+          "filename": "MassTxt.Setup.2.2.0.exe",
+          "original_filename": "MassTxt.Setup.2.2.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.2.0",
+          "size_bytes": 80054134,
+          "sha256": "73785009d16ac0baa330baa823f2133bdb97149d982e41c18fe761e211a525c6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jessethegreat6190-masstxt-v2.2.0/MassTxt.Setup.2.2.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jessethegreat6190-masstxt-v2.2.0"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "g1lg1l-matcha",
