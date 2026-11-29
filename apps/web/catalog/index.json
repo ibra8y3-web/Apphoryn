@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:49:27.686546+00:00",
+  "generated_at": "2026-11-29T16:50:13.737832+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -115078,7 +115078,25 @@
     {
       "id": "perplexingpasta-spyder",
       "slug": "perplexingpasta-spyder",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "c41dd0b5800a0ac222ba96c46e58d6a9126c2150b3daa70c0b94342549f3309f",
+          "filename": "Spyder-Setup-0.2.0.exe",
+          "original_filename": "Spyder-Setup-0.2.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.2.0",
+          "size_bytes": 131037529,
+          "sha256": "c41dd0b5800a0ac222ba96c46e58d6a9126c2150b3daa70c0b94342549f3309f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-perplexingpasta-spyder-v0.2.0/Spyder-Setup-0.2.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-perplexingpasta-spyder-v0.2.0"
+        }
+      ],
       "name": "spyder",
       "summary": "A Windows app that holds you accountable for your working time: every block, it asks what you did. Local-only, no cloud, no AI.",
       "description": "A Windows app that holds you accountable for your working time: every block, it asks what you did. Local-only, no cloud, no AI.",
@@ -115124,8 +115142,10 @@
       ],
       "latest_version": "v0.2.0",
       "release_url": "https://github.com/perplexingpasta/spyder/releases/tag/v0.2.0",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "cd4a0af80c44284db3cfbe60e464ffcd254c06bd",
@@ -115167,7 +115187,9 @@
           "requested_at": "2026-11-28T21:43:31.933504+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-perplexingpasta-spyder-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-perplexingpasta-spyder-v0.2.0/THIRD-PARTY-NOTICE-perplexingpasta-spyder.txt"
     },
     {
       "id": "cheburek4535-stackpilot",
