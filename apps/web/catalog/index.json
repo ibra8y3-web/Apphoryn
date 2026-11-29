@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:52:41.423099+00:00",
+  "generated_at": "2026-11-29T11:53:24.478079+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -94356,36 +94356,56 @@
     {
       "id": "fish-under-sea-prismux",
       "slug": "fish-under-sea-prismux",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "1aa7663c439b540bb1cbff922098b244450af934ba201ab337c463497d9e7476",
+          "filename": "Prismux-Setup-0.2.4-rc.5-win-x64.exe",
+          "original_filename": "Prismux-Setup-0.2.4-rc.5-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.4-rc.5",
+          "size_bytes": 205545536,
+          "sha256": "1aa7663c439b540bb1cbff922098b244450af934ba201ab337c463497d9e7476",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fish-under-sea-prismux-v0.2.4-rc.5/Prismux-Setup-0.2.4-rc.5-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fish-under-sea-prismux-v0.2.4-rc.5"
+        }
+      ],
       "name": "Prismux",
-      "summary": "Prismux is a local-first Electron desktop AI workbench for managing multiple coding agents, with liquid-glass UI, SQLite memory, plugins, and Windows x64 releases.",
-      "description": "Prismux is an Electron 44, TypeScript, and React 19 desktop application described as a local, zero-telemetry AI super workbench and 24-hour secretary system. It aims to unify multiple coding agents, including Claude Code, Codex, Antigravity, DeepSeek Harness (dsh), Pi, and OpenCode, in one workspace. The interface features an eight-zone liquid-glass visual system, Orca-style sidebar, recursive split panes, model and reasoning controls, and dynamic wallpaper support. Memory is stored in a single SQLite database with WAL, FTS5, and sqlite-vec, while a plugin system is on-demand and not preinstalled by default. The project provides a Windows x64 installer release and states that macOS and Linux channels are reserved.",
+      "summary": "极简液态玻璃 AI 超级工作台与 24h 秘书系统｜纯本地零遥测多 Agent 工作台、单文件物理隔离 SQLite 记忆、360° Fresnel 液态玻璃、Cordis 双域插件与国内外双源自动更新。Electron 44 + TypeScript + React 19。",
+      "description": "极简液态玻璃 AI 超级工作台与 24h 秘书系统｜纯本地零遥测多 Agent 工作台、单文件物理隔离 SQLite 记忆、360° Fresnel 液态玻璃、Cordis 双域插件与国内外双源自动更新。Electron 44 + TypeScript + React 19。",
       "translations": {
-        "en": "Prismux is a local-first Electron desktop AI workbench for managing multiple coding agents, with liquid-glass UI, SQLite memory, plugins, and Windows x64 releases.",
-        "ar": "Prismux هو مساحة عمل ذكية لسطح المكتب مبنية على Electron، مخصصة لإدارة وكلاء برمجة متعددين، مع واجهة زجاجية سائلة وذاكرة SQLite ودعم الإضافات وإصدارات Windows x64."
+        "en": {
+          "summary": "极简液态玻璃 AI 超级工作台与 24h 秘书系统｜纯本地零遥测多 Agent 工作台、单文件物理隔离 SQLite 记忆、360° Fresnel 液态玻璃、Cordis 双域插件与国内外双源自动更新。Electron 44 + TypeScript + React 19。",
+          "description": "极简液态玻璃 AI 超级工作台与 24h 秘书系统｜纯本地零遥测多 Agent 工作台、单文件物理隔离 SQLite 记忆、360° Fresnel 液态玻璃、Cordis 双域插件与国内外双源自动更新。Electron 44 + TypeScript + React 19。"
+        }
       },
       "description_translations": {
         "en": "Prismux is an Electron 44, TypeScript, and React 19 desktop application described as a local, zero-telemetry AI super workbench and 24-hour secretary system. It aims to unify multiple coding agents, including Claude Code, Codex, Antigravity, DeepSeek Harness (dsh), Pi, and OpenCode, in one workspace. The interface features an eight-zone liquid-glass visual system, Orca-style sidebar, recursive split panes, model and reasoning controls, and dynamic wallpaper support. Memory is stored in a single SQLite database with WAL, FTS5, and sqlite-vec, while a plugin system is on-demand and not preinstalled by default. The project provides a Windows x64 installer release and states that macOS and Linux channels are reserved.",
         "ar": "Prismux تطبيق سطح مكتب مبني على Electron 44 وTypeScript وReact 19، ويُوصَف بأنه مساحة عمل ذكية محلية بالكامل وخالية من القياس البعيد، ونظام سكرتارية دائم على مدار الساعة. يهدف إلى توحيد عدة وكلاء برمجة، من بينهم Claude Code وCodex وAntigravity وDeepSeek Harness (dsh) وPi وOpenCode، في مساحة واحدة. تتضمن الواجهة نظامًا بصريًا زجاجيًا سائلًا من ثماني مناطق، وشريطًا جانبيًا على طراز Orca، وتقسيمات متداخلة، وتحكمًا في النماذج ومستوى الاستدلال، ودعمًا لخلفيات ديناميكية. تُخزَّن الذاكرة في قاعدة SQLite واحدة مع WAL وFTS5 وsqlite-vec، بينما نظام الإضافات يُحمَّل عند الطلب وغير مثبت مسبقًا افتراضيًا. يوفر المشروع مُثبتًا لإصدار Windows x64، مع الإشارة إلى حجز قنوات macOS وLinux."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/Fish-under-sea/Prismux/main/apps/web/public/icon-192x192.png",
       "repository_url": "https://github.com/Fish-under-sea/Prismux",
       "github_repo_id": "1467530110",
-      "source_updated_at": "2026-11-26T13:17:36Z",
+      "source_updated_at": "2026-11-27T12:25:21Z",
       "homepage_url": "https://github.com/Fish-under-sea/Prismux#readme",
       "owner": "Fish-under-sea",
       "default_branch": "main",
-      "source_commit_sha": "9b5434b1f5a417717a850611c880b934760d8850",
+      "source_commit_sha": "ee3bab766191f81cdf28fb6980c7bf27602f9e5e",
       "license_text": "MIT License\n\nCopyright (c) 2026 Fish-under-sea / Prismux Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
+      "project_kind": "unknown",
       "build_recommended": false,
-      "classification_source": "ai",
-      "classification_reason": "Standalone Electron desktop application for end users; however, the supplied evidence does not include explicit source-build instructions, so automatic source build is not recommended.",
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
       "category": "system",
       "topics": [
         "ai-agent",
@@ -94405,10 +94425,14 @@
         "wallpaper-engine",
         "windows"
       ],
-      "latest_version": "v0.2.4-rc.1",
-      "release_url": "https://github.com/Fish-under-sea/Prismux/releases/tag/v0.2.4-rc.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "latest_version": "v0.2.4-rc.5",
+      "release_url": "https://github.com/Fish-under-sea/Prismux/releases/tag/v0.2.4-rc.5",
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fish-under-sea-prismux-v0.2.4-rc.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fish-under-sea-prismux-v0.2.4-rc.5/THIRD-PARTY-NOTICE-fish-under-sea-prismux.txt"
     },
     {
       "id": "dr-nerdlove-project-slice-n-dice",
