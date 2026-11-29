@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:53:29.690952+00:00",
+  "generated_at": "2026-11-29T17:54:04.253657+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -30972,7 +30972,76 @@
     {
       "id": "masterain98-discord-quest-helper",
       "slug": "masterain98-discord-quest-helper",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "9a504c03bf9b5a75ff3ae97b43e75a0466c5526aeebbb0e46a99487e533bbcd6",
+          "filename": "discord-quest-helper-Linux-x86_64-0.12.1.AppImage",
+          "original_filename": "discord-quest-helper-Linux-x86_64-0.12.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "0.12.1",
+          "size_bytes": 158796280,
+          "sha256": "9a504c03bf9b5a75ff3ae97b43e75a0466c5526aeebbb0e46a99487e533bbcd6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masterain98-discord-quest-helper-0.12.1/discord-quest-helper-Linux-x86_64-0.12.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masterain98-discord-quest-helper-0.12.1"
+        },
+        {
+          "id": "fe6eed72b12add156fb21211adc148a94dc4b0b45c50549a810d57edda3c0d20",
+          "filename": "discord-quest-helper-Linux-x86_64-0.12.1.deb",
+          "original_filename": "discord-quest-helper-Linux-x86_64-0.12.1.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "0.12.1",
+          "size_bytes": 12593608,
+          "sha256": "fe6eed72b12add156fb21211adc148a94dc4b0b45c50549a810d57edda3c0d20",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masterain98-discord-quest-helper-0.12.1/discord-quest-helper-Linux-x86_64-0.12.1.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masterain98-discord-quest-helper-0.12.1"
+        },
+        {
+          "id": "4669e62ad2ebaf885ac2bb2a2db743593cae71b3f54a6a2bb86239299d50e24d",
+          "filename": "discord-quest-helper-MacOS-arm64-0.12.1.dmg",
+          "original_filename": "discord-quest-helper-MacOS-arm64-0.12.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "0.12.1",
+          "size_bytes": 11043178,
+          "sha256": "4669e62ad2ebaf885ac2bb2a2db743593cae71b3f54a6a2bb86239299d50e24d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masterain98-discord-quest-helper-0.12.1/discord-quest-helper-MacOS-arm64-0.12.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masterain98-discord-quest-helper-0.12.1"
+        },
+        {
+          "id": "e7149439d203257d957ea1515dc416dce1560c51a94355ae1ba0700741bef3ce",
+          "filename": "discord-quest-helper-Windows-x64-0.12.1-setup.msi",
+          "original_filename": "discord-quest-helper-Windows-x64-0.12.1-setup.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "0.12.1",
+          "size_bytes": 11063296,
+          "sha256": "e7149439d203257d957ea1515dc416dce1560c51a94355ae1ba0700741bef3ce",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masterain98-discord-quest-helper-0.12.1/discord-quest-helper-Windows-x64-0.12.1-setup.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masterain98-discord-quest-helper-0.12.1"
+        }
+      ],
       "name": "discord-quest-helper",
       "summary": "A cross-platform desktop application to complete Discord Quests automatically - supports video, stream, game and activity quests",
       "description": "A cross-platform desktop application to complete Discord Quests automatically - supports video, stream, game and activity quests",
@@ -30989,7 +31058,7 @@
       "icon_url": "https://raw.githubusercontent.com/Masterain98/discord-quest-helper/main/public/icons/logo.png",
       "repository_url": "https://github.com/Masterain98/discord-quest-helper",
       "github_repo_id": "1118852021",
-      "source_updated_at": "2026-11-28T18:55:00Z",
+      "source_updated_at": "2026-11-29T04:05:36Z",
       "homepage_url": null,
       "owner": "Masterain98",
       "default_branch": "main",
@@ -31017,8 +31086,14 @@
       ],
       "latest_version": "0.12.1",
       "release_url": "https://github.com/Masterain98/discord-quest-helper/releases/tag/0.12.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masterain98-discord-quest-helper-0.12.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masterain98-discord-quest-helper-0.12.1/THIRD-PARTY-NOTICE-masterain98-discord-quest-helper.txt"
     },
     {
       "id": "insomdroid-dislauncher",
