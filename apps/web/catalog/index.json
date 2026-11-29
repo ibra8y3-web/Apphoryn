@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:44:29.314816+00:00",
+  "generated_at": "2026-11-29T12:45:21.526788+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -39281,7 +39281,59 @@
     {
       "id": "f4ren-figscribe",
       "slug": "f4ren-figscribe",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "77eeb4a68c1f576c8d6d75064f9650bf0f8b1b442dbb582021345b53971fa518",
+          "filename": "figscribe-0.3.0-linux-x86_64.AppImage",
+          "original_filename": "figscribe-0.3.0-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 155134456,
+          "sha256": "77eeb4a68c1f576c8d6d75064f9650bf0f8b1b442dbb582021345b53971fa518",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-f4ren-figscribe-v0.3.0/figscribe-0.3.0-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-f4ren-figscribe-v0.3.0"
+        },
+        {
+          "id": "a9f2607d82620166ac0ffc3a4f1bf95330b6d621536544eb5ed69358fb64de76",
+          "filename": "figscribe-0.3.0-macos-arm64.dmg",
+          "original_filename": "figscribe-0.3.0-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.3.0",
+          "size_bytes": 103128284,
+          "sha256": "a9f2607d82620166ac0ffc3a4f1bf95330b6d621536544eb5ed69358fb64de76",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-f4ren-figscribe-v0.3.0/figscribe-0.3.0-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-f4ren-figscribe-v0.3.0"
+        },
+        {
+          "id": "5fae0547846e66f26f5c9f62cc9a809603eed31526722f2ae64ad64a027be515",
+          "filename": "figscribe-0.3.0-windows-x64-setup.exe",
+          "original_filename": "figscribe-0.3.0-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 111322638,
+          "sha256": "5fae0547846e66f26f5c9f62cc9a809603eed31526722f2ae64ad64a027be515",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-f4ren-figscribe-v0.3.0/figscribe-0.3.0-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-f4ren-figscribe-v0.3.0"
+        }
+      ],
       "name": "figscribe",
       "summary": "Desktop GUI for publication-ready scientific plots that exports clean, standalone Matplotlib code instead of a proprietary project file. Pixel-identical preview and export, curve fitting, optional AI assistant. An open-source alternative to",
       "description": "Desktop GUI for publication-ready scientific plots that exports clean, standalone Matplotlib code instead of a proprietary project file. Pixel-identical preview and export, curve fitting, optional AI assistant. An open-source alternative to Origin.",
@@ -39325,8 +39377,14 @@
       ],
       "latest_version": "v0.3.0",
       "release_url": "https://github.com/f4ren/figscribe/releases/tag/v0.3.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-f4ren-figscribe-v0.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-f4ren-figscribe-v0.3.0/THIRD-PARTY-NOTICE-f4ren-figscribe.txt"
     },
     {
       "id": "mrkups-file-tile",
