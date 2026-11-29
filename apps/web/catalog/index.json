@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:55:54.938958+00:00",
+  "generated_at": "2026-11-29T18:56:23.171147+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -86283,6 +86283,79 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "minekmj-novel-syosetu-kakuyomu-downloader-translator",
+      "slug": "minekmj-novel-syosetu-kakuyomu-downloader-translator",
+      "name": "Novel-Syosetu-Kakuyomu-Downloader-Translator",
+      "summary": "일본 소설 플랫폼(소설가가 되자, 카쿠요무, 하멜른)의 웹소설 수집, 태그 검색, 번역, EPUB 전자책 변환을 일괄 처리하는 통합 Desktop GUI 애플리케이션입니다.",
+      "description": "일본 소설 플랫폼(소설가가 되자, 카쿠요무, 하멜른)의 웹소설 수집, 태그 검색, 번역, EPUB 전자책 변환을 일괄 처리하는 통합 Desktop GUI 애플리케이션입니다.",
+      "translations": {
+        "en": {
+          "summary": "일본 소설 플랫폼(소설가가 되자, 카쿠요무, 하멜른)의 웹소설 수집, 태그 검색, 번역, EPUB 전자책 변환을 일괄 처리하는 통합 Desktop GUI 애플리케이션입니다.",
+          "description": "일본 소설 플랫폼(소설가가 되자, 카쿠요무, 하멜른)의 웹소설 수집, 태그 검색, 번역, EPUB 전자책 변환을 일괄 처리하는 통합 Desktop GUI 애플리케이션입니다."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/180767923?v=4",
+      "repository_url": "https://github.com/Minekmj/Novel-Syosetu-Kakuyomu-Downloader-Translator",
+      "github_repo_id": "1350597385",
+      "source_updated_at": "2026-11-25T06:58:52Z",
+      "homepage_url": null,
+      "owner": "Minekmj",
+      "default_branch": "main",
+      "source_commit_sha": "7bc2d707d3dda2379eccf5101bda3b30c646dff0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Minekmj\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "downloader",
+        "epub",
+        "gui",
+        "kakuyomu",
+        "novel-downloader",
+        "python3",
+        "pytorch",
+        "syosetu",
+        "translator",
+        "windows-desktop"
+      ],
+      "latest_version": "v1.10.3",
+      "release_url": "https://github.com/Minekmj/Novel-Syosetu-Kakuyomu-Downloader-Translator/releases/tag/v1.10.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-minekmj-novel-syosetu-kakuyomu-downloader-translator-v1.10.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-minekmj-novel-syosetu-kakuyomu-downloader-translator-v1.10.3/THIRD-PARTY-NOTICE-minekmj-novel-syosetu-kakuyomu-downloader-translator.txt",
+      "artifacts": [
+        {
+          "id": "b2ea3ebedd889f2aa5833d373fb0c96319f1a0fd8bc1115ea9bf9695bcff342c",
+          "filename": "Novel-Syosetu-Kakuyomu-Downloader-Translator-v1.10.3.exe",
+          "original_filename": "Novel-Syosetu-Kakuyomu-Downloader-Translator-v1.10.3.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.10.3",
+          "size_bytes": 104674348,
+          "sha256": "b2ea3ebedd889f2aa5833d373fb0c96319f1a0fd8bc1115ea9bf9695bcff342c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-minekmj-novel-syosetu-kakuyomu-downloader-translator-v1.10.3/Novel-Syosetu-Kakuyomu-Downloader-Translator-v1.10.3.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-minekmj-novel-syosetu-kakuyomu-downloader-translator-v1.10.3"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "hndk0-novela",
