@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T13:03:20.767581+00:00",
+  "generated_at": "2026-11-29T13:03:43.587150+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -1490,7 +1490,25 @@
     {
       "id": "jsleim-adb-file-explorer",
       "slug": "jsleim-adb-file-explorer",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "27ac7a66e29d7ae93dd7edd2ecaecbdf2f3fb977c4ee6ca6597691e1b2ee47e8",
+          "filename": "ADB-Explorer-v1.7.0.exe",
+          "original_filename": "ADB-Explorer-v1.7.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.7.0",
+          "size_bytes": 35600572,
+          "sha256": "27ac7a66e29d7ae93dd7edd2ecaecbdf2f3fb977c4ee6ca6597691e1b2ee47e8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jsleim-adb-file-explorer-v1.7.0/ADB-Explorer-v1.7.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jsleim-adb-file-explorer-v1.7.0"
+        }
+      ],
       "name": "adb-file-explorer",
       "summary": "Free Android file manager GUI using ADB. Browse and transfer files over USB or Wi-Fi on Windows, macOS & Linux.",
       "description": "Free Android file manager GUI using ADB. Browse and transfer files over USB or Wi-Fi on Windows, macOS & Linux.",
@@ -1540,8 +1558,12 @@
       ],
       "latest_version": "v1.7.0",
       "release_url": "https://github.com/JSleim/adb-file-explorer/releases/tag/v1.7.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jsleim-adb-file-explorer-v1.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jsleim-adb-file-explorer-v1.7.0/THIRD-PARTY-NOTICE-jsleim-adb-file-explorer.txt"
     },
     {
       "id": "mun1to-adeorq-releases",
