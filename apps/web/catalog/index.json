@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:53:24.478079+00:00",
+  "generated_at": "2026-11-29T11:53:46.819459+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -120889,7 +120889,7 @@
       "homepage_url": null,
       "owner": "drednight",
       "default_branch": "main",
-      "source_commit_sha": "92a7cfa54951b56560f12a209c9918e971ae675b",
+      "source_commit_sha": "738ed5e14937874339b30678516fe8edc39d24c5",
       "license_text": "MIT License\n\nCopyright (c) 2026 drednight\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -120927,6 +120927,23 @@
           "signature_status": "not_checked",
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-drednight-tvinoferma-v3.0.0/Tvinoferma_3.0.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-drednight-tvinoferma-v3.0.0"
+        },
+        {
+          "id": "558ad881ff11d17e2d6a087cf378b31ae27b126aa71251ff62470246e5c8b623",
+          "filename": "Tvinoferma_3.0.0_x64_ru-RU.msi",
+          "original_filename": "Tvinoferma_3.0.0_x64_ru-RU.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v3.0.0",
+          "size_bytes": 8503296,
+          "sha256": "558ad881ff11d17e2d6a087cf378b31ae27b126aa71251ff62470246e5c8b623",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-drednight-tvinoferma-v3.0.0/Tvinoferma_3.0.0_x64_ru-RU.msi",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-drednight-tvinoferma-v3.0.0"
         }
       ],
