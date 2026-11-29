@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:28:01.095478+00:00",
+  "generated_at": "2026-11-29T00:28:26.454564+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -84010,19 +84010,17 @@
       "id": "jksalcedo-passvault",
       "slug": "jksalcedo-passvault",
       "name": "PassVault",
-      "summary": "A secure, lightweight, & offline password manager for Android",
-      "description": "A secure, lightweight, & offline password manager for Android",
+      "summary": "PassVault is a Kotlin-based offline password manager for Android with PIN/biometric login, AES-256 encrypted storage, password generation, and KeePass/Bitwarden import.",
+      "description": "PassVault is a standalone Android password manager written in Kotlin. The README describes a completely offline app for storing and managing credentials locally, with PIN authentication, biometric login, AES-256 encrypted database storage, Argon2-based file encryption, password generation, categories, password-strength scoring, custom field templates, and encrypted import/export and automatic backups. It also documents import support for KeePass CSV/KDBX and Bitwarden JSON, a Material Design interface, and Android 8.0 or higher as the minimum requirement. The project uses MVVM with Room, ViewModel, Repository, and LiveData, and states that it does not require internet permissions.",
       "translations": {
-        "en": {
-          "summary": "A secure, lightweight, & offline password manager for Android",
-          "description": "A secure, lightweight, & offline password manager for Android"
-        }
+        "en": "PassVault is a Kotlin-based offline password manager for Android with PIN/biometric login, AES-256 encrypted storage, password generation, and KeePass/Bitwarden import.",
+        "ar": "PassVault مدير كلمات مرور دون اتصال لتطبيق أندرويد، مكتوب بلغة Kotlin، ويوفر تسجيل الدخول برمز PIN والبصمة، وتخزينًا مشفرًا بـ AES-256، ومولّد كلمات مرور، واستيرادًا من KeePass وBitwarden."
       },
       "description_translations": {
-        "en": "PassVault is a standalone Android password manager built with Kotlin. It stores credentials locally and is designed to work completely offline, using AES-256 encryption and Argon2 for file encryption. Features include PIN authentication, biometric fingerprint login, add/view/edit/delete passwords, an in-app password generator, password strength scoring, categories/labels, custom field templates, encrypted import/export and automatic backups, plus import from KeePass CSV/KDBX and Bitwarden JSON. It uses a Material Design interface and requires Android 8.0 or higher. The README states it does not request internet permissions; biometric permission is used for fingerprint authentication.",
-        "ar": "PassVault تطبيق مستقل لإدارة كلمات المرور على أندرويد، مبني بلغة Kotlin. يخزّن بيانات الاعتماد محليًا ويصمم ليعمل دون اتصال بالإنترنت بالكامل، باستخدام تشفير AES-256 وArgon2 لتشفير الملفات. تشمل الميزات مصادقة برمز PIN، وتسجيل دخول بيومتري بالبصمة، وإضافة كلمات المرور وعرضها وتعديلها وحذفها، ومولّد كلمات مرور داخل التطبيق، وتقييم قوة كلمات المرور، وفئات/تصنيفات، وقوالب حقول مخصصة، واستيراد/تصدير مشفّر ونسخ احتياطي تلقائي مشفّر، إضافة إلى الاستيراد من KeePass CSV/KDBX وBitwarden JSON. يستخدم واجهة Material Design ويتطلب Android 8.0 أو أحدث. يذكر README أنه لا يطلب أذونات إنترنت، وأن إذن البصمة يُستخدم للمصادقة البيومترية."
+        "en": "PassVault is a standalone Android password manager written in Kotlin. The README describes a completely offline app for storing and managing credentials locally, with PIN authentication, biometric login, AES-256 encrypted database storage, Argon2-based file encryption, password generation, categories, password-strength scoring, custom field templates, and encrypted import/export and automatic backups. It also documents import support for KeePass CSV/KDBX and Bitwarden JSON, a Material Design interface, and Android 8.0 or higher as the minimum requirement. The project uses MVVM with Room, ViewModel, Repository, and LiveData, and states that it does not require internet permissions.",
+        "ar": "PassVault تطبيق مستقل لإدارة كلمات المرور على أندرويد، مكتوب بلغة Kotlin. يصف ملف README تطبيقًا يعمل دون اتصال بالإنترنت لتخزين بيانات الاعتماد وإدارتها محليًا، مع مصادقة برمز PIN، وتسجيل دخول بالبصمة، وقاعدة بيانات مشفرة بـ AES-256، وتشفير ملفات باستخدام Argon2، ومولّد كلمات مرور، وتصنيفات، وتقييم قوة كلمات المرور، وقوالب حقول مخصصة، واستيراد/تصدير مشفر ونسخ احتياطي تلقائي مشفر. كما يوثق دعم الاستيراد من KeePass CSV/KDBX وBitwarden JSON، وواجهة Material Design، ومتطلب Android 8.0 أو أحدث. يستخدم المشروع بنية MVVM مع Room وViewModel وRepository وLiveData، ويذكر أنه لا يتطلب أذونات إنترنت."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://raw.githubusercontent.com/jksalcedo/PassVault/master/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
@@ -84036,10 +84034,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2025 Jaressen Kyle Salcedo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "unknown",
+      "project_kind": "application",
       "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "classification_source": "ai",
+      "classification_reason": "The repository describes a standalone Android password-manager application built with Kotlin and Android components. It is not a library, framework, service, or documentation project. build_recommended is false because the supplied README excerpt does not provide explicit build instructions or build-system evidence.",
       "project_status": "installable",
       "category": "security",
       "topics": [
