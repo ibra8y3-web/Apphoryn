@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:21:18.692540+00:00",
+  "generated_at": "2026-11-29T00:21:43.070938+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66818,19 +66818,17 @@
       "id": "vu4ll-monedsa",
       "slug": "vu4ll-monedsa",
       "name": "monedsa",
-      "summary": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely.",
-      "description": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely.",
+      "summary": "Monedsa is a user-friendly Android app for tracking income and expenses, with categories, multi-currency support, financial reports, and dark/light themes.",
+      "description": "Monedsa is a modern, user-friendly mobile application for tracking income and expenses on Android devices. It lets you add, edit, and delete transactions, organize them with descriptions and custom color-coded categories, and view your balance in real time. Features include multi-language support (English, Turkish, Dutch), multiple currencies, financial analysis with transaction history, filtering and sorting, and dark/light themes. The current version (1.6) uses a Node.js/Express backend with MongoDB and JWT-based authentication, and is available on Google Play. Note: the Monedsa server is scheduled to shut down on 20 December 2026; version 2.0 will be fully offline with optional Google Drive backup. Licensed under GPL3.",
       "translations": {
-        "en": {
-          "summary": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely.",
-          "description": "Monedsa is a simple and user-friendly mobile app for tracking your income and expenses on Android devices, helping you manage your finances easily and securely."
-        }
+        "en": "Monedsa is a user-friendly Android app for tracking income and expenses, with categories, multi-currency support, financial reports, and dark/light themes.",
+        "ar": "مونيدا تطبيق أندرويد سهل الاستخدام لتتبع الدخل والمصروفات، مع فئات ودعم عملات متعددة وتقارير مالية وسمات داكنة وفاتحة."
       },
       "description_translations": {
-        "en": "Monedsa is a mobile application for tracking income and expenses on Android. The repository includes a React Native frontend and a Node.js/Express backend using MongoDB, JWT authentication, and Argon2 password hashing. Features include adding, editing, and deleting transactions, custom color-coded categories, balance calculation, filtering and sorting, multi-language support (English, Turkish, Dutch), multiple currencies, and dark/light themes. The README documents build and run steps for the Android app and backend. It also warns that the Monedsa server will shut down on 20 December 2026 and describes Monedsa 2.0 as a fully offline version with optional Google Drive backup; users are advised to export data from 1.6 before the shutdown.",
-        "ar": "Monedsa تطبيق جوال لتتبع الدخل والمصروفات على أجهزة أندرويد. يتضمن المستودع واجهة أمامية مبنية بـ React Native وخادمًا خلفيًا يستخدم Node.js وExpress وMongoDB، مع مصادقة JWT وتجزئة كلمات المرور عبر Argon2. تشمل الميزات إضافة المعاملات وتعديلها وحذفها، وفئات مخصصة بألوان، وحساب الرصيد، والتصفية والفرز، ودعم عدة لغات (الإنجليزية والتركية والهولندية)، وعملات متعددة، وسمات داكنة وفاتحة. توثق ملفات README خطوات البناء والتشغيل لتطبيق أندرويد والخادم. تحذر أيضًا من إيقاف خادم Monedsa في 20 ديسمبر 2026، وتصف Monedsa 2.0 كإصدار يعمل دون اتصال بالكامل مع نسخ احتياطي اختياري إلى Google Drive؛ ويُنصح المستخدمون بتصدير بياناتهم من الإصدار 1.6 قبل الإيقاف."
+        "en": "Monedsa is a modern, user-friendly mobile application for tracking income and expenses on Android devices. It lets you add, edit, and delete transactions, organize them with descriptions and custom color-coded categories, and view your balance in real time. Features include multi-language support (English, Turkish, Dutch), multiple currencies, financial analysis with transaction history, filtering and sorting, and dark/light themes. The current version (1.6) uses a Node.js/Express backend with MongoDB and JWT-based authentication, and is available on Google Play. Note: the Monedsa server is scheduled to shut down on 20 December 2026; version 2.0 will be fully offline with optional Google Drive backup. Licensed under GPL3.",
+        "ar": "مونيدا تطبيق جوال حديث وسهل الاستخدام لتتبع الدخل والمصروفات على أجهزة أندرويد. يتيح لك إضافة المعاملات وتعديلها وحذفها، وتنظيمها بأوصاف وفئات مخصصة مرمّزة بالألوان، وعرض رصيدك في الوقت الفعلي. تشمل الميزات دعم تعدد اللغات (الإنجليزية والتركية والهولندية)، ودعم عملات متعددة، والتحليل المالي مع سجل المعاملات والتصفية والفرز، وسمات داكنة وفاتحة. يستخدم الإصدار الحالي (1.6) خادماً خلفية Node.js/Express مع MongoDB ومصادقة قائمة على رموز JWT، وهو متاح على Google Play. ملاحظة: من المقرر إيقاف خادم مونيدا في 20 ديسمبر 2026؛ وسيكون الإصدار 2.0 غير متصل بالكامل مع خيار النسخ الاحتياطي إلى Google Drive. الترخيص بموجب GPL3."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/Vu4ll/monedsa/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
@@ -66846,8 +66844,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "heuristic",
-      "classification_reason": "Standalone application indicated by repository evidence.",
+      "classification_source": "ai",
+      "classification_reason": "Monedsa is a standalone end-user Android application (React Native frontend with a Node.js/Express and MongoDB backend) for personal income and expense tracking, distributed via Google Play. The README documents a supported build path (Node.js 18+, React Native CLI, Android Studio, MongoDB) with concrete installation and run steps, so build_recommended is set to true.",
       "project_status": "installable",
       "category": "other",
       "topics": [
