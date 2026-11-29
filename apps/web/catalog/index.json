@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:38:01.017814+00:00",
+  "generated_at": "2026-11-29T11:39:48.174863+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -55531,6 +55531,91 @@
           "signer_certificate_sha256": "194d9ff77197db9fcf82f9f7f04fd401b1f31f2cf4f1cd5804078d57bfff0a04",
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x-t-e-r-kiki-kiki-v0.6.2/Kiki_0.6.2_android-release.apk",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x-t-e-r-kiki-kiki-v0.6.2"
+        },
+        {
+          "id": "70467825785f4fc710680d194ea180941432e8c835d80cba004ec9384c40c7ba",
+          "filename": "Kiki_0.6.2_aarch64.dmg",
+          "original_filename": "Kiki_0.6.2_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "kiki-v0.6.2",
+          "size_bytes": 125743303,
+          "sha256": "70467825785f4fc710680d194ea180941432e8c835d80cba004ec9384c40c7ba",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x-t-e-r-kiki-kiki-v0.6.2/Kiki_0.6.2_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x-t-e-r-kiki-kiki-v0.6.2"
+        },
+        {
+          "id": "d085c7e2a681e623a6899409483125b03a5ac0d50b49fcd09548951ce50312fb",
+          "filename": "Kiki_0.6.2_amd64.AppImage",
+          "original_filename": "Kiki_0.6.2_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "kiki-v0.6.2",
+          "size_bytes": 188893688,
+          "sha256": "d085c7e2a681e623a6899409483125b03a5ac0d50b49fcd09548951ce50312fb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x-t-e-r-kiki-kiki-v0.6.2/Kiki_0.6.2_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x-t-e-r-kiki-kiki-v0.6.2"
+        },
+        {
+          "id": "45c9e81712b163b1d1210b175ec278877eefee59f36e41f3aa919190ba424239",
+          "filename": "Kiki_0.6.2_amd64.deb",
+          "original_filename": "Kiki_0.6.2_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "kiki-v0.6.2",
+          "size_bytes": 121625530,
+          "sha256": "45c9e81712b163b1d1210b175ec278877eefee59f36e41f3aa919190ba424239",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x-t-e-r-kiki-kiki-v0.6.2/Kiki_0.6.2_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x-t-e-r-kiki-kiki-v0.6.2"
+        },
+        {
+          "id": "217eb030fa0404a42bbcd4baad75deb1db4068b55a615b61b906d4f6a13811dd",
+          "filename": "Kiki_0.6.2_x64-setup.exe",
+          "original_filename": "Kiki_0.6.2_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "kiki-v0.6.2",
+          "size_bytes": 93644530,
+          "sha256": "217eb030fa0404a42bbcd4baad75deb1db4068b55a615b61b906d4f6a13811dd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x-t-e-r-kiki-kiki-v0.6.2/Kiki_0.6.2_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x-t-e-r-kiki-kiki-v0.6.2"
+        },
+        {
+          "id": "0bc2cf0359f5d74c7a349db43c1dd5f45380458663eef09283052b3992ef893d",
+          "filename": "Kiki_0.6.2_x64.dmg",
+          "original_filename": "Kiki_0.6.2_x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "kiki-v0.6.2",
+          "size_bytes": 128003291,
+          "sha256": "0bc2cf0359f5d74c7a349db43c1dd5f45380458663eef09283052b3992ef893d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x-t-e-r-kiki-kiki-v0.6.2/Kiki_0.6.2_x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x-t-e-r-kiki-kiki-v0.6.2"
         }
       ],
       "name": "kiki",
@@ -55584,7 +55669,10 @@
       "latest_version": "kiki-v0.6.2",
       "release_url": "https://github.com/X-T-E-R/kiki/releases/tag/kiki-v0.6.2",
       "platforms": [
-        "android"
+        "android",
+        "linux",
+        "macos",
+        "windows"
       ],
       "project_status": "installable",
       "build_attempts": [
