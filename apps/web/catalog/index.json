@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:30:46.285989+00:00",
+  "generated_at": "2026-11-29T20:31:31.251378+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -136223,6 +136223,145 @@
         }
       ],
       "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "tnt-likely-telegram-nestfetch",
+      "slug": "tnt-likely-telegram-nestfetch",
+      "name": "telegram-nestfetch",
+      "summary": "A desktop app to browse Telegram channels, preview videos, and batch-download attachments. / Telegram 桌面工具，支持浏览频道附件、视频试看和批量下载。",
+      "description": "A desktop app to browse Telegram channels, preview videos, and batch-download attachments. / Telegram 桌面工具，支持浏览频道附件、视频试看和批量下载。",
+      "translations": {
+        "en": {
+          "summary": "A desktop app to browse Telegram channels, preview videos, and batch-download attachments. / Telegram 桌面工具，支持浏览频道附件、视频试看和批量下载。",
+          "description": "A desktop app to browse Telegram channels, preview videos, and batch-download attachments. / Telegram 桌面工具，支持浏览频道附件、视频试看和批量下载。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/9278923?v=4",
+      "repository_url": "https://github.com/TNT-Likely/telegram-nestfetch",
+      "github_repo_id": "1468761389",
+      "source_updated_at": "2026-11-27T06:57:54Z",
+      "homepage_url": "https://github.com/TNT-Likely/telegram-nestfetch/releases/latest",
+      "owner": "TNT-Likely",
+      "default_branch": "main",
+      "source_commit_sha": "2b7bccbfcd328f1f20338ee0cb00f29ea78890ce",
+      "license_text": "MIT License\n\nCopyright (c) 2026 TNT-Likely\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "batch-download",
+        "desktop-app",
+        "macos",
+        "tauri",
+        "tdl",
+        "telegram",
+        "telegram-downloader"
+      ],
+      "latest_version": "v0.2.5",
+      "release_url": "https://github.com/TNT-Likely/telegram-nestfetch/releases/tag/v0.2.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5/THIRD-PARTY-NOTICE-tnt-likely-telegram-nestfetch.txt",
+      "artifacts": [
+        {
+          "id": "6ca0ba5b9f9cc3d1ace69e5ea3a21139e7d284131199b98e5c31fcbbba063a3e",
+          "filename": "TG-NestFetch_0.2.5_aarch64.dmg",
+          "original_filename": "TG-NestFetch_0.2.5_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.2.5",
+          "size_bytes": 29328634,
+          "sha256": "6ca0ba5b9f9cc3d1ace69e5ea3a21139e7d284131199b98e5c31fcbbba063a3e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5/TG-NestFetch_0.2.5_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5"
+        },
+        {
+          "id": "23906bda9f2260e4ddf1a437eb8136e86d6050c2f55b4d1abd40527ab072023a",
+          "filename": "TG-NestFetch_0.2.5_amd64.AppImage",
+          "original_filename": "TG-NestFetch_0.2.5_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.5",
+          "size_bytes": 163764728,
+          "sha256": "23906bda9f2260e4ddf1a437eb8136e86d6050c2f55b4d1abd40527ab072023a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5/TG-NestFetch_0.2.5_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5"
+        },
+        {
+          "id": "4401f20a3ff507420c11be82f03d2a99b97de195e519c55f30ace6d733a70f4c",
+          "filename": "TG-NestFetch_0.2.5_amd64.deb",
+          "original_filename": "TG-NestFetch_0.2.5_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.5",
+          "size_bytes": 32456104,
+          "sha256": "4401f20a3ff507420c11be82f03d2a99b97de195e519c55f30ace6d733a70f4c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5/TG-NestFetch_0.2.5_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5"
+        },
+        {
+          "id": "2686948cb3961f75bf11eab736b9c7ba1e92a5cb8fd76b1a5716a03462b45d1b",
+          "filename": "TG-NestFetch_0.2.5_x64-setup.exe",
+          "original_filename": "TG-NestFetch_0.2.5_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.5",
+          "size_bytes": 21933915,
+          "sha256": "2686948cb3961f75bf11eab736b9c7ba1e92a5cb8fd76b1a5716a03462b45d1b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5/TG-NestFetch_0.2.5_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5"
+        },
+        {
+          "id": "bb8a1d80b770718e0a6570cf5df73613ce30d82176e83de7a42ff73e04f889da",
+          "filename": "TG-NestFetch_0.2.5_x64.dmg",
+          "original_filename": "TG-NestFetch_0.2.5_x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.2.5",
+          "size_bytes": 31954854,
+          "sha256": "bb8a1d80b770718e0a6570cf5df73613ce30d82176e83de7a42ff73e04f889da",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5/TG-NestFetch_0.2.5_x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tnt-likely-telegram-nestfetch-v0.2.5"
+        }
+      ],
+      "platforms": [
+        "linux",
         "macos",
         "windows"
       ]
