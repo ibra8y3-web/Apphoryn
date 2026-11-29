@@ -35580,6 +35580,18 @@
       "platforms": [
         "linux",
         "macos"
+      ],
+      "build_attempts": [
+        {
+          "git_ref": "4d7ca6c8a31c26f852af330d6cd54c56ac38f117",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-11-29T21:01:42.298547+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
       ]
     },
     {
