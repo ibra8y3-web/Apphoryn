@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:51:44.558369+00:00",
+  "generated_at": "2026-11-29T20:52:49.371993+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -31235,6 +31235,106 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "cowork-os-cowork-os",
+      "slug": "cowork-os-cowork-os",
+      "name": "CoWork-OS",
+      "summary": "Rent the model. Own everything else. Free, open-source AI app for real work.",
+      "description": "Rent the model. Own everything else. Free, open-source AI app for real work.",
+      "translations": {
+        "en": {
+          "summary": "Rent the model. Own everything else. Free, open-source AI app for real work.",
+          "description": "Rent the model. Own everything else. Free, open-source AI app for real work."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/CoWork-OS/CoWork-OS/main/resources/plugin-packs/codex-security/assets/logo.png",
+      "repository_url": "https://github.com/CoWork-OS/CoWork-OS",
+      "github_repo_id": "1141469144",
+      "source_updated_at": "2026-11-29T13:38:23Z",
+      "homepage_url": "https://coworkosapp.com",
+      "owner": "CoWork-OS",
+      "default_branch": "main",
+      "source_commit_sha": "3c6b814abd3bd75e68d2f221016280ca503e66ac",
+      "license_text": "MIT License\n\nCopyright (c) 2025 CoWork-OSS Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "ai-assistants",
+        "ai-automation",
+        "claude",
+        "desktop-app",
+        "discord-bot",
+        "electron",
+        "gemini",
+        "guardrails",
+        "llm",
+        "local-first",
+        "macos",
+        "mcp",
+        "model-context-protocol",
+        "openai",
+        "personal-ai",
+        "security",
+        "self-hosted",
+        "slack-bot",
+        "telegram",
+        "whatsapp-bot"
+      ],
+      "latest_version": "v0.5.63",
+      "release_url": "https://github.com/CoWork-OS/CoWork-OS/releases/tag/v0.5.63",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cowork-os-cowork-os-v0.5.63",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cowork-os-cowork-os-v0.5.63/THIRD-PARTY-NOTICE-cowork-os-cowork-os.txt",
+      "artifacts": [
+        {
+          "id": "e1e7d10cd80ce04cf3446ecae234a80314c1074a05067eadac26e274c0e80c23",
+          "filename": "CoWork-OS-0.5.63-arm64.dmg",
+          "original_filename": "CoWork-OS-0.5.63-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.5.63",
+          "size_bytes": 384657834,
+          "sha256": "e1e7d10cd80ce04cf3446ecae234a80314c1074a05067eadac26e274c0e80c23",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cowork-os-cowork-os-v0.5.63/CoWork-OS-0.5.63-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cowork-os-cowork-os-v0.5.63"
+        },
+        {
+          "id": "fe02fabffa0a9765984a1a8ecba522f7911ade10e4929dec6dfb87b6960d22e9",
+          "filename": "CoWork-OS-Setup-0.5.63.exe",
+          "original_filename": "CoWork-OS-Setup-0.5.63.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.5.63",
+          "size_bytes": 319545499,
+          "sha256": "fe02fabffa0a9765984a1a8ecba522f7911ade10e4929dec6dfb87b6960d22e9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cowork-os-cowork-os-v0.5.63/CoWork-OS-Setup-0.5.63.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cowork-os-cowork-os-v0.5.63"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
