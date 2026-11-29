@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:02:12.842769+00:00",
+  "generated_at": "2026-11-29T02:02:44.439995+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -101708,7 +101708,7 @@
       "homepage_url": "https://skiff.solutionscay.com",
       "owner": "solutionscay",
       "default_branch": "main",
-      "source_commit_sha": "612ebb67262d6de695bbb25f0aa0f72ac8cd2c9e",
+      "source_commit_sha": "5715d15462d0a528b98e34d078975de786ab4205",
       "license_text": "MIT License\n\nCopyright (c) 2026 Solutions Cay LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE. \n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -101736,10 +101736,10 @@
         "tauri",
         "terminal"
       ],
-      "latest_version": "v2.2.34",
-      "release_url": "https://github.com/solutionscay/skiff/releases/tag/v2.2.34",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.34",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.34/THIRD-PARTY-NOTICE-solutionscay-skiff.txt",
+      "latest_version": "v2.2.35",
+      "release_url": "https://github.com/solutionscay/skiff/releases/tag/v2.2.35",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.35",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.35/THIRD-PARTY-NOTICE-solutionscay-skiff.txt",
       "artifacts": [
         {
           "id": "cc490ef9f1205cc2341445c2044ff0c2cc2cef775e6dc85eadb441c909cbbc18",
@@ -101944,6 +101944,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.34/Skiff_2.2.34_amd64.deb",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.34"
+        },
+        {
+          "id": "dbff236040e62a9e5d91aad2eecd4777e4931138b8dcdeebcec6a7c48359c566",
+          "filename": "Skiff-2.2.35-1.x86_64.rpm",
+          "original_filename": "Skiff-2.2.35-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v2.2.35",
+          "size_bytes": 11646199,
+          "sha256": "dbff236040e62a9e5d91aad2eecd4777e4931138b8dcdeebcec6a7c48359c566",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.35/Skiff-2.2.35-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.35"
+        },
+        {
+          "id": "3d87643509f5f8fc9e3dfa15ccf74a79e472eef0e62e30b107823888ab196579",
+          "filename": "Skiff_2.2.35_aarch64.dmg",
+          "original_filename": "Skiff_2.2.35_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v2.2.35",
+          "size_bytes": 12404348,
+          "sha256": "3d87643509f5f8fc9e3dfa15ccf74a79e472eef0e62e30b107823888ab196579",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.35/Skiff_2.2.35_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.35"
+        },
+        {
+          "id": "17bbbea0d1829db4ee1025c4564428aecf8ce25c3fc891ab117e71dd6f292f7b",
+          "filename": "Skiff_2.2.35_amd64.AppImage",
+          "original_filename": "Skiff_2.2.35_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v2.2.35",
+          "size_bytes": 83073528,
+          "sha256": "17bbbea0d1829db4ee1025c4564428aecf8ce25c3fc891ab117e71dd6f292f7b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.35/Skiff_2.2.35_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.35"
+        },
+        {
+          "id": "248e75bfc21a0ee67202e99401fb161786b113f34563dce5dad0055462fcf3f0",
+          "filename": "Skiff_2.2.35_amd64.deb",
+          "original_filename": "Skiff_2.2.35_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v2.2.35",
+          "size_bytes": 11646358,
+          "sha256": "248e75bfc21a0ee67202e99401fb161786b113f34563dce5dad0055462fcf3f0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solutionscay-skiff-v2.2.35/Skiff_2.2.35_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solutionscay-skiff-v2.2.35"
         }
       ],
       "platforms": [
