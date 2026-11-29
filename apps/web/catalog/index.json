@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:12:28.941240+00:00",
+  "generated_at": "2026-11-29T12:13:30.357829+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -76545,6 +76545,73 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "thirza258-noelleapp",
+      "slug": "thirza258-noelleapp",
+      "name": "NoelleApp",
+      "summary": "Desktop Local AI Studio",
+      "description": "Desktop Local AI Studio",
+      "translations": {
+        "en": {
+          "summary": "Desktop Local AI Studio",
+          "description": "Desktop Local AI Studio"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/thirza258/NoelleApp/main/landing/assets/favicon.png",
+      "repository_url": "https://github.com/thirza258/NoelleApp",
+      "github_repo_id": "1087742029",
+      "source_updated_at": "2026-11-23T10:35:02Z",
+      "homepage_url": "https://noelle.nevatal.id/",
+      "owner": "thirza258",
+      "default_branch": "main",
+      "source_commit_sha": "1999c4d0c0b200770488b675d916266568afd5fe",
+      "license_text": "MIT License\n\nCopyright (c) 2025 thirzq\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "desktop-app",
+        "desktop-application",
+        "local-ai",
+        "local-llm",
+        "self-hosted"
+      ],
+      "latest_version": "v1.4.1",
+      "release_url": "https://github.com/thirza258/NoelleApp/releases/tag/v1.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-thirza258-noelleapp-v1.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-thirza258-noelleapp-v1.4.1/THIRD-PARTY-NOTICE-thirza258-noelleapp.txt",
+      "artifacts": [
+        {
+          "id": "becf4ef6244a239bda4415c4b541c774a13d448414bf6a3df8cd38c382fb8491",
+          "filename": "noelle_1.4.1_amd64.deb",
+          "original_filename": "noelle_1.4.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.4.1",
+          "size_bytes": 530477080,
+          "sha256": "becf4ef6244a239bda4415c4b541c774a13d448414bf6a3df8cd38c382fb8491",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-thirza258-noelleapp-v1.4.1/noelle_1.4.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-thirza258-noelleapp-v1.4.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
