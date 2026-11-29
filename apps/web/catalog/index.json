@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:33:21.247357+00:00",
+  "generated_at": "2026-11-29T17:34:18.785459+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -106697,6 +106697,88 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "cosmokud-rust-hover-preview",
+      "slug": "cosmokud-rust-hover-preview",
+      "name": "rust-hover-preview",
+      "summary": "Free, open-source Windows 11 system tray app for instant file previews on hover in File Explorer — QuickLook, QTTabBar & PowerToys Peek alternative (Rust)",
+      "description": "Free, open-source Windows 11 system tray app for instant file previews on hover in File Explorer — QuickLook, QTTabBar & PowerToys Peek alternative (Rust)",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source Windows 11 system tray app for instant file previews on hover in File Explorer — QuickLook, QTTabBar & PowerToys Peek alternative (Rust)",
+          "description": "Free, open-source Windows 11 system tray app for instant file previews on hover in File Explorer — QuickLook, QTTabBar & PowerToys Peek alternative (Rust)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/cosmokud/rust-hover-preview/main/assets/icon.png",
+      "repository_url": "https://github.com/cosmokud/rust-hover-preview",
+      "github_repo_id": "1140310026",
+      "source_updated_at": "2026-11-29T14:19:27Z",
+      "homepage_url": null,
+      "owner": "cosmokud",
+      "default_branch": "main",
+      "source_commit_sha": "653e6d8b63810494780e9487b7a8ce0d75b22566",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Rust Hover Preview Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "file-preview",
+        "hover-preview",
+        "image-preview",
+        "pdf-preview",
+        "portable",
+        "powertoys",
+        "preview",
+        "productivity",
+        "qttabbar",
+        "quicklook",
+        "rust",
+        "system-tray",
+        "utilities",
+        "utility",
+        "video-preview",
+        "win32",
+        "windows",
+        "windows-11",
+        "windows-app"
+      ],
+      "latest_version": "v0.6.4",
+      "release_url": "https://github.com/cosmokud/rust-hover-preview/releases/tag/v0.6.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cosmokud-rust-hover-preview-v0.6.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cosmokud-rust-hover-preview-v0.6.4/THIRD-PARTY-NOTICE-cosmokud-rust-hover-preview.txt",
+      "artifacts": [
+        {
+          "id": "8ac2c7dde0f5412deca1c713ff04ecd47e1d56c355ab9ff8eaafb7b608b50738",
+          "filename": "rust-hover-preview_0.6.4_x64-setup.exe",
+          "original_filename": "rust-hover-preview_0.6.4_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.6.4",
+          "size_bytes": 6193362,
+          "sha256": "8ac2c7dde0f5412deca1c713ff04ecd47e1d56c355ab9ff8eaafb7b608b50738",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cosmokud-rust-hover-preview-v0.6.4/rust-hover-preview_0.6.4_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cosmokud-rust-hover-preview-v0.6.4"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
