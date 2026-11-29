@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:27:48.107231+00:00",
+  "generated_at": "2026-11-29T18:32:01.492506+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -135734,6 +135734,76 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "limengwei-vibetime",
+      "slug": "limengwei-vibetime",
+      "name": "VibeTime",
+      "summary": "Vibe Time:🎵 A desktop ambient sound app for focus, relaxation and sleep. Built with Go + Wails + Vue 3. | 一款桌面白噪音应用，帮助你专注、放松和入眠。",
+      "description": "Vibe Time:🎵 A desktop ambient sound app for focus, relaxation and sleep. Built with Go + Wails + Vue 3. | 一款桌面白噪音应用，帮助你专注、放松和入眠。",
+      "translations": {
+        "en": {
+          "summary": "Vibe Time:🎵 A desktop ambient sound app for focus, relaxation and sleep. Built with Go + Wails + Vue 3. | 一款桌面白噪音应用，帮助你专注、放松和入眠。",
+          "description": "Vibe Time:🎵 A desktop ambient sound app for focus, relaxation and sleep. Built with Go + Wails + Vue 3. | 一款桌面白噪音应用，帮助你专注、放松和入眠。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/2995391?v=4",
+      "repository_url": "https://github.com/limengwei/VibeTime",
+      "github_repo_id": "1248657917",
+      "source_updated_at": "2026-11-26T00:44:36Z",
+      "homepage_url": null,
+      "owner": "limengwei",
+      "default_branch": "master",
+      "source_commit_sha": "56a377b0ae4b3df8b8e330003f4fe377be8172bc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 limengwei\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ambient-sounds",
+        "desktop-app",
+        "desktop-application",
+        "go",
+        "meditation",
+        "vue3",
+        "wails",
+        "white-noise"
+      ],
+      "latest_version": "v2.1.2",
+      "release_url": "https://github.com/limengwei/VibeTime/releases/tag/v2.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-limengwei-vibetime-v2.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-limengwei-vibetime-v2.1.2/THIRD-PARTY-NOTICE-limengwei-vibetime.txt",
+      "artifacts": [
+        {
+          "id": "2019d66da12f4fa67a55ccd3ee1118d087a4a5c436a5044d47c4073cbbf8d576",
+          "filename": "vibe-time-2.1.2-windows-x64-setup.exe",
+          "original_filename": "vibe-time-2.1.2-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.1.2",
+          "size_bytes": 10154355,
+          "sha256": "2019d66da12f4fa67a55ccd3ee1118d087a4a5c436a5044d47c4073cbbf8d576",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-limengwei-vibetime-v2.1.2/vibe-time-2.1.2-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-limengwei-vibetime-v2.1.2"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
