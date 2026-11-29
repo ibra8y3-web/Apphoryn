@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:34:05.810996+00:00",
+  "generated_at": "2026-11-29T00:38:41.319507+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -64689,18 +64689,19 @@
       "id": "robin19666-midipult-android",
       "slug": "robin19666-midipult-android",
       "name": "midipult-android",
-      "summary": "Android-оболочка MidiPult для Яндекс Станции Миди: поиск станций по UDP, WebView-панель, переименование и обновления APK.",
-      "description": "Android-оболочка MidiPult для Яндекс Станции Миди: поиск станций по UDP, WebView-панель, переименование и обновления APK.",
+      "summary": "Android shell for MidiPult on Yandex Station Midi: UDP station discovery, WebView control panel, station management, and APK updates.",
+      "description": "MidiPult Android is a native Android wrapper around the MidiPult web panel for Yandex Station Midi. It discovers stations on the local network via UDP (port 8056) or accepts manual addresses, supports multiple stations with selection, renaming, and deletion, and opens the panel in a WebView. The app provides a native station screen, bottom navigation, PIN login with saved WebView cookies/session, backup downloads, and file selection. It checks GitHub Releases for stable APK updates, shows download progress, supports cancellation, requires SHA-256 verification, and removes old APKs. A foreground media service provides Android media notification and lock-screen controls. Requires Android 6.0+, a station running MidiPult on port 8055, and both devices on the same LAN. The panel is HTTP-only on the local network; the app is Android-only. Build requires JDK 17 and Android SDK 35; Gradle assembleDebug/assembleRelease is documented.",
       "translations": {
-        "en": {
-          "summary": "Android-оболочка MidiPult для Яндекс Станции Миди: поиск станций по UDP, WebView-панель, переименование и обновления APK.",
-          "description": "Android-оболочка MidiPult для Яндекс Станции Миди: поиск станций по UDP, WebView-панель, переименование и обновления APK."
-        }
+        "en": "Android shell for MidiPult on Yandex Station Midi: UDP station discovery, WebView control panel, station management, and APK updates.",
+        "ar": "غلاف Android لتطبيق MidiPult على Yandex Station Midi: اكتشاف المحطات عبر UDP، ولوحة تحكم WebView، وإدارة المحطات، وتحديثات APK."
       },
-      "description_translations": {},
-      "translation_status": "pending",
-      "ai_provider": null,
-      "ai_model": null,
+      "description_translations": {
+        "en": "MidiPult Android is a native Android wrapper around the MidiPult web panel for Yandex Station Midi. It discovers stations on the local network via UDP (port 8056) or accepts manual addresses, supports multiple stations with selection, renaming, and deletion, and opens the panel in a WebView. The app provides a native station screen, bottom navigation, PIN login with saved WebView cookies/session, backup downloads, and file selection. It checks GitHub Releases for stable APK updates, shows download progress, supports cancellation, requires SHA-256 verification, and removes old APKs. A foreground media service provides Android media notification and lock-screen controls. Requires Android 6.0+, a station running MidiPult on port 8055, and both devices on the same LAN. The panel is HTTP-only on the local network; the app is Android-only. Build requires JDK 17 and Android SDK 35; Gradle assembleDebug/assembleRelease is documented.",
+        "ar": "MidiPult Android هو غلاف Android أصلي حول لوحة الويب MidiPult الخاصة بـ Yandex Station Midi. يكتشف المحطات على الشبكة المحلية عبر UDP (المنفذ 8056) أو يقبل عناوين مضافة يدويًا، ويدعم عدة محطات مع الاختيار وإعادة التسمية والحذف، ويفتح اللوحة داخل WebView. يوفر التطبيق شاشة محطات أصلية وتنقلًا سفليًا، وتسجيل الدخول برمز PIN مع حفظ ملفات تعريف الارتباط والجلسة في WebView، وتنزيل النسخ الاحتياطية واختيار الملفات. يتحقق من إصدارات GitHub المستقرة لتحديثات APK، ويعرض تقدم التنزيل، ويدعم الإلغاء، ويتطلب التحقق من SHA-256، ويحذف ملفات APK القديمة. توفر خدمة وسائط في المقدمة إشعار وسائط Android وعناصر تحكم على شاشة القفل. يتطلب Android 6.0+ ومحطة تشغّل MidiPult على المنفذ 8055، مع وجود الجهازين على الشبكة المحلية نفسها. اللوحة تعمل عبر HTTP فقط على الشبكة المحلية؛ والتطبيق مخصص لـ Android فقط. تتطلب البناء JDK 17 وAndroid SDK 35، وتوثيق Gradle assembleDebug/assembleRelease."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://raw.githubusercontent.com/RoBiN19666/midipult-android/main/app/src/main/res/drawable/ic_launcher.png",
       "repository_url": "https://github.com/RoBiN19666/midipult-android",
       "github_repo_id": "1445525946",
@@ -64712,10 +64713,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 MidiPult contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "library",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Android end-user application with a documented Gradle build path (JDK 17, Android SDK 35, assembleDebug/assembleRelease).",
       "project_status": "installable",
       "category": "network",
       "topics": [
