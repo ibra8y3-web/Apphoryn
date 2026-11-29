@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:28:53.738727+00:00",
+  "generated_at": "2026-11-29T17:29:25.399658+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -17131,7 +17131,93 @@
     {
       "id": "pablosensei-bowyer",
       "slug": "pablosensei-bowyer",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "180643d30ed238bd1af57c3a7603fede29113a6cfadbead186cad1c1037576ee",
+          "filename": "bowyer-0.1.12-1.x86_64.rpm",
+          "original_filename": "bowyer-0.1.12-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.1.12",
+          "size_bytes": 19274528,
+          "sha256": "180643d30ed238bd1af57c3a7603fede29113a6cfadbead186cad1c1037576ee",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pablosensei-bowyer-v0.1.12/bowyer-0.1.12-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pablosensei-bowyer-v0.1.12"
+        },
+        {
+          "id": "bacfd9130fb5407ea05d550dfa0f60deed9d493b9032863cdd1c3ce52a44d35b",
+          "filename": "Bowyer_0.1.12_aarch64.dmg",
+          "original_filename": "Bowyer_0.1.12_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.12",
+          "size_bytes": 12493988,
+          "sha256": "bacfd9130fb5407ea05d550dfa0f60deed9d493b9032863cdd1c3ce52a44d35b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pablosensei-bowyer-v0.1.12/Bowyer_0.1.12_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pablosensei-bowyer-v0.1.12"
+        },
+        {
+          "id": "4a923780cd92d6906872bd196f3834823d3a93a538338b6f0295486ab6537e08",
+          "filename": "bowyer_0.1.12_amd64.deb",
+          "original_filename": "bowyer_0.1.12_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.12",
+          "size_bytes": 19361772,
+          "sha256": "4a923780cd92d6906872bd196f3834823d3a93a538338b6f0295486ab6537e08",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pablosensei-bowyer-v0.1.12/bowyer_0.1.12_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pablosensei-bowyer-v0.1.12"
+        },
+        {
+          "id": "724a2a02881dcaa36c205f70d0e84205aac1b91f9f35886286e2512c99f4cba9",
+          "filename": "bowyer_0.1.12_x64-setup.exe",
+          "original_filename": "bowyer_0.1.12_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.12",
+          "size_bytes": 9341893,
+          "sha256": "724a2a02881dcaa36c205f70d0e84205aac1b91f9f35886286e2512c99f4cba9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pablosensei-bowyer-v0.1.12/bowyer_0.1.12_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pablosensei-bowyer-v0.1.12"
+        },
+        {
+          "id": "3a6293db15303b1a397ab2aae2ea1880f2a31b2d7ebbf5d6bd93863a1ad1a7d8",
+          "filename": "bowyer_0.1.12_x86_64.AppImage",
+          "original_filename": "bowyer_0.1.12_x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.12",
+          "size_bytes": 18950648,
+          "sha256": "3a6293db15303b1a397ab2aae2ea1880f2a31b2d7ebbf5d6bd93863a1ad1a7d8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pablosensei-bowyer-v0.1.12/bowyer_0.1.12_x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pablosensei-bowyer-v0.1.12"
+        }
+      ],
       "name": "bowyer",
       "summary": "One native window for every AI coding agent you run: Claude Code, Codex, OpenCode and DeepSeek sessions, local and over SSH. Rust + GPUI.",
       "description": "One native window for every AI coding agent you run: Claude Code, Codex, OpenCode and DeepSeek sessions, local and over SSH. Rust + GPUI.",
@@ -17175,8 +17261,14 @@
       ],
       "latest_version": "v0.1.12",
       "release_url": "https://github.com/PabloSensei/bowyer/releases/tag/v0.1.12",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pablosensei-bowyer-v0.1.12",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pablosensei-bowyer-v0.1.12/THIRD-PARTY-NOTICE-pablosensei-bowyer.txt"
     },
     {
       "id": "nichu42-boxviewer",
