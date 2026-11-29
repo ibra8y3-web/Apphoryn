@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:40:10.036917+00:00",
+  "generated_at": "2026-11-29T23:40:24.703495+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -24849,6 +24849,53 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "catostv-catostv",
+      "slug": "catostv-catostv",
+      "artifacts": [],
+      "name": "CatOSTV",
+      "summary": "A no-nonsense Linux distro built for TV screens.",
+      "description": "A no-nonsense Linux distro built for TV screens.",
+      "translations": {
+        "en": {
+          "summary": "A no-nonsense Linux distro built for TV screens.",
+          "description": "A no-nonsense Linux distro built for TV screens."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/CatosTV/CatOSTV/main/assets/logo.svg",
+      "repository_url": "https://github.com/CatosTV/CatOSTV",
+      "github_repo_id": "1421349319",
+      "source_updated_at": "2026-11-28T08:23:19Z",
+      "homepage_url": "https://catostv.com/",
+      "owner": "CatosTV",
+      "default_branch": "main",
+      "source_commit_sha": "a3aea821a7e59d5ce36b8059d0bb65ebd7a5d6d0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 CatosTV contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "multimedia",
+      "topics": [
+        "distro",
+        "linux",
+        "linux-app",
+        "linux-custom-image",
+        "linux-desktop",
+        "linux-distribution",
+        "rust"
+      ],
+      "latest_version": "v1.0.3.19",
+      "release_url": "https://github.com/CatosTV/CatOSTV/releases/tag/v1.0.3.19",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "farion1231-cc-switch",
