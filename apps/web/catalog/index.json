@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:02:28.186463+00:00",
+  "generated_at": "2026-11-29T20:02:57.156401+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -6727,6 +6727,97 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "altosaurus-alto",
+      "slug": "altosaurus-alto",
+      "name": "alto",
+      "summary": "Music theory exercises with spaced repetition",
+      "description": "Music theory exercises with spaced repetition",
+      "translations": {
+        "en": {
+          "summary": "Music theory exercises with spaced repetition",
+          "description": "Music theory exercises with spaced repetition"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/altosaurus/alto/main/alto/assets/icon.png",
+      "repository_url": "https://github.com/altosaurus/alto",
+      "github_repo_id": "1455197011",
+      "source_updated_at": "2026-11-21T21:17:23Z",
+      "homepage_url": "https://altosaurus.github.io/alto/",
+      "owner": "altosaurus",
+      "default_branch": "main",
+      "source_commit_sha": "c3924a16fbe21c73d4cfb415b97762a146aeacee",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gene Dan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "ear-training",
+        "linux",
+        "music-education",
+        "music-theory",
+        "music-theory-app",
+        "pyside6",
+        "python",
+        "sight-reading",
+        "solfege",
+        "spaced-repetition"
+      ],
+      "latest_version": "v0.0.3",
+      "release_url": "https://github.com/altosaurus/alto/releases/tag/v0.0.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-altosaurus-alto-v0.0.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-altosaurus-alto-v0.0.3/THIRD-PARTY-NOTICE-altosaurus-alto.txt",
+      "artifacts": [
+        {
+          "id": "d091a61a34b212c6b27518ef65d6aff7965100dbcec62a23b6a1eb603fca834f",
+          "filename": "alto-0.0.3-macos-arm64.dmg",
+          "original_filename": "alto-0.0.3-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.0.3",
+          "size_bytes": 66535667,
+          "sha256": "d091a61a34b212c6b27518ef65d6aff7965100dbcec62a23b6a1eb603fca834f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-altosaurus-alto-v0.0.3/alto-0.0.3-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-altosaurus-alto-v0.0.3"
+        },
+        {
+          "id": "32ebcb371dfda94017a89e7e2fd05529ee54bf6bc73ac4fe63a50dc265bc83aa",
+          "filename": "alto-0.0.3-windows-x64-setup.exe",
+          "original_filename": "alto-0.0.3-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.0.3",
+          "size_bytes": 49322816,
+          "sha256": "32ebcb371dfda94017a89e7e2fd05529ee54bf6bc73ac4fe63a50dc265bc83aa",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-altosaurus-alto-v0.0.3/alto-0.0.3-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-altosaurus-alto-v0.0.3"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
