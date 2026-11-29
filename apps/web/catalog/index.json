@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:53:17.265855+00:00",
+  "generated_at": "2026-11-29T19:53:51.243868+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -84268,6 +84268,145 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "nuncaeslupus-nacho-viewer",
+      "slug": "nuncaeslupus-nacho-viewer",
+      "name": "nacho-viewer",
+      "summary": "Markdown, beautifully printed. A free, open-source Markdown viewer for Linux, Windows and macOS.",
+      "description": "Markdown, beautifully printed. A free, open-source Markdown viewer for Linux, Windows and macOS.",
+      "translations": {
+        "en": {
+          "summary": "Markdown, beautifully printed. A free, open-source Markdown viewer for Linux, Windows and macOS.",
+          "description": "Markdown, beautifully printed. A free, open-source Markdown viewer for Linux, Windows and macOS."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/nuncaeslupus/nacho-viewer/main/assets/icon.svg",
+      "repository_url": "https://github.com/nuncaeslupus/nacho-viewer",
+      "github_repo_id": "1434580743",
+      "source_updated_at": "2026-11-26T20:04:13Z",
+      "homepage_url": "https://nuncaeslupus.github.io/nacho-viewer/",
+      "owner": "nuncaeslupus",
+      "default_branch": "main",
+      "source_commit_sha": "32d33c142ce4cf3fcc1e662d65be33e7ad2b579a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 nuncaeslupus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cross-platform",
+        "desktop-app",
+        "linux",
+        "markdown",
+        "markdown-viewer",
+        "reader",
+        "tauri"
+      ],
+      "latest_version": "v0.1.8",
+      "release_url": "https://github.com/nuncaeslupus/nacho-viewer/releases/tag/v0.1.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8/THIRD-PARTY-NOTICE-nuncaeslupus-nacho-viewer.txt",
+      "artifacts": [
+        {
+          "id": "40f9790e09ef72b5a777e4c6cb1014ebf84885265160a67118a16766b98d5c6b",
+          "filename": "Nacho.Viewer_0.1.8_amd64.AppImage",
+          "original_filename": "Nacho.Viewer_0.1.8_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.8",
+          "size_bytes": 90237432,
+          "sha256": "40f9790e09ef72b5a777e4c6cb1014ebf84885265160a67118a16766b98d5c6b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8/Nacho.Viewer_0.1.8_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8"
+        },
+        {
+          "id": "745e2a8cd6087212b82ca501106612dd363be0e0ac42aef8ad733bdeb5d3fff5",
+          "filename": "Nacho.Viewer_0.1.8_amd64.deb",
+          "original_filename": "Nacho.Viewer_0.1.8_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.8",
+          "size_bytes": 12048840,
+          "sha256": "745e2a8cd6087212b82ca501106612dd363be0e0ac42aef8ad733bdeb5d3fff5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8/Nacho.Viewer_0.1.8_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8"
+        },
+        {
+          "id": "895aaa245329b86aaced0beabcec1e26a5b5f87661a06ebaf30e8eaf5c549913",
+          "filename": "Nacho.Viewer_0.1.8_universal.dmg",
+          "original_filename": "Nacho.Viewer_0.1.8_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.1.8",
+          "size_bytes": 19786275,
+          "sha256": "895aaa245329b86aaced0beabcec1e26a5b5f87661a06ebaf30e8eaf5c549913",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8/Nacho.Viewer_0.1.8_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8"
+        },
+        {
+          "id": "e11af5f02419f6c576018d1a68d06d4d5f593c6436a33b27d21afdb49f2fe0d7",
+          "filename": "Nacho.Viewer_0.1.8_x64-setup.exe",
+          "original_filename": "Nacho.Viewer_0.1.8_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.8",
+          "size_bytes": 8289862,
+          "sha256": "e11af5f02419f6c576018d1a68d06d4d5f593c6436a33b27d21afdb49f2fe0d7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8/Nacho.Viewer_0.1.8_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8"
+        },
+        {
+          "id": "64a8b97054a0d27831d948a89bee30e6dbd0389a3d5b2d7814098788aff2e4f6",
+          "filename": "Nacho.Viewer_0.1.8_x64_en-US.msi",
+          "original_filename": "Nacho.Viewer_0.1.8_x64_en-US.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.1.8",
+          "size_bytes": 9793536,
+          "sha256": "64a8b97054a0d27831d948a89bee30e6dbd0389a3d5b2d7814098788aff2e4f6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8/Nacho.Viewer_0.1.8_x64_en-US.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nuncaeslupus-nacho-viewer-v0.1.8"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
