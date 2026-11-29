@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T22:58:22.891373+00:00",
+  "generated_at": "2026-11-29T22:58:38.289914+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -81261,6 +81261,58 @@
         "linux",
         "macos"
       ]
+    },
+    {
+      "id": "doofess-marshell",
+      "slug": "doofess-marshell",
+      "artifacts": [],
+      "name": "marshell",
+      "summary": "One Windows app for AI coding-agent CLIs from any vendor: live status, approvals, history. Tauri 2, Rust, React",
+      "description": "One Windows app for AI coding-agent CLIs from any vendor: live status, approvals, history. Tauri 2, Rust, React",
+      "translations": {
+        "en": {
+          "summary": "One Windows app for AI coding-agent CLIs from any vendor: live status, approvals, history. Tauri 2, Rust, React",
+          "description": "One Windows app for AI coding-agent CLIs from any vendor: live status, approvals, history. Tauri 2, Rust, React"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Doofess/marshell/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Doofess/marshell",
+      "github_repo_id": "1412430116",
+      "source_updated_at": "2026-11-17T08:06:19Z",
+      "homepage_url": null,
+      "owner": "Doofess",
+      "default_branch": "main",
+      "source_commit_sha": "f3d163f27e8c26ab7b1d39551ba6cd1a5f8eca86",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Marshell contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex-cli",
+        "desktop-app",
+        "developer-tools",
+        "react",
+        "rust",
+        "tauri",
+        "terminal",
+        "typescript",
+        "windows",
+        "xterm-js"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "hotaro26-mascot",
