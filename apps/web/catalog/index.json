@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:12:46.663006+00:00",
+  "generated_at": "2026-11-29T02:13:28.504081+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -18687,7 +18687,7 @@
       "homepage_url": "https://github.com/pandacover/chat-v2/releases",
       "owner": "pandacover",
       "default_branch": "main",
-      "source_commit_sha": "7d08f99abfa1ec9f5f4bf1f6fa73e7a7e8c60af8",
+      "source_commit_sha": "8c186a92ac3a3aa8eee95416503dae674d388c4c",
       "license_text": "MIT License\n\nCopyright (c) 2026 pandacover\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -18713,10 +18713,10 @@
         "svelte",
         "typescript"
       ],
-      "latest_version": "v0.1.45",
-      "release_url": "https://github.com/pandacover/chat-v2/releases/tag/v0.1.45",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pandacover-chat-v2-v0.1.45",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pandacover-chat-v2-v0.1.45/THIRD-PARTY-NOTICE-pandacover-chat-v2.txt",
+      "latest_version": "v0.1.46",
+      "release_url": "https://github.com/pandacover/chat-v2/releases/tag/v0.1.46",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pandacover-chat-v2-v0.1.46",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pandacover-chat-v2-v0.1.46/THIRD-PARTY-NOTICE-pandacover-chat-v2.txt",
       "artifacts": [
         {
           "id": "3e1fe7f004f02652a367048d092a52c9f94f69ca07ef11c26c153e877da7edd5",
@@ -18785,6 +18785,40 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pandacover-chat-v2-v0.1.45/chat-v2-0.1.45-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pandacover-chat-v2-v0.1.45"
+        },
+        {
+          "id": "e2f341247be2201f926846e4d436163b188e269739824ddfa32795ad2a341f56",
+          "filename": "chat-v2-0.1.46-arm64.dmg",
+          "original_filename": "chat-v2-0.1.46-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.46",
+          "size_bytes": 281117598,
+          "sha256": "e2f341247be2201f926846e4d436163b188e269739824ddfa32795ad2a341f56",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pandacover-chat-v2-v0.1.46/chat-v2-0.1.46-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pandacover-chat-v2-v0.1.46"
+        },
+        {
+          "id": "ae58499801e4fd5138887a8e609096cfd0f8688593bd07103a5237c73b1720e3",
+          "filename": "chat-v2-0.1.46-setup.exe",
+          "original_filename": "chat-v2-0.1.46-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.1.46",
+          "size_bytes": 236982003,
+          "sha256": "ae58499801e4fd5138887a8e609096cfd0f8688593bd07103a5237c73b1720e3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pandacover-chat-v2-v0.1.46/chat-v2-0.1.46-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pandacover-chat-v2-v0.1.46"
         }
       ],
       "platforms": [
