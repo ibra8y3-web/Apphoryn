@@ -68676,6 +68676,18 @@
       ],
       "platforms": [
         "linux"
+      ],
+      "build_attempts": [
+        {
+          "git_ref": "367fde386d0ae563f5cc74065599a7256ad055cd",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-11-29T18:42:40.185935+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
       ]
     },
     {
