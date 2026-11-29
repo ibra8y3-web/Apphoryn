@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:21:43.070938+00:00",
+  "generated_at": "2026-11-29T00:22:12.244411+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -70546,19 +70546,17 @@
       "id": "krelinnbios-neodblite",
       "slug": "krelinnbios-neodblite",
       "name": "NeoDBLite",
-      "summary": "面向 NeoDB 与兼容实例的非官方 Android 标记客户端。",
-      "description": "面向 NeoDB 与兼容实例的非官方 Android 标记客户端。",
+      "summary": "NeoDBLite is an unofficial Android client for NeoDB and compatible instances to browse, search, and mark books, films, music, games, and other items.",
+      "description": "NeoDBLite is an unofficial Android client for NeoDB and compatible instances. It lets users sign in to a chosen instance through browser authorization, browse trending items by category, search across or within categories, and view item details including covers, descriptions, tags, ratings, and community content. Users can mark items with collection status, ratings, short reviews, tags, visibility, and dates, with tag suggestions and date validation. The app includes a personal bookshelf with filters, editing, deletion, and calendar view, plus a profile page with statistics, recently completed items, and collections. Settings support theme and language changes, update checks, and logout. The README states Android 7.0+ is required and provides APKs for arm64-v8a and armeabi-v7a from GitHub Releases. It is MIT-licensed and warns users to install only from trusted sources.",
       "translations": {
-        "en": {
-          "summary": "面向 NeoDB 与兼容实例的非官方 Android 标记客户端。",
-          "description": "面向 NeoDB 与兼容实例的非官方 Android 标记客户端。"
-        }
+        "en": "NeoDBLite is an unofficial Android client for NeoDB and compatible instances to browse, search, and mark books, films, music, games, and other items.",
+        "ar": "NeoDBLite هو عميل Android غير رسمي لـ NeoDB والخوادم المتوافقة، لتصفح الكتب والأفلام والموسيقى والألعاب وعناصر أخرى وبحثها ووسمها."
       },
       "description_translations": {
-        "en": "NeoDBLite is an unofficial Android client for NeoDB and compatible instances, built with Kotlin, Jetpack Compose, and Material3. It lets you browse, search, and mark entries for books, films, music, and games on your phone.\n\nFeatures: instance login by entering a NeoDB domain and authorizing through your browser; discovery browsing of trending content by category with long-press quick marking; cross-category or category-limited search with recent history and inline marks/ratings; detailed entry views with covers, descriptions, tags, external links, ratings, and community content; entry marking with collection status, ratings, short reviews, tags, visibility, and mark dates; a bookshelf filterable by status, category, tag, or keyword with edit, delete, and calendar views; a profile homepage with bookshelf stats and collections; and settings for theme, language, updates, and logout.\n\nRequires Android 7.0 (API 24) or newer. Released under the MIT License. This is an unofficial project unaffiliated with NeoDB or instance operators.",
-        "ar": "NeoDBLite هو عميل Android غير رسمي مخصّص لـ NeoDB والأمثلة المتوافقة معه، مبنيّ باستخدام Kotlin وJetpack Compose وMaterial3. يتيح لك تصفّح الكتب والأفلام والموسيقى والألعاب والبحث عنها ووسمها من هاتفك.\n\nالميزات: تسجيل الدخول إلى المثال عبر إدخال نطاق NeoDB وإتمام التفويض من خلال المتصفح؛ تصفّح المحتوى الرائج حسب الفئة مع الوسم السريع بالضغط المطوّل؛ بحث عبر الفئات أو ضمن فئة محددة مع الاحتفاظ بسجلّ البحث الأخير وعرض الوسوم والتقييمات مباشرة؛ عرض تفاصيل الإدخال مع الأغلفة والأوصاف والوسوم والروابط الخارجية والتقييمات ومحتوى المجتمع؛ وسم الإدخالات مع إدارة حالة الجمع والتقييمات والمراجعات القصيرة والوسوم والظهور وتواريخ الوسم؛ رفّ شخصي قابل للتصفية حسب الحالة أو الفئة أو الوسم أو الكلمة المفتاحية مع خيارات التعديل والحذف وعرض التقويم؛ صفحة شخصية تعرض الملف الشخصي وإحصائيات الرفّ والمجموعات؛ وإعدادات لتبديل السمة واللغة والتحقّق من التحديثات وتسجيل الخروج.\n\nيتطلب Android 7.0 (API 24) أو أحدث. مرخّص بموجب رخصة MIT. مشروع غير رسمي وغير تابع لـ NeoDB أو مشغّلي الأمثلة."
+        "en": "NeoDBLite is an unofficial Android client for NeoDB and compatible instances. It lets users sign in to a chosen instance through browser authorization, browse trending items by category, search across or within categories, and view item details including covers, descriptions, tags, ratings, and community content. Users can mark items with collection status, ratings, short reviews, tags, visibility, and dates, with tag suggestions and date validation. The app includes a personal bookshelf with filters, editing, deletion, and calendar view, plus a profile page with statistics, recently completed items, and collections. Settings support theme and language changes, update checks, and logout. The README states Android 7.0+ is required and provides APKs for arm64-v8a and armeabi-v7a from GitHub Releases. It is MIT-licensed and warns users to install only from trusted sources.",
+        "ar": "NeoDBLite هو عميل Android غير رسمي لـ NeoDB والخوادم المتوافقة. يتيح للمستخدمين تسجيل الدخول إلى الخادم المختار عبر تفويض المتصفح، وتصفح العناصر الشائعة حسب الفئة، والبحث عبر الفئات أو داخل فئة محددة، وعرض تفاصيل العنصر بما في ذلك الغلاف والوصف والعلامات والتقييمات ومحتوى المجتمع. يمكن وسم العناصر بحالة التجميع والتقييم والمراجعة القصيرة والعلامات والظهور والتاريخ، مع اقتراحات للعلامات والتحقق من التاريخ. يتضمن التطبيق رف الكتب الشخصي مع عوامل تصفية وتعديل وحذف وعرض تقويمي، وصفحة ملف شخصي تعرض الإحصاءات والعناصر المكتملة مؤخرًا والمجموعات. تدعم الإعدادات تغيير السمة واللغة والتحقق من التحديثات وتسجيل الخروج. يذكر README أن Android 7.0+ مطلوب، ويوفر ملفات APK لإصدارات arm64-v8a وarmeabi-v7a من GitHub Releases. التطبيق مرخص بموجب MIT، ويحذر من التثبيت من مصادر غير موثوقة."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/KrelinnBios/NeoDBLite/main/icon/icon.svg",
@@ -70572,10 +70570,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 KrelinnBios\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "unknown",
+      "project_kind": "application",
       "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "classification_source": "ai",
+      "classification_reason": "Classified as an application because the supplied evidence describes an end-user Android client with UI features and APK distribution. build_recommended is false because the supplied README excerpt does not include explicit source-build instructions or a supported build path.",
       "project_status": "installable",
       "category": "multimedia",
       "topics": [
