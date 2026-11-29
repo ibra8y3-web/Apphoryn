@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:22:45.490368+00:00",
+  "generated_at": "2026-11-29T12:23:39.030916+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -93728,6 +93728,118 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ispikers-plaivo-v0.2.1/Plaivo-win-Setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ispikers-plaivo-v0.2.1"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "anthony-xyr-planreview",
+      "slug": "anthony-xyr-planreview",
+      "name": "PlanReview",
+      "summary": "个人计划与时间复盘助手 - 基于 Electron + React + TypeScript 的桌面应用",
+      "description": "个人计划与时间复盘助手 - 基于 Electron + React + TypeScript 的桌面应用",
+      "translations": {
+        "en": {
+          "summary": "个人计划与时间复盘助手 - 基于 Electron + React + TypeScript 的桌面应用",
+          "description": "个人计划与时间复盘助手 - 基于 Electron + React + TypeScript 的桌面应用"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Anthony-xyr/PlanReview/main/resources/icon.png",
+      "repository_url": "https://github.com/Anthony-xyr/PlanReview",
+      "github_repo_id": "1428110781",
+      "source_updated_at": "2026-11-24T11:21:47Z",
+      "homepage_url": null,
+      "owner": "Anthony-xyr",
+      "default_branch": "main",
+      "source_commit_sha": "4622678691500ca5671a0201b6d48023d57075ab",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Anthony-xyr\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "ai",
+        "desktop-app",
+        "electron",
+        "personal-productivity",
+        "planning",
+        "productivity",
+        "react",
+        "review",
+        "sqlite",
+        "study-helper",
+        "task-management",
+        "time-management",
+        "time-tracking",
+        "typescript",
+        "windows"
+      ],
+      "latest_version": "v0.3.0",
+      "release_url": "https://github.com/Anthony-xyr/PlanReview/releases/tag/v0.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-anthony-xyr-planreview-v0.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-anthony-xyr-planreview-v0.3.0/THIRD-PARTY-NOTICE-anthony-xyr-planreview.txt",
+      "artifacts": [
+        {
+          "id": "f85ed997fc78486ae0cd7ff0dbe02d17c90f41dbbdf5b3636052a29be715a423",
+          "filename": "PlanReview-0.3.0-arm64.dmg",
+          "original_filename": "PlanReview-0.3.0-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.3.0",
+          "size_bytes": 131945130,
+          "sha256": "f85ed997fc78486ae0cd7ff0dbe02d17c90f41dbbdf5b3636052a29be715a423",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-anthony-xyr-planreview-v0.3.0/PlanReview-0.3.0-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-anthony-xyr-planreview-v0.3.0"
+        },
+        {
+          "id": "679c1a7d190c2cd5889b5cfa2e022962a6a09cb88231af7aa8ecb7cf30b6090a",
+          "filename": "PlanReview-0.3.0-x64.dmg",
+          "original_filename": "PlanReview-0.3.0-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 135555682,
+          "sha256": "679c1a7d190c2cd5889b5cfa2e022962a6a09cb88231af7aa8ecb7cf30b6090a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-anthony-xyr-planreview-v0.3.0/PlanReview-0.3.0-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-anthony-xyr-planreview-v0.3.0"
+        },
+        {
+          "id": "c17ec456efc51593dd57a1d5eae52340639c241364af23b85ad0f578aca080a8",
+          "filename": "PlanReview-Setup-0.3.0.exe",
+          "original_filename": "PlanReview-Setup-0.3.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.3.0",
+          "size_bytes": 113776882,
+          "sha256": "c17ec456efc51593dd57a1d5eae52340639c241364af23b85ad0f578aca080a8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-anthony-xyr-planreview-v0.3.0/PlanReview-Setup-0.3.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-anthony-xyr-planreview-v0.3.0"
         }
       ],
       "platforms": [
