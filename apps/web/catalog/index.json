@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:49:58.390757+00:00",
+  "generated_at": "2026-11-29T20:51:00.971466+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -113260,6 +113260,88 @@
           "requested_at": "2026-11-25T21:28:11.491998+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "kingnuonuo-qb-client",
+      "slug": "kingnuonuo-qb-client",
+      "name": "qb-client",
+      "summary": "Cross-platform qBittorrent desktop client — single-binary Rust + egui app on qBittorrent WebUI API v2, compatible with qBittorrent 5.x. Windows / macOS, no runtime deps. 种子下载管理客户端。",
+      "description": "Cross-platform qBittorrent desktop client — single-binary Rust + egui app on qBittorrent WebUI API v2, compatible with qBittorrent 5.x. Windows / macOS, no runtime deps. 种子下载管理客户端。",
+      "translations": {
+        "en": {
+          "summary": "Cross-platform qBittorrent desktop client — single-binary Rust + egui app on qBittorrent WebUI API v2, compatible with qBittorrent 5.x. Windows / macOS, no runtime deps. 种子下载管理客户端。",
+          "description": "Cross-platform qBittorrent desktop client — single-binary Rust + egui app on qBittorrent WebUI API v2, compatible with qBittorrent 5.x. Windows / macOS, no runtime deps. 种子下载管理客户端。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/KingNuoNuo/qb-client/main/assets/icon.png",
+      "repository_url": "https://github.com/KingNuoNuo/qb-client",
+      "github_repo_id": "1418170878",
+      "source_updated_at": "2026-11-12T12:02:27Z",
+      "homepage_url": "https://github.com/KingNuoNuo/qb-client/releases",
+      "owner": "KingNuoNuo",
+      "default_branch": "main",
+      "source_commit_sha": "91d891755ab7a3fe01e034aed40557d708eea0e7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 KingNuoNuo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "bittorrent",
+        "bittorrent-client",
+        "cross-platform",
+        "desktop-app",
+        "download-manager",
+        "downloader",
+        "egui",
+        "gui",
+        "homelab",
+        "macos",
+        "media-server",
+        "nas",
+        "qbittorrent",
+        "qbittorrent-webui",
+        "rust",
+        "self-hosted",
+        "single-binary",
+        "torrent",
+        "webui",
+        "windows"
+      ],
+      "latest_version": "v0.3.0",
+      "release_url": "https://github.com/KingNuoNuo/qb-client/releases/tag/v0.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kingnuonuo-qb-client-v0.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kingnuonuo-qb-client-v0.3.0/THIRD-PARTY-NOTICE-kingnuonuo-qb-client.txt",
+      "artifacts": [
+        {
+          "id": "1f2a930b07b495a6b62a188d707fbc1ae8324b6290a2555916d8c99f2a963453",
+          "filename": "qb-client-windows-x64.exe",
+          "original_filename": "qb-client-windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 11256832,
+          "sha256": "1f2a930b07b495a6b62a188d707fbc1ae8324b6290a2555916d8c99f2a963453",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kingnuonuo-qb-client-v0.3.0/qb-client-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kingnuonuo-qb-client-v0.3.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
