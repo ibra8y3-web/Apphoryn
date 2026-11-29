@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:51:27.109043+00:00",
+  "generated_at": "2026-11-29T23:51:49.646091+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -122477,6 +122477,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wheat32-proton-vpn-qt-app-v1.14.1/ProtonVPN-Qt-1.14.1-standalone-x86_64.AppImage",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wheat32-proton-vpn-qt-app-v1.14.1"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "eloreden-protonaut",
+      "slug": "eloreden-protonaut",
+      "name": "protonaut",
+      "summary": "A desktop companion dashboard for your Steam/Proton library on Linux, built with Wails (Go + React) — detects running Proton games and auto-launches paired companion tools like Overlay or More (e.g. Protontricks).",
+      "description": "A desktop companion dashboard for your Steam/Proton library on Linux, built with Wails (Go + React) — detects running Proton games and auto-launches paired companion tools like Overlay or More (e.g. Protontricks).",
+      "translations": {
+        "en": {
+          "summary": "A desktop companion dashboard for your Steam/Proton library on Linux, built with Wails (Go + React) — detects running Proton games and auto-launches paired companion tools like Overlay or More (e.g. Protontricks).",
+          "description": "A desktop companion dashboard for your Steam/Proton library on Linux, built with Wails (Go + React) — detects running Proton games and auto-launches paired companion tools like Overlay or More (e.g. Protontricks)."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Eloreden/protonaut/main/build/appicon.png",
+      "repository_url": "https://github.com/Eloreden/protonaut",
+      "github_repo_id": "1296463077",
+      "source_updated_at": "2026-11-14T23:57:32Z",
+      "homepage_url": null,
+      "owner": "Eloreden",
+      "default_branch": "main",
+      "source_commit_sha": "06bf892eb55c49b2d257c94750a2549eaac5a2ff",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Eloreden\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "companion-app",
+        "linux",
+        "linux-app",
+        "overlays",
+        "proton",
+        "steam"
+      ],
+      "latest_version": "v0.1.8",
+      "release_url": "https://github.com/Eloreden/protonaut/releases/tag/v0.1.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-eloreden-protonaut-v0.1.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-eloreden-protonaut-v0.1.8/THIRD-PARTY-NOTICE-eloreden-protonaut.txt",
+      "artifacts": [
+        {
+          "id": "264b834fa845e542b1abb0bf5c5c8601580bc36c6c99fa0b2623cc843c36a632",
+          "filename": "Protonaut-v0.1.8-x86_64.AppImage",
+          "original_filename": "Protonaut-v0.1.8-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.8",
+          "size_bytes": 84060664,
+          "sha256": "264b834fa845e542b1abb0bf5c5c8601580bc36c6c99fa0b2623cc843c36a632",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-eloreden-protonaut-v0.1.8/Protonaut-v0.1.8-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-eloreden-protonaut-v0.1.8"
         }
       ],
       "platforms": [
