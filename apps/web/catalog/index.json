@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T01:01:30.898075+00:00",
+  "generated_at": "2026-11-29T01:02:08.280554+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -21735,7 +21735,7 @@
       "homepage_url": null,
       "owner": "BellocccYT",
       "default_branch": "master",
-      "source_commit_sha": "efe915eed2b191b08a4e262a6da6739dd597f51d",
+      "source_commit_sha": "38e61a9b3f2325da7566762aa8a4f3173bb563ed",
       "license_text": "MIT License\n\nCopyright (c) 2026 CleanMusic contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -21757,10 +21757,10 @@
         "royalty-free-music",
         "sound-effects"
       ],
-      "latest_version": "v2.4.0",
-      "release_url": "https://github.com/BellocccYT/cleanmusic/releases/tag/v2.4.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bellocccyt-cleanmusic-v2.4.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bellocccyt-cleanmusic-v2.4.0/THIRD-PARTY-NOTICE-bellocccyt-cleanmusic.txt",
+      "latest_version": "v2.5.3",
+      "release_url": "https://github.com/BellocccYT/cleanmusic/releases/tag/v2.5.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bellocccyt-cleanmusic-v2.5.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bellocccyt-cleanmusic-v2.5.3/THIRD-PARTY-NOTICE-bellocccyt-cleanmusic.txt",
       "artifacts": [
         {
           "id": "a5766c477badea49d360fef16497681b63e98375671c7f03ddbf54c6da419df7",
@@ -22016,6 +22016,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bellocccyt-cleanmusic-v2.4.0/CleanMusic-2.4.0.AppImage",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bellocccyt-cleanmusic-v2.4.0"
+        },
+        {
+          "id": "16cbe5d08390683a93c916be68a4dbb6d163251cc87aa5d9bf0170445c4f91dd",
+          "filename": "CleanMusic-2.5.3-portable.exe",
+          "original_filename": "CleanMusic-2.5.3-portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.5.3",
+          "size_bytes": 83437772,
+          "sha256": "16cbe5d08390683a93c916be68a4dbb6d163251cc87aa5d9bf0170445c4f91dd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bellocccyt-cleanmusic-v2.5.3/CleanMusic-2.5.3-portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bellocccyt-cleanmusic-v2.5.3"
+        },
+        {
+          "id": "accd98c630a8a7adefb1a53432ad6e9b6fa1fb02f3433d17bef67afc2db78685",
+          "filename": "CleanMusic-2.5.3-setup.exe",
+          "original_filename": "CleanMusic-2.5.3-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.5.3",
+          "size_bytes": 90846117,
+          "sha256": "accd98c630a8a7adefb1a53432ad6e9b6fa1fb02f3433d17bef67afc2db78685",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bellocccyt-cleanmusic-v2.5.3/CleanMusic-2.5.3-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bellocccyt-cleanmusic-v2.5.3"
+        },
+        {
+          "id": "161af173de8390de22380c988166f0241fbc8a2b66c1f43263dd4dbd44c49930",
+          "filename": "CleanMusic-2.5.3.AppImage",
+          "original_filename": "CleanMusic-2.5.3.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v2.5.3",
+          "size_bytes": 111926786,
+          "sha256": "161af173de8390de22380c988166f0241fbc8a2b66c1f43263dd4dbd44c49930",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bellocccyt-cleanmusic-v2.5.3/CleanMusic-2.5.3.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bellocccyt-cleanmusic-v2.5.3"
         }
       ],
       "platforms": [
