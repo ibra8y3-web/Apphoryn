@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:41:22.357175+00:00",
+  "generated_at": "2026-11-29T16:41:44.410195+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -12678,7 +12678,7 @@
       "homepage_url": "https://pypi.org/project/avito-sdk/",
       "owner": "eminsk",
       "default_branch": "main",
-      "source_commit_sha": "35b826c0fc5d54dbad4a1ec2fd92af98b31f78e4",
+      "source_commit_sha": "b294f34452ad553edcf6679d6a7e444513b17036",
       "license_text": "MIT License\n\nCopyright (c) 2026 eminsk (M_N_Nik@yahoo.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -12710,10 +12710,10 @@
         "telegram-bot",
         "windows-exe"
       ],
-      "latest_version": "v0.4.6",
-      "release_url": "https://github.com/eminsk/avito-sdk/releases/tag/v0.4.6",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-eminsk-avito-sdk-v0.4.6",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-eminsk-avito-sdk-v0.4.6/THIRD-PARTY-NOTICE-eminsk-avito-sdk.txt",
+      "latest_version": "v0.4.8",
+      "release_url": "https://github.com/eminsk/avito-sdk/releases/tag/v0.4.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-eminsk-avito-sdk-v0.4.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-eminsk-avito-sdk-v0.4.8/THIRD-PARTY-NOTICE-eminsk-avito-sdk.txt",
       "artifacts": [
         {
           "id": "0ed955ed4c8b4aca70f471d5fd3720b88022d4b09ecfe2a48314ccdf396d88ca",
@@ -12748,6 +12748,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-eminsk-avito-sdk-v0.4.6/python3-avito-sdk_0.4.6-1_all.deb",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-eminsk-avito-sdk-v0.4.6"
+        },
+        {
+          "id": "93cbf1b2340191739ed28754a2b6204aa97138ab50ab4792e66b50e6b713328f",
+          "filename": "python3-avito-sdk_0.4.8-1_all.deb",
+          "original_filename": "python3-avito-sdk_0.4.8-1_all.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v0.4.8",
+          "size_bytes": 452344,
+          "sha256": "93cbf1b2340191739ed28754a2b6204aa97138ab50ab4792e66b50e6b713328f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-eminsk-avito-sdk-v0.4.8/python3-avito-sdk_0.4.8-1_all.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-eminsk-avito-sdk-v0.4.8"
         }
       ],
       "platforms": [
