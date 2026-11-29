@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:32:44.853133+00:00",
+  "generated_at": "2026-11-29T07:33:12.457820+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -121446,17 +121446,19 @@
       "id": "username-1234567-voice-note-ai-tutor",
       "slug": "username-1234567-voice-note-ai-tutor",
       "name": "voice-note-ai-tutor",
-      "summary": "Android app for recording lectures, marking moments with photos, and generating AI explanations per photo using DeepSeek or OpenAI-compatible APIs.",
-      "description": "随堂录 (Voice Note AI Tutor) is an Android 10+ application built with Kotlin and Jetpack Compose. It records lectures, lets users mark timestamps and attach photos or notes, and later generates AI explanations for each marked image. It supports follow-up questions, merging markers, compiling a lecture outline, markdown/LaTeX rendering, search, trash, and zip backup/import. Recordings and images are stored locally; selected images, prompts, and notes are sent to the configured AI service. The default endpoint is DeepSeek, and any OpenAI-compatible /chat/completions endpoint can be configured. The UI is currently Chinese-only. The README notes that backups include the API key unencrypted and that WebView chat sessions are not included in backups. Build with ./gradlew assembleRelease or Android Studio.",
+      "summary": "随堂录 · 课堂录音 + 拍照标记，课后让 AI 逐张讲解。Android/Kotlin/Compose, local-first, DeepSeek streaming, markdown & LaTeX.",
+      "description": "随堂录 · 课堂录音 + 拍照标记，课后让 AI 逐张讲解。Android/Kotlin/Compose, local-first, DeepSeek streaming, markdown & LaTeX.",
       "translations": {
-        "en": "Android app for recording lectures, marking moments with photos, and generating AI explanations per photo using DeepSeek or OpenAI-compatible APIs.",
-        "ar": "تطبيق أندرويد لتسجيل المحاضرات ووضع علامات مع صور، ثم إنشاء شروح بالذكاء الاصطناعي لكل صورة عبر DeepSeek أو واجهات متوافقة مع OpenAI."
+        "en": {
+          "summary": "随堂录 · 课堂录音 + 拍照标记，课后让 AI 逐张讲解。Android/Kotlin/Compose, local-first, DeepSeek streaming, markdown & LaTeX.",
+          "description": "随堂录 · 课堂录音 + 拍照标记，课后让 AI 逐张讲解。Android/Kotlin/Compose, local-first, DeepSeek streaming, markdown & LaTeX."
+        }
       },
       "description_translations": {
         "en": "随堂录 (Voice Note AI Tutor) is an Android 10+ application built with Kotlin and Jetpack Compose. It records lectures, lets users mark timestamps and attach photos or notes, and later generates AI explanations for each marked image. It supports follow-up questions, merging markers, compiling a lecture outline, markdown/LaTeX rendering, search, trash, and zip backup/import. Recordings and images are stored locally; selected images, prompts, and notes are sent to the configured AI service. The default endpoint is DeepSeek, and any OpenAI-compatible /chat/completions endpoint can be configured. The UI is currently Chinese-only. The README notes that backups include the API key unencrypted and that WebView chat sessions are not included in backups. Build with ./gradlew assembleRelease or Android Studio.",
         "ar": "‏随堂录 (Voice Note AI Tutor) تطبيق لنظام أندرويد 10+ مبني بـ Kotlin وJetpack Compose. يسجّل المحاضرات، ويتيح للمستخدم وضع علامات زمنية وإرفاق صور أو ملاحظات، ثم يولّد شروحًا بالذكاء الاصطناعي لكل صورة معلّمة. يدعم الأسئلة اللاحقة، ودمج العلامات، وتجميع مخطط للمحاضرة، وعرض Markdown/LaTeX، والبحث، وسلة المهملات، والنسخ الاحتياطي والاستيراد بصيغة zip. تُخزَّن التسجيلات والصور محليًا؛ وتُرسل الصور المحددة والمطالبات والملاحظات إلى خدمة الذكاء الاصطناعي المهيأة. نقطة النهاية الافتراضية هي DeepSeek، ويمكن تهيئة أي نقطة نهاية /chat/completions متوافقة مع OpenAI. واجهة التطبيق بالصينية فقط حاليًا. يذكر README أن النسخ الاحتياطية تتضمن مفتاح API دون تشفير، وأن جلسات محادثة WebView غير مشمولة في النسخ الاحتياطي. للبناء استخدم ./gradlew assembleRelease أو Android Studio."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://avatars.githubusercontent.com/u/221795699?v=4",
@@ -121470,10 +121472,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 username-1234567\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone Android end-user application with Kotlin/Jetpack Compose source and a documented Gradle/Android Studio build path.",
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
       "project_status": "installable",
       "category": "ai",
       "topics": [
