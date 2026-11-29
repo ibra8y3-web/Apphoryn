@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:42:36.618293+00:00",
+  "generated_at": "2026-11-29T21:42:57.748576+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -60287,6 +60287,66 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "seatrips-hyprland-workspace-apps",
+      "slug": "seatrips-hyprland-workspace-apps",
+      "artifacts": [],
+      "name": "hyprland-workspace-apps",
+      "summary": "Omarchy & Arch Linux app: drag-and-drop GUI that gives every app its own Hyprland workspace. Window rules, autostart at login, multi-window apps. Hyprland 0.55+ (Lua).",
+      "description": "Omarchy & Arch Linux app: drag-and-drop GUI that gives every app its own Hyprland workspace. Window rules, autostart at login, multi-window apps. Hyprland 0.55+ (Lua).",
+      "translations": {
+        "en": {
+          "summary": "Omarchy & Arch Linux app: drag-and-drop GUI that gives every app its own Hyprland workspace. Window rules, autostart at login, multi-window apps. Hyprland 0.55+ (Lua).",
+          "description": "Omarchy & Arch Linux app: drag-and-drop GUI that gives every app its own Hyprland workspace. Window rules, autostart at login, multi-window apps. Hyprland 0.55+ (Lua)."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/19497657?v=4",
+      "repository_url": "https://github.com/seatrips/hyprland-workspace-apps",
+      "github_repo_id": "1470038175",
+      "source_updated_at": "2026-11-24T11:03:34Z",
+      "homepage_url": null,
+      "owner": "seatrips",
+      "default_branch": "main",
+      "source_commit_sha": "a5c8d633bade26b6bf11fe0dbcbb09d17ad592fd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 seatrips\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "arch-linux",
+        "archlinux",
+        "autostart",
+        "dotfiles",
+        "gtk4",
+        "gui",
+        "hyprland",
+        "hyprland-config",
+        "libadwaita",
+        "linux-app",
+        "linux-desktop",
+        "omarchy",
+        "omarchy-app",
+        "python",
+        "tiling-window-manager",
+        "wayland",
+        "window-manager",
+        "window-rules",
+        "workspace",
+        "workspaces"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/seatrips/hyprland-workspace-apps/releases/tag/v1.0.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "hyya-dev-hyya-digital-footprint-check",
