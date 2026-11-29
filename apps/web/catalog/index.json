@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:21:17.864019+00:00",
+  "generated_at": "2026-11-29T12:21:45.150713+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -99412,6 +99412,94 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "mine1178-renamemaster",
+      "slug": "mine1178-renamemaster",
+      "name": "renamemaster",
+      "summary": "重命名大师 RenameMaster · 纯本地批量改名工具：照片 / PDF / 表格 / 文档一键改名 + 图片压缩，执行前预览、输出隔离可撤销，数据不出本机",
+      "description": "重命名大师 RenameMaster · 纯本地批量改名工具：照片 / PDF / 表格 / 文档一键改名 + 图片压缩，执行前预览、输出隔离可撤销，数据不出本机",
+      "translations": {
+        "en": {
+          "summary": "重命名大师 RenameMaster · 纯本地批量改名工具：照片 / PDF / 表格 / 文档一键改名 + 图片压缩，执行前预览、输出隔离可撤销，数据不出本机",
+          "description": "重命名大师 RenameMaster · 纯本地批量改名工具：照片 / PDF / 表格 / 文档一键改名 + 图片压缩，执行前预览、输出隔离可撤销，数据不出本机"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/130850629?v=4",
+      "repository_url": "https://github.com/Mine1178/renamemaster",
+      "github_repo_id": "1450876053",
+      "source_updated_at": "2026-11-25T16:21:12Z",
+      "homepage_url": "https://github.com/Mine1178/renamemaster/releases/latest",
+      "owner": "Mine1178",
+      "default_branch": "main",
+      "source_commit_sha": "cddcce026225d502ecf31a7a18ff21ddb013adc4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mine1178\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "batch-rename",
+        "desktop-app",
+        "excel",
+        "file-management",
+        "file-renamer",
+        "gui",
+        "pdf-rename",
+        "photo-organizer",
+        "windows"
+      ],
+      "latest_version": "v1.10.2",
+      "release_url": "https://github.com/Mine1178/renamemaster/releases/tag/v1.10.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mine1178-renamemaster-v1.10.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mine1178-renamemaster-v1.10.2/THIRD-PARTY-NOTICE-mine1178-renamemaster.txt",
+      "artifacts": [
+        {
+          "id": "d9f660e33ef44067136017efa7ddbfe7404311b603e19c9dcf364f61a4f93ba4",
+          "filename": "RenameMaster.exe",
+          "original_filename": "RenameMaster.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.10.2",
+          "size_bytes": 15333408,
+          "sha256": "d9f660e33ef44067136017efa7ddbfe7404311b603e19c9dcf364f61a4f93ba4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mine1178-renamemaster-v1.10.2/RenameMaster.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mine1178-renamemaster-v1.10.2"
+        },
+        {
+          "id": "9f5a26af778094e3834e7c766e02bbd96cd5b59943b21bcfe5fc8d4786d9368c",
+          "filename": "RenameMaster_Setup.exe",
+          "original_filename": "RenameMaster_Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.10.2",
+          "size_bytes": 17079889,
+          "sha256": "9f5a26af778094e3834e7c766e02bbd96cd5b59943b21bcfe5fc8d4786d9368c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mine1178-renamemaster-v1.10.2/RenameMaster_Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mine1178-renamemaster-v1.10.2"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
