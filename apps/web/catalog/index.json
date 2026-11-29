@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:14:24.975899+00:00",
+  "generated_at": "2026-11-29T18:14:49.731184+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -65074,6 +65074,82 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "ydzeew-max-lingo",
+      "slug": "ydzeew-max-lingo",
+      "name": "Lingo",
+      "summary": "Modern desktop translator for Windows with in-place photo OCR, voice typing, TTS, and offline dictionary support.",
+      "description": "Modern desktop translator for Windows with in-place photo OCR, voice typing, TTS, and offline dictionary support.",
+      "translations": {
+        "en": {
+          "summary": "Modern desktop translator for Windows with in-place photo OCR, voice typing, TTS, and offline dictionary support.",
+          "description": "Modern desktop translator for Windows with in-place photo OCR, voice typing, TTS, and offline dictionary support."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/277506919?v=4",
+      "repository_url": "https://github.com/ydzeew-max/Lingo",
+      "github_repo_id": "1387766200",
+      "source_updated_at": "2026-11-25T14:22:18Z",
+      "homepage_url": null,
+      "owner": "ydzeew-max",
+      "default_branch": "main",
+      "source_commit_sha": "fa04a4ddc2b2c00791f731119b5e1e09d58fb33d",
+      "license_text": "MIT License\r\n\r\nCopyright (c) 2026 Lingo Contributors\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE.\r\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "desktop-app",
+        "google-translate",
+        "ocr",
+        "offline-translator",
+        "screen-capture",
+        "text-to-speech",
+        "translator",
+        "translator-app",
+        "translator-tool",
+        "voice-typing",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "yandex-translate"
+      ],
+      "latest_version": "v1.3.1",
+      "release_url": "https://github.com/ydzeew-max/Lingo/releases/tag/v1.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ydzeew-max-lingo-v1.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ydzeew-max-lingo-v1.3.1/THIRD-PARTY-NOTICE-ydzeew-max-lingo.txt",
+      "artifacts": [
+        {
+          "id": "1daf949d1fd1c233aafe4086ffcde42afbe2e2b8e820ba52a0e64707e4bb41df",
+          "filename": "Lingo.exe",
+          "original_filename": "Lingo.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.3.1",
+          "size_bytes": 90008641,
+          "sha256": "1daf949d1fd1c233aafe4086ffcde42afbe2e2b8e820ba52a0e64707e4bb41df",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ydzeew-max-lingo-v1.3.1/Lingo.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ydzeew-max-lingo-v1.3.1"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
