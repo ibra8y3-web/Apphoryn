@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:51:04.783770+00:00",
+  "generated_at": "2026-11-29T00:51:46.339463+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -51824,18 +51824,19 @@
       "id": "sined1010-kandleos",
       "slug": "sined1010-kandleos",
       "name": "kandleos",
-      "summary": "Local chart analysis for Windows, Linux and Android with an on-device AI forecast. No cloud, no account.",
-      "description": "Local chart analysis for Windows, Linux and Android with an on-device AI forecast. No cloud, no account.",
+      "summary": "Local-first chart analysis app for Windows, Linux and Android with candlestick patterns, drawing tools, price alarms and an on-device Chronos-2 AI forecast. No cloud or account; GPL-3.0.",
+      "description": "KandleOS is a local-first chart analysis application for Windows 10/11 (x64), Linux (x64) and Android 8.0+, built with Electron and distributed as installers, AppImage/tar.gz and APK from GitHub Releases (also via Obtainium). It provides candlestick charts with volume and live prices, a large indicator set (SMA, EMA, Bollinger Bands, VWAP, Volume Profile, Supertrend, RSI, MACD, Stochastic, ATR, ADX), eleven candlestick patterns with historical follow-through stats, drawing tools (trend lines, Fibonacci, Elliott waves, positions with risk/reward), saved charts, a folder-based watchlist and price alarms. An on-device Chronos-2 forecast runs locally through ONNX and reports uncertainty ranges plus backtests. Optional extras include insider-deal markers (BaFin, Finnhub), BTC/ETH exchange flows (Coin Metrics) and TradingAgents analysis with your own API keys or local Ollama. Data stays on the device; phone-PC pairing syncs over the local network or VPN, end-to-end encrypted. GPL-3.0, no account, no cloud, no telemetry.",
       "translations": {
-        "en": {
-          "summary": "Local chart analysis for Windows, Linux and Android with an on-device AI forecast. No cloud, no account.",
-          "description": "Local chart analysis for Windows, Linux and Android with an on-device AI forecast. No cloud, no account."
-        }
+        "en": "Local-first chart analysis app for Windows, Linux and Android with candlestick patterns, drawing tools, price alarms and an on-device Chronos-2 AI forecast. No cloud or account; GPL-3.0.",
+        "ar": "تطبيق تحليل رسوم بيانية محلي يعمل على Windows وLinux وAndroid، مع أنماط الشموع وأدوات الرسم وتنبيهات الأسعار وتوقّع بالذكاء الاصطناعي على الجهاز. بلا سحابة أو حساب؛ GPL-3.0."
       },
-      "description_translations": {},
-      "translation_status": "pending",
-      "ai_provider": null,
-      "ai_model": null,
+      "description_translations": {
+        "en": "KandleOS is a local-first chart analysis application for Windows 10/11 (x64), Linux (x64) and Android 8.0+, built with Electron and distributed as installers, AppImage/tar.gz and APK from GitHub Releases (also via Obtainium). It provides candlestick charts with volume and live prices, a large indicator set (SMA, EMA, Bollinger Bands, VWAP, Volume Profile, Supertrend, RSI, MACD, Stochastic, ATR, ADX), eleven candlestick patterns with historical follow-through stats, drawing tools (trend lines, Fibonacci, Elliott waves, positions with risk/reward), saved charts, a folder-based watchlist and price alarms. An on-device Chronos-2 forecast runs locally through ONNX and reports uncertainty ranges plus backtests. Optional extras include insider-deal markers (BaFin, Finnhub), BTC/ETH exchange flows (Coin Metrics) and TradingAgents analysis with your own API keys or local Ollama. Data stays on the device; phone-PC pairing syncs over the local network or VPN, end-to-end encrypted. GPL-3.0, no account, no cloud, no telemetry.",
+        "ar": "KandleOS هو تطبيق تحليل رسوم بيانية يعمل محليًا على Windows 10/11 (x64) وLinux (x64) وAndroid 8.0 أو أحدث، مبني باستخدام Electron ويُوزَّع كملفات تثبيت وAppImage/tar.gz وAPK من صفحة GitHub Releases (وكذلك عبر Obtainium). يوفّر رسومًا شمعية مع الحجم والأسعار الحيّة، ومجموعة واسعة من المؤشرات (SMA وEMA وBollinger Bands وVWAP وVolume Profile وSupertrend وRSI وMACD وStochastic وATR وADX)، وأحد عشر نمطًا شمعيًا مع إحصاءات تاريخية لما حدث بعده، وأدوات رسم (خطوط اتجاه وفيبوناتشي وموجات إليوت ومراكز شراء/بيع مع المخاطرة/العائد)، ورسومًا محفوظة وقائمة مراقبة منظّمة في مجلدات وتنبيهات أسعار. ويعمل توقّع Chronos-2 محليًا عبر ONNX مع عرض نطاقات عدم اليقين واختبارات رجعية. وتشمل الإضافات الاختيارية علامات صفقات المطلعين (BaFin وFinnhub)، وتدفقات البورصة لعملتي BTC وETH (Coin Metrics)، وتحليل TradingAgents باستخدام مفاتيح API الخاصة بك أو Ollama محليًا. تبقى البيانات على الجهاز؛ وتتم مزامنة الهاتف مع الحاسوب عبر الشبكة المحلية أو VPN بتشفير من الطرف إلى الطرف. الترخيص GPL-3.0، بلا حساب أو سحابة أو تتبّع."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/Sined1010/kandleos/main/resources/icon.png",
       "repository_url": "https://github.com/Sined1010/kandleos",
       "github_repo_id": "1430935694",
@@ -51849,8 +51850,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "heuristic",
-      "classification_reason": "Standalone application indicated by repository evidence.",
+      "classification_source": "ai",
+      "classification_reason": "Repository content describes a standalone end-user application: an Electron desktop app for Windows/Linux plus an Android app, shipped as versioned installers, AppImage/tar.gz and APK via GitHub Releases (and Obtainium) under GPL-3.0, which matches project_kind 'application'. build_recommended is true because there is clear evidence of a supported build/distribution path (downloadable installers a",
       "project_status": "installable",
       "category": "security",
       "topics": [
