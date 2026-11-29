@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:40:50.350148+00:00",
+  "generated_at": "2026-11-29T19:41:37.889440+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -78187,6 +78187,98 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "lucasusamentiaga-miraru",
+      "slug": "lucasusamentiaga-miraru",
+      "name": "Miraru",
+      "summary": "Miraru — tracker de anime y manga para Windows: episodios, avisos de capítulos nuevos, temporadas ordenadas, estadísticas y «Mi año en anime». Gratis, sin cuentas ni anuncios. Free anime & manga tracker.",
+      "description": "Miraru — tracker de anime y manga para Windows: episodios, avisos de capítulos nuevos, temporadas ordenadas, estadísticas y «Mi año en anime». Gratis, sin cuentas ni anuncios. Free anime & manga tracker.",
+      "translations": {
+        "en": {
+          "summary": "Miraru — tracker de anime y manga para Windows: episodios, avisos de capítulos nuevos, temporadas ordenadas, estadísticas y «Mi año en anime». Gratis, sin cuentas ni anuncios. Free anime & manga tracker.",
+          "description": "Miraru — tracker de anime y manga para Windows: episodios, avisos de capítulos nuevos, temporadas ordenadas, estadísticas y «Mi año en anime». Gratis, sin cuentas ni anuncios. Free anime & manga tracker."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/lucasusamentiaga/Miraru/main/mobile-expo/assets/icon.png",
+      "repository_url": "https://github.com/lucasusamentiaga/Miraru",
+      "github_repo_id": "1239186325",
+      "source_updated_at": "2026-11-12T14:21:27Z",
+      "homepage_url": "https://apps.microsoft.com/detail/9PJZK97ZG03G",
+      "owner": "lucasusamentiaga",
+      "default_branch": "main",
+      "source_commit_sha": "042d399b66e758bc1e38039b7716b994c4729c3a",
+      "license_text": "MIT License\n\nCopyright (c) 2025 T0ff3_x\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "anime",
+        "anime-list",
+        "anime-tracker",
+        "desktop-app",
+        "english",
+        "fastapi",
+        "open-source",
+        "pwa",
+        "python",
+        "self-hosted",
+        "spanish",
+        "sqlite",
+        "tracker"
+      ],
+      "latest_version": "v2.18.7",
+      "release_url": "https://github.com/lucasusamentiaga/Miraru/releases/tag/v2.18.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lucasusamentiaga-miraru-v2.18.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lucasusamentiaga-miraru-v2.18.7/THIRD-PARTY-NOTICE-lucasusamentiaga-miraru.txt",
+      "artifacts": [
+        {
+          "id": "007ce9f0e463f3fd5be210e831c6cdad5b9d2bafd9cc3171f5c3ea60842ef863",
+          "filename": "Miraru-Portable.exe",
+          "original_filename": "Miraru-Portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.18.7",
+          "size_bytes": 51046112,
+          "sha256": "007ce9f0e463f3fd5be210e831c6cdad5b9d2bafd9cc3171f5c3ea60842ef863",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lucasusamentiaga-miraru-v2.18.7/Miraru-Portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lucasusamentiaga-miraru-v2.18.7"
+        },
+        {
+          "id": "afa53f9e4443dc617420434a9f7a887fd1b81d0aa00a2f5360f58e75a07c6219",
+          "filename": "Miraru-Setup.exe",
+          "original_filename": "Miraru-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.18.7",
+          "size_bytes": 70758697,
+          "sha256": "afa53f9e4443dc617420434a9f7a887fd1b81d0aa00a2f5360f58e75a07c6219",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lucasusamentiaga-miraru-v2.18.7/Miraru-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lucasusamentiaga-miraru-v2.18.7"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
