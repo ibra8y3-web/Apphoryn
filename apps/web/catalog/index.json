@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:19:51.968590+00:00",
+  "generated_at": "2026-11-29T23:20:17.380378+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -84609,6 +84609,102 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "akilaisadev-meduza-music",
+      "slug": "akilaisadev-meduza-music",
+      "name": "meduza-music",
+      "summary": "⚡ Fast, native, lightweight YouTube Music desktop player for Linux. Built with Rust, egui, and MPV.",
+      "description": "⚡ Fast, native, lightweight YouTube Music desktop player for Linux. Built with Rust, egui, and MPV.",
+      "translations": {
+        "en": {
+          "summary": "⚡ Fast, native, lightweight YouTube Music desktop player for Linux. Built with Rust, egui, and MPV.",
+          "description": "⚡ Fast, native, lightweight YouTube Music desktop player for Linux. Built with Rust, egui, and MPV."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/akilaisadev/meduza-music/main/assets/icon.png",
+      "repository_url": "https://github.com/akilaisadev/meduza-music",
+      "github_repo_id": "1291241354",
+      "source_updated_at": "2026-11-29T07:06:09Z",
+      "homepage_url": null,
+      "owner": "akilaisadev",
+      "default_branch": "main",
+      "source_commit_sha": "de63148f62c332b217214a8df44223b1884670fc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Akila Wasalathilaka (@akilaisadev)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio-player",
+        "audio-streaming",
+        "desktop-app",
+        "eframe",
+        "egui",
+        "flatpak",
+        "linux-app",
+        "linux-desktop",
+        "linux-music-player",
+        "mpv",
+        "music-player",
+        "open-source",
+        "rust",
+        "rust-gui",
+        "spotify-alternative",
+        "youtube-music",
+        "youtube-music-desktop"
+      ],
+      "latest_version": "v1.4.0",
+      "release_url": "https://github.com/akilaisadev/meduza-music/releases/tag/v1.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-akilaisadev-meduza-music-v1.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-akilaisadev-meduza-music-v1.4.0/THIRD-PARTY-NOTICE-akilaisadev-meduza-music.txt",
+      "artifacts": [
+        {
+          "id": "852bfca6666174f30b77ed42ddf2b4fa5849ecbccf258646247f86dfee147988",
+          "filename": "meduza-music_1.4.0_amd64.deb",
+          "original_filename": "meduza-music_1.4.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.4.0",
+          "size_bytes": 61150072,
+          "sha256": "852bfca6666174f30b77ed42ddf2b4fa5849ecbccf258646247f86dfee147988",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-akilaisadev-meduza-music-v1.4.0/meduza-music_1.4.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-akilaisadev-meduza-music-v1.4.0"
+        },
+        {
+          "id": "9834c1fd2349a24ca40639db91a81a8fe88beda1afccefcabce167f01a6d8b48",
+          "filename": "Meduza_Music-1.4.0-x86_64.AppImage",
+          "original_filename": "Meduza_Music-1.4.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.4.0",
+          "size_bytes": 24189432,
+          "sha256": "9834c1fd2349a24ca40639db91a81a8fe88beda1afccefcabce167f01a6d8b48",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-akilaisadev-meduza-music-v1.4.0/Meduza_Music-1.4.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-akilaisadev-meduza-music-v1.4.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
