@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:01:34.269536+00:00",
+  "generated_at": "2026-11-29T18:02:25.896330+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11392,7 +11392,25 @@
     {
       "id": "goldloli-asrbox",
       "slug": "goldloli-asrbox",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "8277e4911ef14ac13be13624d6822934bf797aa65121f8ad01a4c854a2bc409f",
+          "filename": "ASRbox_0.4.1_x64-setup.exe",
+          "original_filename": "ASRbox_0.4.1_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.4.1",
+          "size_bytes": 458354536,
+          "sha256": "8277e4911ef14ac13be13624d6822934bf797aa65121f8ad01a4c854a2bc409f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-goldloli-asrbox-v0.4.1/ASRbox_0.4.1_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-goldloli-asrbox-v0.4.1"
+        }
+      ],
       "name": "asrbox",
       "summary": "Local-first transcription and subtitle workspace with 26 local ASR models (Whisper, FunASR, Qwen3-ASR, Granite Speech 5.0, etc.), Windows CUDA acceleration, macOS/Windows desktop apps, Docker/Web deployment, and LLM subtitle proofreading. 本",
       "description": "Local-first transcription and subtitle workspace with 26 local ASR models (Whisper, FunASR, Qwen3-ASR, Granite Speech 5.0, etc.), Windows CUDA acceleration, macOS/Windows desktop apps, Docker/Web deployment, and LLM subtitle proofreading. 本地优先的音视频转写与字幕工作台：26 个本地 ASR 模型、Windows CUDA 加速、macOS/Windows 桌面端与 Docker/Web 部署、LLM 字幕核对。",
@@ -11446,8 +11464,12 @@
       ],
       "latest_version": "v0.4.1",
       "release_url": "https://github.com/Goldloli/asrbox/releases/tag/v0.4.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-goldloli-asrbox-v0.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-goldloli-asrbox-v0.4.1/THIRD-PARTY-NOTICE-goldloli-asrbox.txt"
     },
     {
       "id": "d3ara1n-asterism",
