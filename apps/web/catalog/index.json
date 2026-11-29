@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:50:13.737832+00:00",
+  "generated_at": "2026-11-29T16:50:39.118622+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -30692,7 +30692,59 @@
     {
       "id": "acltabontabon-draft-canvas",
       "slug": "acltabontabon-draft-canvas",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "5df7b051737a95f883c9a2b2752897718bfd5a71f8ecfc8ac5218f7718400d1b",
+          "filename": "Draft-Canvas_1.22.1_macOS_arm64.dmg",
+          "original_filename": "Draft-Canvas_1.22.1_macOS_arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.22.1",
+          "size_bytes": 10595209,
+          "sha256": "5df7b051737a95f883c9a2b2752897718bfd5a71f8ecfc8ac5218f7718400d1b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-acltabontabon-draft-canvas-v1.22.1/Draft-Canvas_1.22.1_macOS_arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-acltabontabon-draft-canvas-v1.22.1"
+        },
+        {
+          "id": "2350729a5dfde39f2dcbe85e9e678dc88874a194bdbaf545bc67da06702d4b63",
+          "filename": "Draft-Canvas_1.22.1_macOS_x64.dmg",
+          "original_filename": "Draft-Canvas_1.22.1_macOS_x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.22.1",
+          "size_bytes": 11015918,
+          "sha256": "2350729a5dfde39f2dcbe85e9e678dc88874a194bdbaf545bc67da06702d4b63",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-acltabontabon-draft-canvas-v1.22.1/Draft-Canvas_1.22.1_macOS_x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-acltabontabon-draft-canvas-v1.22.1"
+        },
+        {
+          "id": "34d4d656c5cc4efd7c321fdc816dbc92e7999762f0669c212fcde32e322fafe2",
+          "filename": "Draft-Canvas_1.22.1_Windows_x64.exe",
+          "original_filename": "Draft-Canvas_1.22.1_Windows_x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.22.1",
+          "size_bytes": 8158157,
+          "sha256": "34d4d656c5cc4efd7c321fdc816dbc92e7999762f0669c212fcde32e322fafe2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-acltabontabon-draft-canvas-v1.22.1/Draft-Canvas_1.22.1_Windows_x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-acltabontabon-draft-canvas-v1.22.1"
+        }
+      ],
       "name": "draft-canvas",
       "summary": "A simple diagramming tool built for developers to explain how a system works: architecture diagrams with tech-aware shapes, C4 views, sequence diagrams, request flows you can present, live collaboration and AI agents over MCP. Free, open so",
       "description": "A simple diagramming tool built for developers to explain how a system works: architecture diagrams with tech-aware shapes, C4 views, sequence diagrams, request flows you can present, live collaboration and AI agents over MCP. Free, open source, and your diagrams stay on your device.",
@@ -30746,8 +30798,13 @@
       ],
       "latest_version": "v1.22.1",
       "release_url": "https://github.com/acltabontabon/draft-canvas/releases/tag/v1.22.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-acltabontabon-draft-canvas-v1.22.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-acltabontabon-draft-canvas-v1.22.1/THIRD-PARTY-NOTICE-acltabontabon-draft-canvas.txt"
     },
     {
       "id": "lucki74-draggy",
