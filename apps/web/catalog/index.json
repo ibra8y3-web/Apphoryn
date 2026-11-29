@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:13:30.357829+00:00",
+  "generated_at": "2026-11-29T12:14:40.017972+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -36488,7 +36488,93 @@
     {
       "id": "samsmith-msft-ez-azfw-manager",
       "slug": "samsmith-msft-ez-azfw-manager",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "c8e67dc0490e165c14cb219dfeb359688027d5cca1d3baf669eaa22c5f0c52e8",
+          "filename": "ez-azfw-manager-1.6.2-linux-x86_64.AppImage",
+          "original_filename": "ez-azfw-manager-1.6.2-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.6.2",
+          "size_bytes": 126261710,
+          "sha256": "c8e67dc0490e165c14cb219dfeb359688027d5cca1d3baf669eaa22c5f0c52e8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2/ez-azfw-manager-1.6.2-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2"
+        },
+        {
+          "id": "8d74e961d4375d690ebbba4b81b64ada42a7d6e83702cc7e63e820018a11ede2",
+          "filename": "ez-azfw-manager-1.6.2-win-arm64-portable.exe",
+          "original_filename": "ez-azfw-manager-1.6.2-win-arm64-portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v1.6.2",
+          "size_bytes": 105640964,
+          "sha256": "8d74e961d4375d690ebbba4b81b64ada42a7d6e83702cc7e63e820018a11ede2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2/ez-azfw-manager-1.6.2-win-arm64-portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2"
+        },
+        {
+          "id": "0f469b1cca77d97d090544badec59aa81c1871858cba7186ba56ffe6545113f7",
+          "filename": "ez-azfw-manager-1.6.2-win-arm64-setup.exe",
+          "original_filename": "ez-azfw-manager-1.6.2-win-arm64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v1.6.2",
+          "size_bytes": 115933663,
+          "sha256": "0f469b1cca77d97d090544badec59aa81c1871858cba7186ba56ffe6545113f7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2/ez-azfw-manager-1.6.2-win-arm64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2"
+        },
+        {
+          "id": "6480e3eb4d8fcbb99f8ce6158cb15227c398577715f2ada64f348d161d878097",
+          "filename": "ez-azfw-manager-1.6.2-win-x64-portable.exe",
+          "original_filename": "ez-azfw-manager-1.6.2-win-x64-portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.6.2",
+          "size_bytes": 110832179,
+          "sha256": "6480e3eb4d8fcbb99f8ce6158cb15227c398577715f2ada64f348d161d878097",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2/ez-azfw-manager-1.6.2-win-x64-portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2"
+        },
+        {
+          "id": "21ad7a08b85f765043d7d4c7a0a10c5d4158b61d4d2db1aeecb4e3bac9967a05",
+          "filename": "ez-azfw-manager-1.6.2-win-x64-setup.exe",
+          "original_filename": "ez-azfw-manager-1.6.2-win-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.6.2",
+          "size_bytes": 121810089,
+          "sha256": "21ad7a08b85f765043d7d4c7a0a10c5d4158b61d4d2db1aeecb4e3bac9967a05",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2/ez-azfw-manager-1.6.2-win-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2"
+        }
+      ],
       "name": "ez-azfw-manager",
       "summary": "Desktop app for managing Azure Firewalls, policies, rules and IP groups with a draft, review and commit workflow",
       "description": "Desktop app for managing Azure Firewalls, policies, rules and IP groups with a draft, review and commit workflow",
@@ -36528,8 +36614,11 @@
       ],
       "latest_version": "v1.6.2",
       "release_url": "https://github.com/samsmith-MSFT/ez-azfw-manager/releases/tag/v1.6.2",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "3c336507907ee551ce253fef646355546495741d",
@@ -36541,7 +36630,9 @@
           "requested_at": "2026-11-26T15:36:33.332858+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samsmith-msft-ez-azfw-manager-v1.6.2/THIRD-PARTY-NOTICE-samsmith-msft-ez-azfw-manager.txt"
     },
     {
       "id": "passioncode-ai-fabric-switchboard",
