@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:43:17.742628+00:00",
+  "generated_at": "2026-11-29T17:43:53.878180+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -136362,6 +136362,123 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "xuzhougeng-wispstudy",
+      "slug": "xuzhougeng-wispstudy",
+      "name": "WispStudy",
+      "summary": "An elegant reader and a quiet library for your papers: a local-first reference manager to collect, screen and read, ask an LLM about your library, and write with citations. Rust + GPUI, Windows & macOS. | 优雅的阅读器，安静的文献库：本地优先的文献管理、阅读与写作工具。",
+      "description": "An elegant reader and a quiet library for your papers: a local-first reference manager to collect, screen and read, ask an LLM about your library, and write with citations. Rust + GPUI, Windows & macOS. | 优雅的阅读器，安静的文献库：本地优先的文献管理、阅读与写作工具。",
+      "translations": {
+        "en": {
+          "summary": "An elegant reader and a quiet library for your papers: a local-first reference manager to collect, screen and read, ask an LLM about your library, and write with citations. Rust + GPUI, Windows & macOS. | 优雅的阅读器，安静的文献库：本地优先的文献管理、阅读与写作工具。",
+          "description": "An elegant reader and a quiet library for your papers: a local-first reference manager to collect, screen and read, ask an LLM about your library, and write with citations. Rust + GPUI, Windows & macOS. | 优雅的阅读器，安静的文献库：本地优先的文献管理、阅读与写作工具。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/xuzhougeng/WispStudy/main/assets/branding/app-icon.png",
+      "repository_url": "https://github.com/xuzhougeng/WispStudy",
+      "github_repo_id": "1453430070",
+      "source_updated_at": "2026-11-29T13:26:40Z",
+      "homepage_url": "https://xuzhougeng.github.io/WispStudy/",
+      "owner": "xuzhougeng",
+      "default_branch": "main",
+      "source_commit_sha": "4a8cc7854fd41079bd738c07db5025ae6e675aaa",
+      "license_text": "MIT License\n\nCopyright (c) 2026 xuzhougeng\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "academic-writing",
+        "ai-assistant",
+        "bibtex",
+        "citation-manager",
+        "desktop-app",
+        "gpui",
+        "literature-review",
+        "llm",
+        "local-first",
+        "macos",
+        "mcp-server",
+        "papers",
+        "pdf-reader",
+        "pubmed",
+        "reference-manager",
+        "research-tool",
+        "rust",
+        "systematic-review",
+        "windows",
+        "zotero"
+      ],
+      "latest_version": "v0.23.0",
+      "release_url": "https://github.com/xuzhougeng/WispStudy/releases/tag/v0.23.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xuzhougeng-wispstudy-v0.23.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xuzhougeng-wispstudy-v0.23.0/THIRD-PARTY-NOTICE-xuzhougeng-wispstudy.txt",
+      "artifacts": [
+        {
+          "id": "1a91803a5c20bea44571bdb6945dab8f30b141b39d984ddbbf213f5ef56117bb",
+          "filename": "WispStudy-v0.23.0-macos-arm64.dmg",
+          "original_filename": "WispStudy-v0.23.0-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.23.0",
+          "size_bytes": 47530474,
+          "sha256": "1a91803a5c20bea44571bdb6945dab8f30b141b39d984ddbbf213f5ef56117bb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xuzhougeng-wispstudy-v0.23.0/WispStudy-v0.23.0-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xuzhougeng-wispstudy-v0.23.0"
+        },
+        {
+          "id": "853da79e78e40d65f4bfa88e0998ac7fa56adfa90f09977cb7129cd0787af76d",
+          "filename": "WispStudy-v0.23.0-macos-x64.dmg",
+          "original_filename": "WispStudy-v0.23.0-macos-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.23.0",
+          "size_bytes": 52763334,
+          "sha256": "853da79e78e40d65f4bfa88e0998ac7fa56adfa90f09977cb7129cd0787af76d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xuzhougeng-wispstudy-v0.23.0/WispStudy-v0.23.0-macos-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xuzhougeng-wispstudy-v0.23.0"
+        },
+        {
+          "id": "56f6a5a5ffce1a484ef858aafe70f13025643ecb35b56a46233aff121a4b8a0b",
+          "filename": "WispStudy-v0.23.0-windows-x64-setup.exe",
+          "original_filename": "WispStudy-v0.23.0-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.23.0",
+          "size_bytes": 34955088,
+          "sha256": "56f6a5a5ffce1a484ef858aafe70f13025643ecb35b56a46233aff121a4b8a0b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xuzhougeng-wispstudy-v0.23.0/WispStudy-v0.23.0-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xuzhougeng-wispstudy-v0.23.0"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
