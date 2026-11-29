@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:57:49.899976+00:00",
+  "generated_at": "2026-11-29T11:58:37.276836+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -12933,19 +12933,90 @@
     {
       "id": "subtitulos-castellano-bajar-subtitulos-esp-app",
       "slug": "subtitulos-castellano-bajar-subtitulos-esp-app",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "cedb8d57f2619321c51f73fc0fdc357b67a8643f13d3b5cc017b77fb7778bc52",
+          "filename": "BajarSubtitulosESP-3.0.0-linux-amd64.deb",
+          "original_filename": "BajarSubtitulosESP-3.0.0-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v3.0.0",
+          "size_bytes": 76184240,
+          "sha256": "cedb8d57f2619321c51f73fc0fdc357b67a8643f13d3b5cc017b77fb7778bc52",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0/BajarSubtitulosESP-3.0.0-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0"
+        },
+        {
+          "id": "54dc64bde6741389aed6c716267bbb6620debdb85ffd0d8ddd294c348d722c87",
+          "filename": "BajarSubtitulosESP-3.0.0-linux-x86_64.AppImage",
+          "original_filename": "BajarSubtitulosESP-3.0.0-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v3.0.0",
+          "size_bytes": 75491832,
+          "sha256": "54dc64bde6741389aed6c716267bbb6620debdb85ffd0d8ddd294c348d722c87",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0/BajarSubtitulosESP-3.0.0-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0"
+        },
+        {
+          "id": "3d42ade4945127baae4cb3b805308edc8b99f131001e4336a6e58dbb49b40577",
+          "filename": "BajarSubtitulosESP-3.0.0-linux-x86_64.rpm",
+          "original_filename": "BajarSubtitulosESP-3.0.0-linux-x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v3.0.0",
+          "size_bytes": 85124963,
+          "sha256": "3d42ade4945127baae4cb3b805308edc8b99f131001e4336a6e58dbb49b40577",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0/BajarSubtitulosESP-3.0.0-linux-x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0"
+        },
+        {
+          "id": "02c7cd188d987fcdb30ceea1c9f74bf9cde085181fe4d3fe6afed4a51278bcb6",
+          "filename": "BajarSubtitulosESP-3.0.0-windows-instalador.exe",
+          "original_filename": "BajarSubtitulosESP-3.0.0-windows-instalador.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v3.0.0",
+          "size_bytes": 44421841,
+          "sha256": "02c7cd188d987fcdb30ceea1c9f74bf9cde085181fe4d3fe6afed4a51278bcb6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0/BajarSubtitulosESP-3.0.0-windows-instalador.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0"
+        }
+      ],
       "name": "bajar-subtitulos-esp-app",
-      "summary": "Desktop app for Windows 10/11 and Linux that downloads Spanish (Spain) subtitles for videos and folders via drag-and-drop or the file manager context menu.",
-      "description": "Bajar Subtítulos ESP is a desktop app for Windows 10/11 and Linux that downloads Spanish (Spain) subtitles. Drop videos or a folder on the window, or use the right-click menu in Explorer or the Linux file manager; it runs unattended.\n\nIt first extracts an embedded Spanish track from .mkv/.mp4 without ffmpeg, unless extraction would take over 15 seconds. Otherwise it searches opensubtitles.org, Addic7ed, Gestdown, Subtitulamos and opensubtitles.com, then picks the best by vocabulary checks (vosotros, vale, móvil vs. ustedes, celular, computadora), as site language tags are unreliable, and rejects wrong-episode or wrong-duration files. It prefers castellano > latino > English, never downgrades an existing subtitle, saves <video>.srt with a backup, and respects provider limits (40 videos per batch, 5 subtitles each, 3s pause; the rest stays Pending).\n\nSettings allow English only or castellano auto-translated from English locally and offline. UI in Spanish or English. Python/PySide6/Qt6, based on the bajar-subtitulos-esp skill. Releases provide Windows installer/portable zip and Linux .deb, .rpm, AppImage and tar.gz, with SHA256SUMS and GitHub provenance attestations.",
+      "summary": "Bajar Subtítulos ESP: app de Windows / Linux para descargar subtítulos en castellano (basada en la skill bajar-subtitulos-esp)",
+      "description": "Bajar Subtítulos ESP: app de Windows / Linux para descargar subtítulos en castellano (basada en la skill bajar-subtitulos-esp)",
       "translations": {
-        "en": "Desktop app for Windows 10/11 and Linux that downloads Spanish (Spain) subtitles for videos and folders via drag-and-drop or the file manager context menu.",
-        "ar": "تطبيق مكتبي لأنظمة Windows 10/11 وLinux ينزّل ترجمات إسبانية (إسبانيا) للفيديوهات والمجلدات بالسحب والإفلات أو من قائمة السياق في مدير الملفات."
+        "en": {
+          "summary": "Bajar Subtítulos ESP: app de Windows / Linux para descargar subtítulos en castellano (basada en la skill bajar-subtitulos-esp)",
+          "description": "Bajar Subtítulos ESP: app de Windows / Linux para descargar subtítulos en castellano (basada en la skill bajar-subtitulos-esp)"
+        }
       },
       "description_translations": {
         "en": "Bajar Subtítulos ESP is a desktop app for Windows 10/11 and Linux that downloads Spanish (Spain) subtitles. Drop videos or a folder on the window, or use the right-click menu in Explorer or the Linux file manager; it runs unattended.\n\nIt first extracts an embedded Spanish track from .mkv/.mp4 without ffmpeg, unless extraction would take over 15 seconds. Otherwise it searches opensubtitles.org, Addic7ed, Gestdown, Subtitulamos and opensubtitles.com, then picks the best by vocabulary checks (vosotros, vale, móvil vs. ustedes, celular, computadora), as site language tags are unreliable, and rejects wrong-episode or wrong-duration files. It prefers castellano > latino > English, never downgrades an existing subtitle, saves <video>.srt with a backup, and respects provider limits (40 videos per batch, 5 subtitles each, 3s pause; the rest stays Pending).\n\nSettings allow English only or castellano auto-translated from English locally and offline. UI in Spanish or English. Python/PySide6/Qt6, based on the bajar-subtitulos-esp skill. Releases provide Windows installer/portable zip and Linux .deb, .rpm, AppImage and tar.gz, with SHA256SUMS and GitHub provenance attestations.",
         "ar": "«Bajar Subtítulos ESP» تطبيق مكتبي لأنظمة Windows 10/11 وLinux ينزّل ترجمات إسبانية (إسبانيا) للأفلام والمسلسلات. اسحب مقاطع الفيديو أو مجلدًا إلى النافذة، أو استخدم قائمة النقر بالزر الأيمن في مستكشف Windows أو مدير الملفات في Linux، وسيعمل دون تدخل.\n\nيستخرج أولًا مسار ترجمة إسبانية مدمجًا من ملفات .mkv/.mp4 دون ffmpeg، إلا إذا كان الاستخراج سيستغرق أكثر من 15 ثانية. وإلا فإنه يبحث في opensubtitles.org وAddic7ed وGestdown وSubtitulamos وopensubtitles.com، ثم يختار أفضل مرشح عبر فحص المفردات (vosotros وvale وmóvil مقابل ustedes وcelular وcomputadora)، لأن وسوم اللغة في المواقع غير موثوقة، ويرفض الملفات التي تخص حلقة أخرى أو لا تطابق مدتها. يفضّل castellano ثم latino ثم الإنجليزية، ولا يستبدل ترجمة موجودة بأخرى أسوأ، ويحفظ الملف باسم <video>.srt مع نسخة احتياطية، ويحترم حدود المزوّدين (40 فيديو لكل دفعة، و5 ترجمات لكل فيديو، واستراحة 3 ثوانٍ؛ والباقي يبقى قيد الانتظار).\n\nتتيح الإعدادات الإنجليزية فقط، أو castellano مترجمة آليًا من الإنجليزية محليًا ودون اتصال. الواجهة بالإسبانية أو الإنجليزية. مكتوب بـ Python وPySide6 وQt6، ومبني على مهارة bajar-subtitulos-esp. توفر الإصدارات حزمة تثبيت ونسخة محمولة لويندوز، وحزم .deb و.rpm وAppImage وtar.gz للينكس، مع SHA256SUMS وإثباتات مصدر من Gi"
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://avatars.githubusercontent.com/u/356959579?v=4",
@@ -12959,10 +13030,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 bajar-subtitulos-esp contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone end-user desktop application with a PySide6/Qt6 GUI, not a library or CLI tool: the README documents drag-and-drop, Windows Explorer and Linux file-manager context-menu integration, and a Settings screen. A supported build path is evidenced by Releases containing a Windows installer and portable zip plus Linux .deb, .rpm, AppImage and tar.gz, built by GitHub Actions with provenance atte",
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
       "category": "developer",
       "topics": [
         "addic7ed",
@@ -12987,8 +13058,13 @@
       ],
       "latest_version": "v3.0.0",
       "release_url": "https://github.com/subtitulos-castellano/bajar-subtitulos-esp-app/releases/tag/v3.0.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0/THIRD-PARTY-NOTICE-subtitulos-castellano-bajar-subtitulos-esp-app.txt"
     },
     {
       "id": "bananaflow-media-bananaflow",
