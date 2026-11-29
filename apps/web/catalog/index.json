@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:33:47.703909+00:00",
+  "generated_at": "2026-11-29T20:34:14.781392+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -138926,6 +138926,108 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "smkwray-tiddl-gui",
+      "slug": "smkwray-tiddl-gui",
+      "name": "tiddl-gui",
+      "summary": "A small native desktop GUI for the tiddl command-line music downloader.",
+      "description": "A small native desktop GUI for the tiddl command-line music downloader.",
+      "translations": {
+        "en": {
+          "summary": "A small native desktop GUI for the tiddl command-line music downloader.",
+          "description": "A small native desktop GUI for the tiddl command-line music downloader."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/smkwray/tiddl-gui/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/smkwray/tiddl-gui",
+      "github_repo_id": "1270023064",
+      "source_updated_at": "2026-11-25T12:48:07Z",
+      "homepage_url": null,
+      "owner": "smkwray",
+      "default_branch": "main",
+      "source_commit_sha": "b02a69a49e3111d078eed58445dc64e5573321e3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shane Wray\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "music-downloader",
+        "rust",
+        "svelte",
+        "tauri"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/smkwray/tiddl-gui/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-tiddl-gui-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-tiddl-gui-v0.2.0/THIRD-PARTY-NOTICE-smkwray-tiddl-gui.txt",
+      "artifacts": [
+        {
+          "id": "ea1c62563823261d3361b7c4197593198e51f9b6f93b91952cff6f1df722a247",
+          "filename": "tiddl-gui_0.2.0_aarch64.dmg",
+          "original_filename": "tiddl-gui_0.2.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.2.0",
+          "size_bytes": 5898468,
+          "sha256": "ea1c62563823261d3361b7c4197593198e51f9b6f93b91952cff6f1df722a247",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-tiddl-gui-v0.2.0/tiddl-gui_0.2.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-tiddl-gui-v0.2.0"
+        },
+        {
+          "id": "0e0f7ca6ac600123c5d8d057e9e60120d27069363b3cf41b64126d42682487e6",
+          "filename": "tiddl-gui_0.2.0_x64-portable.exe",
+          "original_filename": "tiddl-gui_0.2.0_x64-portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 12071424,
+          "sha256": "0e0f7ca6ac600123c5d8d057e9e60120d27069363b3cf41b64126d42682487e6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-tiddl-gui-v0.2.0/tiddl-gui_0.2.0_x64-portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-tiddl-gui-v0.2.0"
+        },
+        {
+          "id": "1f8ded3cdd2f8c505a309ec6307d331eeadb187c9f9b531096ed440e6cef5883",
+          "filename": "tiddl-gui_0.2.0_x64-setup.exe",
+          "original_filename": "tiddl-gui_0.2.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 2944845,
+          "sha256": "1f8ded3cdd2f8c505a309ec6307d331eeadb187c9f9b531096ed440e6cef5883",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-tiddl-gui-v0.2.0/tiddl-gui_0.2.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-tiddl-gui-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
