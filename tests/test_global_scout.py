@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from scripts.global_scout import (
@@ -138,7 +139,7 @@ class GlobalScoutTests(unittest.TestCase):
                 "git_ref": "abc123",
                 "targets": ["windows", "linux"],
                 "adapter_revision": "old-revision",
-                "requested_at": "2026-11-25T09:00:00+00:00",
+                "requested_at": (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat(),
             }],
         }
         candidate = {
