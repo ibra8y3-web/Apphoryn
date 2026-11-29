@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:50:34.313392+00:00",
+  "generated_at": "2026-11-29T00:51:04.783770+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -9472,18 +9472,19 @@
       "slug": "latebrix-arcent",
       "artifacts": [],
       "name": "Arcent",
-      "summary": "Android Anti To-Do List Application for tracking and celebrating your personal achievements, no matter how small.",
-      "description": "Android Anti To-Do List Application for tracking and celebrating your personal achievements, no matter how small.",
+      "summary": "Arcent is an Android app for tracking and celebrating personal achievements, with Markdown notes, photos, categories, tags, search, and local or cloud storage.",
+      "description": "Arcent is an Android anti-to-do list application built with Kotlin for tracking and celebrating personal achievements. Available features include a home screen for recent achievements, a rich achievement editor with Markdown support and photo attachments, organization through categories and custom tags, search across titles and details, and storage options including local storage or a cloud database. The README links to Google Play and states that the project is MIT licensed. Advanced statistics, sharing, notifications, data export, and AI suggestions are listed as coming soon rather than available.",
       "translations": {
-        "en": {
-          "summary": "Android Anti To-Do List Application for tracking and celebrating your personal achievements, no matter how small.",
-          "description": "Android Anti To-Do List Application for tracking and celebrating your personal achievements, no matter how small."
-        }
+        "en": "Arcent is an Android app for tracking and celebrating personal achievements, with Markdown notes, photos, categories, tags, search, and local or cloud storage.",
+        "ar": "Arcent هو تطبيق Android لتتبع الإنجازات الشخصية والاحتفال بها، مع ملاحظات Markdown وصور وفئات ووسوم وبحث وتخزين محلي أو سحابي."
       },
-      "description_translations": {},
-      "translation_status": "pending",
-      "ai_provider": null,
-      "ai_model": null,
+      "description_translations": {
+        "en": "Arcent is an Android anti-to-do list application built with Kotlin for tracking and celebrating personal achievements. Available features include a home screen for recent achievements, a rich achievement editor with Markdown support and photo attachments, organization through categories and custom tags, search across titles and details, and storage options including local storage or a cloud database. The README links to Google Play and states that the project is MIT licensed. Advanced statistics, sharing, notifications, data export, and AI suggestions are listed as coming soon rather than available.",
+        "ar": "Arcent هو تطبيق Android مكتوب بلغة Kotlin لتتبع الإنجازات الشخصية والاحتفال بها. يتضمن شاشة رئيسية للإنجازات الأخيرة، ومحررًا غنيًا يدعم Markdown وإرفاق الصور، وتنظيمًا عبر فئات ووسوم مخصصة، وبحثًا في العناوين والتفاصيل، وخيارات تخزين محلي أو قاعدة بيانات سحابية. يشير README إلى Google Play وأن المشروع مرخص بموجب MIT. أما الميزات المدرجة كقادمة، مثل الإحصاءات المتقدمة والمشاركة والإشعارات وتصدير البيانات واقتراحات الذكاء الاصطناعي، فهي غير موصوفة بأنها متاحة."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/Latebrix/Arcent/main/app/src/main/res/drawable/arcent_logo_noback.png",
       "repository_url": "https://github.com/Latebrix/Arcent",
       "github_repo_id": "1041456824",
@@ -9496,9 +9497,9 @@
       "license_spdx": "MIT",
       "license_eligible": true,
       "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "heuristic",
-      "classification_reason": "Standalone application indicated by repository evidence.",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "The supplied evidence describes a standalone Android end-user application. build_recommended is false because the provided evidence does not include explicit build instructions or build files.",
       "category": "other",
       "topics": [
         "android",
