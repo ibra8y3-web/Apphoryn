@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:52:12.900426+00:00",
+  "generated_at": "2026-11-29T23:53:08.477882+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -2316,6 +2316,98 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "silver148-ada-virtual-assistant",
+      "slug": "silver148-ada-virtual-assistant",
+      "name": "Ada-Virtual-Assistant",
+      "summary": "Ada is an AI-powered virtual assistant built in C++.",
+      "description": "Ada is an AI-powered virtual assistant built in C++.",
+      "translations": {
+        "en": {
+          "summary": "Ada is an AI-powered virtual assistant built in C++.",
+          "description": "Ada is an AI-powered virtual assistant built in C++."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Silver148/Ada-Virtual-Assistant/main/Ada-ICON.png",
+      "repository_url": "https://github.com/Silver148/Ada-Virtual-Assistant",
+      "github_repo_id": "1272791627",
+      "source_updated_at": "2026-10-16T16:03:15Z",
+      "homepage_url": null,
+      "owner": "Silver148",
+      "default_branch": "main",
+      "source_commit_sha": "70caeb1d33c5d84f67333e6e36bcf107321aba69",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Juan Yaguaro\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai",
+        "assistant-chat-bots",
+        "cplusplus",
+        "cpp",
+        "cpp17",
+        "linux-app",
+        "llama-cpp",
+        "llamacpp",
+        "sdl",
+        "vosk",
+        "vosk-api",
+        "windows-app"
+      ],
+      "latest_version": "1.8.5",
+      "release_url": "https://github.com/Silver148/Ada-Virtual-Assistant/releases/tag/1.8.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-silver148-ada-virtual-assistant-1.8.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-silver148-ada-virtual-assistant-1.8.5/THIRD-PARTY-NOTICE-silver148-ada-virtual-assistant.txt",
+      "artifacts": [
+        {
+          "id": "3c77e125c0bb53e92274eae40e05f90bc14e452b28b3af0f6ba964cbe00337e5",
+          "filename": "ada-assistant_1.8.5_amd64.deb",
+          "original_filename": "ada-assistant_1.8.5_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "1.8.5",
+          "size_bytes": 54837072,
+          "sha256": "3c77e125c0bb53e92274eae40e05f90bc14e452b28b3af0f6ba964cbe00337e5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-silver148-ada-virtual-assistant-1.8.5/ada-assistant_1.8.5_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-silver148-ada-virtual-assistant-1.8.5"
+        },
+        {
+          "id": "deca246e21c9d4226b02d2a2154b85f601962e0d41560748d668adabcc26a34a",
+          "filename": "Ada-Virtual-Assistant-Setup-1.8.5.exe",
+          "original_filename": "Ada-Virtual-Assistant-Setup-1.8.5.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "1.8.5",
+          "size_bytes": 143464359,
+          "sha256": "deca246e21c9d4226b02d2a2154b85f601962e0d41560748d668adabcc26a34a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-silver148-ada-virtual-assistant-1.8.5/Ada-Virtual-Assistant-Setup-1.8.5.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-silver148-ada-virtual-assistant-1.8.5"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
