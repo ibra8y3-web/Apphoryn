@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T09:59:30.021767+00:00",
+  "generated_at": "2026-11-29T10:00:09.592914+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -122696,7 +122696,7 @@
       "homepage_url": "https://boromanx386.github.io/Voidcast/",
       "owner": "boromanx386",
       "default_branch": "main",
-      "source_commit_sha": "66383f3005f9ce80de5c35b6331e8a64c151743f",
+      "source_commit_sha": "760052e2642d312949a367884d3e276d751c1a1e",
       "license_text": "MIT License\n\nCopyright (c) 2026 boromanx386 and Voidcast contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -122728,10 +122728,10 @@
         "tts",
         "windows"
       ],
-      "latest_version": "v2.14.0",
-      "release_url": "https://github.com/boromanx386/Voidcast/releases/tag/v2.14.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boromanx386-voidcast-v2.14.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boromanx386-voidcast-v2.14.0/THIRD-PARTY-NOTICE-boromanx386-voidcast.txt",
+      "latest_version": "v2.14.7",
+      "release_url": "https://github.com/boromanx386/Voidcast/releases/tag/v2.14.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boromanx386-voidcast-v2.14.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boromanx386-voidcast-v2.14.7/THIRD-PARTY-NOTICE-boromanx386-voidcast.txt",
       "artifacts": [
         {
           "id": "c5bf3faa71f4b86d9632d0c21711b5117c4911c415cb2826d6fc6cf40ad12db1",
@@ -122783,6 +122783,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boromanx386-voidcast-v2.14.0/Voidcast_2.14.0_Setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boromanx386-voidcast-v2.14.0"
+        },
+        {
+          "id": "7bdae9e9efd108d6588280b27ac9655a0d76d33d996a3780c078a73f7b1fa090",
+          "filename": "Voidcast_2.14.7.AppImage",
+          "original_filename": "Voidcast_2.14.7.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v2.14.7",
+          "size_bytes": 250109492,
+          "sha256": "7bdae9e9efd108d6588280b27ac9655a0d76d33d996a3780c078a73f7b1fa090",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boromanx386-voidcast-v2.14.7/Voidcast_2.14.7.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boromanx386-voidcast-v2.14.7"
+        },
+        {
+          "id": "96a7b8e1868643d698d87467c8adf2f9b6bca4663c7ccb5757d1ca8062cefb7b",
+          "filename": "Voidcast_2.14.7.deb",
+          "original_filename": "Voidcast_2.14.7.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v2.14.7",
+          "size_bytes": 211905056,
+          "sha256": "96a7b8e1868643d698d87467c8adf2f9b6bca4663c7ccb5757d1ca8062cefb7b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boromanx386-voidcast-v2.14.7/Voidcast_2.14.7.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boromanx386-voidcast-v2.14.7"
+        },
+        {
+          "id": "30818cf1e168ca41ac3e8884e621652db58de1a0074df44feb37f976126d0d22",
+          "filename": "Voidcast_2.14.7_Setup.exe",
+          "original_filename": "Voidcast_2.14.7_Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.14.7",
+          "size_bytes": 198208185,
+          "sha256": "30818cf1e168ca41ac3e8884e621652db58de1a0074df44feb37f976126d0d22",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boromanx386-voidcast-v2.14.7/Voidcast_2.14.7_Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boromanx386-voidcast-v2.14.7"
         }
       ],
       "platforms": [
