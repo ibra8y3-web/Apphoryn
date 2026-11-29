@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:42:02.452322+00:00",
+  "generated_at": "2026-11-29T07:42:22.091252+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -51982,17 +51982,19 @@
       "id": "baix-sudo-juzipi-downloader",
       "slug": "baix-sudo-juzipi-downloader",
       "name": "juzipi-downloader",
-      "summary": "Android downloader app for 56 protocols, short-video parsing, magnet/torrent downloads, web resource sniffing, and media tools.",
-      "description": "Juzipi Downloader (桔子皮下载器) is an Android 8.0+ application for downloading and media parsing. It supports HTTP/HTTPS, direct links, m3u8/HLS, images, audio, magnet links, and torrent files. It includes short-video parsing for listed platforms, homepage batch parsing, web resource sniffing, download management, and a media toolbox with video compression, audio extraction, GIF conversion, MD5 modification, and image tools. The UI uses Material You dynamic color. The repository provides an APK and an apktool source package with build steps using apktool, zipalign, and apksigner; native .so libraries must be extracted from the APK for a complete build.",
+      "summary": "桔子皮下载器：支持 56 种下载协议、短视频解析、磁力/种子、资源嗅探与媒体工具箱的 Android 下载应用。",
+      "description": "桔子皮下载器：支持 56 种下载协议、短视频解析、磁力/种子、资源嗅探与媒体工具箱的 Android 下载应用。",
       "translations": {
-        "en": "Android downloader app for 56 protocols, short-video parsing, magnet/torrent downloads, web resource sniffing, and media tools.",
-        "ar": "تطبيق أندرويد للتنزيل يدعم 56 بروتوكولًا، وتحليل الفيديوهات القصيرة، والتنزيل عبر الروابط المغناطيسية وملفات التورنت، واستشعار موارد الويب، وأدوات الوسائط."
+        "en": {
+          "summary": "桔子皮下载器：支持 56 种下载协议、短视频解析、磁力/种子、资源嗅探与媒体工具箱的 Android 下载应用。",
+          "description": "桔子皮下载器：支持 56 种下载协议、短视频解析、磁力/种子、资源嗅探与媒体工具箱的 Android 下载应用。"
+        }
       },
       "description_translations": {
         "en": "Juzipi Downloader (桔子皮下载器) is an Android 8.0+ application for downloading and media parsing. It supports HTTP/HTTPS, direct links, m3u8/HLS, images, audio, magnet links, and torrent files. It includes short-video parsing for listed platforms, homepage batch parsing, web resource sniffing, download management, and a media toolbox with video compression, audio extraction, GIF conversion, MD5 modification, and image tools. The UI uses Material You dynamic color. The repository provides an APK and an apktool source package with build steps using apktool, zipalign, and apksigner; native .so libraries must be extracted from the APK for a complete build.",
         "ar": "桔子皮下载器 (Juzipi Downloader) هو تطبيق Android 8.0+ للتنزيل وتحليل الوسائط. يدعم HTTP/HTTPS والروابط المباشرة وm3u8/HLS والصور والصوت وروابط Magnet وملفات Torrent. يتضمن تحليل الفيديوهات القصيرة للمنصات المذكورة، والتحليل المجمّع للصفحات الرئيسية، واستشعار موارد الويب، وإدارة التنزيلات، وصندوق أدوات الوسائط مع ضغط الفيديو واستخراج الصوت وتحويل GIF وتعديل MD5 وأدوات الصور. تستخدم الواجهة Material You للتلوين الديناميكي. يوفر المستودع ملف APK وحزمة مصدر apktool مع خطوات البناء باستخدام apktool وzipalign وapksigner؛ يجب استخراج مكتبات .so الأصلية من APK لبناء كامل."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/BaiX-sudo/juzipi-downloader/main/docs/icon.png",
@@ -52006,10 +52008,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 桔子皮下载器 Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "The repository describes a standalone Android end-user application with an APK and documented apktool build steps; native library extraction is required but documented.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "developer",
       "topics": [
