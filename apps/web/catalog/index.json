@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:00:00.147713+00:00",
+  "generated_at": "2026-11-29T21:00:31.829242+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -58550,6 +58550,117 @@
       ],
       "platforms": [
         "android",
+        "windows"
+      ]
+    },
+    {
+      "id": "nestyxx-hune",
+      "slug": "nestyxx-hune",
+      "name": "hune",
+      "summary": "Suivi gratuit et local de cryptos et d'actions : graphiques, indicateurs, alertes, portefeuille en euros. Lecture seule, sans compte. Windows (Tauri + React).",
+      "description": "Suivi gratuit et local de cryptos et d'actions : graphiques, indicateurs, alertes, portefeuille en euros. Lecture seule, sans compte. Windows (Tauri + React).",
+      "translations": {
+        "en": {
+          "summary": "Suivi gratuit et local de cryptos et d'actions : graphiques, indicateurs, alertes, portefeuille en euros. Lecture seule, sans compte. Windows (Tauri + React).",
+          "description": "Suivi gratuit et local de cryptos et d'actions : graphiques, indicateurs, alertes, portefeuille en euros. Lecture seule, sans compte. Windows (Tauri + React)."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/nestyxx/hune/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/nestyxx/hune",
+      "github_repo_id": "1470938225",
+      "source_updated_at": "2026-11-24T23:43:21Z",
+      "homepage_url": null,
+      "owner": "nestyxx",
+      "default_branch": "main",
+      "source_commit_sha": "dadefcf97c53c21fc5210d23f45509bf12900cae",
+      "license_text": "MIT License\n\nCopyright (c) 2026 nestyxx\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "binance",
+        "candlestick-charts",
+        "crypto",
+        "desktop-app",
+        "lightweight-charts",
+        "portfolio-tracker",
+        "price-alerts",
+        "react",
+        "rust",
+        "stocks",
+        "tauri",
+        "typescript",
+        "windows",
+        "yahoo-finance"
+      ],
+      "latest_version": "v0.26.13",
+      "release_url": "https://github.com/nestyxx/hune/releases/tag/v0.26.13",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nestyxx-hune-v0.26.13",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nestyxx-hune-v0.26.13/THIRD-PARTY-NOTICE-nestyxx-hune.txt",
+      "artifacts": [
+        {
+          "id": "507c48abb67df8eb5c13730fc8b95670d5b8229b1488846101d054a916557db1",
+          "filename": "Hune_0.26.13_macOS_universel.dmg",
+          "original_filename": "Hune_0.26.13_macOS_universel.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.26.13",
+          "size_bytes": 9880784,
+          "sha256": "507c48abb67df8eb5c13730fc8b95670d5b8229b1488846101d054a916557db1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nestyxx-hune-v0.26.13/Hune_0.26.13_macOS_universel.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nestyxx-hune-v0.26.13"
+        },
+        {
+          "id": "ae3fc954703c18e415d12c5e4754c3ef34cca16ef227fcc5340f11776268b222",
+          "filename": "Hune_0.26.13_x64-setup.exe",
+          "original_filename": "Hune_0.26.13_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.26.13",
+          "size_bytes": 3818602,
+          "sha256": "ae3fc954703c18e415d12c5e4754c3ef34cca16ef227fcc5340f11776268b222",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nestyxx-hune-v0.26.13/Hune_0.26.13_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nestyxx-hune-v0.26.13"
+        },
+        {
+          "id": "d35f34dca44e7f085aff5ba9c540183014adb72b418e3bf4ffdbb76064658ddd",
+          "filename": "Hune_0.26.13_x64_en-US.msi",
+          "original_filename": "Hune_0.26.13_x64_en-US.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.26.13",
+          "size_bytes": 5283840,
+          "sha256": "d35f34dca44e7f085aff5ba9c540183014adb72b418e3bf4ffdbb76064658ddd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nestyxx-hune-v0.26.13/Hune_0.26.13_x64_en-US.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nestyxx-hune-v0.26.13"
+        }
+      ],
+      "platforms": [
+        "macos",
         "windows"
       ]
     },
