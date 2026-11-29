@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T03:47:30.743676+00:00",
+  "generated_at": "2026-11-29T03:47:57.892742+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -83604,12 +83604,12 @@
       "slug": "getoxide-oxide",
       "artifacts": [],
       "name": "oxide",
-      "summary": "Oxide is a free, open-source desktop app for agentic coding that drives Claude Code, Codex and Antigravity CLI in one window and shows what each change touched and what was actually checked, so you can merge with confidence.",
-      "description": "Oxide is a free, open-source desktop app for agentic coding that drives Claude Code, Codex and Antigravity CLI in one window and shows what each change touched and what was actually checked, so you can merge with confidence.",
+      "summary": "A terminal for software engineers",
+      "description": "A terminal for software engineers",
       "translations": {
         "en": {
-          "summary": "Oxide is a free, open-source desktop app for agentic coding that drives Claude Code, Codex and Antigravity CLI in one window and shows what each change touched and what was actually checked, so you can merge with confidence.",
-          "description": "Oxide is a free, open-source desktop app for agentic coding that drives Claude Code, Codex and Antigravity CLI in one window and shows what each change touched and what was actually checked, so you can merge with confidence."
+          "summary": "A terminal for software engineers",
+          "description": "A terminal for software engineers"
         }
       },
       "description_translations": {
@@ -83622,11 +83622,11 @@
       "icon_url": "https://raw.githubusercontent.com/getoxide/oxide/main/crates/oxide-app/icons/icon.png",
       "repository_url": "https://github.com/getoxide/oxide",
       "github_repo_id": "1428478697",
-      "source_updated_at": "2026-11-26T20:32:58Z",
+      "source_updated_at": "2026-11-28T13:48:46Z",
       "homepage_url": "https://getoxide.dev",
       "owner": "getoxide",
       "default_branch": "main",
-      "source_commit_sha": "d1d63e1f348154a5276890a70dc9baf31a42e9e5",
+      "source_commit_sha": "7ce99838488bbe749497e50b2c859efdbef22dd5",
       "license_text": "MIT License\n\nCopyright (c) 2026 Lorenzo Cavallini\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -83637,14 +83637,9 @@
       "category": "developer",
       "topics": [
         "agentic-coding",
-        "ai",
-        "ai-coding-agent",
-        "coding-agents",
-        "desktop-app",
         "developer-tools",
-        "gui",
         "rust",
-        "tauri"
+        "shell"
       ],
       "latest_version": "v1.0.1",
       "release_url": "https://github.com/getoxide/oxide/releases/tag/v1.0.1",
