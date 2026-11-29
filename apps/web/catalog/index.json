@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T01:03:25.164457+00:00",
+  "generated_at": "2026-11-29T01:04:08.824522+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -29800,7 +29800,7 @@
       "homepage_url": "https://ducatapp.com",
       "owner": "solomontaiwo",
       "default_branch": "main",
-      "source_commit_sha": "0d9b1d955e9aac4bbfa5d77283540bc5b67a29d0",
+      "source_commit_sha": "805622f965a7df5da031280a528ea83284ea46fc",
       "license_text": "MIT License\n\nCopyright (c) 2026 Solomon Taiwo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -29823,10 +29823,10 @@
         "tauri",
         "windows"
       ],
-      "latest_version": "v4.0.92",
-      "release_url": "https://github.com/solomontaiwo/ducat/releases/tag/v4.0.92",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solomontaiwo-ducat-v4.0.92",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solomontaiwo-ducat-v4.0.92/THIRD-PARTY-NOTICE-solomontaiwo-ducat.txt",
+      "latest_version": "v4.0.93",
+      "release_url": "https://github.com/solomontaiwo/ducat/releases/tag/v4.0.93",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solomontaiwo-ducat-v4.0.93",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solomontaiwo-ducat-v4.0.93/THIRD-PARTY-NOTICE-solomontaiwo-ducat.txt",
       "artifacts": [
         {
           "id": "04719a0fe37f21c48b3ceb35e58c11c637126652f9ae2014fe964711d449af68",
@@ -30252,6 +30252,57 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solomontaiwo-ducat-v4.0.92/Ducat-macos-arm64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solomontaiwo-ducat-v4.0.92"
+        },
+        {
+          "id": "4022f03fe986b929774a3f226ce381bf9a66a162ddc4dd27f78c0b3c65f51133",
+          "filename": "Ducat-4.0.93-windows-aarch64-setup.exe",
+          "original_filename": "Ducat-4.0.93-windows-aarch64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v4.0.93",
+          "size_bytes": 4033846,
+          "sha256": "4022f03fe986b929774a3f226ce381bf9a66a162ddc4dd27f78c0b3c65f51133",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solomontaiwo-ducat-v4.0.93/Ducat-4.0.93-windows-aarch64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solomontaiwo-ducat-v4.0.93"
+        },
+        {
+          "id": "ac077a81ba7a89a32a1273c36d4feeb0c7fe17f69ad83b3f5fca213d024952ed",
+          "filename": "Ducat-4.0.93-windows-x86_64-setup.exe",
+          "original_filename": "Ducat-4.0.93-windows-x86_64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v4.0.93",
+          "size_bytes": 4414695,
+          "sha256": "ac077a81ba7a89a32a1273c36d4feeb0c7fe17f69ad83b3f5fca213d024952ed",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solomontaiwo-ducat-v4.0.93/Ducat-4.0.93-windows-x86_64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solomontaiwo-ducat-v4.0.93"
+        },
+        {
+          "id": "fa1a4640e1529298fb2a6a850e53477cdeecaec7bafc6f0bf9d3332d851b5cfd",
+          "filename": "Ducat-macos-arm64.dmg",
+          "original_filename": "Ducat-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v4.0.93",
+          "size_bytes": 6008876,
+          "sha256": "fa1a4640e1529298fb2a6a850e53477cdeecaec7bafc6f0bf9d3332d851b5cfd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-solomontaiwo-ducat-v4.0.93/Ducat-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-solomontaiwo-ducat-v4.0.93"
         }
       ],
       "platforms": [
