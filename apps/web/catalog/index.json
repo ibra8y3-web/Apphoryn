@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:11:36.161389+00:00",
+  "generated_at": "2026-11-29T17:11:57.678771+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -108937,6 +108937,57 @@
           "signature_status": "not_checked",
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byakatris-shotcraft-v0.6.2/ShotCraft-v0.6.2-arm64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byakatris-shotcraft-v0.6.2"
+        },
+        {
+          "id": "1f65041997b93828474766cd4b070dc74496e715b6307e70fa14a55b94c99a3c",
+          "filename": "ShotCraft-v0.6.2-linux-amd64.deb",
+          "original_filename": "ShotCraft-v0.6.2-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.6.2",
+          "size_bytes": 2724384,
+          "sha256": "1f65041997b93828474766cd4b070dc74496e715b6307e70fa14a55b94c99a3c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byakatris-shotcraft-v0.6.2/ShotCraft-v0.6.2-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byakatris-shotcraft-v0.6.2"
+        },
+        {
+          "id": "cb913d65720021c8098ea192291618466cd58a10a6e0f622f453c74e46ebddbc",
+          "filename": "ShotCraft-v0.6.2-Setup.exe",
+          "original_filename": "ShotCraft-v0.6.2-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.6.2",
+          "size_bytes": 1294689,
+          "sha256": "cb913d65720021c8098ea192291618466cd58a10a6e0f622f453c74e46ebddbc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byakatris-shotcraft-v0.6.2/ShotCraft-v0.6.2-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byakatris-shotcraft-v0.6.2"
+        },
+        {
+          "id": "8eda8dd3164ecb71835c153d3cf95366c4382ff2a9c8d32117b934ba6acd1659",
+          "filename": "ShotCraft-v0.6.2.dmg",
+          "original_filename": "ShotCraft-v0.6.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.6.2",
+          "size_bytes": 3227277,
+          "sha256": "8eda8dd3164ecb71835c153d3cf95366c4382ff2a9c8d32117b934ba6acd1659",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byakatris-shotcraft-v0.6.2/ShotCraft-v0.6.2.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byakatris-shotcraft-v0.6.2"
         }
       ],
