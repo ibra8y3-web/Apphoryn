@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:31:35.593151+00:00",
+  "generated_at": "2026-11-29T00:31:59.595907+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -122798,15 +122798,15 @@
       "slug": "hafij-bge-work-suite",
       "artifacts": [],
       "name": "work-suite",
-      "summary": "WorkSuite is a free, open-source office suite for Android combining Writer, Slides and Sheets in one fully offline app. Written in Rust; opens and saves DOCX, PPTX, XLSX and more.",
-      "description": "WorkSuite is a free, open-source office suite for Android that brings three apps together: Writer for documents, Slides for presentations, and Sheets for spreadsheets. It runs fully offline and requests no network permission. Writer opens and saves Word (.docx), OpenDocument text (.odt), .rtf, .txt, Markdown and HTML; Slides handles PowerPoint (.pptx) and also opens .ppsx; Sheets works with Excel (.xlsx) and .csv. All three export PDF. The interface is built for phones and tablets with touch and stylus support, light and dark themes, and Android's own file picker. Written in Rust using egui on Android's NativeActivity, it requires Android 8 or later on 64-bit ARM. WorkSuite is currently a preview and is dual-licensed under MIT or Apache-2.0. It is an independent project, not affiliated with Microsoft.",
+      "summary": "WorkSuite is a free, open-source office suite for Android with Writer, Slides and Sheets in one offline app, supporting DOCX, PPTX and XLSX files.",
+      "description": "WorkSuite is a free, open-source office suite for Android that combines Writer, Slides and Sheets in a single app. It runs fully offline and requests no network permission. Writer handles documents and opens/saves DOCX, ODT, RTF, TXT, Markdown and HTML; Slides works with PowerPoint PPTX (and also opens PPSX); Sheets handles Excel XLSX and CSV spreadsheets with formulas and charts. All three export to PDF. The interface is built for phones and tablets with a lightweight ribbon, light and dark themes, touch gestures, and active stylus support (S Pen, USI and others) including a Draw tab for writing and sketching. Files are opened and saved through Android's file picker or 'Open with'. Written in Rust using egui on Android's NativeActivity, it requires Android 8 or later on 64-bit ARM devices. WorkSuite is a preview and is dual-licensed under MIT or Apache-2.0.",
       "translations": {
-        "en": "WorkSuite is a free, open-source office suite for Android combining Writer, Slides and Sheets in one fully offline app. Written in Rust; opens and saves DOCX, PPTX, XLSX and more.",
-        "ar": "WorkSuite مجموعة مكتبية مجانية ومفتوحة المصدر لنظام أندرويد تجمع Writer وSlides وSheets في تطبيق واحد يعمل دون اتصال بالإنترنت. مكتوبة بلغة Rust وتفتح وتحفظ ملفات DOCX وPPTX وXLSX وغيرها."
+        "en": "WorkSuite is a free, open-source office suite for Android with Writer, Slides and Sheets in one offline app, supporting DOCX, PPTX and XLSX files.",
+        "ar": "WorkSuite مجموعة مكتبية مجانية ومفتوحة المصدر لنظام أندرويد تجمع Writer وSlides وSheets في تطبيق واحد يعمل دون اتصال بالإنترنت، وتدعم ملفات DOCX وPPTX وXLSX."
       },
       "description_translations": {
-        "en": "WorkSuite is a free, open-source office suite for Android that brings three apps together: Writer for documents, Slides for presentations, and Sheets for spreadsheets. It runs fully offline and requests no network permission. Writer opens and saves Word (.docx), OpenDocument text (.odt), .rtf, .txt, Markdown and HTML; Slides handles PowerPoint (.pptx) and also opens .ppsx; Sheets works with Excel (.xlsx) and .csv. All three export PDF. The interface is built for phones and tablets with touch and stylus support, light and dark themes, and Android's own file picker. Written in Rust using egui on Android's NativeActivity, it requires Android 8 or later on 64-bit ARM. WorkSuite is currently a preview and is dual-licensed under MIT or Apache-2.0. It is an independent project, not affiliated with Microsoft.",
-        "ar": "WorkSuite مجموعة مكتبية مجانية ومفتوحة المصدر لنظام أندرويد تضم ثلاثة تطبيقات: Writer للمستندات، وSlides للعروض التقديمية، وSheets لجداول البيانات. تعمل دون اتصال بالإنترنت ولا تطلب أي إذن للوصول إلى الشبكة. يفتح Writer ويحفظ ملفات Word (.docx) وOpenDocument النصية (.odt) و.rtf و.txt وMarkdown وHTML؛ ويتعامل Slides مع ملفات PowerPoint (.pptx) ويفتح أيضاً .ppsx؛ ويعمل Sheets مع ملفات Excel (.xlsx) و.csv. ويمكن للتطبيقات الثلاثة تصدير PDF. صُممت الواجهة للهواتف والأجهزة اللوحية بدعم اللمس والقلم، مع مظهرين فاتح وداكن، وباستخدام منتقي الملفات الخاص بأندرويد. مكتوبة بلغة Rust باستخدام egui على NativeActivity في أندرويد، وتتطلب أندرويد 8 أو أحدث على جهاز بمعمارية ARM 64 بت. WorkSuite حالياً نسخة معاينة، ومرخّصة بموجب MIT أو Apache-2.0. وهي مشروع مستقل غير تابع لشركة Microsoft."
+        "en": "WorkSuite is a free, open-source office suite for Android that combines Writer, Slides and Sheets in a single app. It runs fully offline and requests no network permission. Writer handles documents and opens/saves DOCX, ODT, RTF, TXT, Markdown and HTML; Slides works with PowerPoint PPTX (and also opens PPSX); Sheets handles Excel XLSX and CSV spreadsheets with formulas and charts. All three export to PDF. The interface is built for phones and tablets with a lightweight ribbon, light and dark themes, touch gestures, and active stylus support (S Pen, USI and others) including a Draw tab for writing and sketching. Files are opened and saved through Android's file picker or 'Open with'. Written in Rust using egui on Android's NativeActivity, it requires Android 8 or later on 64-bit ARM devices. WorkSuite is a preview and is dual-licensed under MIT or Apache-2.0.",
+        "ar": "WorkSuite مجموعة مكتبية مجانية ومفتوحة المصدر لنظام أندرويد تجمع ثلاثة تطبيقات في تطبيق واحد: Writer للمستندات، وSlides للعروض التقديمية، وSheets لجداول البيانات. يعمل التطبيق دون اتصال بالإنترنت ولا يطلب أي إذن للوصول إلى الشبكة. يفتح Writer ويحفظ ملفات DOCX وODT وRTF وTXT وMarkdown وHTML، وتتعامل Slides مع ملفات PowerPoint بصيغة PPTX (وتفتح أيضاً PPSX)، بينما تدعم Sheets جداول بيانات Excel بصيغة XLSX وCSV مع الصيغ والمخططات. ويمكن تصدير التطبيقات الثلاثة إلى PDF. صُممت الواجهة للهواتف والأجهزة اللوحية بشريط أدوات خفيف وسمات فاتحة وداكنة وإيماءات لمس ودعم قلم رقمي نشط (S Pen وUSI وغيرها) مع تبويب Draw للكتابة والرسم. تُفتح الملفات وتُحفظ عبر منتقي الملفات في أندرويد أو خيار «فتح باستخدام». كُتب التطبيق بلغة Rust باستخدام egui على NativeActivity في أندرويد، ويتطلب أندرويد 8 أو أحدث على أجهزة ARM 64 بت. WorkSuite في مرحلة معاينة، ومرخّص بموجب MIT أو Apache-2.0."
       },
       "translation_status": "complete",
       "ai_provider": "openrouter",
@@ -122825,7 +122825,7 @@
       "project_kind": "application",
       "build_recommended": true,
       "classification_source": "ai",
-      "classification_reason": "WorkSuite is a standalone end-user office suite application for Android (Writer, Slides, Sheets), so project_kind is application. The README documents a supported build path via packaging/android/build.sh with a specified toolchain (Rust, Android SDK and NDK r27c, cargo-ndk, JDK 17, Gradle) and a packaging/android/README.md, providing evidence of a supported build path, so build_recommended is tru",
+      "classification_reason": "This is a standalone end-user Android application (an office suite bundling Writer, Slides and Sheets), not a library, framework or developer tool. A supported build path is documented via packaging/android/build.sh with the required toolchain (Rust, Android SDK and NDK r27c, cargo-ndk, JDK 17 and Gradle), so build_recommended is set to true.",
       "category": "developer",
       "topics": [
         "android",
