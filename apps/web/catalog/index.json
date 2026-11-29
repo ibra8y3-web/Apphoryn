@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:00:34.334951+00:00",
+  "generated_at": "2026-11-29T18:01:19.717892+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -30743,6 +30743,134 @@
         }
       ],
       "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "longyinstudio-devcrate",
+      "slug": "longyinstudio-devcrate",
+      "name": "DevCrate",
+      "summary": "聚码成匣。基于 Tauri 构建的极速、跨平台开发者工具箱（支持 Linux/macOS/Windows）",
+      "description": "聚码成匣。基于 Tauri 构建的极速、跨平台开发者工具箱（支持 Linux/macOS/Windows）",
+      "translations": {
+        "en": {
+          "summary": "聚码成匣。基于 Tauri 构建的极速、跨平台开发者工具箱（支持 Linux/macOS/Windows）",
+          "description": "聚码成匣。基于 Tauri 构建的极速、跨平台开发者工具箱（支持 Linux/macOS/Windows）"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/LongYinStudio/DevCrate/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/LongYinStudio/DevCrate",
+      "github_repo_id": "1434046044",
+      "source_updated_at": "2026-11-14T16:01:41Z",
+      "homepage_url": null,
+      "owner": "LongYinStudio",
+      "default_branch": "main",
+      "source_commit_sha": "bf13e3047bce2bf3425ba2c9e53f89d29d8ad3fe",
+      "license_text": "MIT License\n\nCopyright (c) 2026 敬培全\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "cross-platform",
+        "ctool",
+        "desktop-app",
+        "developer-tools",
+        "devtools",
+        "devtoys",
+        "linux",
+        "macos",
+        "rust",
+        "tauri",
+        "typescript",
+        "vue",
+        "windows"
+      ],
+      "latest_version": "v0.6.0",
+      "release_url": "https://github.com/LongYinStudio/DevCrate/releases/tag/v0.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longyinstudio-devcrate-v0.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longyinstudio-devcrate-v0.6.0/THIRD-PARTY-NOTICE-longyinstudio-devcrate.txt",
+      "artifacts": [
+        {
+          "id": "04a21d73c05b99ba830f0e3ca2d55c97c73dcd6f23681e411c533eb96e2fa7d8",
+          "filename": "devcrate-0.6.0-1.x86_64.rpm",
+          "original_filename": "devcrate-0.6.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 5825268,
+          "sha256": "04a21d73c05b99ba830f0e3ca2d55c97c73dcd6f23681e411c533eb96e2fa7d8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longyinstudio-devcrate-v0.6.0/devcrate-0.6.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longyinstudio-devcrate-v0.6.0"
+        },
+        {
+          "id": "3875e23e78ef54138798b86e134cc547ea476db70c5963989924c9da4881036d",
+          "filename": "devcrate_0.6.0_amd64.deb",
+          "original_filename": "devcrate_0.6.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 5819070,
+          "sha256": "3875e23e78ef54138798b86e134cc547ea476db70c5963989924c9da4881036d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longyinstudio-devcrate-v0.6.0/devcrate_0.6.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longyinstudio-devcrate-v0.6.0"
+        },
+        {
+          "id": "0a6056ce7786383c578395da5bfa6d7eb580d362d41e2b4169b0b576e56f2fb2",
+          "filename": "devcrate_0.6.0_universal.dmg",
+          "original_filename": "devcrate_0.6.0_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.6.0",
+          "size_bytes": 9866147,
+          "sha256": "0a6056ce7786383c578395da5bfa6d7eb580d362d41e2b4169b0b576e56f2fb2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longyinstudio-devcrate-v0.6.0/devcrate_0.6.0_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longyinstudio-devcrate-v0.6.0"
+        },
+        {
+          "id": "a732ac23ee040046a31fa6fc78d8993e07a3a1d22bf46dd6b77dbdcd6f0e9922",
+          "filename": "devcrate_0.6.0_x64-setup.exe",
+          "original_filename": "devcrate_0.6.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 4550077,
+          "sha256": "a732ac23ee040046a31fa6fc78d8993e07a3a1d22bf46dd6b77dbdcd6f0e9922",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longyinstudio-devcrate-v0.6.0/devcrate_0.6.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longyinstudio-devcrate-v0.6.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
         "windows"
       ]
     },
