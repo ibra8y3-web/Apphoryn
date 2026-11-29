@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:05:27.194570+00:00",
+  "generated_at": "2026-11-29T18:10:09.420591+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -39259,7 +39259,76 @@
     {
       "id": "kylebolton-exiter",
       "slug": "kylebolton-exiter",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "de40d8944c29dbcbdceeededf2f86cca716c7dcceca4160543cb1b41d778079d",
+          "filename": "Exiter-0.4.4-linux-amd64.deb",
+          "original_filename": "Exiter-0.4.4-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.4.4",
+          "size_bytes": 100904080,
+          "sha256": "de40d8944c29dbcbdceeededf2f86cca716c7dcceca4160543cb1b41d778079d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kylebolton-exiter-v0.4.4/Exiter-0.4.4-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kylebolton-exiter-v0.4.4"
+        },
+        {
+          "id": "09424c138cfd5cf96ccfb9ae96e52a46de84e30601d6cc836926edc4cb7d7def",
+          "filename": "Exiter-0.4.4-linux-x86_64.AppImage",
+          "original_filename": "Exiter-0.4.4-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.4.4",
+          "size_bytes": 126470180,
+          "sha256": "09424c138cfd5cf96ccfb9ae96e52a46de84e30601d6cc836926edc4cb7d7def",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kylebolton-exiter-v0.4.4/Exiter-0.4.4-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kylebolton-exiter-v0.4.4"
+        },
+        {
+          "id": "da7f4ebdb3b67bb46a0fd21d9a88f813da6068cb110f2984c14a0f8b76843d7c",
+          "filename": "Exiter-0.4.4-mac-universal.dmg",
+          "original_filename": "Exiter-0.4.4-mac-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.4.4",
+          "size_bytes": 231583200,
+          "sha256": "da7f4ebdb3b67bb46a0fd21d9a88f813da6068cb110f2984c14a0f8b76843d7c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kylebolton-exiter-v0.4.4/Exiter-0.4.4-mac-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kylebolton-exiter-v0.4.4"
+        },
+        {
+          "id": "6388a01247740af9fdfab69dfe9457b66adc15a694956858e448645d632fb32e",
+          "filename": "Exiter-0.4.4-win-x64.exe",
+          "original_filename": "Exiter-0.4.4-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.4.4",
+          "size_bytes": 112395880,
+          "sha256": "6388a01247740af9fdfab69dfe9457b66adc15a694956858e448645d632fb32e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kylebolton-exiter-v0.4.4/Exiter-0.4.4-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kylebolton-exiter-v0.4.4"
+        }
+      ],
       "name": "Exiter",
       "summary": "A quiet, fast desktop client for X: shadcn-inspired design, command palette, settings, and auto-updates.",
       "description": "A quiet, fast desktop client for X: shadcn-inspired design, command palette, settings, and auto-updates.",
@@ -39276,7 +39345,7 @@
       "icon_url": "https://raw.githubusercontent.com/kylebolton/Exiter/main/assets/icon.png",
       "repository_url": "https://github.com/kylebolton/Exiter",
       "github_repo_id": "1415848400",
-      "source_updated_at": "2026-11-04T20:47:19Z",
+      "source_updated_at": "2026-11-29T15:46:40Z",
       "homepage_url": "https://github.com/kylebolton/Exiter",
       "owner": "kylebolton",
       "default_branch": "main",
@@ -39300,8 +39369,12 @@
       ],
       "latest_version": "v0.4.4",
       "release_url": "https://github.com/kylebolton/Exiter/releases/tag/v0.4.4",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "1fda887246527e2d480a9661606b1ab2888eae0f",
@@ -39313,7 +39386,9 @@
           "requested_at": "2026-11-28T22:09:51.130096+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kylebolton-exiter-v0.4.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kylebolton-exiter-v0.4.4/THIRD-PARTY-NOTICE-kylebolton-exiter.txt"
     },
     {
       "id": "samsmith-msft-ez-azfw-manager",
