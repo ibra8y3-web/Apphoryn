@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T03:34:35.224658+00:00",
+  "generated_at": "2026-11-29T03:35:05.916254+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -120764,7 +120764,7 @@
       "homepage_url": "https://github.com/A21-devs/Virtual-Machine-Manager/wiki",
       "owner": "A21-devs",
       "default_branch": "main",
-      "source_commit_sha": "124ff4e7f9b73e45124f3d6abd1bb4dc905ec4e1",
+      "source_commit_sha": "6d8f363fb6dfcd46107084ec5658153048fb1b06",
       "license_text": "MIT License\n\nCopyright (c) 2026 Ari\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -120789,10 +120789,10 @@
         "whpx",
         "windows"
       ],
-      "latest_version": "v0.3.0",
-      "release_url": "https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.3.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-a21-devs-virtual-machine-manager-v0.3.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-a21-devs-virtual-machine-manager-v0.3.0/THIRD-PARTY-NOTICE-a21-devs-virtual-machine-manager.txt",
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-a21-devs-virtual-machine-manager-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-a21-devs-virtual-machine-manager-v0.4.0/THIRD-PARTY-NOTICE-a21-devs-virtual-machine-manager.txt",
       "artifacts": [
         {
           "id": "fb789a0936584ac2fd454d499c6fb6bf5cb16cc96c8970fcf8021a5fe10edc4f",
@@ -120827,6 +120827,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-a21-devs-virtual-machine-manager-v0.3.0/Virtual-Machine-Manager-Setup-0.3.0.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-a21-devs-virtual-machine-manager-v0.3.0"
+        },
+        {
+          "id": "5184e26572fa93c4654fb98c9ebc479ad0073dc37e27db4d467798433171e2d4",
+          "filename": "Virtual-Machine-Manager-Setup-0.4.0.exe",
+          "original_filename": "Virtual-Machine-Manager-Setup-0.4.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.4.0",
+          "size_bytes": 123852731,
+          "sha256": "5184e26572fa93c4654fb98c9ebc479ad0073dc37e27db4d467798433171e2d4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-a21-devs-virtual-machine-manager-v0.4.0/Virtual-Machine-Manager-Setup-0.4.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-a21-devs-virtual-machine-manager-v0.4.0"
         }
       ],
       "platforms": [
