@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:54:17.969688+00:00",
+  "generated_at": "2026-11-29T20:54:53.123793+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -142025,6 +142025,75 @@
           "requested_at": "2026-11-29T18:23:54.512854+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "alenj0x1-translay",
+      "slug": "alenj0x1-translay",
+      "name": "translay",
+      "summary": "Translate and dub videos from English to Spanish with each speaker's own voice, on your own PC. Windows desktop app with installer.",
+      "description": "Translate and dub videos from English to Spanish with each speaker's own voice, on your own PC. Windows desktop app with installer.",
+      "translations": {
+        "en": {
+          "summary": "Translate and dub videos from English to Spanish with each speaker's own voice, on your own PC. Windows desktop app with installer.",
+          "description": "Translate and dub videos from English to Spanish with each speaker's own voice, on your own PC. Windows desktop app with installer."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/alenj0x1/translay/main/desktop/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/alenj0x1/translay",
+      "github_repo_id": "1433907937",
+      "source_updated_at": "2026-11-09T02:35:35Z",
+      "homepage_url": "https://alenj0x1.github.io/translay/",
+      "owner": "alenj0x1",
+      "default_branch": "main",
+      "source_commit_sha": "c553d99b0be75a6cd3ed0d4f2ac3700076aa10d5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 alenj0x1\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "dubbing",
+        "spanish",
+        "tauri",
+        "video-translation",
+        "voice-cloning",
+        "whisper"
+      ],
+      "latest_version": "v1.15.0",
+      "release_url": "https://github.com/alenj0x1/translay/releases/tag/v1.15.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alenj0x1-translay-v1.15.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alenj0x1-translay-v1.15.0/THIRD-PARTY-NOTICE-alenj0x1-translay.txt",
+      "artifacts": [
+        {
+          "id": "9c4bd8150ca9bb1c6392ab6ce35b41282b0d6e6b891eab68b686b39fc1592837",
+          "filename": "Translay_1.15.0_x64-setup.exe",
+          "original_filename": "Translay_1.15.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.15.0",
+          "size_bytes": 124322396,
+          "sha256": "9c4bd8150ca9bb1c6392ab6ce35b41282b0d6e6b891eab68b686b39fc1592837",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alenj0x1-translay-v1.15.0/Translay_1.15.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alenj0x1-translay-v1.15.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
