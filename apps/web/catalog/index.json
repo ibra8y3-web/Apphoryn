@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:39:17.657290+00:00",
+  "generated_at": "2026-11-29T17:39:59.021318+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56923,7 +56923,59 @@
     {
       "id": "fmadore-kalamu",
       "slug": "fmadore-kalamu",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "eeb6d5285e407ec1ed7f1810097462d5015bca7e06c6f0031695d4ef75c60540",
+          "filename": "Kalamu_1.11.0_aarch64.dmg",
+          "original_filename": "Kalamu_1.11.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.11.0",
+          "size_bytes": 41255015,
+          "sha256": "eeb6d5285e407ec1ed7f1810097462d5015bca7e06c6f0031695d4ef75c60540",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fmadore-kalamu-v1.11.0/Kalamu_1.11.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fmadore-kalamu-v1.11.0"
+        },
+        {
+          "id": "a5aa51e6e1b5aa05abe71f69f384e8a5d89212de3226d11c544ec96920942a7c",
+          "filename": "Kalamu_1.11.0_arm64-setup.exe",
+          "original_filename": "Kalamu_1.11.0_arm64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v1.11.0",
+          "size_bytes": 45893659,
+          "sha256": "a5aa51e6e1b5aa05abe71f69f384e8a5d89212de3226d11c544ec96920942a7c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fmadore-kalamu-v1.11.0/Kalamu_1.11.0_arm64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fmadore-kalamu-v1.11.0"
+        },
+        {
+          "id": "cae10cb18c7c16b58a11d553499c17a6087f4811a94ac2451b01bf58ff15b7ce",
+          "filename": "Kalamu_1.11.0_x64-setup.exe",
+          "original_filename": "Kalamu_1.11.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.11.0",
+          "size_bytes": 47260679,
+          "sha256": "cae10cb18c7c16b58a11d553499c17a6087f4811a94ac2451b01bf58ff15b7ce",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fmadore-kalamu-v1.11.0/Kalamu_1.11.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fmadore-kalamu-v1.11.0"
+        }
+      ],
       "name": "Kalamu",
       "summary": "Desktop app for researchers on Windows and macOS: read scanned and handwritten documents, transcribe interviews and analyse texts with Gemini, OpenAI, Claude or Mistral, or offline with Whisper. Every result checked against its source.",
       "description": "Desktop app for researchers on Windows and macOS: read scanned and handwritten documents, transcribe interviews and analyse texts with Gemini, OpenAI, Claude or Mistral, or offline with Whisper. Every result checked against its source.",
@@ -56944,7 +56996,7 @@
       "homepage_url": "http://kalamu.frederickmadore.com/",
       "owner": "fmadore",
       "default_branch": "main",
-      "source_commit_sha": "68ca2a7256da297e65189595760353a5804746e6",
+      "source_commit_sha": "d266d4586251ea14621f9520eef1c469cfee29ca",
       "license_text": "MIT License\n\nCopyright (c) 2026 Frédérick Madore\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -56977,8 +57029,13 @@
       ],
       "latest_version": "v1.11.0",
       "release_url": "https://github.com/fmadore/Kalamu/releases/tag/v1.11.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fmadore-kalamu-v1.11.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fmadore-kalamu-v1.11.0/THIRD-PARTY-NOTICE-fmadore-kalamu.txt"
     },
     {
       "id": "hafgit99-kalderashield",
