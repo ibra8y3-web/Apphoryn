@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:35:45.121796+00:00",
+  "generated_at": "2026-11-29T23:39:36.450588+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -120332,6 +120332,105 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "claimy17-portablemc-gui",
+      "slug": "claimy17-portablemc-gui",
+      "name": "PortableMC-GUI",
+      "summary": "Lightweight, native GUI in pure C for PortableMC",
+      "description": "Lightweight, native GUI in pure C for PortableMC",
+      "translations": {
+        "en": {
+          "summary": "Lightweight, native GUI in pure C for PortableMC",
+          "description": "Lightweight, native GUI in pure C for PortableMC"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/claimy17/PortableMC-GUI/main/icon.png",
+      "repository_url": "https://github.com/claimy17/PortableMC-GUI",
+      "github_repo_id": "1457090230",
+      "source_updated_at": "2026-11-20T18:06:42Z",
+      "homepage_url": null,
+      "owner": "claimy17",
+      "default_branch": "main",
+      "source_commit_sha": "e8dac07513a1cf39d59447057ef605891e0b1c4d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Seby17S\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "animaitons",
+        "c",
+        "fabric",
+        "gui",
+        "lightwight",
+        "linux",
+        "linux-app",
+        "macos",
+        "macos-app",
+        "macos-big-sur",
+        "macos-bigsur",
+        "minecraft",
+        "minecraft-launcher-open-source-gplv3",
+        "mod-loader",
+        "native-gui",
+        "offline-launcher",
+        "portablemc",
+        "win32",
+        "windows",
+        "windows-11"
+      ],
+      "latest_version": "v.1.3.3",
+      "release_url": "https://github.com/claimy17/PortableMC-GUI/releases/tag/v.1.3.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-claimy17-portablemc-gui-v.1.3.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-claimy17-portablemc-gui-v.1.3.3/THIRD-PARTY-NOTICE-claimy17-portablemc-gui.txt",
+      "artifacts": [
+        {
+          "id": "0ef5caf0f536902f4882c57a2177afe59869d3ca3f19368fd76e566f00c28699",
+          "filename": "PortableMC-GUI.exe",
+          "original_filename": "PortableMC-GUI.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v.1.3.3",
+          "size_bytes": 206848,
+          "sha256": "0ef5caf0f536902f4882c57a2177afe59869d3ca3f19368fd76e566f00c28699",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-claimy17-portablemc-gui-v.1.3.3/PortableMC-GUI.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-claimy17-portablemc-gui-v.1.3.3"
+        },
+        {
+          "id": "b2e8ff62768456a902a3aa6942d17c86b92669dd9d031ddbeb59c112980780f0",
+          "filename": "PortableMC-Setup-v1.3.3.exe",
+          "original_filename": "PortableMC-Setup-v1.3.3.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v.1.3.3",
+          "size_bytes": 9425768,
+          "sha256": "b2e8ff62768456a902a3aa6942d17c86b92669dd9d031ddbeb59c112980780f0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-claimy17-portablemc-gui-v.1.3.3/PortableMC-Setup-v1.3.3.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-claimy17-portablemc-gui-v.1.3.3"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
