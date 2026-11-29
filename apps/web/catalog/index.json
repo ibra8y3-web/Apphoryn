@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:00:05.518460+00:00",
+  "generated_at": "2026-11-29T18:00:34.334951+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -138563,6 +138563,129 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "arixbit-xiaomu-desktop",
+      "slug": "arixbit-xiaomu-desktop",
+      "name": "xiaomu-desktop",
+      "summary": "小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。",
+      "description": "小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。",
+      "translations": {
+        "en": {
+          "summary": "小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。",
+          "description": "小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/arixbit/xiaomu-desktop/main/resources/icon.png",
+      "repository_url": "https://github.com/arixbit/xiaomu-desktop",
+      "github_repo_id": "1453737581",
+      "source_updated_at": "2026-11-29T13:02:10Z",
+      "homepage_url": "https://arixbit.github.io/xiaomu-desktop/",
+      "owner": "arixbit",
+      "default_branch": "main",
+      "source_commit_sha": "2872d7b8e4e7052daa84e28c7c86251693d2a18a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 arixbit\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "danmaku",
+        "desktop-app",
+        "go",
+        "iptv",
+        "macos-windows-tvbox",
+        "media-player",
+        "mygo",
+        "tvbox",
+        "video-player"
+      ],
+      "latest_version": "v0.10.2",
+      "release_url": "https://github.com/arixbit/xiaomu-desktop/releases/tag/v0.10.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arixbit-xiaomu-desktop-v0.10.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arixbit-xiaomu-desktop-v0.10.2/THIRD-PARTY-NOTICE-arixbit-xiaomu-desktop.txt",
+      "artifacts": [
+        {
+          "id": "339f70350d7ccfedb3b14c780533cd0d5b38915337a981c8d6d4217bd885ea8a",
+          "filename": "xiaomu-0.10.2-amd64.dmg",
+          "original_filename": "xiaomu-0.10.2-amd64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.10.2",
+          "size_bytes": 20500480,
+          "sha256": "339f70350d7ccfedb3b14c780533cd0d5b38915337a981c8d6d4217bd885ea8a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arixbit-xiaomu-desktop-v0.10.2/xiaomu-0.10.2-amd64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arixbit-xiaomu-desktop-v0.10.2"
+        },
+        {
+          "id": "3700940ce9bdc24a3ff0c6f2db5726222358ffaab2fbfc3bfcaf11557a35943a",
+          "filename": "xiaomu-0.10.2-arm64.dmg",
+          "original_filename": "xiaomu-0.10.2-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.10.2",
+          "size_bytes": 17184256,
+          "sha256": "3700940ce9bdc24a3ff0c6f2db5726222358ffaab2fbfc3bfcaf11557a35943a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arixbit-xiaomu-desktop-v0.10.2/xiaomu-0.10.2-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arixbit-xiaomu-desktop-v0.10.2"
+        },
+        {
+          "id": "3ac6b13445dd5b9f26280044a48c225fabe78624ceb661021e30320f2829b2e3",
+          "filename": "xiaomu-setup-0.10.2-amd64.exe",
+          "original_filename": "xiaomu-setup-0.10.2-amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.10.2",
+          "size_bytes": 19696608,
+          "sha256": "3ac6b13445dd5b9f26280044a48c225fabe78624ceb661021e30320f2829b2e3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arixbit-xiaomu-desktop-v0.10.2/xiaomu-setup-0.10.2-amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arixbit-xiaomu-desktop-v0.10.2"
+        },
+        {
+          "id": "ab314fa36651ab469fe5f98b72f303ef828a2dfab2a2fe17c1590b9a81550400",
+          "filename": "xiaomu-setup-0.10.2-arm64.exe",
+          "original_filename": "xiaomu-setup-0.10.2-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v0.10.2",
+          "size_bytes": 16979012,
+          "sha256": "ab314fa36651ab469fe5f98b72f303ef828a2dfab2a2fe17c1590b9a81550400",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arixbit-xiaomu-desktop-v0.10.2/xiaomu-setup-0.10.2-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arixbit-xiaomu-desktop-v0.10.2"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
