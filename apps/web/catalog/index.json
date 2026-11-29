@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:57:17.325210+00:00",
+  "generated_at": "2026-11-29T16:57:55.963695+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -81703,7 +81703,76 @@
     {
       "id": "zuixi-oh-my-md",
       "slug": "zuixi-oh-my-md",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "aa0027620f6f108d1a4b5c94662f32b545805809500caa27e9875a9f1e7a6962",
+          "filename": "oh-my-md_0.1.6_amd64.AppImage",
+          "original_filename": "oh-my-md_0.1.6_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.6",
+          "size_bytes": 89926136,
+          "sha256": "aa0027620f6f108d1a4b5c94662f32b545805809500caa27e9875a9f1e7a6962",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zuixi-oh-my-md-v0.1.6/oh-my-md_0.1.6_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zuixi-oh-my-md-v0.1.6"
+        },
+        {
+          "id": "7d43533888d14c1998ef451fddb0293a8972c1259d3516471e99858e5c510019",
+          "filename": "oh-my-md_0.1.6_amd64.deb",
+          "original_filename": "oh-my-md_0.1.6_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.6",
+          "size_bytes": 12231898,
+          "sha256": "7d43533888d14c1998ef451fddb0293a8972c1259d3516471e99858e5c510019",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zuixi-oh-my-md-v0.1.6/oh-my-md_0.1.6_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zuixi-oh-my-md-v0.1.6"
+        },
+        {
+          "id": "cdb7360032923784f7f8b4da57fbfbddfe45eac783a1ce5433edc0cb0d6c2c14",
+          "filename": "oh-my-md_0.1.6_universal.dmg",
+          "original_filename": "oh-my-md_0.1.6_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.1.6",
+          "size_bytes": 22334270,
+          "sha256": "cdb7360032923784f7f8b4da57fbfbddfe45eac783a1ce5433edc0cb0d6c2c14",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zuixi-oh-my-md-v0.1.6/oh-my-md_0.1.6_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zuixi-oh-my-md-v0.1.6"
+        },
+        {
+          "id": "d10d114dff36420a017241ead3f7295263f09cee4835849377f7fae95fc1739a",
+          "filename": "oh-my-md_0.1.6_x64-setup.exe",
+          "original_filename": "oh-my-md_0.1.6_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.6",
+          "size_bytes": 7745914,
+          "sha256": "d10d114dff36420a017241ead3f7295263f09cee4835849377f7fae95fc1739a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zuixi-oh-my-md-v0.1.6/oh-my-md_0.1.6_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zuixi-oh-my-md-v0.1.6"
+        }
+      ],
       "name": "oh-my-md",
       "summary": "Free, open-source Markdown editor with true live preview — stays fast on 100k+ line documents. Tauri 2 + CodeMirror 6.",
       "description": "Free, open-source Markdown editor with true live preview — stays fast on 100k+ line documents. Tauri 2 + CodeMirror 6.",
@@ -81749,8 +81818,14 @@
       ],
       "latest_version": "v0.1.6",
       "release_url": "https://github.com/Zuixi/oh-my-md/releases/tag/v0.1.6",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zuixi-oh-my-md-v0.1.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zuixi-oh-my-md-v0.1.6/THIRD-PARTY-NOTICE-zuixi-oh-my-md.txt"
     },
     {
       "id": "ohtia-ohtia",
