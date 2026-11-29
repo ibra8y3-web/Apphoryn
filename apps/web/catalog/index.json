@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:02:44.760409+00:00",
+  "generated_at": "2026-11-29T21:03:12.380646+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -79113,6 +79113,82 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "xzktotobro1-ui-media-compilator-master",
+      "slug": "xzktotobro1-ui-media-compilator-master",
+      "name": "media-compilator-master",
+      "summary": "Offline local video studio: RIFE 60/120 FPS, Real-ESRGAN AI Upscale, Whisper.cpp Subtitles, Exact Target Size & AV1/VVC (Tauri 2 + Rust + React)",
+      "description": "Offline local video studio: RIFE 60/120 FPS, Real-ESRGAN AI Upscale, Whisper.cpp Subtitles, Exact Target Size & AV1/VVC (Tauri 2 + Rust + React)",
+      "translations": {
+        "en": {
+          "summary": "Offline local video studio: RIFE 60/120 FPS, Real-ESRGAN AI Upscale, Whisper.cpp Subtitles, Exact Target Size & AV1/VVC (Tauri 2 + Rust + React)",
+          "description": "Offline local video studio: RIFE 60/120 FPS, Real-ESRGAN AI Upscale, Whisper.cpp Subtitles, Exact Target Size & AV1/VVC (Tauri 2 + Rust + React)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/xzktotobro1-ui/media-compilator-master/main/rtx-media-master/src/assets/logo.png",
+      "repository_url": "https://github.com/xzktotobro1-ui/media-compilator-master",
+      "github_repo_id": "1470957410",
+      "source_updated_at": "2026-11-29T16:43:19Z",
+      "homepage_url": null,
+      "owner": "xzktotobro1-ui",
+      "default_branch": "main",
+      "source_commit_sha": "83f281c8d4737f0f107ec5a42037dffab3461518",
+      "license_text": "MIT License\n\nCopyright (c) 2026 x_kitaikuyo_x\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "av1",
+        "ffmpeg",
+        "novator-edition",
+        "react",
+        "real-esrgan",
+        "rife",
+        "rust",
+        "subtitles",
+        "tauri",
+        "upscaling",
+        "video-transcoding",
+        "vvc",
+        "whisper-cpp",
+        "windows"
+      ],
+      "latest_version": "v4.2.3",
+      "release_url": "https://github.com/xzktotobro1-ui/media-compilator-master/releases/tag/v4.2.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xzktotobro1-ui-media-compilator-master-v4.2.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xzktotobro1-ui-media-compilator-master-v4.2.3/THIRD-PARTY-NOTICE-xzktotobro1-ui-media-compilator-master.txt",
+      "artifacts": [
+        {
+          "id": "58cdb174272e2942ee1d73cee22bcb384e58857c0352c6e63f5677b43bda2a68",
+          "filename": "RTX.Media.Master.v4.2.3.Novator.Edition_4.2.3_x64-setup.exe",
+          "original_filename": "RTX.Media.Master.v4.2.3.Novator.Edition_4.2.3_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v4.2.3",
+          "size_bytes": 108137851,
+          "sha256": "58cdb174272e2942ee1d73cee22bcb384e58857c0352c6e63f5677b43bda2a68",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xzktotobro1-ui-media-compilator-master-v4.2.3/RTX.Media.Master.v4.2.3.Novator.Edition_4.2.3_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xzktotobro1-ui-media-compilator-master-v4.2.3"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
