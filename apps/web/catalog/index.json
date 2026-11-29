@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:05:50.643146+00:00",
+  "generated_at": "2026-11-29T19:06:26.996357+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -27170,6 +27170,115 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "i098-codex-gpui",
+      "slug": "i098-codex-gpui",
+      "name": "codex-gpui",
+      "summary": "Codex Desktop in Rust: a native, fast, lightweight GPUI port of OpenAI Codex for macOS and Linux - WIP",
+      "description": "Codex Desktop in Rust: a native, fast, lightweight GPUI port of OpenAI Codex for macOS and Linux - WIP",
+      "translations": {
+        "en": {
+          "summary": "Codex Desktop in Rust: a native, fast, lightweight GPUI port of OpenAI Codex for macOS and Linux - WIP",
+          "description": "Codex Desktop in Rust: a native, fast, lightweight GPUI port of OpenAI Codex for macOS and Linux - WIP"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/i098/codex-gpui/main/assets/icons/codex-logo.svg",
+      "repository_url": "https://github.com/i098/codex-gpui",
+      "github_repo_id": "1420163660",
+      "source_updated_at": "2026-11-25T06:41:30Z",
+      "homepage_url": "https://github.com/i098/codex-gpui/releases/latest",
+      "owner": "i098",
+      "default_branch": "main",
+      "source_commit_sha": "18a2caf83c93ecd67bcd9065395d3089d1280812",
+      "license_text": "MIT License\n\nCopyright (c) 2026 codex-gpui contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai-coding-agent",
+        "codex",
+        "codex-desktop",
+        "coding-agent",
+        "desktop-app",
+        "gpui",
+        "linux",
+        "macos",
+        "native-app",
+        "openai",
+        "openai-codex",
+        "rust"
+      ],
+      "latest_version": "v0.1.5",
+      "release_url": "https://github.com/i098/codex-gpui/releases/tag/v0.1.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-i098-codex-gpui-v0.1.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-i098-codex-gpui-v0.1.5/THIRD-PARTY-NOTICE-i098-codex-gpui.txt",
+      "artifacts": [
+        {
+          "id": "76be0585fedf30983d0633e39c04553aa899a4e7ba9a73efffda172696c31c7d",
+          "filename": "codex-gpui-0.1.5-linux-amd64.deb",
+          "original_filename": "codex-gpui-0.1.5-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.5",
+          "size_bytes": 56595010,
+          "sha256": "76be0585fedf30983d0633e39c04553aa899a4e7ba9a73efffda172696c31c7d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-i098-codex-gpui-v0.1.5/codex-gpui-0.1.5-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-i098-codex-gpui-v0.1.5"
+        },
+        {
+          "id": "5a298a738b63550ce1be93988fc03bf50051bf832b758f46e0a9dbd463911cde",
+          "filename": "codex-gpui-0.1.5-macos-arm64.dmg",
+          "original_filename": "codex-gpui-0.1.5-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.5",
+          "size_bytes": 65445448,
+          "sha256": "5a298a738b63550ce1be93988fc03bf50051bf832b758f46e0a9dbd463911cde",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-i098-codex-gpui-v0.1.5/codex-gpui-0.1.5-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-i098-codex-gpui-v0.1.5"
+        },
+        {
+          "id": "49ad7623af9f6f7ebc51e259d4e15152b98d35ac7a3fb982fda2fc6688894ebd",
+          "filename": "codex-gpui-0.1.5-x86_64.AppImage",
+          "original_filename": "codex-gpui-0.1.5-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.5",
+          "size_bytes": 63638008,
+          "sha256": "49ad7623af9f6f7ebc51e259d4e15152b98d35ac7a3fb982fda2fc6688894ebd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-i098-codex-gpui-v0.1.5/codex-gpui-0.1.5-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-i098-codex-gpui-v0.1.5"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos"
+      ]
     },
     {
       "id": "x4nth055-codingfleet-desktop",
