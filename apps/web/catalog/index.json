@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:21:45.150713+00:00",
+  "generated_at": "2026-11-29T12:22:15.596973+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -44095,7 +44095,25 @@
     {
       "id": "shadijhade-glint",
       "slug": "shadijhade-glint",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "297dff5780da8a68d09fa98accfd6cf561b639f4572434f6b51d11f02aee4971",
+          "filename": "Glint-setup.exe",
+          "original_filename": "Glint-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.18.2",
+          "size_bytes": 25007774,
+          "sha256": "297dff5780da8a68d09fa98accfd6cf561b639f4572434f6b51d11f02aee4971",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shadijhade-glint-v0.18.2/Glint-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shadijhade-glint-v0.18.2"
+        }
+      ],
       "name": "glint",
       "summary": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, live folders for archives and Git commits, tabs, dual pane and a disk-usage map. Pure Rust",
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, live folders for archives and Git commits, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
@@ -44112,7 +44130,7 @@
       "icon_url": "https://raw.githubusercontent.com/shadijhade/glint/master/crates/glint/msix/icon.png",
       "repository_url": "https://github.com/shadijhade/glint",
       "github_repo_id": "1101881427",
-      "source_updated_at": "2026-11-28T17:11:24Z",
+      "source_updated_at": "2026-11-29T09:19:26Z",
       "homepage_url": "https://glint.rafd.tech/",
       "owner": "shadijhade",
       "default_branch": "master",
@@ -44149,8 +44167,12 @@
       ],
       "latest_version": "v0.18.2",
       "release_url": "https://github.com/shadijhade/glint/releases/tag/v0.18.2",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shadijhade-glint-v0.18.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shadijhade-glint-v0.18.2/THIRD-PARTY-NOTICE-shadijhade-glint.txt"
     },
     {
       "id": "shazamifius-glucosegit",
