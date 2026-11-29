@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:43:53.878180+00:00",
+  "generated_at": "2026-11-29T17:44:23.780315+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -20324,6 +20324,100 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vullki-capstan-v1.5.1",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vullki-capstan-v1.5.1/THIRD-PARTY-NOTICE-vullki-capstan.txt"
+    },
+    {
+      "id": "catzuudon-captura",
+      "slug": "catzuudon-captura",
+      "name": "captura",
+      "summary": "Free, open-source screenshot tool with annotation and built-in on-device OCR for macOS, Windows and Linux.",
+      "description": "Free, open-source screenshot tool with annotation and built-in on-device OCR for macOS, Windows and Linux.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source screenshot tool with annotation and built-in on-device OCR for macOS, Windows and Linux.",
+          "description": "Free, open-source screenshot tool with annotation and built-in on-device OCR for macOS, Windows and Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/catzuudon/captura/main/assets/icon.svg",
+      "repository_url": "https://github.com/catzuudon/captura",
+      "github_repo_id": "1273859625",
+      "source_updated_at": "2026-11-12T13:47:15Z",
+      "homepage_url": "https://catzuudon.github.io/captura/",
+      "owner": "catzuudon",
+      "default_branch": "main",
+      "source_commit_sha": "57e8f0ecc78f031229a443a01f8e4a135bd04cb5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 catzuudon\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "annotation",
+        "desktop-app",
+        "linux",
+        "macos",
+        "ocr",
+        "open-source",
+        "pyqt6",
+        "python",
+        "screen-capture",
+        "screenshot",
+        "screenshot-annotation",
+        "screenshot-tool",
+        "tesseract",
+        "windows"
+      ],
+      "latest_version": "v1.1.4",
+      "release_url": "https://github.com/catzuudon/captura/releases/tag/v1.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-catzuudon-captura-v1.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-catzuudon-captura-v1.1.4/THIRD-PARTY-NOTICE-catzuudon-captura.txt",
+      "artifacts": [
+        {
+          "id": "2ac103dab26a862e45a4615a4cf4d2acc6f96e1a5d4e87af538076508623ea60",
+          "filename": "Captura-1.1.4-macos.dmg",
+          "original_filename": "Captura-1.1.4-macos.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.1.4",
+          "size_bytes": 52373745,
+          "sha256": "2ac103dab26a862e45a4615a4cf4d2acc6f96e1a5d4e87af538076508623ea60",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-catzuudon-captura-v1.1.4/Captura-1.1.4-macos.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-catzuudon-captura-v1.1.4"
+        },
+        {
+          "id": "298e4a1d57f6987a956124f9a583615c06bb201e1081dbcc805f07abda811ad2",
+          "filename": "Captura-1.1.4-windows-setup.exe",
+          "original_filename": "Captura-1.1.4-windows-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.1.4",
+          "size_bytes": 87069667,
+          "sha256": "298e4a1d57f6987a956124f9a583615c06bb201e1081dbcc805f07abda811ad2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-catzuudon-captura-v1.1.4/Captura-1.1.4-windows-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-catzuudon-captura-v1.1.4"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ]
     },
     {
       "id": "jocmp-capyreader",
