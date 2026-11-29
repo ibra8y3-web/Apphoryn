@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:20:10.612237+00:00",
+  "generated_at": "2026-11-29T11:21:03.098938+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -81154,6 +81154,23 @@
           "signature_status": "not_checked",
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-teydra-openautark-v0.3.22/autark-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-teydra-openautark-v0.3.22"
+        },
+        {
+          "id": "806706e5ca3523d0dfa3d6df5acd996396991df62ce3b168c9807f4df4a8f0bc",
+          "filename": "autark-mac-universal.dmg",
+          "original_filename": "autark-mac-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.3.22",
+          "size_bytes": 272242489,
+          "sha256": "806706e5ca3523d0dfa3d6df5acd996396991df62ce3b168c9807f4df4a8f0bc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-teydra-openautark-v0.3.22/autark-mac-universal.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-teydra-openautark-v0.3.22"
         }
       ],
