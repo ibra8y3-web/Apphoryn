@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:04:23.634305+00:00",
+  "generated_at": "2026-11-29T23:04:48.084284+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110097,6 +110097,77 @@
       "platforms": [
         "android",
         "linux"
+      ]
+    },
+    {
+      "id": "mehmetbulut-369-pdf-distiller",
+      "slug": "mehmetbulut-369-pdf-distiller",
+      "name": "pdf-distiller",
+      "summary": "Print the slides, not the ink. A small desktop app that removes dark backgrounds, repeated logos and big photos from lecture PDFs before you print. You decide what stays, the text stays sharp, and your file never leaves your computer.",
+      "description": "Print the slides, not the ink. A small desktop app that removes dark backgrounds, repeated logos and big photos from lecture PDFs before you print. You decide what stays, the text stays sharp, and your file never leaves your computer.",
+      "translations": {
+        "en": {
+          "summary": "Print the slides, not the ink. A small desktop app that removes dark backgrounds, repeated logos and big photos from lecture PDFs before you print. You decide what stays, the text stays sharp, and your file never leaves your computer.",
+          "description": "Print the slides, not the ink. A small desktop app that removes dark backgrounds, repeated logos and big photos from lecture PDFs before you print. You decide what stays, the text stays sharp, and your file never leaves your computer."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mehmetbulut-369/pdf-distiller/main/app/static/logo.svg",
+      "repository_url": "https://github.com/mehmetbulut-369/pdf-distiller",
+      "github_repo_id": "1476029101",
+      "source_updated_at": "2026-11-28T22:29:15Z",
+      "homepage_url": null,
+      "owner": "mehmetbulut-369",
+      "default_branch": "main",
+      "source_commit_sha": "fb4487cbffe9464dd5831818d318fca2b7a0650c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 mehmetbulut-369\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "ink-saving",
+        "lecture-slides",
+        "offline",
+        "pdf",
+        "printing",
+        "python",
+        "students",
+        "sustainability"
+      ],
+      "latest_version": "v0.5.0",
+      "release_url": "https://github.com/mehmetbulut-369/pdf-distiller/releases/tag/v0.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mehmetbulut-369-pdf-distiller-v0.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mehmetbulut-369-pdf-distiller-v0.5.0/THIRD-PARTY-NOTICE-mehmetbulut-369-pdf-distiller.txt",
+      "artifacts": [
+        {
+          "id": "911cd853a691636aa3b5eceb30948d956e529279d8057784c5d5b1e79907696d",
+          "filename": "PDF-Distiller-macOS.dmg",
+          "original_filename": "PDF-Distiller-macOS.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.5.0",
+          "size_bytes": 40041521,
+          "sha256": "911cd853a691636aa3b5eceb30948d956e529279d8057784c5d5b1e79907696d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mehmetbulut-369-pdf-distiller-v0.5.0/PDF-Distiller-macOS.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mehmetbulut-369-pdf-distiller-v0.5.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
