@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:44:59.831763+00:00",
+  "generated_at": "2026-11-29T17:49:10.322636+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -1363,6 +1363,97 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "alegzandr-acta",
+      "slug": "alegzandr-acta",
+      "name": "acta",
+      "summary": "The project tracker you and Claude Code share: you see where the work stands, Claude Code starts every session already knowing it. Local-first, encrypted. Rust + GPUI. Alpha.",
+      "description": "The project tracker you and Claude Code share: you see where the work stands, Claude Code starts every session already knowing it. Local-first, encrypted. Rust + GPUI. Alpha.",
+      "translations": {
+        "en": {
+          "summary": "The project tracker you and Claude Code share: you see where the work stands, Claude Code starts every session already knowing it. Local-first, encrypted. Rust + GPUI. Alpha.",
+          "description": "The project tracker you and Claude Code share: you see where the work stands, Claude Code starts every session already knowing it. Local-first, encrypted. Rust + GPUI. Alpha."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/9631555?v=4",
+      "repository_url": "https://github.com/Alegzandr/acta",
+      "github_repo_id": "1465446704",
+      "source_updated_at": "2026-11-22T17:16:47Z",
+      "homepage_url": null,
+      "owner": "Alegzandr",
+      "default_branch": "main",
+      "source_commit_sha": "149869f68a37839806c975d1b2810b712cadf40f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Alegzandr\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "claude-code",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "gpui",
+        "knowledge-base",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "project-tracker",
+        "rust"
+      ],
+      "latest_version": "v0.5.0",
+      "release_url": "https://github.com/Alegzandr/acta/releases/tag/v0.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alegzandr-acta-v0.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alegzandr-acta-v0.5.0/THIRD-PARTY-NOTICE-alegzandr-acta.txt",
+      "artifacts": [
+        {
+          "id": "4cfae6d20b615e07d7c3d752ee85e6d899f0c3da3b930626ca32bd6fdf724e8c",
+          "filename": "Acta-linux-x64.AppImage",
+          "original_filename": "Acta-linux-x64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.5.0",
+          "size_bytes": 36866552,
+          "sha256": "4cfae6d20b615e07d7c3d752ee85e6d899f0c3da3b930626ca32bd6fdf724e8c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alegzandr-acta-v0.5.0/Acta-linux-x64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alegzandr-acta-v0.5.0"
+        },
+        {
+          "id": "64dc8c11afa905db3e6fc9b1725e111f0779abfbd9809f3f76d7da6c9bb2bdc8",
+          "filename": "Acta-win-x64-Setup.exe",
+          "original_filename": "Acta-win-x64-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.5.0",
+          "size_bytes": 34349911,
+          "sha256": "64dc8c11afa905db3e6fc9b1725e111f0779abfbd9809f3f76d7da6c9bb2bdc8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alegzandr-acta-v0.5.0/Acta-win-x64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alegzandr-acta-v0.5.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
