@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:13:31.971006+00:00",
+  "generated_at": "2026-11-29T20:14:11.605159+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -16526,6 +16526,74 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "bhorc-trading-co-bhorc-sda",
+      "slug": "bhorc-trading-co-bhorc-sda",
+      "name": "bhorc-sda",
+      "summary": "Open-source Steam Desktop Authenticator (SDA) for many accounts: Steam Guard codes, confirmations, per-account proxies and isolated browser profiles.",
+      "description": "Open-source Steam Desktop Authenticator (SDA) for many accounts: Steam Guard codes, confirmations, per-account proxies and isolated browser profiles.",
+      "translations": {
+        "en": {
+          "summary": "Open-source Steam Desktop Authenticator (SDA) for many accounts: Steam Guard codes, confirmations, per-account proxies and isolated browser profiles.",
+          "description": "Open-source Steam Desktop Authenticator (SDA) for many accounts: Steam Guard codes, confirmations, per-account proxies and isolated browser profiles."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/BHORC-Trading-CO/bhorc-sda/main/assets/icon.png",
+      "repository_url": "https://github.com/BHORC-Trading-CO/bhorc-sda",
+      "github_repo_id": "1446746313",
+      "source_updated_at": "2026-11-17T08:20:32Z",
+      "homepage_url": "https://t.me/BHORC_Trade",
+      "owner": "BHORC-Trading-CO",
+      "default_branch": "main",
+      "source_commit_sha": "feb0e5b095d4c73438c6ab6315518436c2864a2a",
+      "license_text": "MIT License\n\nCopyright (c) 2023 Mikhail Gladkikh (rawr111) and contributors\nCopyright (c) 2026 BHORC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "desktop-app",
+        "electron",
+        "proxy",
+        "steam",
+        "steam-authenticator",
+        "steam-guard"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/BHORC-Trading-CO/bhorc-sda/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bhorc-trading-co-bhorc-sda-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bhorc-trading-co-bhorc-sda-v1.1.0/THIRD-PARTY-NOTICE-bhorc-trading-co-bhorc-sda.txt",
+      "artifacts": [
+        {
+          "id": "2dc782ca138b19248272eb5c3a478b73dc5ccdbc7fa78673ea69b34e42450074",
+          "filename": "BHORC-SDA-v1.1.0-windows-x64-Setup.exe",
+          "original_filename": "BHORC-SDA-v1.1.0-windows-x64-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.1.0",
+          "size_bytes": 335229952,
+          "sha256": "2dc782ca138b19248272eb5c3a478b73dc5ccdbc7fa78673ea69b34e42450074",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bhorc-trading-co-bhorc-sda-v1.1.0/BHORC-SDA-v1.1.0-windows-x64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bhorc-trading-co-bhorc-sda-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
