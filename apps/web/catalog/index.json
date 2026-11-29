@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:40:24.703495+00:00",
+  "generated_at": "2026-11-29T23:40:53.078200+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -57588,6 +57588,87 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "whytry313-godot-manager",
+      "slug": "whytry313-godot-manager",
+      "name": "godot-manager",
+      "summary": "Manager for godot projects and godot versions",
+      "description": "Manager for godot projects and godot versions",
+      "translations": {
+        "en": {
+          "summary": "Manager for godot projects and godot versions",
+          "description": "Manager for godot projects and godot versions"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/whytry313/godot-manager/master/public/img/logo.png",
+      "repository_url": "https://github.com/whytry313/godot-manager",
+      "github_repo_id": "1082493851",
+      "source_updated_at": "2026-10-14T14:28:07Z",
+      "homepage_url": null,
+      "owner": "whytry313",
+      "default_branch": "master",
+      "source_commit_sha": "056d7e5d8ab3b8082cf8fbbaf8b7a7d9df24dc0a",
+      "license_text": "MIT License\n\nCopyright (c) 2025 WhyTry313\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "godot",
+        "linux-app"
+      ],
+      "latest_version": "1.3.01",
+      "release_url": "https://github.com/whytry313/godot-manager/releases/tag/1.3.01",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whytry313-godot-manager-1.3.01",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whytry313-godot-manager-1.3.01/THIRD-PARTY-NOTICE-whytry313-godot-manager.txt",
+      "artifacts": [
+        {
+          "id": "eaa0f8dc15d8965a2053c9762e9de7ed45e1bc762d165b5682e23bbb9d237fa7",
+          "filename": "GodotManager-1.3.1.AppImage",
+          "original_filename": "GodotManager-1.3.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "1.3.01",
+          "size_bytes": 126270219,
+          "sha256": "eaa0f8dc15d8965a2053c9762e9de7ed45e1bc762d165b5682e23bbb9d237fa7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whytry313-godot-manager-1.3.01/GodotManager-1.3.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whytry313-godot-manager-1.3.01"
+        },
+        {
+          "id": "69b5a621782e7b74257ce87e330b666300cf9532d48034f06ddfcd30ba40d4e8",
+          "filename": "GodotManager-1.3.1.deb",
+          "original_filename": "GodotManager-1.3.1.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "1.3.01",
+          "size_bytes": 100769692,
+          "sha256": "69b5a621782e7b74257ce87e330b666300cf9532d48034f06ddfcd30ba40d4e8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whytry313-godot-manager-1.3.01/GodotManager-1.3.1.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whytry313-godot-manager-1.3.01"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
