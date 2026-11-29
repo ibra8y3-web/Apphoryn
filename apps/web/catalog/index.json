@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:35:21.405233+00:00",
+  "generated_at": "2026-11-29T02:35:45.426836+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -93748,7 +93748,7 @@
       "homepage_url": null,
       "owner": "matheusAFreitas",
       "default_branch": "main",
-      "source_commit_sha": "d122637be48123bd199aefd435f510bbab71d913",
+      "source_commit_sha": "a75e5b82c0c86b6f3735b072f23810d9897aef1c",
       "license_text": "MIT License\n\nCopyright (c) 2026 matheusAFreitas\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -93772,10 +93772,10 @@
         "wails",
         "windows"
       ],
-      "latest_version": "v2.106.5",
-      "release_url": "https://github.com/matheusAFreitas/radlog/releases/tag/v2.106.5",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-matheusafreitas-radlog-v2.106.5",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-matheusafreitas-radlog-v2.106.5/THIRD-PARTY-NOTICE-matheusafreitas-radlog.txt",
+      "latest_version": "v2.107.0",
+      "release_url": "https://github.com/matheusAFreitas/radlog/releases/tag/v2.107.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-matheusafreitas-radlog-v2.107.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-matheusafreitas-radlog-v2.107.0/THIRD-PARTY-NOTICE-matheusafreitas-radlog.txt",
       "artifacts": [
         {
           "id": "d7e74c7e8cd2ccbea985625969da249735e8190ab76b5a45bbb8b5e8b5a945ec",
@@ -93844,6 +93844,40 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-matheusafreitas-radlog-v2.106.5/RadLog-v2.106.5.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-matheusafreitas-radlog-v2.106.5"
+        },
+        {
+          "id": "9ea595e6a32db4ff40a8828c7211a6cfccb9a5450eb00faa19ac1e5368ba9c88",
+          "filename": "RadLog-v2.107.0-x86_64.AppImage",
+          "original_filename": "RadLog-v2.107.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v2.107.0",
+          "size_bytes": 7690744,
+          "sha256": "9ea595e6a32db4ff40a8828c7211a6cfccb9a5450eb00faa19ac1e5368ba9c88",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-matheusafreitas-radlog-v2.107.0/RadLog-v2.107.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-matheusafreitas-radlog-v2.107.0"
+        },
+        {
+          "id": "07d37ff974d30d760195f91c33c651c85b5d8d218fd9aebfa3b4d5e3139d794e",
+          "filename": "RadLog-v2.107.0.exe",
+          "original_filename": "RadLog-v2.107.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.107.0",
+          "size_bytes": 20481024,
+          "sha256": "07d37ff974d30d760195f91c33c651c85b5d8d218fd9aebfa3b4d5e3139d794e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-matheusafreitas-radlog-v2.107.0/RadLog-v2.107.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-matheusafreitas-radlog-v2.107.0"
         }
       ],
       "platforms": [
