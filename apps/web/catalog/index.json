@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:02:53.352453+00:00",
+  "generated_at": "2026-11-29T23:04:02.491943+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -137381,6 +137381,122 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "alexanderizh-spark-agent",
+      "slug": "alexanderizh-spark-agent",
+      "name": "spark-agent",
+      "summary": "SparkWork is a local-first desktop Agent workbench for professional development and complex work. Orchestrate workflows, collaborate across Agent sessions, route tasks to the right models, and extend the workspace with custom tools and apps",
+      "description": "SparkWork is a local-first desktop Agent workbench for professional development and complex work. Orchestrate workflows, collaborate across Agent sessions, route tasks to the right models, and extend the workspace with custom tools and apps. Reviewable, steerable, reversible runs on macOS, Windows and Linux.",
+      "translations": {
+        "en": {
+          "summary": "SparkWork is a local-first desktop Agent workbench for professional development and complex work. Orchestrate workflows, collaborate across Agent sessions, route tasks to the right models, and extend the workspace with custom tools and apps",
+          "description": "SparkWork is a local-first desktop Agent workbench for professional development and complex work. Orchestrate workflows, collaborate across Agent sessions, route tasks to the right models, and extend the workspace with custom tools and apps. Reviewable, steerable, reversible runs on macOS, Windows and Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/alexanderizh/spark-agent/master/apps/desktop/resources/icon.png",
+      "repository_url": "https://github.com/alexanderizh/spark-agent",
+      "github_repo_id": "1249908102",
+      "source_updated_at": "2026-11-24T08:42:07Z",
+      "homepage_url": "https://www.yiqibyte.com/",
+      "owner": "alexanderizh",
+      "default_branch": "master",
+      "source_commit_sha": "0976e3c2fb0a04624d8f288813278468751da97a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 SparkWork contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "agent-workflow",
+        "ai-agent",
+        "ai-assistant",
+        "ai-workbench",
+        "claude",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "generative-ai",
+        "knowledge-base",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "rag",
+        "spark-work",
+        "workflow-automation"
+      ],
+      "latest_version": "v0.15.35",
+      "release_url": "https://github.com/alexanderizh/spark-agent/releases/tag/v0.15.35",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexanderizh-spark-agent-v0.15.35",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexanderizh-spark-agent-v0.15.35/THIRD-PARTY-NOTICE-alexanderizh-spark-agent.txt",
+      "artifacts": [
+        {
+          "id": "580a806136ca66ce592422b9d8d10502d91b853064b16c909b17d0a3c7fd2505",
+          "filename": "Spark-Agent-0.15.35-mac-arm64.dmg",
+          "original_filename": "Spark-Agent-0.15.35-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.15.35",
+          "size_bytes": 376747846,
+          "sha256": "580a806136ca66ce592422b9d8d10502d91b853064b16c909b17d0a3c7fd2505",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexanderizh-spark-agent-v0.15.35/Spark-Agent-0.15.35-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexanderizh-spark-agent-v0.15.35"
+        },
+        {
+          "id": "b97e8eb0830a20578798bfbebf2b2a971be5e96a13af3072242b63e33de95873",
+          "filename": "Spark-Agent-0.15.35-mac-x64.dmg",
+          "original_filename": "Spark-Agent-0.15.35-mac-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.15.35",
+          "size_bytes": 392284874,
+          "sha256": "b97e8eb0830a20578798bfbebf2b2a971be5e96a13af3072242b63e33de95873",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexanderizh-spark-agent-v0.15.35/Spark-Agent-0.15.35-mac-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexanderizh-spark-agent-v0.15.35"
+        },
+        {
+          "id": "f74320f6bd78774df1f42d21be8b8ec62280c31680ddf05a835ea426144ec64b",
+          "filename": "Spark-Agent-0.15.35-win-x64.exe",
+          "original_filename": "Spark-Agent-0.15.35-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.15.35",
+          "size_bytes": 312591024,
+          "sha256": "f74320f6bd78774df1f42d21be8b8ec62280c31680ddf05a835ea426144ec64b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexanderizh-spark-agent-v0.15.35/Spark-Agent-0.15.35-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexanderizh-spark-agent-v0.15.35"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
