@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:58:37.276836+00:00",
+  "generated_at": "2026-11-29T12:00:00.147669+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -126875,6 +126875,123 @@
       ],
       "platforms": [
         "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "milomilo777-whisper-transcriber-suite",
+      "slug": "milomilo777-whisper-transcriber-suite",
+      "name": "whisper-transcriber-suite",
+      "summary": "Free, open-source Whisper GUI for Windows, macOS and Linux. Transcribe audio and video offline and make batch subtitles: SRT, VTT, DOCX, PDF and more, with speaker labels and YouTube downloads. No cloud, no account, your audio never leaves ",
+      "description": "Free, open-source Whisper GUI for Windows, macOS and Linux. Transcribe audio and video offline and make batch subtitles: SRT, VTT, DOCX, PDF and more, with speaker labels and YouTube downloads. No cloud, no account, your audio never leaves your computer.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source Whisper GUI for Windows, macOS and Linux. Transcribe audio and video offline and make batch subtitles: SRT, VTT, DOCX, PDF and more, with speaker labels and YouTube downloads. No cloud, no account, your audio never leaves ",
+          "description": "Free, open-source Whisper GUI for Windows, macOS and Linux. Transcribe audio and video offline and make batch subtitles: SRT, VTT, DOCX, PDF and more, with speaker labels and YouTube downloads. No cloud, no account, your audio never leaves your computer."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Milomilo777/whisper-transcriber-suite/master/site/assets/logo.svg",
+      "repository_url": "https://github.com/Milomilo777/whisper-transcriber-suite",
+      "github_repo_id": "1235047810",
+      "source_updated_at": "2026-11-28T06:15:34Z",
+      "homepage_url": "https://whisper-transcriber-suite.com",
+      "owner": "Milomilo777",
+      "default_branch": "master",
+      "source_commit_sha": "b8eab3c50e795542bfdbdfaa588d80c76b79d146",
+      "license_text": "BSD 3-Clause License\n\nCopyright (c) 2026 translation-robot (https://github.com/translation-robot)\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n",
+      "license_spdx": "BSD-3-Clause",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "audio-to-text",
+        "audio-transcription",
+        "desktop-app",
+        "faster-whisper",
+        "local-first",
+        "local-whisper",
+        "offline",
+        "openai-whisper",
+        "speaker-diarization",
+        "speech-recognition",
+        "speech-to-text",
+        "subtitle-generator",
+        "subtitles",
+        "transcription",
+        "video-to-text",
+        "whisper",
+        "whisper-gui",
+        "whisper-transcriber",
+        "windows",
+        "yt-dlp"
+      ],
+      "latest_version": "v2.5.0",
+      "release_url": "https://github.com/Milomilo777/whisper-transcriber-suite/releases/tag/v2.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0/THIRD-PARTY-NOTICE-milomilo777-whisper-transcriber-suite.txt",
+      "artifacts": [
+        {
+          "id": "8adf046e739db6dcf001fa3fde63701af21733f87a529a0a4992ff3dc637f2d7",
+          "filename": "WhisperTranscriberSuite-Installer-Windows-v2.5.0.exe",
+          "original_filename": "WhisperTranscriberSuite-Installer-Windows-v2.5.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.5.0",
+          "size_bytes": 252662454,
+          "sha256": "8adf046e739db6dcf001fa3fde63701af21733f87a529a0a4992ff3dc637f2d7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0/WhisperTranscriberSuite-Installer-Windows-v2.5.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0"
+        },
+        {
+          "id": "5c17bc7aa03b7eedb23bbf7c23c9bfbfd2c91ad199bc3a0abfb94c55ee3438de",
+          "filename": "WhisperTranscriberSuite-v2.5.0-macOS-arm64.dmg",
+          "original_filename": "WhisperTranscriberSuite-v2.5.0-macOS-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v2.5.0",
+          "size_bytes": 292523185,
+          "sha256": "5c17bc7aa03b7eedb23bbf7c23c9bfbfd2c91ad199bc3a0abfb94c55ee3438de",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0/WhisperTranscriberSuite-v2.5.0-macOS-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0"
+        },
+        {
+          "id": "9977ae0689702e3485c52a79be9c328e74659263ff4cc8df23dfa2cc9989a430",
+          "filename": "WhisperTranscriberSuite-v2.5.0-macOS-x64.dmg",
+          "original_filename": "WhisperTranscriberSuite-v2.5.0-macOS-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v2.5.0",
+          "size_bytes": 319624173,
+          "sha256": "9977ae0689702e3485c52a79be9c328e74659263ff4cc8df23dfa2cc9989a430",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0/WhisperTranscriberSuite-v2.5.0-macOS-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-milomilo777-whisper-transcriber-suite-v2.5.0"
+        }
+      ],
+      "platforms": [
         "macos",
         "windows"
       ]
