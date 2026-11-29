@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:54:30.612845+00:00",
+  "generated_at": "2026-11-29T23:55:15.926583+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -126543,6 +126543,126 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "buluma-reddie",
+      "slug": "buluma-reddie",
+      "name": "reddie",
+      "summary": "A desktop Kanban board for Redmine. No server, no backend — just Redmine plus this app.",
+      "description": "A desktop Kanban board for Redmine. No server, no backend — just Redmine plus this app.",
+      "translations": {
+        "en": {
+          "summary": "A desktop Kanban board for Redmine. No server, no backend — just Redmine plus this app.",
+          "description": "A desktop Kanban board for Redmine. No server, no backend — just Redmine plus this app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/buluma/reddie/master/build/icon.png",
+      "repository_url": "https://github.com/buluma/reddie",
+      "github_repo_id": "1218074001",
+      "source_updated_at": "2026-11-11T10:25:34Z",
+      "homepage_url": null,
+      "owner": "buluma",
+      "default_branch": "master",
+      "source_commit_sha": "e51af3edab470a374b025fe1bffe3bc7e588f9f7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 buluma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "linux-app",
+        "macos-app",
+        "redmine",
+        "redmine-client",
+        "windows-app"
+      ],
+      "latest_version": "v1.8.1",
+      "release_url": "https://github.com/buluma/reddie/releases/tag/v1.8.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-buluma-reddie-v1.8.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-buluma-reddie-v1.8.1/THIRD-PARTY-NOTICE-buluma-reddie.txt",
+      "artifacts": [
+        {
+          "id": "8bcd4bc9311bd37de9e7c25a047f6a9bf4a4e536c92782d8cbb074e88b9060ff",
+          "filename": "reddie-1.8.1-arm64.dmg",
+          "original_filename": "reddie-1.8.1-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.8.1",
+          "size_bytes": 122574266,
+          "sha256": "8bcd4bc9311bd37de9e7c25a047f6a9bf4a4e536c92782d8cbb074e88b9060ff",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-buluma-reddie-v1.8.1/reddie-1.8.1-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-buluma-reddie-v1.8.1"
+        },
+        {
+          "id": "d6c59341b5a1b37b28e95d402e7ebb10d02656c3970a07514aa9dd5df2d5284d",
+          "filename": "reddie-1.8.1.AppImage",
+          "original_filename": "reddie-1.8.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v1.8.1",
+          "size_bytes": 127090117,
+          "sha256": "d6c59341b5a1b37b28e95d402e7ebb10d02656c3970a07514aa9dd5df2d5284d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-buluma-reddie-v1.8.1/reddie-1.8.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-buluma-reddie-v1.8.1"
+        },
+        {
+          "id": "683ea83d3b9fb8bbe0000763bebebf5b9d5900234d09e49e43ace93010c97a53",
+          "filename": "reddie-Setup-1.8.1.exe",
+          "original_filename": "reddie-Setup-1.8.1.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.8.1",
+          "size_bytes": 122305509,
+          "sha256": "683ea83d3b9fb8bbe0000763bebebf5b9d5900234d09e49e43ace93010c97a53",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-buluma-reddie-v1.8.1/reddie-Setup-1.8.1.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-buluma-reddie-v1.8.1"
+        },
+        {
+          "id": "423ffde0aa0c559adf71d021a09679420987a53cf05753e06212d7f5eda652c2",
+          "filename": "reddie_1.8.1_amd64.deb",
+          "original_filename": "reddie_1.8.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.8.1",
+          "size_bytes": 102577376,
+          "sha256": "423ffde0aa0c559adf71d021a09679420987a53cf05753e06212d7f5eda652c2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-buluma-reddie-v1.8.1/reddie_1.8.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-buluma-reddie-v1.8.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
