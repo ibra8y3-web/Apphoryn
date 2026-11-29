@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:55:11.391329+00:00",
+  "generated_at": "2026-11-29T21:56:39.684965+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -126406,6 +126406,79 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "ahmidarrow-secretfolder",
+      "slug": "ahmidarrow-secretfolder",
+      "name": "SecretFolder",
+      "summary": "Encrypted folder vault for Windows and Linux — the feel of a local file explorer, with secrets safe at rest.  Use it for recovery codes, exports, screenshots of secrets, notes, and anything you would not trust to a plain folder or synced dr",
+      "description": "Encrypted folder vault for Windows and Linux — the feel of a local file explorer, with secrets safe at rest.  Use it for recovery codes, exports, screenshots of secrets, notes, and anything you would not trust to a plain folder or synced drive.",
+      "translations": {
+        "en": {
+          "summary": "Encrypted folder vault for Windows and Linux — the feel of a local file explorer, with secrets safe at rest.  Use it for recovery codes, exports, screenshots of secrets, notes, and anything you would not trust to a plain folder or synced dr",
+          "description": "Encrypted folder vault for Windows and Linux — the feel of a local file explorer, with secrets safe at rest.  Use it for recovery codes, exports, screenshots of secrets, notes, and anything you would not trust to a plain folder or synced drive."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AhmiDarrow/SecretFolder/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/AhmiDarrow/SecretFolder",
+      "github_repo_id": "1316686381",
+      "source_updated_at": "2026-11-26T00:18:23Z",
+      "homepage_url": "https://github.com/AhmiDarrow/SecretFolder/releases",
+      "owner": "AhmiDarrow",
+      "default_branch": "main",
+      "source_commit_sha": "c5a6dc07c741e7e2633950a517bec0ea52b854d0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ahmi Darrow\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "encrypted",
+        "encrypted-storage",
+        "encryption",
+        "linux",
+        "linux-app",
+        "linux-security",
+        "local-first",
+        "remedyui",
+        "rust",
+        "security",
+        "windows"
+      ],
+      "latest_version": "v1.0.2",
+      "release_url": "https://github.com/AhmiDarrow/SecretFolder/releases/tag/v1.0.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ahmidarrow-secretfolder-v1.0.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ahmidarrow-secretfolder-v1.0.2/THIRD-PARTY-NOTICE-ahmidarrow-secretfolder.txt",
+      "artifacts": [
+        {
+          "id": "c19ae27fb9862998a4c383e6597a09ac95c7363d7735d8cf1c9e7d5ca25ee3a2",
+          "filename": "SecretFolder_1.0.2_x64-setup.exe",
+          "original_filename": "SecretFolder_1.0.2_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.2",
+          "size_bytes": 17416630,
+          "sha256": "c19ae27fb9862998a4c383e6597a09ac95c7363d7735d8cf1c9e7d5ca25ee3a2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ahmidarrow-secretfolder-v1.0.2/SecretFolder_1.0.2_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ahmidarrow-secretfolder-v1.0.2"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
