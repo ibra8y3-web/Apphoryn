@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
+import shutil
 import sys
 import time
 from datetime import datetime, timezone
@@ -28,6 +30,77 @@ from app.github_actions_client import call_apphoryn_internal_api
 
 
 RETRY_DELAYS_SECONDS = (6 * 3600, 24 * 3600, 3 * 86400, 7 * 86400, 30 * 86400)
+
+
+def cleanup_runner_artifacts(
+    imported: dict[str, Any] | None,
+    storage_root: str | Path | None = None,
+) -> tuple[int, int]:
+    """Remove only verified content-addressed copies from this disposable Scout runner.
+
+    The source release and Apphoryn's published GitHub Release are never touched.
+    Paths outside the configured object store, symlinks, and digest mismatches are
+    deliberately retained.
+    """
+    if not isinstance(imported, dict):
+        return 0, 0
+    configured_root = Path(storage_root or settings.storage_path)
+    if configured_root.is_symlink() or not configured_root.exists():
+        return 0, 0
+    root = configured_root.resolve()
+    objects_root = root / "objects"
+    if objects_root.is_symlink() or not objects_root.is_dir():
+        return 0, 0
+
+    removed_files = 0
+    removed_bytes = 0
+    artifacts = imported.get("artifacts") or []
+    if not isinstance(artifacts, list):
+        return 0, 0
+
+    for artifact in artifacts:
+        if not isinstance(artifact, dict):
+            continue
+        expected = str(artifact.get("sha256") or "").strip().lower()
+        raw_path = Path(str(artifact.get("storage_path") or ""))
+        if (
+            len(expected) != 64
+            or any(char not in "0123456789abcdef" for char in expected)
+            or raw_path == Path(".")
+            or raw_path.is_symlink()
+        ):
+            continue
+        expected_dir = objects_root / expected[:2]
+        if expected_dir.is_symlink() or not expected_dir.is_dir():
+            continue
+        try:
+            candidate = raw_path.resolve(strict=True)
+            if candidate.parent != expected_dir.resolve(strict=True):
+                continue
+            if candidate.name != f"{expected}{candidate.suffix.lower()}":
+                continue
+            if not candidate.is_file() or candidate.is_symlink():
+                continue
+            digest = hashlib.sha256()
+            size = 0
+            with candidate.open("rb") as stream:
+                for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                    size += len(chunk)
+                    digest.update(chunk)
+            if digest.hexdigest() != expected:
+                continue
+            candidate.unlink()
+            removed_files += 1
+            removed_bytes += size
+            try:
+                candidate.parent.rmdir()
+            except OSError:
+                pass
+        except (OSError, RuntimeError, ValueError):
+            # Cleanup is best-effort; it must never turn a successful import into
+            # a failed catalog operation or remove an unverified file.
+            continue
+    return removed_files, removed_bytes
 
 DEFAULT_GLOBAL_SCOUT_QUERIES = (
     "topic:android-app",
@@ -444,11 +517,28 @@ def main() -> None:
             refresh_targeted_discovery(entries)
             repository_url = str(entry["repository"])
             candidate = entry.get("candidate") or {}
+            required_free_bytes = max(
+                512 * 1024 * 1024,
+                int(os.getenv("APPHORYN_SCOUT_MIN_FREE_BYTES", str(2 * 1024 * 1024 * 1024))),
+            )
+            free_bytes = shutil.disk_usage(settings.storage_path).free
+            if free_bytes < required_free_bytes:
+                for pending in entries[index:]:
+                    scheduled_retries.append({**pending, "next_attempt_at": now})
+                print(json.dumps({
+                    "event": "scout_paused_low_disk_space",
+                    "free_bytes": free_bytes,
+                    "required_free_bytes": required_free_bytes,
+                    "pending_repositories": len(entries) - index,
+                }), flush=True)
+                return False
+
             result: dict[str, Any] = {
                 "repository": repository_url,
                 "reason": str(entry.get("reason") or ""),
                 "status": "started",
             }
+            imported: dict[str, Any] | None = None
             try:
                 if candidate.get("fork") is True:
                     result.update({
@@ -581,6 +671,16 @@ def main() -> None:
                 message = f"{type(exc).__name__}: {exc}"
                 scheduled_retries.append(retry_record(entry, now, message))
                 result.update({"status": "failed_retry_scheduled", "reason": message[:500]})
+            finally:
+                removed_files, removed_bytes = cleanup_runner_artifacts(imported)
+                if removed_files:
+                    print(json.dumps({
+                        "event": "scout_runner_artifacts_cleaned",
+                        "repository": repository_url,
+                        "files": removed_files,
+                        "bytes": removed_bytes,
+                        "remaining_free_bytes": shutil.disk_usage(settings.storage_path).free,
+                    }), flush=True)
             results.append(result)
             print(json.dumps(result, ensure_ascii=False), flush=True)
 
