@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:29:37.109805+00:00",
+  "generated_at": "2026-11-29T20:30:03.328139+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -114977,6 +114977,91 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "smkwray-rcsync",
+      "slug": "smkwray-rcsync",
+      "name": "rcsync",
+      "summary": "Keyboard-driven desktop GUI for syncing local project folders to cloud storage with rclone.",
+      "description": "Keyboard-driven desktop GUI for syncing local project folders to cloud storage with rclone.",
+      "translations": {
+        "en": {
+          "summary": "Keyboard-driven desktop GUI for syncing local project folders to cloud storage with rclone.",
+          "description": "Keyboard-driven desktop GUI for syncing local project folders to cloud storage with rclone."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/smkwray/rcsync/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/smkwray/rcsync",
+      "github_repo_id": "1193041085",
+      "source_updated_at": "2026-11-25T12:47:48Z",
+      "homepage_url": null,
+      "owner": "smkwray",
+      "default_branch": "main",
+      "source_commit_sha": "2c572ff90ef76fc789d7184026512a427bb389e5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shane Wray\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "cloud-sync",
+        "desktop-app",
+        "rclone",
+        "rust",
+        "svelte",
+        "tauri"
+      ],
+      "latest_version": "v0.3.0",
+      "release_url": "https://github.com/smkwray/rcsync/releases/tag/v0.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-rcsync-v0.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-rcsync-v0.3.0/THIRD-PARTY-NOTICE-smkwray-rcsync.txt",
+      "artifacts": [
+        {
+          "id": "987697c8c4454161a842657e1d90bd49ed38340d16f12970fafeae9f3a8b87b8",
+          "filename": "rcsync_0.3.0_x64-setup.exe",
+          "original_filename": "rcsync_0.3.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 3728750,
+          "sha256": "987697c8c4454161a842657e1d90bd49ed38340d16f12970fafeae9f3a8b87b8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-rcsync-v0.3.0/rcsync_0.3.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-rcsync-v0.3.0"
+        },
+        {
+          "id": "e4baedfdf03cc9cfd6896baa59a824de36c5bc2d7066435d6fb4bb00e0bcb0a0",
+          "filename": "rcsync_0.3.0_x64_en-US.msi",
+          "original_filename": "rcsync_0.3.0_x64_en-US.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 5242880,
+          "sha256": "e4baedfdf03cc9cfd6896baa59a824de36c5bc2d7066435d6fb4bb00e0bcb0a0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-rcsync-v0.3.0/rcsync_0.3.0_x64_en-US.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-rcsync-v0.3.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
