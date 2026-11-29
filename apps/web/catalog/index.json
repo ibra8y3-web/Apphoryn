@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T22:09:41.917204+00:00",
+  "generated_at": "2026-11-29T00:14:29.145205+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -20245,21 +20245,19 @@
       "id": "mumu-lhl-ciyue",
       "slug": "mumu-lhl-ciyue",
       "name": "Ciyue",
-      "summary": "An MDict/StarDict/ZIM dictionary app with Android/Windows/Linux/macOS support",
-      "description": "An MDict/StarDict/ZIM dictionary app with Android/Windows/Linux/macOS support",
+      "summary": "Ciyue is a free, open-source (MIT) dictionary app for Android, Windows, Linux and macOS that reads MDX/MDD, StarDict and ZIM dictionaries, with search, translation, AI tools and cloud sync.",
+      "description": "Ciyue is an open-source dictionary application built with Flutter for Android, Windows, Linux and macOS. It reads MDX/MDD (MDict), StarDict and ZIM dictionary files and lets you search several dictionaries at once, including full-text search across dictionary content.\n\nBeyond lookup, Ciyue offers multi-source translation through free services and AI providers such as OpenAI, Gemini and DeepSeek, AI chat with custom prompts, structured AI word explanations and an AI writing check. It includes a word book and mistake book with review quizzes, flashcards using FSRS spaced repetition, read-aloud with pronunciation packs, online pronunciation from Wiktionary and Forvo, and text-to-speech. Settings, word book and history can be synced via WebDAV, S3 or SFTP, and a floating window allows lookups from anywhere. The interface follows Material You design.\n\nCiyue is distributed under the MIT license and is available from GitHub Releases, F-Droid, Obtainium, the Arch User Repository (ciyue), AppImage (AppMan/AM) and Flatpak.",
       "translations": {
-        "en": {
-          "summary": "An MDict/StarDict/ZIM dictionary app with Android/Windows/Linux/macOS support",
-          "description": "An MDict/StarDict/ZIM dictionary app with Android/Windows/Linux/macOS support"
-        }
+        "en": "Ciyue is a free, open-source (MIT) dictionary app for Android, Windows, Linux and macOS that reads MDX/MDD, StarDict and ZIM dictionaries, with search, translation, AI tools and cloud sync.",
+        "ar": "Ciyue تطبيق قاموس مفتوح المصدر (MIT) لآندرويد وويندوز ولينكس وماك، يدعم قواميس MDX/MDD وStarDict وZIM، مع البحث والترجمة والأدوات الذكية والمزامنة السحابية."
       },
       "description_translations": {
-        "en": "Ciyue is a dictionary application for Android, Windows, Linux, and macOS. It supports MDX/MDD, StarDict, and ZIM dictionaries, with search across multiple dictionaries and full-text search. The app offers multi-source translation, including free services and AI providers such as OpenAI, Gemini, and DeepSeek, plus AI chat with custom prompts and structured AI word explanations. Study features include a word book, mistake book with review quizzes, and flashcards using FSRS spaced repetition. Ciyue also provides an AI writing check, read-aloud support through pronunciation packs, online pronunciation from Wiktionary and Forvo, and text-to-speech. Settings, word book, and history can be synced via WebDAV, S3, or SFTP. Other features include a floating lookup window and Material You design. The README lists installation through GitHub releases, F-Droid, AUR, AppImage, and Flatpak, and states an MIT license.",
-        "ar": "Ciyue تطبيق قاموس لأندرويد وويندوز ولينكس وماكوس. يدعم قواميس MDX/MDD وStarDict وZIM، مع البحث عبر عدة قواميس والبحث النصي الكامل. يوفر التطبيق ترجمة متعددة المصادر، تشمل خدمات مجانية ومزودي ذكاء اصطناعي مثل OpenAI وGemini وDeepSeek، إضافة إلى محادثة ذكاء اصطناعي مع مطالبات مخصصة وشروحات منظمة للكلمات بالذكاء الاصطناعي. تشمل أدوات الدراسة دفتر كلمات ودفتر أخطاء مع اختبارات مراجعة، وبطاقات تعليمية باستخدام التكرار المتباعد FSRS. كما يوفر Ciyue تدقيق الكتابة بالذكاء الاصطناعي، ودعم القراءة بصوت عالٍ عبر حزم النطق، والنطق عبر الإنترنت من Wiktionary وForvo، وتحويل النص إلى كلام. يمكن مزامنة الإعدادات ودفتر الكلمات والسجل عبر WebDAV أو S3 أو SFTP. تشمل الميزات الأخرى نافذة بحث عائمة وتصميم Material You. يذكر README التثبيت عبر إصدارات GitHub وF-Droid وAUR وAppImage وFlatpak، ويشير إلى رخصة MIT."
+        "en": "Ciyue is an open-source dictionary application built with Flutter for Android, Windows, Linux and macOS. It reads MDX/MDD (MDict), StarDict and ZIM dictionary files and lets you search several dictionaries at once, including full-text search across dictionary content.\n\nBeyond lookup, Ciyue offers multi-source translation through free services and AI providers such as OpenAI, Gemini and DeepSeek, AI chat with custom prompts, structured AI word explanations and an AI writing check. It includes a word book and mistake book with review quizzes, flashcards using FSRS spaced repetition, read-aloud with pronunciation packs, online pronunciation from Wiktionary and Forvo, and text-to-speech. Settings, word book and history can be synced via WebDAV, S3 or SFTP, and a floating window allows lookups from anywhere. The interface follows Material You design.\n\nCiyue is distributed under the MIT license and is available from GitHub Releases, F-Droid, Obtainium, the Arch User Repository (ciyue), AppImage (AppMan/AM) and Flatpak.",
+        "ar": "Ciyue تطبيق قاموس مفتوح المصدر مكتوب باستخدام Flutter، يعمل على أندرويد وويندوز ولينكس وماك. يقرأ ملفات القواميس بصيغ MDX/MDD (MDict) وStarDict وZIM، ويتيح البحث في عدة قواميس في آن واحد، بما في ذلك البحث الكامل في محتوى القاموس.\n\nولا يقتصر Ciyue على البحث عن الكلمات، بل يوفر الترجمة من مصادر متعددة عبر خدمات مجانية ومزوّدي ذكاء اصطناعي مثل OpenAI وGemini وDeepSeek، ومحادثة ذكية مع مطالبات مخصصة، وشروحات منظمة للكلمات بالذكاء الاصطناعي، وفحص الكتابة بالذكاء الاصطناعي. كما يتضمن كتاب كلمات وكتاب أخطاء مع اختبارات مراجعة، وبطاقات تعليمية بنظام التكرار المتباعد FSRS، وقراءة صوتية مع حزم النطق، ونطقًا عبر الإنترنت من Wiktionary وForvo، وتحويل النص إلى كلام. ويمكن مزامنة الإعدادات وكتاب الكلمات والسجل عبر WebDAV أو S3 أو SFTP، وتتيح نافذة عائمة البحث في أي مكان. وتتبع الواجهة تصميم Material You.\n\nيتم توزيع Ciyue بموجب ترخيص MIT، ويتوفر من GitHub Releases وF-Droid وObtainium ومستودع Arch User Repository (ciyue) وAppImage (AppMan/AM) وFlatpak."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
-      "ai_model": "particle-ai/particle-1:free",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/mumu-lhl/Ciyue/main/assets/icon.png",
       "repository_url": "https://github.com/mumu-lhl/Ciyue",
       "github_repo_id": "842757506",
@@ -20271,10 +20269,10 @@
       "license_text": "Copyright 2024 Mumulhl\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "unknown",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Repository description, README and topics (flutter, android-app, windows-app, dictionary) identify Ciyue as a standalone end-user dictionary application for Android, Windows, Linux and macOS, not a library, framework, service or documentation project. build_recommended is true because the README documents supported distribution and build paths: GitHub Releases, F-Droid, Obtainium, AUR/archlinuxcn ",
       "project_status": "installable",
       "category": "other",
       "topics": [
