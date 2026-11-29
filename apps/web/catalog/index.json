@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:11:08.352409+00:00",
+  "generated_at": "2026-11-29T17:11:36.161389+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -15218,6 +15218,106 @@
       "release_url": "https://github.com/zimpoi9527-creator/bigfish-unzip/releases/tag/v1.2.4",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "itsvicoc-bilibili-downloader",
+      "slug": "itsvicoc-bilibili-downloader",
+      "name": "bilibili-downloader",
+      "summary": "BiliFlow · B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕和弹幕。Open-source Bilibili downloader & live recorder with desktop GUI and CLI.",
+      "description": "BiliFlow · B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕和弹幕。Open-source Bilibili downloader & live recorder with desktop GUI and CLI.",
+      "translations": {
+        "en": {
+          "summary": "BiliFlow · B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕和弹幕。Open-source Bilibili downloader & live recorder with desktop GUI and CLI.",
+          "description": "BiliFlow · B 站视频下载、直播录制与本地归档工具，支持批量下载、断点续传、字幕和弹幕。Open-source Bilibili downloader & live recorder with desktop GUI and CLI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/itsVicOC/bilibili-downloader/main/bilibili_downloader/gui/assets/app_icon.png",
+      "repository_url": "https://github.com/itsVicOC/bilibili-downloader",
+      "github_repo_id": "1240907604",
+      "source_updated_at": "2026-11-29T17:02:41Z",
+      "homepage_url": "https://1008.si/",
+      "owner": "itsVicOC",
+      "default_branch": "main",
+      "source_commit_sha": "c8a943e8bcf9089ef7c62c44ac7ff4b72c73d75e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 itsVicOC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "audio-downloader",
+        "batch-download",
+        "bilibili",
+        "bilibili-downloader",
+        "biliflow",
+        "broadcast",
+        "cross-platform",
+        "danmaku",
+        "desktop-app",
+        "download-manager",
+        "downloader",
+        "ffmpeg",
+        "live-recorder",
+        "live-streaming",
+        "pyside6",
+        "python",
+        "rust",
+        "subtitles",
+        "video",
+        "video-downloader"
+      ],
+      "latest_version": "v0.9.0",
+      "release_url": "https://github.com/itsVicOC/bilibili-downloader/releases/tag/v0.9.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-itsvicoc-bilibili-downloader-v0.9.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-itsvicoc-bilibili-downloader-v0.9.0/THIRD-PARTY-NOTICE-itsvicoc-bilibili-downloader.txt",
+      "artifacts": [
+        {
+          "id": "c86e05f16906c0202cc935e3210ffd3c5417564210ab5edb93a0f5701bcc9152",
+          "filename": "BilibiliDownloader-macOS-full-v0.9.0.dmg",
+          "original_filename": "BilibiliDownloader-macOS-full-v0.9.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.9.0",
+          "size_bytes": 68178636,
+          "sha256": "c86e05f16906c0202cc935e3210ffd3c5417564210ab5edb93a0f5701bcc9152",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-itsvicoc-bilibili-downloader-v0.9.0/BilibiliDownloader-macOS-full-v0.9.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-itsvicoc-bilibili-downloader-v0.9.0"
+        },
+        {
+          "id": "cb4ea35e3b9cd891f88809bf67a21984af0e1fe7aac68874c88f2fbe6cb43ba7",
+          "filename": "BilibiliDownloader-Windows-full-v0.9.0-setup.exe",
+          "original_filename": "BilibiliDownloader-Windows-full-v0.9.0-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.9.0",
+          "size_bytes": 62143049,
+          "sha256": "cb4ea35e3b9cd891f88809bf67a21984af0e1fe7aac68874c88f2fbe6cb43ba7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-itsvicoc-bilibili-downloader-v0.9.0/BilibiliDownloader-Windows-full-v0.9.0-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-itsvicoc-bilibili-downloader-v0.9.0"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ]
     },
     {
       "id": "regdilikun-bilisummary",
