@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:52:35.987283+00:00",
+  "generated_at": "2026-11-29T02:52:56.825366+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -106048,7 +106048,7 @@
       "homepage_url": null,
       "owner": "shrenixcodes",
       "default_branch": "main",
-      "source_commit_sha": "f633729960472697da0c30249154e9bc39e54ed5",
+      "source_commit_sha": "5e2f438f3b2dc6e61c3ee40cfbfa149f72b37add",
       "license_text": "MIT License\n\nCopyright (c) 2026 Sonora contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -106072,10 +106072,10 @@
         "windows",
         "youtube-music"
       ],
-      "latest_version": "v0.7.53",
-      "release_url": "https://github.com/shrenixcodes/sonora/releases/tag/v0.7.53",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shrenixcodes-sonora-v0.7.53",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shrenixcodes-sonora-v0.7.53/THIRD-PARTY-NOTICE-shrenixcodes-sonora.txt",
+      "latest_version": "v0.8.26",
+      "release_url": "https://github.com/shrenixcodes/sonora/releases/tag/v0.8.26",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shrenixcodes-sonora-v0.8.26",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shrenixcodes-sonora-v0.8.26/THIRD-PARTY-NOTICE-shrenixcodes-sonora.txt",
       "artifacts": [
         {
           "id": "305b326a7330e0c6e87a5820e134806a9b521bc5e5022af31ff355c281784d3b",
@@ -106110,6 +106110,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shrenixcodes-sonora-v0.7.53/Sonora_0.7.53_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shrenixcodes-sonora-v0.7.53"
+        },
+        {
+          "id": "3daebe1532ea17a39ebd7016ee6c30e772918f369143f918060a34195956299c",
+          "filename": "Sonora_0.8.26_x64-setup.exe",
+          "original_filename": "Sonora_0.8.26_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.8.26",
+          "size_bytes": 7668283,
+          "sha256": "3daebe1532ea17a39ebd7016ee6c30e772918f369143f918060a34195956299c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shrenixcodes-sonora-v0.8.26/Sonora_0.8.26_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shrenixcodes-sonora-v0.8.26"
         }
       ],
       "platforms": [
