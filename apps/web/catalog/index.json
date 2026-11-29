@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:03:07.350142+00:00",
+  "generated_at": "2026-11-29T12:03:46.623909+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -128405,7 +128405,76 @@
     {
       "id": "softiva-xciter-desktop",
       "slug": "softiva-xciter-desktop",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "bd9c0e8dae129d1c5ac33d16c575f74f662305b9e9e59d53ebb71cbdfa4d1f02",
+          "filename": "Xciter-0.2.0-1.x86_64.rpm",
+          "original_filename": "Xciter-0.2.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 7365633,
+          "sha256": "bd9c0e8dae129d1c5ac33d16c575f74f662305b9e9e59d53ebb71cbdfa4d1f02",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-softiva-xciter-desktop-v0.2.0/Xciter-0.2.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-softiva-xciter-desktop-v0.2.0"
+        },
+        {
+          "id": "f9d5e0a80bbff7f3913b793855f38456c00d43e3a808d2f946e99c35f97366d9",
+          "filename": "Xciter_0.2.0_amd64.AppImage",
+          "original_filename": "Xciter_0.2.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 85289464,
+          "sha256": "f9d5e0a80bbff7f3913b793855f38456c00d43e3a808d2f946e99c35f97366d9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-softiva-xciter-desktop-v0.2.0/Xciter_0.2.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-softiva-xciter-desktop-v0.2.0"
+        },
+        {
+          "id": "545bdca17091f3e8f200936cb2400e2a7fbf474965f64ea8e0c88fa8d4d62510",
+          "filename": "Xciter_0.2.0_amd64.deb",
+          "original_filename": "Xciter_0.2.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 7360968,
+          "sha256": "545bdca17091f3e8f200936cb2400e2a7fbf474965f64ea8e0c88fa8d4d62510",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-softiva-xciter-desktop-v0.2.0/Xciter_0.2.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-softiva-xciter-desktop-v0.2.0"
+        },
+        {
+          "id": "66534f2f3cca1a02c7c2d78de20719513d59f8b9f0924a2f826bfb117cd31ff7",
+          "filename": "Xciter_0.2.0_universal.dmg",
+          "original_filename": "Xciter_0.2.0_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.2.0",
+          "size_bytes": 12260598,
+          "sha256": "66534f2f3cca1a02c7c2d78de20719513d59f8b9f0924a2f826bfb117cd31ff7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-softiva-xciter-desktop-v0.2.0/Xciter_0.2.0_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-softiva-xciter-desktop-v0.2.0"
+        }
+      ],
       "name": "xciter-desktop",
       "summary": "Xciter for desktop: a music player with an exciter, virtual bass and a 31-band equalizer (Tauri 2, Rust)",
       "description": "Xciter for desktop: a music player with an exciter, virtual bass and a 31-band equalizer (Tauri 2, Rust)",
@@ -128445,8 +128514,13 @@
       ],
       "latest_version": "v0.2.0",
       "release_url": "https://github.com/softiva/xciter-desktop/releases/tag/v0.2.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-softiva-xciter-desktop-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-softiva-xciter-desktop-v0.2.0/THIRD-PARTY-NOTICE-softiva-xciter-desktop.txt"
     },
     {
       "id": "xiaodaozhi-xdzip",
