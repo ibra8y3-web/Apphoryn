@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T13:07:28.458555+00:00",
+  "generated_at": "2026-11-29T13:08:40.691830+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -124995,7 +124995,44 @@
     {
       "id": "pideoh-twinscript",
       "slug": "pideoh-twinscript",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "5d48522885fea62ea1d54982279d869368c72c24d816d478732cbba5ccf9612d",
+          "filename": "windows-Twinscript-source.exe",
+          "original_filename": "Twinscript-source.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "609acab6f3ee542a51b992977db70007b524538f",
+          "size_bytes": 249978368,
+          "sha256": "5d48522885fea62ea1d54982279d869368c72c24d816d478732cbba5ccf9612d",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pideoh-twinscript-build-609acab6f3ee542a51b992977db70007b524538f/windows-Twinscript-source.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pideoh-twinscript-build-609acab6f3ee542a51b992977db70007b524538f",
+          "build_ref": "609acab6f3ee542a51b992977db70007b524538f"
+        },
+        {
+          "id": "25ca40dce9d28f88f27a2a54009942d5ee39b1329119f1f3d6d16c7d83b41973",
+          "filename": "windows-Twinscript.exe",
+          "original_filename": "Twinscript.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "609acab6f3ee542a51b992977db70007b524538f",
+          "size_bytes": 232261120,
+          "sha256": "25ca40dce9d28f88f27a2a54009942d5ee39b1329119f1f3d6d16c7d83b41973",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pideoh-twinscript-build-609acab6f3ee542a51b992977db70007b524538f/windows-Twinscript.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pideoh-twinscript-build-609acab6f3ee542a51b992977db70007b524538f",
+          "build_ref": "609acab6f3ee542a51b992977db70007b524538f"
+        }
+      ],
       "name": "twinscript",
       "summary": "Desktop app for macOS and Windows: real-time meeting transcription with two-way translation, shown side by side.",
       "description": "Desktop app for macOS and Windows: real-time meeting transcription with two-way translation, shown side by side.",
@@ -125038,7 +125075,9 @@
       ],
       "latest_version": "v0.20.0",
       "release_url": "https://github.com/pideoh/twinscript/releases/tag/v0.20.0",
-      "platforms": [],
+      "platforms": [
+        "windows"
+      ],
       "project_status": "source_available",
       "build_attempts": [
         {
@@ -125095,6 +125134,10 @@
           "requested_at": "2026-11-29T10:56:35.256951+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ],
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pideoh-twinscript-build-609acab6f3ee542a51b992977db70007b524538f/THIRD-PARTY-NOTICE-pideoh-twinscript.txt",
+      "build_refs": [
+        "609acab6f3ee542a51b992977db70007b524538f"
       ]
     },
     {
