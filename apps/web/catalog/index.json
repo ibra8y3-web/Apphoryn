@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:48:50.856285+00:00",
+  "generated_at": "2026-11-29T11:49:16.011355+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11992,7 +11992,25 @@
     {
       "id": "mattiaparrinello-autologin",
       "slug": "mattiaparrinello-autologin",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "7c4616089d813b81de693db291a2fd2ee3ac31b0a49e23a0fb78600135d5044c",
+          "filename": "CheckMate-Setup-0.7.0.exe",
+          "original_filename": "CheckMate-Setup-0.7.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "watcher-v0.7.0",
+          "size_bytes": 49814261,
+          "sha256": "7c4616089d813b81de693db291a2fd2ee3ac31b0a49e23a0fb78600135d5044c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mattiaparrinello-autologin-watcher-v0.7.0/CheckMate-Setup-0.7.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mattiaparrinello-autologin-watcher-v0.7.0"
+        }
+      ],
       "name": "autologin",
       "summary": "Desktop app for Windows and Linux that watches CESAR Emineo and signs attendance automatically.",
       "description": "Desktop app for Windows and Linux that watches CESAR Emineo and signs attendance automatically.",
@@ -12032,8 +12050,12 @@
       ],
       "latest_version": "watcher-v0.7.0",
       "release_url": "https://github.com/MattiaPARRINELLO/autologin/releases/tag/watcher-v0.7.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mattiaparrinello-autologin-watcher-v0.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mattiaparrinello-autologin-watcher-v0.7.0/THIRD-PARTY-NOTICE-mattiaparrinello-autologin.txt"
     },
     {
       "id": "242neguev-automat-pdf",
