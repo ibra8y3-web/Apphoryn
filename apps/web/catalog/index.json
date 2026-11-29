@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:54:35.711319+00:00",
+  "generated_at": "2026-11-29T21:55:11.391329+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -6318,6 +6318,127 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "martin-olivier-airgorah",
+      "slug": "martin-olivier-airgorah",
+      "name": "airgorah",
+      "summary": "A WiFi security auditing software",
+      "description": "A WiFi security auditing software",
+      "translations": {
+        "en": {
+          "summary": "A WiFi security auditing software",
+          "description": "A WiFi security auditing software"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/martin-olivier/airgorah/main/crates/gui/icons/app_icon.png",
+      "repository_url": "https://github.com/martin-olivier/airgorah",
+      "github_repo_id": "543516398",
+      "source_updated_at": "2026-11-29T21:28:26Z",
+      "homepage_url": "https://crates.io/crates/airgorah",
+      "owner": "martin-olivier",
+      "default_branch": "main",
+      "source_commit_sha": "f5833ff068e7703fac33cc20442e2ceda190c3eb",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Martin Olivier\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "gui",
+        "kali",
+        "linux-app",
+        "security",
+        "security-audit",
+        "wifi",
+        "wifi-security",
+        "wireless"
+      ],
+      "latest_version": "v0.9.0",
+      "release_url": "https://github.com/martin-olivier/airgorah/releases/tag/v0.9.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-martin-olivier-airgorah-v0.9.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-martin-olivier-airgorah-v0.9.0/THIRD-PARTY-NOTICE-martin-olivier-airgorah.txt",
+      "artifacts": [
+        {
+          "id": "687d08c83318b1d40c0a7d9c205d3610f8dcc275ae4ced2596b013d1ec86a960",
+          "filename": "airgorah_0.9.0_aarch64.deb",
+          "original_filename": "airgorah_0.9.0_aarch64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.9.0",
+          "size_bytes": 38041464,
+          "sha256": "687d08c83318b1d40c0a7d9c205d3610f8dcc275ae4ced2596b013d1ec86a960",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-martin-olivier-airgorah-v0.9.0/airgorah_0.9.0_aarch64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-martin-olivier-airgorah-v0.9.0"
+        },
+        {
+          "id": "137298ef075b126360c63db326ff0d3c7fa6409d1b3d71e06f2f5dd5260a38df",
+          "filename": "airgorah_0.9.0_aarch64.rpm",
+          "original_filename": "airgorah_0.9.0_aarch64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "arm64",
+          "version": "v0.9.0",
+          "size_bytes": 38039423,
+          "sha256": "137298ef075b126360c63db326ff0d3c7fa6409d1b3d71e06f2f5dd5260a38df",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-martin-olivier-airgorah-v0.9.0/airgorah_0.9.0_aarch64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-martin-olivier-airgorah-v0.9.0"
+        },
+        {
+          "id": "08e35c50ddfb2a4477b34280581791b3fbae9328409c896128dc860597c14832",
+          "filename": "airgorah_0.9.0_x86_64.deb",
+          "original_filename": "airgorah_0.9.0_x86_64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 43882012,
+          "sha256": "08e35c50ddfb2a4477b34280581791b3fbae9328409c896128dc860597c14832",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-martin-olivier-airgorah-v0.9.0/airgorah_0.9.0_x86_64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-martin-olivier-airgorah-v0.9.0"
+        },
+        {
+          "id": "638014760d71deea5df7a1bae6b871343eb187dc829569b0a766fd68d9717b98",
+          "filename": "airgorah_0.9.0_x86_64.rpm",
+          "original_filename": "airgorah_0.9.0_x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 43800667,
+          "sha256": "638014760d71deea5df7a1bae6b871343eb187dc829569b0a766fd68d9717b98",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-martin-olivier-airgorah-v0.9.0/airgorah_0.9.0_x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-martin-olivier-airgorah-v0.9.0"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "airlyrics-airlyrics",
