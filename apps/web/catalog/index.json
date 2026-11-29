@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:23:10.784644+00:00",
+  "generated_at": "2026-11-29T18:23:42.985130+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -130280,6 +130280,86 @@
       ],
       "platforms": [
         "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "sgshiv001-trade-velocity",
+      "slug": "sgshiv001-trade-velocity",
+      "name": "TRADE-VELOCITY",
+      "summary": "Paper trading simulator with a shared order book, market research, and virtual portfolios. Built for our ADSA project at Bennett University.",
+      "description": "Paper trading simulator with a shared order book, market research, and virtual portfolios. Built for our ADSA project at Bennett University.",
+      "translations": {
+        "en": {
+          "summary": "Paper trading simulator with a shared order book, market research, and virtual portfolios. Built for our ADSA project at Bennett University.",
+          "description": "Paper trading simulator with a shared order book, market research, and virtual portfolios. Built for our ADSA project at Bennett University."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/sgshiv001/TRADE-VELOCITY/main/archive/superseded/expo-mobile/assets/icon.png",
+      "repository_url": "https://github.com/sgshiv001/TRADE-VELOCITY",
+      "github_repo_id": "1393567315",
+      "source_updated_at": "2026-11-26T11:36:46Z",
+      "homepage_url": "https://sgshiv001.github.io/TRADE-VELOCITY/",
+      "owner": "sgshiv001",
+      "default_branch": "main",
+      "source_commit_sha": "6d16ae65e1729595f91c6b248b3e875acf0fe137",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Trade Velocity contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai-analytics",
+        "data-structures",
+        "desktop-app",
+        "fastapi",
+        "isolation-forest",
+        "local-first",
+        "market-data",
+        "market-simulation",
+        "order-book",
+        "order-matching",
+        "python",
+        "react",
+        "sqlite",
+        "stock-market",
+        "stock-market-simulation",
+        "tradevelocity",
+        "typescript",
+        "windows"
+      ],
+      "latest_version": "v2.1.3",
+      "release_url": "https://github.com/sgshiv001/TRADE-VELOCITY/releases/tag/v2.1.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sgshiv001-trade-velocity-v2.1.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sgshiv001-trade-velocity-v2.1.3/THIRD-PARTY-NOTICE-sgshiv001-trade-velocity.txt",
+      "artifacts": [
+        {
+          "id": "c5f3f7b512402f6be0b8265d8922e3bc4375e2c2ad003751c82ececf7a2a37cf",
+          "filename": "TradeVelocity-2.1.3-Windows-x64.exe",
+          "original_filename": "TradeVelocity-2.1.3-Windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.1.3",
+          "size_bytes": 165772493,
+          "sha256": "c5f3f7b512402f6be0b8265d8922e3bc4375e2c2ad003751c82ececf7a2a37cf",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sgshiv001-trade-velocity-v2.1.3/TradeVelocity-2.1.3-Windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sgshiv001-trade-velocity-v2.1.3"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
