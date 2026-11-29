@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:49:12.189484+00:00",
+  "generated_at": "2026-11-29T00:50:34.313392+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -5924,19 +5924,19 @@
       "slug": "mjk22071998-android-expense-tracker",
       "artifacts": [],
       "name": "Android-Expense-Tracker",
-      "summary": "Offline-first Android expense tracker built with Kotlin, Jetpack Compose, Room, Hilt, and Clean Architecture, featuring analytics, category management, and PDF export.",
-      "description": "This repository contains a standalone Android personal finance application for tracking income and expenses offline. The README documents a Kotlin codebase using Jetpack Compose and Material 3 for the UI, Room as the local database, Hilt for dependency injection, and Clean Architecture with MVVM. Features include transaction management, running balance tracking, category management, search and filtering, visual analytics, theme switching, and PDF statement export with sharing. The project includes a Gradle build setup with version catalogs and an app module organized into data, domain, presentation, and dependency-injection layers.",
+      "summary": "Offline-first Android expense tracker for personal finance, with Kotlin, Jetpack Compose, Room, Hilt, Clean Architecture, analytics, categories, and PDF export.",
+      "description": "Android-Expense-Tracker is an offline-first personal finance Android application. It uses Kotlin, Jetpack Compose, Material 3, Room, Hilt, and Clean Architecture with MVVM. The app supports adding, editing, and soft-deleting income and expense transactions, running balance tracking, categories, search and multi-category filtering, date-period filtering, currency selection, light/dark/system themes, visual analytics with a Compose Canvas chart, and PDF statement export to storage or sharing. Data is stored locally in a Room SQLite database, with DataStore preferences, and the project includes Gradle build configuration and version catalogs.",
       "translations": {
-        "en": "Offline-first Android expense tracker built with Kotlin, Jetpack Compose, Room, Hilt, and Clean Architecture, featuring analytics, category management, and PDF export.",
-        "ar": "متتبع مصروفات أندرويد يعمل دون اتصال، مبني بلغة Kotlin وJetpack Compose وRoom وHilt وClean Architecture، مع تحليلات وإدارة فئات وتصدير PDF."
+        "en": "Offline-first Android expense tracker for personal finance, with Kotlin, Jetpack Compose, Room, Hilt, Clean Architecture, analytics, categories, and PDF export.",
+        "ar": "تطبيق أندرويد لتتبع المصروفات دون اتصال، لإدارة الشؤون المالية الشخصية باستخدام Kotlin وJetpack Compose وRoom وHilt وClean Architecture، مع تحليلات وتصنيفات وتصدير PDF."
       },
       "description_translations": {
-        "en": "This repository contains a standalone Android personal finance application for tracking income and expenses offline. The README documents a Kotlin codebase using Jetpack Compose and Material 3 for the UI, Room as the local database, Hilt for dependency injection, and Clean Architecture with MVVM. Features include transaction management, running balance tracking, category management, search and filtering, visual analytics, theme switching, and PDF statement export with sharing. The project includes a Gradle build setup with version catalogs and an app module organized into data, domain, presentation, and dependency-injection layers.",
-        "ar": "يحتوي هذا المستودع على تطبيق أندرويد مستقل لإدارة المصروفات الشخصية وتتبع الدخل والمصروفات دون اتصال بالإنترنت. توثّق ملفات README قاعدة شيفرة بلغة Kotlin تستخدم Jetpack Compose وMaterial 3 لواجهة المستخدم، وRoom قاعدة بيانات محلية، وHilt لحقن التبعيات، وClean Architecture مع MVVM. تشمل الميزات إدارة المعاملات وتتبع الرصيد الجاري وإدارة الفئات والبحث والتصفية والتحليلات المرئية وتبديل السمة وتصدير كشوف PDF ومشاركتها. يتضمن المشروع إعداد بناء Gradle مع كتالوجات إصدارات ووحدة تطبيق منظمة إلى طبقات البيانات والنطاق والعرض وحقن التبعيات."
+        "en": "Android-Expense-Tracker is an offline-first personal finance Android application. It uses Kotlin, Jetpack Compose, Material 3, Room, Hilt, and Clean Architecture with MVVM. The app supports adding, editing, and soft-deleting income and expense transactions, running balance tracking, categories, search and multi-category filtering, date-period filtering, currency selection, light/dark/system themes, visual analytics with a Compose Canvas chart, and PDF statement export to storage or sharing. Data is stored locally in a Room SQLite database, with DataStore preferences, and the project includes Gradle build configuration and version catalogs.",
+        "ar": "Android-Expense-Tracker هو تطبيق أندرويد لإدارة الشؤون المالية الشخصية يعمل دون اتصال بالإنترنت. يعتمد على Kotlin وJetpack Compose وMaterial 3 وRoom وHilt وClean Architecture مع MVVM. يتيح إضافة معاملات الدخل والمصروفات وتعديلها وحذفها حذفًا ناعمًا، وتتبع الرصيد الجاري، وإدارة التصنيفات، والبحث والتصفية حسب التصنيفات والفترات الزمنية، واختيار العملة، ومظاهر النظام والفاتح والداكن، والتحليلات المرئية عبر مخطط Canvas، وتصدير كشوف PDF إلى وحدة التخزين أو مشاركتها. تُخزَّن البيانات محليًا في قاعدة Room SQLite مع تفضيلات DataStore، ويتضمن المشروع إعدادات بناء Gradle وكتالوجات الإصدارات."
       },
       "translation_status": "complete",
       "ai_provider": "openrouter",
-      "ai_model": "particle-ai/particle-1:free",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/mjk22071998/Android-Expense-Tracker/master/app/src/main/res/mipmap-hdpi/ic_launcher.png",
       "repository_url": "https://github.com/mjk22071998/Android-Expense-Tracker",
       "github_repo_id": "1245781885",
@@ -5951,7 +5951,7 @@
       "project_kind": "application",
       "build_recommended": true,
       "classification_source": "ai",
-      "classification_reason": "Standalone Android application with documented Gradle/Kotlin build setup and end-user expense tracking features.",
+      "classification_reason": "Standalone end-user Android application with repository evidence of app features and a Gradle-based build path.",
       "category": "other",
       "topics": [
         "android",
