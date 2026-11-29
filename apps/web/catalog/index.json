@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:29:50.820945+00:00",
+  "generated_at": "2026-11-29T12:30:58.274309+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -105872,6 +105872,136 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "1155dosilicon-siliconflower",
+      "slug": "1155dosilicon-siliconflower",
+      "name": "siliconflower",
+      "summary": "Agente de IA para programar (app de desktop e navegador): subagentes, MCP, Git worktrees e 30 ferramentas nativas. Windows e Linux.",
+      "description": "Agente de IA para programar (app de desktop e navegador): subagentes, MCP, Git worktrees e 30 ferramentas nativas. Windows e Linux.",
+      "translations": {
+        "en": {
+          "summary": "Agente de IA para programar (app de desktop e navegador): subagentes, MCP, Git worktrees e 30 ferramentas nativas. Windows e Linux.",
+          "description": "Agente de IA para programar (app de desktop e navegador): subagentes, MCP, Git worktrees e 30 ferramentas nativas. Windows e Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/1155dosilicon/siliconflower/main/desktop/resources/icon.png",
+      "repository_url": "https://github.com/1155dosilicon/siliconflower",
+      "github_repo_id": "1327650684",
+      "source_updated_at": "2026-11-29T01:02:39Z",
+      "homepage_url": "https://1155dosilicon.github.io/siliconflower/",
+      "owner": "1155dosilicon",
+      "default_branch": "main",
+      "source_commit_sha": "fe12eea3f4a9a5da5de26b5fb91cc774f0cc824a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Siliconflower contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent",
+        "bun",
+        "coding-agent",
+        "desktop-app",
+        "electron",
+        "harness",
+        "linux",
+        "llm",
+        "mcp",
+        "openai",
+        "openrouter",
+        "typescript",
+        "windows"
+      ],
+      "latest_version": "v0.18.1",
+      "release_url": "https://github.com/1155dosilicon/siliconflower/releases/tag/v0.18.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-1155dosilicon-siliconflower-v0.18.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-1155dosilicon-siliconflower-v0.18.1/THIRD-PARTY-NOTICE-1155dosilicon-siliconflower.txt",
+      "artifacts": [
+        {
+          "id": "b26ca6f172bddda5d7cf144b054bca955eeaf8743183875bcf0bdf08df736908",
+          "filename": "Siliconflower-0.18.1-amd64.deb",
+          "original_filename": "Siliconflower-0.18.1-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.18.1",
+          "size_bytes": 142452948,
+          "sha256": "b26ca6f172bddda5d7cf144b054bca955eeaf8743183875bcf0bdf08df736908",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-1155dosilicon-siliconflower-v0.18.1/Siliconflower-0.18.1-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-1155dosilicon-siliconflower-v0.18.1"
+        },
+        {
+          "id": "144542484a42a96a5ac583922a45ea293c7c2ccb4742f79c01c845f0724878f3",
+          "filename": "Siliconflower-0.18.1-x86_64.AppImage",
+          "original_filename": "Siliconflower-0.18.1-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.18.1",
+          "size_bytes": 175599832,
+          "sha256": "144542484a42a96a5ac583922a45ea293c7c2ccb4742f79c01c845f0724878f3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-1155dosilicon-siliconflower-v0.18.1/Siliconflower-0.18.1-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-1155dosilicon-siliconflower-v0.18.1"
+        },
+        {
+          "id": "411de5acf36054873e5c8b5fdca8b611440ca0a5025a91f82d5c1fe222385a53",
+          "filename": "siliconflower-portatil-windows-x64.exe",
+          "original_filename": "siliconflower-portatil-windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.18.1",
+          "size_bytes": 117070336,
+          "sha256": "411de5acf36054873e5c8b5fdca8b611440ca0a5025a91f82d5c1fe222385a53",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-1155dosilicon-siliconflower-v0.18.1/siliconflower-portatil-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-1155dosilicon-siliconflower-v0.18.1"
+        },
+        {
+          "id": "2bf036cca61c513933f7ed1157cf6abb688f72ee29177b048b16cd824eb4be43",
+          "filename": "Siliconflower-Setup-0.18.1.exe",
+          "original_filename": "Siliconflower-Setup-0.18.1.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.18.1",
+          "size_bytes": 155382033,
+          "sha256": "2bf036cca61c513933f7ed1157cf6abb688f72ee29177b048b16cd824eb4be43",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-1155dosilicon-siliconflower-v0.18.1/Siliconflower-Setup-0.18.1.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-1155dosilicon-siliconflower-v0.18.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
