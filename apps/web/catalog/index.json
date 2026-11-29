@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:31:29.976491+00:00",
+  "generated_at": "2026-11-29T12:31:53.077446+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -18839,7 +18839,25 @@
     {
       "id": "vullki-capstan",
       "slug": "vullki-capstan",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "1fdde7d14c6b53eaf309174d8f336d54916476cab92c1ff99153ec94b359fc30",
+          "filename": "Capstan-1.5.1-Setup.exe",
+          "original_filename": "Capstan-1.5.1-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.5.1",
+          "size_bytes": 20953846,
+          "sha256": "1fdde7d14c6b53eaf309174d8f336d54916476cab92c1ff99153ec94b359fc30",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vullki-capstan-v1.5.1/Capstan-1.5.1-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vullki-capstan-v1.5.1"
+        }
+      ],
       "name": "capstan",
       "summary": "Find and download Hugging Face models, and know whether each GGUF will run on your GPU before you download it. Windows desktop app.",
       "description": "Find and download Hugging Face models, and know whether each GGUF will run on your GPU before you download it. Windows desktop app.",
@@ -18885,8 +18903,12 @@
       ],
       "latest_version": "v1.5.1",
       "release_url": "https://github.com/Vullki/capstan/releases/tag/v1.5.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vullki-capstan-v1.5.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vullki-capstan-v1.5.1/THIRD-PARTY-NOTICE-vullki-capstan.txt"
     },
     {
       "id": "jocmp-capyreader",
