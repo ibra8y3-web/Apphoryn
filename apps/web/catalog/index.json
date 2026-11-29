@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T13:03:43.587150+00:00",
+  "generated_at": "2026-11-29T13:06:23.289935+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -15578,7 +15578,110 @@
     {
       "id": "rchrp-blame",
       "slug": "rchrp-blame",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "3ac5b3015c58e9e46cbc3643e87c2e47b01869568a3f99944bd66d6e9df4bcb9",
+          "filename": "blame-linux-amd64.deb",
+          "original_filename": "blame-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.3.4",
+          "size_bytes": 273896292,
+          "sha256": "3ac5b3015c58e9e46cbc3643e87c2e47b01869568a3f99944bd66d6e9df4bcb9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/blame-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4"
+        },
+        {
+          "id": "529d3d9483698446fd19699ce0d9dd8cb3b4f2a2fc48d624af0b76bd7246357a",
+          "filename": "blame-linux-x86_64.AppImage",
+          "original_filename": "blame-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.3.4",
+          "size_bytes": 254830945,
+          "sha256": "529d3d9483698446fd19699ce0d9dd8cb3b4f2a2fc48d624af0b76bd7246357a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/blame-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4"
+        },
+        {
+          "id": "372b27f72a916408473615d80159cf620e5b578a99f7b14cdbd4e63cdb2e8b4f",
+          "filename": "blame-linux-x86_64.rpm",
+          "original_filename": "blame-linux-x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v1.3.4",
+          "size_bytes": 202101121,
+          "sha256": "372b27f72a916408473615d80159cf620e5b578a99f7b14cdbd4e63cdb2e8b4f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/blame-linux-x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4"
+        },
+        {
+          "id": "8e8e4a978f4bdfde0f86724e248ae4ccee729f263359cc1c206d8c1fe81d4b2b",
+          "filename": "blame-mac-arm64.dmg",
+          "original_filename": "blame-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.3.4",
+          "size_bytes": 374751783,
+          "sha256": "8e8e4a978f4bdfde0f86724e248ae4ccee729f263359cc1c206d8c1fe81d4b2b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/blame-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4"
+        },
+        {
+          "id": "b45018a209b4db51739e612f39958e14aad157258efcc4ae18bcbbbd940846e3",
+          "filename": "blame-mac-x64.dmg",
+          "original_filename": "blame-mac-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.3.4",
+          "size_bytes": 298296514,
+          "sha256": "b45018a209b4db51739e612f39958e14aad157258efcc4ae18bcbbbd940846e3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/blame-mac-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4"
+        },
+        {
+          "id": "add0055fdb376310f797d4dd4abbad97fa3232c5263a79ba02528ffc304cc70f",
+          "filename": "blame-win-x64.exe",
+          "original_filename": "blame-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.3.4",
+          "size_bytes": 357359058,
+          "sha256": "add0055fdb376310f797d4dd4abbad97fa3232c5263a79ba02528ffc304cc70f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/blame-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4"
+        }
+      ],
       "name": "Blame",
       "summary": "Blame ADE: run coding agents in parallel, each with its own live preview. No conflicts. Every agent gets its own worktree, ports, database, and services. Free, open source.",
       "description": "Blame ADE: run coding agents in parallel, each with its own live preview. No conflicts. Every agent gets its own worktree, ports, database, and services. Free, open source.",
@@ -15595,7 +15698,7 @@
       "icon_url": "https://raw.githubusercontent.com/rchrp/Blame/main/packages/desktop/icons/dev/icon.png",
       "repository_url": "https://github.com/rchrp/Blame",
       "github_repo_id": "1241442172",
-      "source_updated_at": "2026-11-27T14:00:43Z",
+      "source_updated_at": "2026-11-29T11:44:08Z",
       "homepage_url": "https://blame.so",
       "owner": "rchrp",
       "default_branch": "main",
@@ -15632,8 +15735,12 @@
       ],
       "latest_version": "v1.3.4",
       "release_url": "https://github.com/rchrp/Blame/releases/tag/v1.3.4",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "66920b1f4acf1f07ee82f96c9b76fbdc7bf281f5",
@@ -15675,7 +15782,9 @@
           "requested_at": "2026-11-29T04:07:41.831534+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/THIRD-PARTY-NOTICE-rchrp-blame.txt"
     },
     {
       "id": "shell-ninja-blocker-app",
