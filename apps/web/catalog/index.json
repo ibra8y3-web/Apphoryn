@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:28:30.310416+00:00",
+  "generated_at": "2026-11-29T19:28:52.362668+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -52146,6 +52146,76 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "alisayyah-hardcover-desktop",
+      "slug": "alisayyah-hardcover-desktop",
+      "name": "hardcover-desktop",
+      "summary": "Unofficial Linux desktop client for Hardcover: your library, search, reading progress and dates. Native, offline-friendly, built with Rust and GPUI.",
+      "description": "Unofficial Linux desktop client for Hardcover: your library, search, reading progress and dates. Native, offline-friendly, built with Rust and GPUI.",
+      "translations": {
+        "en": {
+          "summary": "Unofficial Linux desktop client for Hardcover: your library, search, reading progress and dates. Native, offline-friendly, built with Rust and GPUI.",
+          "description": "Unofficial Linux desktop client for Hardcover: your library, search, reading progress and dates. Native, offline-friendly, built with Rust and GPUI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AliSayyah/hardcover-desktop/master/assets/icon.svg",
+      "repository_url": "https://github.com/AliSayyah/hardcover-desktop",
+      "github_repo_id": "1463389180",
+      "source_updated_at": "2026-11-22T07:46:01Z",
+      "homepage_url": null,
+      "owner": "AliSayyah",
+      "default_branch": "master",
+      "source_commit_sha": "9609a37caf2682463189e52e05c4ab2d88038a63",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ali Sayyah\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "books",
+        "desktop-app",
+        "gpui",
+        "hardcover",
+        "linux",
+        "reading",
+        "reading-tracker",
+        "rust"
+      ],
+      "latest_version": "v0.7.0",
+      "release_url": "https://github.com/AliSayyah/hardcover-desktop/releases/tag/v0.7.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alisayyah-hardcover-desktop-v0.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alisayyah-hardcover-desktop-v0.7.0/THIRD-PARTY-NOTICE-alisayyah-hardcover-desktop.txt",
+      "artifacts": [
+        {
+          "id": "31f0087c151d78b9be8dd7b03c15f75d18fbc5115a2395b6c20b2434127054a1",
+          "filename": "hardcover-desktop-0.7.0-x86_64-linux.AppImage",
+          "original_filename": "hardcover-desktop-0.7.0-x86_64-linux.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.7.0",
+          "size_bytes": 25889272,
+          "sha256": "31f0087c151d78b9be8dd7b03c15f75d18fbc5115a2395b6c20b2434127054a1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alisayyah-hardcover-desktop-v0.7.0/hardcover-desktop-0.7.0-x86_64-linux.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alisayyah-hardcover-desktop-v0.7.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
