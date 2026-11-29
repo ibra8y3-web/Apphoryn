@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:36:39.612987+00:00",
+  "generated_at": "2026-11-29T21:37:04.326837+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -125033,6 +125033,80 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "ahmidarrow-secretsticky",
+      "slug": "ahmidarrow-secretsticky",
+      "name": "SecretSticky",
+      "summary": "Encrypted sticky notes for Windows and Linux — Sticky Notes feel, secrets safe at rest. Hi I'm Ahmi, hope this helps!",
+      "description": "Encrypted sticky notes for Windows and Linux — Sticky Notes feel, secrets safe at rest. Hi I'm Ahmi, hope this helps!",
+      "translations": {
+        "en": {
+          "summary": "Encrypted sticky notes for Windows and Linux — Sticky Notes feel, secrets safe at rest. Hi I'm Ahmi, hope this helps!",
+          "description": "Encrypted sticky notes for Windows and Linux — Sticky Notes feel, secrets safe at rest. Hi I'm Ahmi, hope this helps!"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AhmiDarrow/SecretSticky/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/AhmiDarrow/SecretSticky",
+      "github_repo_id": "1315315267",
+      "source_updated_at": "2026-11-26T00:18:08Z",
+      "homepage_url": "https://github.com/AhmiDarrow/SecretSticky/releases/latest",
+      "owner": "AhmiDarrow",
+      "default_branch": "main",
+      "source_commit_sha": "6455564526e6907cec18b7b5148c7a2483570d0d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ahmi Darrow\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "encrypted",
+        "encryption",
+        "linux",
+        "linux-app",
+        "linux-security",
+        "local-first",
+        "password-manager",
+        "remedyui",
+        "rust",
+        "security",
+        "sticky-notes",
+        "windows"
+      ],
+      "latest_version": "v1.0.7",
+      "release_url": "https://github.com/AhmiDarrow/SecretSticky/releases/tag/v1.0.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ahmidarrow-secretsticky-v1.0.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ahmidarrow-secretsticky-v1.0.7/THIRD-PARTY-NOTICE-ahmidarrow-secretsticky.txt",
+      "artifacts": [
+        {
+          "id": "b47778bca444e18c1a1004c0c6a6dfe33e991775f439cc300d1b79dac35daeb0",
+          "filename": "SecretSticky_1.0.7_x64-setup.exe",
+          "original_filename": "SecretSticky_1.0.7_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.7",
+          "size_bytes": 17532702,
+          "sha256": "b47778bca444e18c1a1004c0c6a6dfe33e991775f439cc300d1b79dac35daeb0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ahmidarrow-secretsticky-v1.0.7/SecretSticky_1.0.7_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ahmidarrow-secretsticky-v1.0.7"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
