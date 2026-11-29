@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.global_scout import (
+    cleanup_runner_artifacts,
     configured_discovery_queries,
     known_current,
     load_catalog_index,
@@ -16,6 +17,48 @@ from scripts.global_scout import (
 
 
 class GlobalScoutTests(unittest.TestCase):
+    def test_cleanup_removes_only_hash_verified_runner_objects(self):
+        import hashlib
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder) / "storage"
+            payload = b"verified temporary package bytes"
+            digest = hashlib.sha256(payload).hexdigest()
+            object_dir = root / "objects" / digest[:2]
+            object_dir.mkdir(parents=True)
+            object_path = object_dir / f"{digest}.apk"
+            object_path.write_bytes(payload)
+            unrelated = root / "unrelated.keep"
+            unrelated.parent.mkdir(parents=True, exist_ok=True)
+            unrelated.write_text("keep", encoding="utf-8")
+
+            removed_files, removed_bytes = cleanup_runner_artifacts({
+                "artifacts": [{"storage_path": str(object_path), "sha256": digest}],
+            }, root)
+
+            self.assertEqual((removed_files, removed_bytes), (1, len(payload)))
+            self.assertFalse(object_path.exists())
+            self.assertEqual(unrelated.read_text(encoding="utf-8"), "keep")
+
+    def test_cleanup_keeps_artifact_when_sha256_does_not_match(self):
+        import hashlib
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder) / "storage"
+            payload = b"do not remove mismatched object"
+            actual = hashlib.sha256(payload).hexdigest()
+            object_dir = root / "objects" / actual[:2]
+            object_dir.mkdir(parents=True)
+            object_path = object_dir / f"{actual}.apk"
+            object_path.write_bytes(payload)
+
+            removed = cleanup_runner_artifacts({
+                "artifacts": [{"storage_path": str(object_path), "sha256": "0" * 64}],
+            }, root)
+
+            self.assertEqual(removed, (0, 0))
+            self.assertEqual(object_path.read_bytes(), payload)
+
     def test_default_global_queries_target_recent_installable_app_categories(self):
         from unittest.mock import patch
 
