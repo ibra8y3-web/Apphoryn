@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:23:26.737699+00:00",
+  "generated_at": "2026-11-29T23:24:00.831694+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -143297,6 +143297,110 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "brawllaunchchannel22-streamhub",
+      "slug": "brawllaunchchannel22-streamhub",
+      "name": "streamhub",
+      "summary": "📺 Ein eleganter, moderner Mediathek-Client & IPTV Player für deutsche öffentlich-rechtliche Sender (ARD, ZDF, ARTE, 3sat, Dritte Programme) gebaut mit Electron, echtem Video-Frame-Thumbnail-Caching und optionaler TMDB-Integration.  https://",
+      "description": "📺 Ein eleganter, moderner Mediathek-Client & IPTV Player für deutsche öffentlich-rechtliche Sender (ARD, ZDF, ARTE, 3sat, Dritte Programme) gebaut mit Electron, echtem Video-Frame-Thumbnail-Caching und optionaler TMDB-Integration.  https://brawllaunchchannel22.github.io/streamhub/",
+      "translations": {
+        "en": {
+          "summary": "📺 Ein eleganter, moderner Mediathek-Client & IPTV Player für deutsche öffentlich-rechtliche Sender (ARD, ZDF, ARTE, 3sat, Dritte Programme) gebaut mit Electron, echtem Video-Frame-Thumbnail-Caching und optionaler TMDB-Integration.  https://",
+          "description": "📺 Ein eleganter, moderner Mediathek-Client & IPTV Player für deutsche öffentlich-rechtliche Sender (ARD, ZDF, ARTE, 3sat, Dritte Programme) gebaut mit Electron, echtem Video-Frame-Thumbnail-Caching und optionaler TMDB-Integration.  https://brawllaunchchannel22.github.io/streamhub/"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/brawllaunchchannel22/streamhub/main/assets/icon.png",
+      "repository_url": "https://github.com/brawllaunchchannel22/streamhub",
+      "github_repo_id": "1247587209",
+      "source_updated_at": "2026-10-19T14:07:00Z",
+      "homepage_url": "https://brawllaunchchannel22.github.io/streamhub/",
+      "owner": "brawllaunchchannel22",
+      "default_branch": "main",
+      "source_commit_sha": "614ec234a1c912ba1d9fd51630404f284661c19e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Brawl Launch Channel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "android",
+        "electron",
+        "iptv",
+        "linux",
+        "linux-app",
+        "mediathek",
+        "mediathekview"
+      ],
+      "latest_version": "v3.0.8",
+      "release_url": "https://github.com/brawllaunchchannel22/streamhub/releases/tag/v3.0.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-brawllaunchchannel22-streamhub-v3.0.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-brawllaunchchannel22-streamhub-v3.0.8/THIRD-PARTY-NOTICE-brawllaunchchannel22-streamhub.txt",
+      "artifacts": [
+        {
+          "id": "feb26ab6cf22aa576848a1df84cec62350cd58de7b7722106f947e191a496000",
+          "filename": "streamhub-3.0.8.apk",
+          "original_filename": "streamhub-3.0.8.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v3.0.8",
+          "size_bytes": 5004603,
+          "sha256": "feb26ab6cf22aa576848a1df84cec62350cd58de7b7722106f947e191a496000",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "0ba858aa3d2e6d38c1fa35a1f7c5e6389929f4eec9ef4d7115de2723b43563d6",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-brawllaunchchannel22-streamhub-v3.0.8/streamhub-3.0.8.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-brawllaunchchannel22-streamhub-v3.0.8"
+        },
+        {
+          "id": "23c8adbe85da8082e746dbfa46a6d084f12d0319353c65dc7d6bb627b2560cfd",
+          "filename": "StreamHub-3.0.8.AppImage",
+          "original_filename": "StreamHub-3.0.8.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v3.0.8",
+          "size_bytes": 160615685,
+          "sha256": "23c8adbe85da8082e746dbfa46a6d084f12d0319353c65dc7d6bb627b2560cfd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-brawllaunchchannel22-streamhub-v3.0.8/StreamHub-3.0.8.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-brawllaunchchannel22-streamhub-v3.0.8"
+        },
+        {
+          "id": "86ceb977c46e0fac481fbf948826ea23ec0467d77affa8cf6b99e622df248e83",
+          "filename": "streamhub_3.0.8_amd64.deb",
+          "original_filename": "streamhub_3.0.8_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v3.0.8",
+          "size_bytes": 98137488,
+          "sha256": "86ceb977c46e0fac481fbf948826ea23ec0467d77affa8cf6b99e622df248e83",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-brawllaunchchannel22-streamhub-v3.0.8/streamhub_3.0.8_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-brawllaunchchannel22-streamhub-v3.0.8"
+        }
+      ],
+      "platforms": [
+        "android",
+        "linux"
       ]
     },
     {
