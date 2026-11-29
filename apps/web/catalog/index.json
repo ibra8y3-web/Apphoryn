@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:30:58.274309+00:00",
+  "generated_at": "2026-11-29T12:31:29.976491+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -113343,6 +113343,88 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "zds-xiaoxin-stardust",
+      "slug": "zds-xiaoxin-stardust",
+      "name": "stardust",
+      "summary": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents",
+      "description": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents",
+      "translations": {
+        "en": {
+          "summary": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents",
+          "description": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/zds-xiaoxin/stardust/main/assets/prod/logo.svg",
+      "repository_url": "https://github.com/zds-xiaoxin/stardust",
+      "github_repo_id": "1471735464",
+      "source_updated_at": "2026-11-29T01:17:13Z",
+      "homepage_url": "https://www.xiaoxin666.cn/stardust",
+      "owner": "zds-xiaoxin",
+      "default_branch": "main",
+      "source_commit_sha": "0a9b6e38d4dae61f6ecf75c37fa9b6bda615fe73",
+      "license_text": "MIT License\n\nCopyright (c) 2026 T3 Tools Inc.\nCopyright (c) 2026 开源小新 (OpenSource Xiaoxin) and Stardust contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agents",
+        "ai-coding",
+        "apple-silicon",
+        "chinese-ui",
+        "claude-code",
+        "claude-code-gui",
+        "codex-cli",
+        "coding-agent",
+        "cursor",
+        "desktop-app",
+        "gemini",
+        "grok",
+        "macos",
+        "multi-agent",
+        "open-source",
+        "openai-codex",
+        "opencode",
+        "workbench"
+      ],
+      "latest_version": "v1.2.9",
+      "release_url": "https://github.com/zds-xiaoxin/stardust/releases/tag/v1.2.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zds-xiaoxin-stardust-v1.2.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zds-xiaoxin-stardust-v1.2.9/THIRD-PARTY-NOTICE-zds-xiaoxin-stardust.txt",
+      "artifacts": [
+        {
+          "id": "424b8a46d0fb2d68d281178cf9be75f49fef3192045cf21f5571ad54dd00f077",
+          "filename": "Stardust-v1.2.9-Windows-x64-Setup.exe",
+          "original_filename": "Stardust-v1.2.9-Windows-x64-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.2.9",
+          "size_bytes": 180192357,
+          "sha256": "424b8a46d0fb2d68d281178cf9be75f49fef3192045cf21f5571ad54dd00f077",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zds-xiaoxin-stardust-v1.2.9/Stardust-v1.2.9-Windows-x64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zds-xiaoxin-stardust-v1.2.9"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
