@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:47:29.542447+00:00",
+  "generated_at": "2026-11-29T16:48:05.912003+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -81024,6 +81024,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-oculus-v0.1.0/Oculus_0.1.0_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-oculus-v0.1.0"
+        },
+        {
+          "id": "0dc117cdb9d5286f5025610df1f07e0b45f79915dcd0bd43d7713d7f4777cfe0",
+          "filename": "Oculus_0.1.2_x64-setup.exe",
+          "original_filename": "Oculus_0.1.2_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.2",
+          "size_bytes": 5664104,
+          "sha256": "0dc117cdb9d5286f5025610df1f07e0b45f79915dcd0bd43d7713d7f4777cfe0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-oculus-v0.1.2/Oculus_0.1.2_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-oculus-v0.1.2"
         }
       ],
       "name": "Oculus",
@@ -81045,11 +81062,11 @@
       "icon_url": "https://raw.githubusercontent.com/projectGloria/Oculus/main/src-tauri/icons/icon.png",
       "repository_url": "https://github.com/projectGloria/Oculus",
       "github_repo_id": "1436100663",
-      "source_updated_at": "2026-11-12T05:59:12Z",
+      "source_updated_at": "2026-11-29T04:08:53Z",
       "homepage_url": null,
       "owner": "projectGloria",
       "default_branch": "main",
-      "source_commit_sha": "554c912bbac3740b7f14281e27072839b777ea95",
+      "source_commit_sha": "a7319f654e39629703228602687a7ecf8d1b6008",
       "license_text": "MIT License\n\nCopyright (c) 2026 Oculus contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -81061,7 +81078,6 @@
       "topics": [
         "desktop-app",
         "direct3d11",
-        "fmp4",
         "hardware-acceleration",
         "media-foundation",
         "nvenc",
@@ -81071,18 +81087,16 @@
         "screen-recorder",
         "screenshot",
         "tauri",
-        "tauri-v2",
-        "wasapi",
         "windows"
       ],
-      "latest_version": "v0.1.0",
-      "release_url": "https://github.com/projectGloria/Oculus/releases/tag/v0.1.0",
+      "latest_version": "v0.1.2",
+      "release_url": "https://github.com/projectGloria/Oculus/releases/tag/v0.1.2",
       "platforms": [
         "windows"
       ],
       "project_status": "installable",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-oculus-v0.1.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-oculus-v0.1.0/THIRD-PARTY-NOTICE-projectgloria-oculus.txt"
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-projectgloria-oculus-v0.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-projectgloria-oculus-v0.1.2/THIRD-PARTY-NOTICE-projectgloria-oculus.txt"
     },
     {
       "id": "tricatch-oehostsapp",
