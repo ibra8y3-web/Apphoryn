@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:19:21.979672+00:00",
+  "generated_at": "2026-11-29T17:19:43.955239+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -108316,6 +108316,73 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "alwqx-sec",
+      "slug": "alwqx-sec",
+      "name": "sec",
+      "summary": "Security Information CLI/Desktop",
+      "description": "Security Information CLI/Desktop",
+      "translations": {
+        "en": {
+          "summary": "Security Information CLI/Desktop",
+          "description": "Security Information CLI/Desktop"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/9915368?v=4",
+      "repository_url": "https://github.com/alwqx/sec",
+      "github_repo_id": "865111102",
+      "source_updated_at": "2026-11-12T16:47:05Z",
+      "homepage_url": null,
+      "owner": "alwqx",
+      "default_branch": "main",
+      "source_commit_sha": "298f1c522c73587ba934e81e693b5d0bd38a7ede",
+      "license_text": "MIT License\n\nCopyright (c) 2024 alwqx\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "cli-tool",
+        "desktop-app",
+        "quotes",
+        "security",
+        "stocks"
+      ],
+      "latest_version": "v0.4.8",
+      "release_url": "https://github.com/alwqx/sec/releases/tag/v0.4.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alwqx-sec-v0.4.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alwqx-sec-v0.4.8/THIRD-PARTY-NOTICE-alwqx-sec.txt",
+      "artifacts": [
+        {
+          "id": "36de50781a7bf8aa8268e60f663427c0599dea24f9596824ae4df4d5f6edeba3",
+          "filename": "sec-v0.4.8-desktop-darwin-arm64.dmg",
+          "original_filename": "sec-v0.4.8-desktop-darwin-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.4.8",
+          "size_bytes": 14240330,
+          "sha256": "36de50781a7bf8aa8268e60f663427c0599dea24f9596824ae4df4d5f6edeba3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alwqx-sec-v0.4.8/sec-v0.4.8-desktop-darwin-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alwqx-sec-v0.4.8"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
