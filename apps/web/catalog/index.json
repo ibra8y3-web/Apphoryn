@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:05:02.312309+00:00",
+  "generated_at": "2026-11-29T18:05:27.194570+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -132766,6 +132766,81 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "anghaoyu16-upload-system-client",
+      "slug": "anghaoyu16-upload-system-client",
+      "name": "upload_system_client",
+      "summary": "作业上传系统 · upload_system_client - 局域网作业互传/素材下载 | 自动生成Excel作业提交名单 | 自动选择后端IP 优先局域网 | 超多个性化配置 | 内置浏览器 | 自定义浏览器UA | 内置可模仿超星学习通皮肤 | 适配超星学习通 | Windows桌面分身 | 学习通AI 辅助答题 | MMD 模型预览 | 小游戏 | 命令行 与大量基于electron集成的功能，具体请看README",
+      "description": "作业上传系统 · upload_system_client - 局域网作业互传/素材下载 | 自动生成Excel作业提交名单 | 自动选择后端IP 优先局域网 | 超多个性化配置 | 内置浏览器 | 自定义浏览器UA | 内置可模仿超星学习通皮肤 | 适配超星学习通 | Windows桌面分身 | 学习通AI 辅助答题 | MMD 模型预览 | 小游戏 | 命令行 与大量基于electron集成的功能，具体请看README",
+      "translations": {
+        "en": {
+          "summary": "作业上传系统 · upload_system_client - 局域网作业互传/素材下载 | 自动生成Excel作业提交名单 | 自动选择后端IP 优先局域网 | 超多个性化配置 | 内置浏览器 | 自定义浏览器UA | 内置可模仿超星学习通皮肤 | 适配超星学习通 | Windows桌面分身 | 学习通AI 辅助答题 | MMD 模型预览 | 小游戏 | 命令行 与大量基于electron集成的功能，具体请看README",
+          "description": "作业上传系统 · upload_system_client - 局域网作业互传/素材下载 | 自动生成Excel作业提交名单 | 自动选择后端IP 优先局域网 | 超多个性化配置 | 内置浏览器 | 自定义浏览器UA | 内置可模仿超星学习通皮肤 | 适配超星学习通 | Windows桌面分身 | 学习通AI 辅助答题 | MMD 模型预览 | 小游戏 | 命令行 与大量基于electron集成的功能，具体请看README"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/178830343?v=4",
+      "repository_url": "https://github.com/anghaoyu16/upload_system_client",
+      "github_repo_id": "1433788723",
+      "source_updated_at": "2026-11-29T06:32:42Z",
+      "homepage_url": null,
+      "owner": "anghaoyu16",
+      "default_branch": "main",
+      "source_commit_sha": "bf1a04fa77d6f34df1c9e5335e47290650b3e240",
+      "license_text": "MIT License\n\nCopyright (c) 2026 anghaoyu16\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "ai-assistants",
+        "chaoxing",
+        "desktop-app",
+        "easemob",
+        "education",
+        "electron",
+        "flask",
+        "javascript",
+        "mmd",
+        "python",
+        "rdp",
+        "rdp-client",
+        "threejs"
+      ],
+      "latest_version": "v1.4.3",
+      "release_url": "https://github.com/anghaoyu16/upload_system_client/releases/tag/v1.4.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-anghaoyu16-upload-system-client-v1.4.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-anghaoyu16-upload-system-client-v1.4.3/THIRD-PARTY-NOTICE-anghaoyu16-upload-system-client.txt",
+      "artifacts": [
+        {
+          "id": "64d9bc52c320bcf1a982c6a31b32d8144a6e770d2659b16a5ccd0f914a53acad",
+          "filename": "Setup.1.4.3.exe",
+          "original_filename": "Setup.1.4.3.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.4.3",
+          "size_bytes": 82483373,
+          "sha256": "64d9bc52c320bcf1a982c6a31b32d8144a6e770d2659b16a5ccd0f914a53acad",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-anghaoyu16-upload-system-client-v1.4.3/Setup.1.4.3.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-anghaoyu16-upload-system-client-v1.4.3"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
