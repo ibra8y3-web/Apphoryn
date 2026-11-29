@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:57:01.948700+00:00",
+  "generated_at": "2026-11-29T13:02:08.466423+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -18599,14 +18599,32 @@
     {
       "id": "longvo92-can-toolbox",
       "slug": "longvo92-can-toolbox",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "fcb15896f742f7ee648f1a35f686c84bf7b9d10c79ae1a9222729213e02c02e5",
+          "filename": "CanToolbox-2.6.1.exe",
+          "original_filename": "CanToolbox-2.6.1.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.6.1",
+          "size_bytes": 161222874,
+          "sha256": "fcb15896f742f7ee648f1a35f686c84bf7b9d10c79ae1a9222729213e02c02e5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longvo92-can-toolbox-v2.6.1/CanToolbox-2.6.1.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longvo92-can-toolbox-v2.6.1"
+        }
+      ],
       "name": "can-toolbox",
-      "summary": "Windows desktop toolbox for CAN engineers: compare DBC baselines in Excel and convert BLF logs to MATLAB MAT files or Simulink Datasets",
-      "description": "Windows desktop toolbox for CAN engineers: compare DBC baselines in Excel and convert BLF logs to MATLAB MAT files or Simulink Datasets",
+      "summary": "Windows desktop app for CAN logs: view BLF/ASC/MF4/CSV as a DBC-decoded trace, plot signals, cut and export to BLF, MF4, CSV, MAT or Simulink Datasets, and compare DBC baselines in Excel",
+      "description": "Windows desktop app for CAN logs: view BLF/ASC/MF4/CSV as a DBC-decoded trace, plot signals, cut and export to BLF, MF4, CSV, MAT or Simulink Datasets, and compare DBC baselines in Excel",
       "translations": {
         "en": {
-          "summary": "Windows desktop toolbox for CAN engineers: compare DBC baselines in Excel and convert BLF logs to MATLAB MAT files or Simulink Datasets",
-          "description": "Windows desktop toolbox for CAN engineers: compare DBC baselines in Excel and convert BLF logs to MATLAB MAT files or Simulink Datasets"
+          "summary": "Windows desktop app for CAN logs: view BLF/ASC/MF4/CSV as a DBC-decoded trace, plot signals, cut and export to BLF, MF4, CSV, MAT or Simulink Datasets, and compare DBC baselines in Excel",
+          "description": "Windows desktop app for CAN logs: view BLF/ASC/MF4/CSV as a DBC-decoded trace, plot signals, cut and export to BLF, MF4, CSV, MAT or Simulink Datasets, and compare DBC baselines in Excel"
         }
       },
       "description_translations": {},
@@ -18616,7 +18634,7 @@
       "icon_url": "https://avatars.githubusercontent.com/u/161800360?v=4",
       "repository_url": "https://github.com/longvo92/can-toolbox",
       "github_repo_id": "1254429115",
-      "source_updated_at": "2026-11-28T23:39:10Z",
+      "source_updated_at": "2026-11-29T09:26:30Z",
       "homepage_url": null,
       "owner": "longvo92",
       "default_branch": "main",
@@ -18651,8 +18669,12 @@
       ],
       "latest_version": "v2.6.1",
       "release_url": "https://github.com/longvo92/can-toolbox/releases/tag/v2.6.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-longvo92-can-toolbox-v2.6.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-longvo92-can-toolbox-v2.6.1/THIRD-PARTY-NOTICE-longvo92-can-toolbox.txt"
     },
     {
       "id": "invisiblelevel-canifol",
