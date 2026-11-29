@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:31:33.347370+00:00",
+  "generated_at": "2026-11-29T19:32:10.712228+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -133453,6 +133453,93 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "thegeekym-thndr-radar",
+      "slug": "thegeekym-thndr-radar",
+      "name": "thndr-radar",
+      "summary": "⚡ Unofficial desktop radar for EGX stocks on Thndr: live prices, RSI signals, trade plans (buy zone / stop-loss / targets), order book, alerts, and Arabic explanations.",
+      "description": "⚡ Unofficial desktop radar for EGX stocks on Thndr: live prices, RSI signals, trade plans (buy zone / stop-loss / targets), order book, alerts, and Arabic explanations.",
+      "translations": {
+        "en": {
+          "summary": "⚡ Unofficial desktop radar for EGX stocks on Thndr: live prices, RSI signals, trade plans (buy zone / stop-loss / targets), order book, alerts, and Arabic explanations.",
+          "description": "⚡ Unofficial desktop radar for EGX stocks on Thndr: live prices, RSI signals, trade plans (buy zone / stop-loss / targets), order book, alerts, and Arabic explanations."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/TheGeekyM/thndr-radar/main/packaging/icon.svg",
+      "repository_url": "https://github.com/TheGeekyM/thndr-radar",
+      "github_repo_id": "1471594895",
+      "source_updated_at": "2026-11-26T06:44:20Z",
+      "homepage_url": null,
+      "owner": "TheGeekyM",
+      "default_branch": "main",
+      "source_commit_sha": "fccd1485e82f02c54370d30b583e497419c810cc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 TheGeekyM\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "egx",
+        "egypt",
+        "rsi",
+        "stocks",
+        "thndr",
+        "trading"
+      ],
+      "latest_version": "v0.1.5",
+      "release_url": "https://github.com/TheGeekyM/thndr-radar/releases/tag/v0.1.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-thegeekym-thndr-radar-v0.1.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-thegeekym-thndr-radar-v0.1.5/THIRD-PARTY-NOTICE-thegeekym-thndr-radar.txt",
+      "artifacts": [
+        {
+          "id": "3a298ff2e3d6956481959370b5929b256de51ba877739c3b186e064a46f196d7",
+          "filename": "thndr-radar_0.1.5_amd64.deb",
+          "original_filename": "thndr-radar_0.1.5_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.5",
+          "size_bytes": 27062412,
+          "sha256": "3a298ff2e3d6956481959370b5929b256de51ba877739c3b186e064a46f196d7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-thegeekym-thndr-radar-v0.1.5/thndr-radar_0.1.5_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-thegeekym-thndr-radar-v0.1.5"
+        },
+        {
+          "id": "38948275aa1aedea60b988e1d2eae522afe469b82a622b68dc3f4e4dc0296ec9",
+          "filename": "ThndrRadar-Setup-0.1.5.exe",
+          "original_filename": "ThndrRadar-Setup-0.1.5.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.1.5",
+          "size_bytes": 21672983,
+          "sha256": "38948275aa1aedea60b988e1d2eae522afe469b82a622b68dc3f4e4dc0296ec9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-thegeekym-thndr-radar-v0.1.5/ThndrRadar-Setup-0.1.5.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-thegeekym-thndr-radar-v0.1.5"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
