@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:59:05.478588+00:00",
+  "generated_at": "2026-11-29T19:03:19.967281+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -107614,6 +107614,78 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "weltora-qwen-code-manager",
+      "slug": "weltora-qwen-code-manager",
+      "name": "qwen-code-manager",
+      "summary": "Dark WinUI 3 launcher & project/session manager for Qwen Code. Тёмный лаунчер и менеджер проектов/сессий для Qwen Code: Continue/New Session, Git-статус, история сессий, offline-first.",
+      "description": "Dark WinUI 3 launcher & project/session manager for Qwen Code. Тёмный лаунчер и менеджер проектов/сессий для Qwen Code: Continue/New Session, Git-статус, история сессий, offline-first.",
+      "translations": {
+        "en": {
+          "summary": "Dark WinUI 3 launcher & project/session manager for Qwen Code. Тёмный лаунчер и менеджер проектов/сессий для Qwen Code: Continue/New Session, Git-статус, история сессий, offline-first.",
+          "description": "Dark WinUI 3 launcher & project/session manager for Qwen Code. Тёмный лаунчер и менеджер проектов/сессий для Qwen Code: Continue/New Session, Git-статус, история сессий, offline-first."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/261125518?v=4",
+      "repository_url": "https://github.com/weltora/qwen-code-manager",
+      "github_repo_id": "1471644909",
+      "source_updated_at": "2026-11-25T11:08:55Z",
+      "homepage_url": null,
+      "owner": "weltora",
+      "default_branch": "main",
+      "source_commit_sha": "834856a9076a8fa9ebe8306c119ad4839d78141b",
+      "license_text": "The MIT License (MIT)\n\nCopyright (c) 2026 weltora\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "csharp",
+        "desktop-app",
+        "developer-tools",
+        "dotnet",
+        "launcher",
+        "project-manager",
+        "qwen",
+        "qwen-code",
+        "windows",
+        "winui3"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/weltora/qwen-code-manager/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-weltora-qwen-code-manager-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-weltora-qwen-code-manager-v1.0.1/THIRD-PARTY-NOTICE-weltora-qwen-code-manager.txt",
+      "artifacts": [
+        {
+          "id": "60bfb7aa831d85e18d80b52dcf2de2dacf2bd06753d0defdc07160a8042df17a",
+          "filename": "QwenCodeManager-Setup-x64.exe",
+          "original_filename": "QwenCodeManager-Setup-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.1",
+          "size_bytes": 45176914,
+          "sha256": "60bfb7aa831d85e18d80b52dcf2de2dacf2bd06753d0defdc07160a8042df17a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-weltora-qwen-code-manager-v1.0.1/QwenCodeManager-Setup-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-weltora-qwen-code-manager-v1.0.1"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
