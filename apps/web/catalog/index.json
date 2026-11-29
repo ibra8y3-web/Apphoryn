@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:00:41.945466+00:00",
+  "generated_at": "2026-11-29T17:01:22.594786+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -103878,7 +103878,93 @@
     {
       "id": "byht1-rowveil",
       "slug": "byht1-rowveil",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "49716563a3b6d438e438dbad404fb19225421c0f1739240748dcf444b84696e9",
+          "filename": "rowveil-linux-amd64.deb",
+          "original_filename": "rowveil-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.5.1",
+          "size_bytes": 22639352,
+          "sha256": "49716563a3b6d438e438dbad404fb19225421c0f1739240748dcf444b84696e9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/rowveil-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1"
+        },
+        {
+          "id": "953ef167ffff3f482e363c782a3008ff389827389979e3380b27709fda2d5be3",
+          "filename": "Rowveil-macOS-universal.dmg",
+          "original_filename": "Rowveil-macOS-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.5.1",
+          "size_bytes": 36774471,
+          "sha256": "953ef167ffff3f482e363c782a3008ff389827389979e3380b27709fda2d5be3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/Rowveil-macOS-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1"
+        },
+        {
+          "id": "2d6877364bf28fb92b3bec5737c786aed87e413fd082dd22fe3112cde7c7f4a4",
+          "filename": "rowveil-server-windows-x86_64.exe",
+          "original_filename": "rowveil-server-windows-x86_64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.5.1",
+          "size_bytes": 15706624,
+          "sha256": "2d6877364bf28fb92b3bec5737c786aed87e413fd082dd22fe3112cde7c7f4a4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/rowveil-server-windows-x86_64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1"
+        },
+        {
+          "id": "fe33e900739400cab353e661d122e8377a798e85bd91212c9b7b52f6fc6f4e56",
+          "filename": "Rowveil-Setup-x64.msi",
+          "original_filename": "Rowveil-Setup-x64.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.5.1",
+          "size_bytes": 19038208,
+          "sha256": "fe33e900739400cab353e661d122e8377a798e85bd91212c9b7b52f6fc6f4e56",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/Rowveil-Setup-x64.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1"
+        },
+        {
+          "id": "6083f865ddfb38199aee67568b8e23403119e53615ebe656c6ae26c8455f303a",
+          "filename": "rowveil.exe",
+          "original_filename": "rowveil.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.5.1",
+          "size_bytes": 59136512,
+          "sha256": "6083f865ddfb38199aee67568b8e23403119e53615ebe656c6ae26c8455f303a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/rowveil.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1"
+        }
+      ],
       "name": "rowveil",
       "summary": "Rowveil — explore, query, understand. A free desktop database explorer for PostgreSQL, MySQL, SQLite, Redis and BigQuery (Windows, macOS, Linux) + web/Docker.",
       "description": "Rowveil — explore, query, understand. A free desktop database explorer for PostgreSQL, MySQL, SQLite, Redis and BigQuery (Windows, macOS, Linux) + web/Docker.",
@@ -103895,7 +103981,7 @@
       "icon_url": "https://raw.githubusercontent.com/byht1/rowveil/main/static/favicon.svg",
       "repository_url": "https://github.com/byht1/rowveil",
       "github_repo_id": "1444814116",
-      "source_updated_at": "2026-11-12T11:49:41Z",
+      "source_updated_at": "2026-11-29T10:48:33Z",
       "homepage_url": "https://byht1.github.io/rowveil/",
       "owner": "byht1",
       "default_branch": "main",
@@ -103920,8 +104006,14 @@
       ],
       "latest_version": "v0.5.1",
       "release_url": "https://github.com/byht1/rowveil/releases/tag/v0.5.1",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/THIRD-PARTY-NOTICE-byht1-rowveil.txt"
     },
     {
       "id": "niedev-rtranslator",
