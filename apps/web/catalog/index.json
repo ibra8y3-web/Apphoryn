@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:00:52.241596+00:00",
+  "generated_at": "2026-11-29T12:01:27.684706+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -14658,7 +14658,93 @@
     {
       "id": "loserdenji-bitchord-desktop-revived",
       "slug": "loserdenji-bitchord-desktop-revived",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "e0b55e29745f4eb9871fa3b2cf2d96229bb4ce4bafac38afe318db5a5fa3f8c4",
+          "filename": "bitchord-setup-2.0.2-arm64.exe",
+          "original_filename": "bitchord-setup-2.0.2-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v2.0.2",
+          "size_bytes": 15693541,
+          "sha256": "e0b55e29745f4eb9871fa3b2cf2d96229bb4ce4bafac38afe318db5a5fa3f8c4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2/bitchord-setup-2.0.2-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2"
+        },
+        {
+          "id": "f7bf1b132492f311ad5ed08c805accfe5532433ada2232e99556a7cd7bea2adf",
+          "filename": "bitchord-setup-2.0.2-macos-aarch64.dmg",
+          "original_filename": "bitchord-setup-2.0.2-macos-aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v2.0.2",
+          "size_bytes": 22820632,
+          "sha256": "f7bf1b132492f311ad5ed08c805accfe5532433ada2232e99556a7cd7bea2adf",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2/bitchord-setup-2.0.2-macos-aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2"
+        },
+        {
+          "id": "3dbb5e1e5d5dfe6fe4e205ab81d2c0fc62f1d4608e31f955b6a65b49627cee3a",
+          "filename": "bitchord-setup-2.0.2-macos-x86_64.dmg",
+          "original_filename": "bitchord-setup-2.0.2-macos-x86_64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v2.0.2",
+          "size_bytes": 24432182,
+          "sha256": "3dbb5e1e5d5dfe6fe4e205ab81d2c0fc62f1d4608e31f955b6a65b49627cee3a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2/bitchord-setup-2.0.2-macos-x86_64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2"
+        },
+        {
+          "id": "b62f344888bab45c6dc422b31d706416664a30d4a385353331a0744292fc5470",
+          "filename": "bitchord-setup-2.0.2.exe",
+          "original_filename": "bitchord-setup-2.0.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.0.2",
+          "size_bytes": 16692043,
+          "sha256": "b62f344888bab45c6dc422b31d706416664a30d4a385353331a0744292fc5470",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2/bitchord-setup-2.0.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2"
+        },
+        {
+          "id": "b20d57ea31eb68ebca6817fe897dc1063e915e72a177bf82e24afdaa00895645",
+          "filename": "bitchord_2.0.2_amd64.deb",
+          "original_filename": "bitchord_2.0.2_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v2.0.2",
+          "size_bytes": 18307332,
+          "sha256": "b20d57ea31eb68ebca6817fe897dc1063e915e72a177bf82e24afdaa00895645",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2/bitchord_2.0.2_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2"
+        }
+      ],
       "name": "Bitchord-Desktop-Revived",
       "summary": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
       "description": "A fork of ytm-rs-https://github.com/grapedjuice/ytm-rs continuing with BitChord-PC-Continued-jackychan4891 adding support for windows, linux and mac os devices",
@@ -14675,7 +14761,7 @@
       "icon_url": "https://raw.githubusercontent.com/LoserDenji/Bitchord-Desktop-Revived/main/assets/icon/icon.png",
       "repository_url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
       "github_repo_id": "1441141924",
-      "source_updated_at": "2026-11-28T17:33:36Z",
+      "source_updated_at": "2026-11-29T09:50:27Z",
       "homepage_url": null,
       "owner": "LoserDenji",
       "default_branch": "main",
@@ -14710,8 +14796,14 @@
       ],
       "latest_version": "v2.0.2",
       "release_url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases/tag/v2.0.2",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loserdenji-bitchord-desktop-revived-v2.0.2/THIRD-PARTY-NOTICE-loserdenji-bitchord-desktop-revived.txt"
     },
     {
       "id": "cashhwocky-bitlmp",
