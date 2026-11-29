@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:26:29.409394+00:00",
+  "generated_at": "2026-11-29T21:27:01.328275+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -124981,6 +124981,129 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ctc-kernel-sentinel-agent-v4.0.61",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ctc-kernel-sentinel-agent-v4.0.61/THIRD-PARTY-NOTICE-ctc-kernel-sentinel-agent.txt"
+    },
+    {
+      "id": "devhardiyanto-servel",
+      "slug": "devhardiyanto-servel",
+      "name": "servel",
+      "summary": "One app to manage your local PHP/Node/Docker dev environment Tauri 2 + Vue 3 desktop app.",
+      "description": "One app to manage your local PHP/Node/Docker dev environment Tauri 2 + Vue 3 desktop app.",
+      "translations": {
+        "en": {
+          "summary": "One app to manage your local PHP/Node/Docker dev environment Tauri 2 + Vue 3 desktop app.",
+          "description": "One app to manage your local PHP/Node/Docker dev environment Tauri 2 + Vue 3 desktop app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/devhardiyanto/servel/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/devhardiyanto/servel",
+      "github_repo_id": "1266071300",
+      "source_updated_at": "2026-11-24T19:04:49Z",
+      "homepage_url": "https://github.com/devhardiyanto/servel/releases/latest",
+      "owner": "devhardiyanto",
+      "default_branch": "main",
+      "source_commit_sha": "a6cd781beaedd5522b321a85b7607222cd93da02",
+      "license_text": "MIT License\n\nCopyright (c) 2026 devhardiyanto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-apps",
+        "docker-engine",
+        "linux-app",
+        "macos-app",
+        "tauri-app",
+        "vuejs3",
+        "windows-app",
+        "wslc"
+      ],
+      "latest_version": "v3.29.0",
+      "release_url": "https://github.com/devhardiyanto/servel/releases/tag/v3.29.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devhardiyanto-servel-v3.29.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devhardiyanto-servel-v3.29.0/THIRD-PARTY-NOTICE-devhardiyanto-servel.txt",
+      "artifacts": [
+        {
+          "id": "0945f22fdb8681f04a787bda7b47c58f27ebead9a331f0216aed9f89ba331660",
+          "filename": "Kova_3.29.0_aarch64.dmg",
+          "original_filename": "Kova_3.29.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v3.29.0",
+          "size_bytes": 9779662,
+          "sha256": "0945f22fdb8681f04a787bda7b47c58f27ebead9a331f0216aed9f89ba331660",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devhardiyanto-servel-v3.29.0/Kova_3.29.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devhardiyanto-servel-v3.29.0"
+        },
+        {
+          "id": "a23802ddbd744e5297294f2b5d6fd8bee7225d5949f566e1a9fb6e6eb0def41a",
+          "filename": "Kova_3.29.0_amd64.AppImage",
+          "original_filename": "Kova_3.29.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v3.29.0",
+          "size_bytes": 89520632,
+          "sha256": "a23802ddbd744e5297294f2b5d6fd8bee7225d5949f566e1a9fb6e6eb0def41a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devhardiyanto-servel-v3.29.0/Kova_3.29.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devhardiyanto-servel-v3.29.0"
+        },
+        {
+          "id": "3ac29141228d11a80e61dd53a778945b82264550f8f00712fe00bd4971106408",
+          "filename": "Kova_3.29.0_x64-setup.exe",
+          "original_filename": "Kova_3.29.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v3.29.0",
+          "size_bytes": 7203698,
+          "sha256": "3ac29141228d11a80e61dd53a778945b82264550f8f00712fe00bd4971106408",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devhardiyanto-servel-v3.29.0/Kova_3.29.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devhardiyanto-servel-v3.29.0"
+        },
+        {
+          "id": "9ec850ce25434c8c6c7cf2fc3f6527752a588e5d9d2e9a459dae6128283d56a5",
+          "filename": "Kova_3.29.0_x64.dmg",
+          "original_filename": "Kova_3.29.0_x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v3.29.0",
+          "size_bytes": 10070062,
+          "sha256": "9ec850ce25434c8c6c7cf2fc3f6527752a588e5d9d2e9a459dae6128283d56a5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devhardiyanto-servel-v3.29.0/Kova_3.29.0_x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devhardiyanto-servel-v3.29.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
     },
     {
       "id": "shelfrip-shelfrip",
