@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T13:06:23.289935+00:00",
+  "generated_at": "2026-11-29T13:06:50.913975+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -57692,7 +57692,25 @@
     {
       "id": "jetsquirrel-khonsugraph",
       "slug": "jetsquirrel-khonsugraph",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "4328a6a2f6c8f48906e81ae6ad159d9378a06d795d7ebf6b3f7224a4333acc79",
+          "filename": "khonsugraph-macos-arm64.dmg",
+          "original_filename": "khonsugraph-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.3.0",
+          "size_bytes": 21228278,
+          "sha256": "4328a6a2f6c8f48906e81ae6ad159d9378a06d795d7ebf6b3f7224a4333acc79",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jetsquirrel-khonsugraph-v0.3.0/khonsugraph-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jetsquirrel-khonsugraph-v0.3.0"
+        }
+      ],
       "name": "KhonsuGraph",
       "summary": "Open-source, local-first graph investigation workbench: Cypher + SQL, path exploration, evidence, and a JSON CLI for AI agents",
       "description": "Open-source, local-first graph investigation workbench: Cypher + SQL, path exploration, evidence, and a JSON CLI for AI agents",
@@ -57732,8 +57750,12 @@
       ],
       "latest_version": "v0.3.0",
       "release_url": "https://github.com/JetSquirrel/KhonsuGraph/releases/tag/v0.3.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "macos"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jetsquirrel-khonsugraph-v0.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jetsquirrel-khonsugraph-v0.3.0/THIRD-PARTY-NOTICE-jetsquirrel-khonsugraph.txt"
     },
     {
       "id": "lechixy-kicker",
