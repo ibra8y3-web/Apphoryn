@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:12:56.332399+00:00",
+  "generated_at": "2026-11-29T18:13:49.348601+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -132838,6 +132838,144 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "alfieelawrence-uiable-connect",
+      "slug": "alfieelawrence-uiable-connect",
+      "name": "Uiable-Connect",
+      "summary": "Desktop companion for Uiable (Windows/macOS): saved servers and logins, SSH tunnels and port forwards, terminal, SFTP file manager and live stats.",
+      "description": "Desktop companion for Uiable (Windows/macOS): saved servers and logins, SSH tunnels and port forwards, terminal, SFTP file manager and live stats.",
+      "translations": {
+        "en": {
+          "summary": "Desktop companion for Uiable (Windows/macOS): saved servers and logins, SSH tunnels and port forwards, terminal, SFTP file manager and live stats.",
+          "description": "Desktop companion for Uiable (Windows/macOS): saved servers and logins, SSH tunnels and port forwards, terminal, SFTP file manager and live stats."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AlfieeLawrence/Uiable-Connect/main/mobile/assets/icon.png",
+      "repository_url": "https://github.com/AlfieeLawrence/Uiable-Connect",
+      "github_repo_id": "1429984179",
+      "source_updated_at": "2026-11-09T16:29:16Z",
+      "homepage_url": "https://github.com/AlfieeLawrence/uiable",
+      "owner": "AlfieeLawrence",
+      "default_branch": "main",
+      "source_commit_sha": "ffebf7f7c9bdb7662ef1057e9220f2a55d1f9df3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Alfie Lawrence\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "desktop-app",
+        "electron",
+        "port-forwarding",
+        "sftp",
+        "ssh",
+        "uiable"
+      ],
+      "latest_version": "v1.4.13",
+      "release_url": "https://github.com/AlfieeLawrence/Uiable-Connect/releases/tag/v1.4.13",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfieelawrence-uiable-connect-v1.4.13",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfieelawrence-uiable-connect-v1.4.13/THIRD-PARTY-NOTICE-alfieelawrence-uiable-connect.txt",
+      "artifacts": [
+        {
+          "id": "fe765fa21a760e89567d0b443f76c6fec1a0bb897c63ef11d567f1d2cbdcec66",
+          "filename": "Uiable-Connect-1.4.13-android-debug.apk",
+          "original_filename": "Uiable-Connect-1.4.13-android-debug.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.4.13",
+          "size_bytes": 7781790,
+          "sha256": "fe765fa21a760e89567d0b443f76c6fec1a0bb897c63ef11d567f1d2cbdcec66",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "fe23e4073c6b7caf2e933694a02f37d16f0308afa257e523ad57a1e73a855658",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfieelawrence-uiable-connect-v1.4.13/Uiable-Connect-1.4.13-android-debug.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfieelawrence-uiable-connect-v1.4.13"
+        },
+        {
+          "id": "1c364259e579d12f0c679d96f57b9b90293c3b7dd6a8cb89bc88fdc7f98c0a7a",
+          "filename": "Uiable.Connect-1.4.13-arm64.dmg",
+          "original_filename": "Uiable.Connect-1.4.13-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.4.13",
+          "size_bytes": 90792484,
+          "sha256": "1c364259e579d12f0c679d96f57b9b90293c3b7dd6a8cb89bc88fdc7f98c0a7a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfieelawrence-uiable-connect-v1.4.13/Uiable.Connect-1.4.13-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfieelawrence-uiable-connect-v1.4.13"
+        },
+        {
+          "id": "188c9c9e02d9701562f3bb12179336c469467049dfda6aedbe59b2ae1797cd29",
+          "filename": "Uiable.Connect-1.4.13.dmg",
+          "original_filename": "Uiable.Connect-1.4.13.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.13",
+          "size_bytes": 96878133,
+          "sha256": "188c9c9e02d9701562f3bb12179336c469467049dfda6aedbe59b2ae1797cd29",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfieelawrence-uiable-connect-v1.4.13/Uiable.Connect-1.4.13.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfieelawrence-uiable-connect-v1.4.13"
+        },
+        {
+          "id": "2bbd57301995c7df8105f654a4e19dbe99e2cef3e181fbfbf0215f09b532ac2c",
+          "filename": "Uiable.Connect.1.4.13.exe",
+          "original_filename": "Uiable.Connect.1.4.13.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.4.13",
+          "size_bytes": 75747317,
+          "sha256": "2bbd57301995c7df8105f654a4e19dbe99e2cef3e181fbfbf0215f09b532ac2c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfieelawrence-uiable-connect-v1.4.13/Uiable.Connect.1.4.13.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfieelawrence-uiable-connect-v1.4.13"
+        },
+        {
+          "id": "06d63f4fb10915b8674bc31dfc50d2e02dc8041b30b055d4dd0eec3fa4c1dbec",
+          "filename": "Uiable.Connect.Setup.1.4.13.exe",
+          "original_filename": "Uiable.Connect.Setup.1.4.13.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.4.13",
+          "size_bytes": 75981026,
+          "sha256": "06d63f4fb10915b8674bc31dfc50d2e02dc8041b30b055d4dd0eec3fa4c1dbec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfieelawrence-uiable-connect-v1.4.13/Uiable.Connect.Setup.1.4.13.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfieelawrence-uiable-connect-v1.4.13"
+        }
+      ],
+      "platforms": [
+        "android",
+        "macos",
+        "windows"
       ]
     },
     {
