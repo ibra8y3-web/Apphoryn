@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:22:15.596973+00:00",
+  "generated_at": "2026-11-29T12:22:45.490368+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -50039,7 +50039,59 @@
     {
       "id": "fabiocmazzo-idetea",
       "slug": "fabiocmazzo-idetea",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "86ade836481e6d57ea169e67741b57b865db0c32ca390517f6de989bd5d192e6",
+          "filename": "IDE_TEA-0.22.0-aarch64.AppImage",
+          "original_filename": "IDE_TEA-0.22.0-aarch64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "arm64",
+          "version": "v0.22.0",
+          "size_bytes": 22018568,
+          "sha256": "86ade836481e6d57ea169e67741b57b865db0c32ca390517f6de989bd5d192e6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/IDE_TEA-0.22.0-aarch64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0"
+        },
+        {
+          "id": "fd4a471af542fc2f84ad96a657384f74db17a308f90e969b4c3b8d2f5ee4288e",
+          "filename": "IDE_TEA-0.22.0-x86_64-setup.exe",
+          "original_filename": "IDE_TEA-0.22.0-x86_64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.22.0",
+          "size_bytes": 17267030,
+          "sha256": "fd4a471af542fc2f84ad96a657384f74db17a308f90e969b4c3b8d2f5ee4288e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/IDE_TEA-0.22.0-x86_64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0"
+        },
+        {
+          "id": "e15ebfc310dc820564c22d8c63b76bb31c7fc67f53edfaa20f8c7bde49c975b9",
+          "filename": "IDE_TEA-0.22.0-x86_64.AppImage",
+          "original_filename": "IDE_TEA-0.22.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.22.0",
+          "size_bytes": 22075896,
+          "sha256": "e15ebfc310dc820564c22d8c63b76bb31c7fc67f53edfaa20f8c7bde49c975b9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/IDE_TEA-0.22.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0"
+        }
+      ],
       "name": "idetea",
       "summary": "A fast, quiet IDE in pure Rust (iced), where coding agents ask before they act. No account, no telemetry. Apache 2.0.",
       "description": "A fast, quiet IDE in pure Rust (iced), where coding agents ask before they act. No account, no telemetry. Apache 2.0.",
@@ -50093,8 +50145,13 @@
       ],
       "latest_version": "v0.22.0",
       "release_url": "https://github.com/fabiocmazzo/idetea/releases/tag/v0.22.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "linux",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/THIRD-PARTY-NOTICE-fabiocmazzo-idetea.txt"
     },
     {
       "id": "nikosavola-immich-wear",
