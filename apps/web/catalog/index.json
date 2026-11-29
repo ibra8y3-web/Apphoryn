@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:26:39.924482+00:00",
+  "generated_at": "2026-11-29T19:27:16.643816+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -139499,6 +139499,77 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "mrizalbasri-vaultpass",
+      "slug": "mrizalbasri-vaultpass",
+      "name": "vaultpass",
+      "summary": "Password manager desktop offline berbasis Tauri, Rust, dan React. Argon2id + AES-256-GCM, Windows Hello, dan CLI untuk AI Agent.",
+      "description": "Password manager desktop offline berbasis Tauri, Rust, dan React. Argon2id + AES-256-GCM, Windows Hello, dan CLI untuk AI Agent.",
+      "translations": {
+        "en": {
+          "summary": "Password manager desktop offline berbasis Tauri, Rust, dan React. Argon2id + AES-256-GCM, Windows Hello, dan CLI untuk AI Agent.",
+          "description": "Password manager desktop offline berbasis Tauri, Rust, dan React. Argon2id + AES-256-GCM, Windows Hello, dan CLI untuk AI Agent."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mrizalbasri/vaultpass/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/mrizalbasri/vaultpass",
+      "github_repo_id": "1468737507",
+      "source_updated_at": "2026-11-25T10:36:16Z",
+      "homepage_url": null,
+      "owner": "mrizalbasri",
+      "default_branch": "main",
+      "source_commit_sha": "c392b7ee5ff0ad98475167982b0626a67cd7422c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 M. Rizal Basri\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "aes-gcm",
+        "argon2",
+        "desktop-app",
+        "password-manager",
+        "react",
+        "rust",
+        "tailwindcss",
+        "tauri",
+        "typescript"
+      ],
+      "latest_version": "v0.1.1",
+      "release_url": "https://github.com/mrizalbasri/vaultpass/releases/tag/v0.1.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mrizalbasri-vaultpass-v0.1.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mrizalbasri-vaultpass-v0.1.1/THIRD-PARTY-NOTICE-mrizalbasri-vaultpass.txt",
+      "artifacts": [
+        {
+          "id": "a418703d0ebc00c2e11d052924ab5f89f5159a6089fe4491a1bc6ff4814c6fee",
+          "filename": "VaultPass_0.1.1_x64-setup.exe",
+          "original_filename": "VaultPass_0.1.1_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.1",
+          "size_bytes": 3669601,
+          "sha256": "a418703d0ebc00c2e11d052924ab5f89f5159a6089fe4491a1bc6ff4814c6fee",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mrizalbasri-vaultpass-v0.1.1/VaultPass_0.1.1_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mrizalbasri-vaultpass-v0.1.1"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
