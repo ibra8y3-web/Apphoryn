@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:17:10.417911+00:00",
+  "generated_at": "2026-11-29T02:21:05.401807+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -41271,7 +41271,7 @@
       "homepage_url": "https://github.com/chenzizhen237-crypto/git-graph/releases",
       "owner": "chenzizhen237-crypto",
       "default_branch": "main",
-      "source_commit_sha": "d14eacce71104d7d3ec67b777c9f44cbc07e038f",
+      "source_commit_sha": "659ef1974fba7b91ba6903b736fcb66aa0e10cac",
       "license_text": "MIT License\n\nCopyright (c) 2026 chenzizhen237-crypto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -41291,10 +41291,10 @@
         "tailwindcss",
         "tauri"
       ],
-      "latest_version": "v0.7.0",
-      "release_url": "https://github.com/chenzizhen237-crypto/git-graph/releases/tag/v0.7.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chenzizhen237-crypto-git-graph-v0.7.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chenzizhen237-crypto-git-graph-v0.7.0/THIRD-PARTY-NOTICE-chenzizhen237-crypto-git-graph.txt",
+      "latest_version": "v0.7.1",
+      "release_url": "https://github.com/chenzizhen237-crypto/git-graph/releases/tag/v0.7.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chenzizhen237-crypto-git-graph-v0.7.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chenzizhen237-crypto-git-graph-v0.7.1/THIRD-PARTY-NOTICE-chenzizhen237-crypto-git-graph.txt",
       "artifacts": [
         {
           "id": "3845398b95e34fa6294fb16d7912db682649e3c3014633e44b38b127e26dbe05",
@@ -41312,6 +41312,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chenzizhen237-crypto-git-graph-v0.7.0/Git.Graph_0.7.0_aarch64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chenzizhen237-crypto-git-graph-v0.7.0"
+        },
+        {
+          "id": "ced1026305ac48b2f8b8de655c2882ee0f4e745d7f2820137a32cdf967cd1049",
+          "filename": "Git.Graph_0.7.1_aarch64.dmg",
+          "original_filename": "Git.Graph_0.7.1_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.7.1",
+          "size_bytes": 7024218,
+          "sha256": "ced1026305ac48b2f8b8de655c2882ee0f4e745d7f2820137a32cdf967cd1049",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chenzizhen237-crypto-git-graph-v0.7.1/Git.Graph_0.7.1_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chenzizhen237-crypto-git-graph-v0.7.1"
         }
       ],
       "platforms": [
