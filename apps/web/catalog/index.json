@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:02:32.837689+00:00",
+  "generated_at": "2026-11-29T23:02:53.352453+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -116947,6 +116947,119 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ryangswe-plica-v0.1.1/Plica_0.1.1_x64_en-US.msi",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ryangswe-plica-v0.1.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "soundoer-plvs",
+      "slug": "soundoer-plvs",
+      "name": "PLVS",
+      "summary": "Real-time audio metering desktop app for Windows, macOS and Linux.",
+      "description": "Real-time audio metering desktop app for Windows, macOS and Linux.",
+      "translations": {
+        "en": {
+          "summary": "Real-time audio metering desktop app for Windows, macOS and Linux.",
+          "description": "Real-time audio metering desktop app for Windows, macOS and Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/SounDoer/PLVS/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/SounDoer/PLVS",
+      "github_repo_id": "1189243196",
+      "source_updated_at": "2026-11-19T01:10:54Z",
+      "homepage_url": "https://plvs.soundoer.com",
+      "owner": "SounDoer",
+      "default_branch": "main",
+      "source_commit_sha": "8c3292811de0be7a9f04f0a9358d18a23029ec41",
+      "license_text": "MIT License\n\nCopyright (c) 2026 SounDoer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "audio-metering",
+        "audio-visualization",
+        "desktop-app",
+        "dsp",
+        "loudness",
+        "lufs",
+        "metering",
+        "react",
+        "rust",
+        "sound-design",
+        "spectrogram",
+        "spectrum-analyzer",
+        "tauri",
+        "vectorscope"
+      ],
+      "latest_version": "v0.27.2",
+      "release_url": "https://github.com/SounDoer/PLVS/releases/tag/v0.27.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-soundoer-plvs-v0.27.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-soundoer-plvs-v0.27.2/THIRD-PARTY-NOTICE-soundoer-plvs.txt",
+      "artifacts": [
+        {
+          "id": "f1fd42f402d6d1ccd58821fa0bb5ebe77c607a54a88b035a2689ad59e56a82e7",
+          "filename": "PLVS-v0.27.2-aarch64.dmg",
+          "original_filename": "PLVS-v0.27.2-aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.27.2",
+          "size_bytes": 20210412,
+          "sha256": "f1fd42f402d6d1ccd58821fa0bb5ebe77c607a54a88b035a2689ad59e56a82e7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-soundoer-plvs-v0.27.2/PLVS-v0.27.2-aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-soundoer-plvs-v0.27.2"
+        },
+        {
+          "id": "686b6f8dc50d5a1bb5b3ae22c686437f280ae6065088c4f53762247d68e1a7f0",
+          "filename": "PLVS_0.27.2_amd64.deb",
+          "original_filename": "PLVS_0.27.2_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.27.2",
+          "size_bytes": 23702008,
+          "sha256": "686b6f8dc50d5a1bb5b3ae22c686437f280ae6065088c4f53762247d68e1a7f0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-soundoer-plvs-v0.27.2/PLVS_0.27.2_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-soundoer-plvs-v0.27.2"
+        },
+        {
+          "id": "0581ec00ce82078846778a33ca126a144a3a4a3dfa5f600bc7d7996e21cbb8b3",
+          "filename": "PLVS_0.27.2_x64-setup.exe",
+          "original_filename": "PLVS_0.27.2_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.27.2",
+          "size_bytes": 15772062,
+          "sha256": "0581ec00ce82078846778a33ca126a144a3a4a3dfa5f600bc7d7996e21cbb8b3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-soundoer-plvs-v0.27.2/PLVS_0.27.2_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-soundoer-plvs-v0.27.2"
         }
       ],
       "platforms": [
