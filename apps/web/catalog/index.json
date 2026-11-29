@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:18:31.940553+00:00",
+  "generated_at": "2026-11-29T00:19:32.791459+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -81362,19 +81362,17 @@
       "id": "yamato3010-orbit",
       "slug": "yamato3010-orbit",
       "name": "Orbit",
-      "summary": "Orbit is an unofficial Android app that lets you check where your VRChat friends are and discover interesting worlds.",
-      "description": "Orbit is an unofficial Android app that lets you check where your VRChat friends are and discover interesting worlds.",
+      "summary": "Orbit is an unofficial Android app for VRChat that shows where your friends are, groups them by instance, and helps you search and bookmark worlds. Built with Kotlin and Jetpack Compose.",
+      "description": "Orbit is an unofficial Android client for VRChat, built with Kotlin, Jetpack Compose and Material 3. Needs Android 7.0 or later.\n\nFeatures: friend online status and location grouped by instance; world search with on-device bookmarks; in-app notifications and sending invites or invite requests; changing your status with saved presets; activity feed of friends' status and location changes.\n\nGetting started: on first launch, sign in to VRChat or try demo mode with sample data; you can log in later from Home or Settings. Status and notifications refresh while the app is open.\n\nPrivacy: Orbit connects to the VRChat API over HTTPS. Passwords and two-factor codes are not stored persistently; the sign-in cookie is encrypted with an Android Keystore key and deleted at logout. Favorites, bookmarks and activity history remain on the device per account after logout.\n\nInstall: get the APK from GitHub Releases, or update in Settings → App updates → Check for updates.\n\nBuild: JDK 25 + Android SDK 37, then ./gradlew :app:assembleDebug → app/build/outputs/apk/debug/app-debug.apk.\n\nNote: uses the community-documented VRChat API; real-account login and API traffic are unverified. MIT license.",
       "translations": {
-        "en": {
-          "summary": "Orbit is an unofficial Android app that lets you check where your VRChat friends are and discover interesting worlds.",
-          "description": "Orbit is an unofficial Android app that lets you check where your VRChat friends are and discover interesting worlds."
-        }
+        "en": "Orbit is an unofficial Android app for VRChat that shows where your friends are, groups them by instance, and helps you search and bookmark worlds. Built with Kotlin and Jetpack Compose.",
+        "ar": "أوربت تطبيق أندرويد غير رسمي لمنصة VRChat، يعرض حالة أصدقائك وموقعهم ويجمعهم حسب الجلسة، ويتيح البحث عن العوالم وحفظها. مطوّر بـ Kotlin وJetpack Compose."
       },
       "description_translations": {
-        "en": "Orbit is an unofficial Android app for VRChat, built with Kotlin and Jetpack Compose. It shows friends' online status and current location, groups friends by instance, searches for worlds and bookmarks them on the device, shows in-app notifications and sends invites or invite requests, changes your status with saved presets, and tracks friends' status and location changes in an activity feed. First launch offers VRChat login or a demo with sample data. The app connects directly to the VRChat API over HTTPS. According to the developer, passwords and 2FA codes are not stored, and the session cookie is encrypted with an Android Keystore key and deleted on logout. Favorites, bookmarks and activity history stay on the device after logout. Status and notifications refresh while the app is open. Requires Android 7.0+. Prebuilt APKs are on GitHub Releases, and the app can check for updates in Settings. Build with JDK 25 and Android SDK 37 using ./gradlew :app:assembleDebug. The developer notes that real-account login and API communication are unverified. MIT licensed.",
-        "ar": "Orbit تطبيق أندرويد غير رسمي لـ VRChat، مبني باستخدام Kotlin وJetpack Compose. يعرض حالة الأصدقاء على الإنترنت وموقعهم الحالي، ويجمعهم حسب النسخة (instance)، ويتيح البحث عن العوالم وحفظها على الجهاز، وعرض الإشعارات داخل التطبيق وإرسال الدعوات وطلبات الدعوة، وتغيير حالتك باستخدام إعدادات محفوظة مسبقًا، وتتبع تغيرات حالة الأصدقاء وموقعهم عبر سجل النشاط. يوفر التشغيل الأول خيار تسجيل الدخول إلى VRChat أو وضعًا تجريبيًا ببيانات نموذجية. يتصل التطبيق مباشرةً بواجهة VRChat API عبر HTTPS. وفقًا للمطور، لا يتم تخزين كلمات المرور ورموز التحقق بخطوتين، ويُخزَّن ملف تعريف الارتباط للجلسة مشفّرًا بمفتاح من Android Keystore ويُحذف عند تسجيل الخروج. تبقى المفضلة والعوالم المحفوظة وسجل النشاط على الجهاز بعد تسجيل الخروج. يتم تحديث الحالة والإشعارات ما دام التطبيق مفتوحًا. يتطلب أندرويد 7.0 أو أحدث. تتوفر ملفات APK جاهزة على GitHub Releases، ويمكن للتطبيق التحقق من التحديثات من الإعدادات. للبناء، يلزم توفير JDK 25 وAndroid SDK 37 وتشغيل الأمر ./gradlew :app:assembleDebug. يذكر المطور أن تسجيل الدخول بالحساب الحقيقي والتواصل مع الواجهة البرمجية غير مُتحقَّق منهما. الترخيص MIT."
+        "en": "Orbit is an unofficial Android client for VRChat, built with Kotlin, Jetpack Compose and Material 3. Needs Android 7.0 or later.\n\nFeatures: friend online status and location grouped by instance; world search with on-device bookmarks; in-app notifications and sending invites or invite requests; changing your status with saved presets; activity feed of friends' status and location changes.\n\nGetting started: on first launch, sign in to VRChat or try demo mode with sample data; you can log in later from Home or Settings. Status and notifications refresh while the app is open.\n\nPrivacy: Orbit connects to the VRChat API over HTTPS. Passwords and two-factor codes are not stored persistently; the sign-in cookie is encrypted with an Android Keystore key and deleted at logout. Favorites, bookmarks and activity history remain on the device per account after logout.\n\nInstall: get the APK from GitHub Releases, or update in Settings → App updates → Check for updates.\n\nBuild: JDK 25 + Android SDK 37, then ./gradlew :app:assembleDebug → app/build/outputs/apk/debug/app-debug.apk.\n\nNote: uses the community-documented VRChat API; real-account login and API traffic are unverified. MIT license.",
+        "ar": "أوربت هو عميل غير رسمي لمنصة VRChat على أندرويد، مبنيّ بـ Kotlin وJetpack Compose وMaterial 3. يتطلب أندرويد 7.0 أو أحدث.\n\nالميزات: حالة الأصدقاء على الإنترنت وموقعهم مجمّعة حسب الجلسة؛ البحث عن العوالم مع حفظها على الجهاز؛ الإشعارات داخل التطبيق وإرسال الدعوات وطلبات الدعوة؛ تغيير حالتك مع حفظ الإعدادات المفضلة كإعدادات مسبقة؛ سجل نشاط يتابع تغيّر حالة الأصدقاء وموقعهم.\n\nالبدء: عند أول تشغيل، سجّل الدخول إلى VRChat أو جرّب الوضع التجريبي ببيانات نموذجية؛ ويمكنك تسجيل الدخول لاحقًا من الشاشة الرئيسية أو الإعدادات. يتم تحديث الحالة والإشعارات ما دام التطبيق مفتوحًا.\n\nالخصوصية: يتصل أوربت بواجهة VRChat API عبر HTTPS. لا يتم تخزين كلمات المرور ورموز التحقق بخطوتين بشكل دائم؛ أما ملف تعريف تعريف الدخول (cookie) فيُشفَّر بمفتاح من Android Keystore ويُحذف عند تسجيل الخروج. تبقى المفضلة والعوالم المحفوظة وسجل النشاط على الجهاز لكل حساب بعد تسجيل الخروج.\n\nالتثبيت: نزّل ملف APK من GitHub Releases، أو حدّث التطبيق من الإعدادات ← تحديثات التطبيق ← التحقق من وجود تحديثات.\n\nالبناء: باستخدام JDK 25 وAndroid SDK 37، نفّذ ./gradlew :app:assembleDebug ← app/build/outputs/apk/debug/app-debug.apk.\n\nملاحظة: يستخدم أوربت واجهة VRChat API الموثّقة من المجتمع؛ تسجيل الدخول بحساب حقيقي وعمليات الاتصال بال"
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/yamato3010/Orbit/main/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
@@ -81388,10 +81386,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 yamato3010\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "library",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user Android application (Kotlin/Jetpack Compose) shipped as an APK through GitHub Releases, with a documented Gradle build path (JDK 25, Android SDK 37, ./gradlew :app:assembleDebug producing app/build/outputs/apk/debug/app-debug.apk), so build_recommended is true. It is not a library, framework, service or documentation project; the unofficial status and unverified real-account AP",
       "project_status": "installable",
       "category": "other",
       "topics": [
