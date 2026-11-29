@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:23:42.985130+00:00",
+  "generated_at": "2026-11-29T18:24:50.793289+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -108906,6 +108906,83 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-byht1-rowveil-v0.5.1",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-byht1-rowveil-v0.5.1/THIRD-PARTY-NOTICE-byht1-rowveil.txt"
+    },
+    {
+      "id": "erfan138057-rss-reader-app",
+      "slug": "erfan138057-rss-reader-app",
+      "name": "rss-reader-app",
+      "summary": "Modern Qt RSS reader for Windows & Linux — Reader Mode, local-first privacy, OPML, advanced search, bookmarks, and in-app direct video playback.",
+      "description": "Modern Qt RSS reader for Windows & Linux — Reader Mode, local-first privacy, OPML, advanced search, bookmarks, and in-app direct video playback.",
+      "translations": {
+        "en": {
+          "summary": "Modern Qt RSS reader for Windows & Linux — Reader Mode, local-first privacy, OPML, advanced search, bookmarks, and in-app direct video playback.",
+          "description": "Modern Qt RSS reader for Windows & Linux — Reader Mode, local-first privacy, OPML, advanced search, bookmarks, and in-app direct video playback."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/293322740?v=4",
+      "repository_url": "https://github.com/erfan138057/rss-reader-app",
+      "github_repo_id": "1311024556",
+      "source_updated_at": "2026-11-11T09:20:33Z",
+      "homepage_url": null,
+      "owner": "erfan138057",
+      "default_branch": "main",
+      "source_commit_sha": "58f45854651f6e7094c096243311459b5dd2db3c",
+      "license_text": "MIT License\n\nCopyright (c) 2024 RSS Reader App\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "dns-over-https",
+        "feed-reader",
+        "linux",
+        "open-source",
+        "podcast-player",
+        "privacy-tools",
+        "pyside6",
+        "python",
+        "qt",
+        "rss",
+        "rss-aggregator",
+        "rss-reader",
+        "video-player",
+        "windows"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/erfan138057/rss-reader-app/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-erfan138057-rss-reader-app-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-erfan138057-rss-reader-app-v1.1.0/THIRD-PARTY-NOTICE-erfan138057-rss-reader-app.txt",
+      "artifacts": [
+        {
+          "id": "b886fd60bb4df5fc110a75e0c7d2023d634a7cb38a0ebaca41221a6c9346e51d",
+          "filename": "RSS-Reader-Pro-v1.1.0-windows-x64.exe",
+          "original_filename": "RSS-Reader-Pro-v1.1.0-windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.1.0",
+          "size_bytes": 72066378,
+          "sha256": "b886fd60bb4df5fc110a75e0c7d2023d634a7cb38a0ebaca41221a6c9346e51d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-erfan138057-rss-reader-app-v1.1.0/RSS-Reader-Pro-v1.1.0-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-erfan138057-rss-reader-app-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "niedev-rtranslator",
