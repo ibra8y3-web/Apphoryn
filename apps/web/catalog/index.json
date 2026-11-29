@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:39:48.174863+00:00",
+  "generated_at": "2026-11-29T11:40:35.814931+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -59340,7 +59340,25 @@
     {
       "id": "josel120-light-md",
       "slug": "josel120-light-md",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "a5816ff617b4d22fe56f490f9aead392c02c8523cae5ac5ed0195907324f7760",
+          "filename": "light_md-v1.4.0-windows-x64-setup.exe",
+          "original_filename": "light_md-v1.4.0-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.4.0",
+          "size_bytes": 22890734,
+          "sha256": "a5816ff617b4d22fe56f490f9aead392c02c8523cae5ac5ed0195907324f7760",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-josel120-light-md-v1.4.0/light_md-v1.4.0-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-josel120-light-md-v1.4.0"
+        }
+      ],
       "name": "light_md",
       "summary": "Lightweight Markdown editor in C++ and Qt 6, for everyone: format with buttons or type Markdown directly, and see the result instantly.",
       "description": "Lightweight Markdown editor in C++ and Qt 6, for everyone: format with buttons or type Markdown directly, and see the result instantly.",
@@ -59387,8 +59405,12 @@
       ],
       "latest_version": "v1.4.0",
       "release_url": "https://github.com/josel120/light_md/releases/tag/v1.4.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-josel120-light-md-v1.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-josel120-light-md-v1.4.0/THIRD-PARTY-NOTICE-josel120-light-md.txt"
     },
     {
       "id": "dmzz-yyhyy-lightnovelreader",
