@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:52:14.978197+00:00",
+  "generated_at": "2026-11-29T21:52:49.988503+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -149891,6 +149891,122 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "cyberhavik-universal-linux-app-installer",
+      "slug": "cyberhavik-universal-linux-app-installer",
+      "name": "universal-linux-app-installer",
+      "summary": "Universal Linux App Installer — Install .deb, .rpm, .AppImage, .pkg.tar.zst, .apk, .flatpak & .tar.gz on ANY Linux Distro via macOS-Style Drag & Drop (Native C, GTK4 & Libadwaita, Rootless / No Password)",
+      "description": "Universal Linux App Installer — Install .deb, .rpm, .AppImage, .pkg.tar.zst, .apk, .flatpak & .tar.gz on ANY Linux Distro via macOS-Style Drag & Drop (Native C, GTK4 & Libadwaita, Rootless / No Password)",
+      "translations": {
+        "en": {
+          "summary": "Universal Linux App Installer — Install .deb, .rpm, .AppImage, .pkg.tar.zst, .apk, .flatpak & .tar.gz on ANY Linux Distro via macOS-Style Drag & Drop (Native C, GTK4 & Libadwaita, Rootless / No Password)",
+          "description": "Universal Linux App Installer — Install .deb, .rpm, .AppImage, .pkg.tar.zst, .apk, .flatpak & .tar.gz on ANY Linux Distro via macOS-Style Drag & Drop (Native C, GTK4 & Libadwaita, Rootless / No Password)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/172996345?v=4",
+      "repository_url": "https://github.com/cyberhavik/universal-linux-app-installer",
+      "github_repo_id": "1469531948",
+      "source_updated_at": "2026-11-24T02:12:19Z",
+      "homepage_url": "https://github.com/cyberhavik/universal-linux-app-installer",
+      "owner": "cyberhavik",
+      "default_branch": "main",
+      "source_commit_sha": "6c7b07bc3bc42d85377f6fd03c2f2a6352f382b6",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Saurav Kumar (cyberhavik)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "app-installer",
+        "appimage",
+        "arch-linux",
+        "c",
+        "deb",
+        "debian",
+        "drag-and-drop",
+        "fedora",
+        "flatpak",
+        "gnome",
+        "gtk4",
+        "gui",
+        "libadwaita",
+        "linux",
+        "linux-app",
+        "package-manager",
+        "rpm",
+        "ubuntu",
+        "uninstaller",
+        "universal-installer"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/cyberhavik/universal-linux-app-installer/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0/THIRD-PARTY-NOTICE-cyberhavik-universal-linux-app-installer.txt",
+      "artifacts": [
+        {
+          "id": "aeff9a3a0e2c8ec60f3629e76fa653786697d2e5445cfce13054f54022995e27",
+          "filename": "universal-app-installer-1.0.0-1.fc44.x86_64.rpm",
+          "original_filename": "universal-app-installer-1.0.0-1.fc44.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 35827,
+          "sha256": "aeff9a3a0e2c8ec60f3629e76fa653786697d2e5445cfce13054f54022995e27",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0/universal-app-installer-1.0.0-1.fc44.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0"
+        },
+        {
+          "id": "3125c27f76b828f991cdca3db884e7348351bcd25b299ae668b9536b29b953b6",
+          "filename": "universal-app-installer_1.0.0_amd64.deb",
+          "original_filename": "universal-app-installer_1.0.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 30482,
+          "sha256": "3125c27f76b828f991cdca3db884e7348351bcd25b299ae668b9536b29b953b6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0/universal-app-installer_1.0.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0"
+        },
+        {
+          "id": "f8ba5eb2660f792c4a432257524adcd0d4251b2a13a9e8ec29ca2da8d69c0302",
+          "filename": "Universal_Linux_App_Installer-1.0.0-x86_64.AppImage",
+          "original_filename": "Universal_Linux_App_Installer-1.0.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 973304,
+          "sha256": "f8ba5eb2660f792c4a432257524adcd0d4251b2a13a9e8ec29ca2da8d69c0302",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0/Universal_Linux_App_Installer-1.0.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cyberhavik-universal-linux-app-installer-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
