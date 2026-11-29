@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:57:55.963695+00:00",
+  "generated_at": "2026-11-29T16:58:28.970447+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -125886,7 +125886,93 @@
     {
       "id": "lukaskh-tutortop",
       "slug": "lukaskh-tutortop",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "b8275b91407e718c406fe9b355e04e7e4102c7807ed543d064ebc3876fe3b516",
+          "filename": "tutortop-macos-universal.dmg",
+          "original_filename": "tutortop-macos-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.2.10",
+          "size_bytes": 26091708,
+          "sha256": "b8275b91407e718c406fe9b355e04e7e4102c7807ed543d064ebc3876fe3b516",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lukaskh-tutortop-v0.2.10/tutortop-macos-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lukaskh-tutortop-v0.2.10"
+        },
+        {
+          "id": "a0413b5fc4fc014c2fd672e7b952fe38c150b8723ef0220a168d2ec405d52e28",
+          "filename": "tutortop-windows-x64-setup.exe",
+          "original_filename": "tutortop-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.10",
+          "size_bytes": 14635559,
+          "sha256": "a0413b5fc4fc014c2fd672e7b952fe38c150b8723ef0220a168d2ec405d52e28",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lukaskh-tutortop-v0.2.10/tutortop-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lukaskh-tutortop-v0.2.10"
+        },
+        {
+          "id": "1273290724c934765c32255d7d98012dce2f6a622706b35e215a1e8970efc505",
+          "filename": "tutortop-x86_64.AppImage",
+          "original_filename": "tutortop-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.10",
+          "size_bytes": 85998072,
+          "sha256": "1273290724c934765c32255d7d98012dce2f6a622706b35e215a1e8970efc505",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lukaskh-tutortop-v0.2.10/tutortop-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lukaskh-tutortop-v0.2.10"
+        },
+        {
+          "id": "ee637c211788d6b04aea9b3691fb0b9e3e418b08b194329619cc563473fd0eed",
+          "filename": "tutortop-x86_64.rpm",
+          "original_filename": "tutortop-x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.2.10",
+          "size_bytes": 13397975,
+          "sha256": "ee637c211788d6b04aea9b3691fb0b9e3e418b08b194329619cc563473fd0eed",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lukaskh-tutortop-v0.2.10/tutortop-x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lukaskh-tutortop-v0.2.10"
+        },
+        {
+          "id": "7fe1d3a55cf32d9f53e2acd8a920f455c70b5688d3c43e740270700663b17dc6",
+          "filename": "tutortop_amd64.deb",
+          "original_filename": "tutortop_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.10",
+          "size_bytes": 13207218,
+          "sha256": "7fe1d3a55cf32d9f53e2acd8a920f455c70b5688d3c43e740270700663b17dc6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lukaskh-tutortop-v0.2.10/tutortop_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lukaskh-tutortop-v0.2.10"
+        }
+      ],
       "name": "tutortop",
       "summary": "Structured coding practice for any topic, powered by your own coding agent. Sandboxed tests grade your code, never the AI.",
       "description": "Structured coding practice for any topic, powered by your own coding agent. Sandboxed tests grade your code, never the AI.",
@@ -125929,8 +126015,12 @@
       ],
       "latest_version": "v0.2.10",
       "release_url": "https://github.com/LukasKH/tutortop/releases/tag/v0.2.10",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "949124203eab3c315aca12ba66403c5e33e3e5d8",
@@ -125952,7 +126042,9 @@
           "requested_at": "2026-11-28T13:52:32.834809+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lukaskh-tutortop-v0.2.10",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lukaskh-tutortop-v0.2.10/THIRD-PARTY-NOTICE-lukaskh-tutortop.txt"
     },
     {
       "id": "darknamatv-tv",
