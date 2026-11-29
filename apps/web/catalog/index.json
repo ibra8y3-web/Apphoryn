@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:25:57.287394+00:00",
+  "generated_at": "2026-11-29T11:27:01.298855+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -49329,7 +49329,59 @@
     {
       "id": "dominikkoenitzer-inkling",
       "slug": "dominikkoenitzer-inkling",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "2801f9cf87549ca11c38a149326aacf0029a3ad9c28a31210a5203b9483bac0a",
+          "filename": "Inkling-mac.dmg",
+          "original_filename": "Inkling-mac.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.9.3",
+          "size_bytes": 248766858,
+          "sha256": "2801f9cf87549ca11c38a149326aacf0029a3ad9c28a31210a5203b9483bac0a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dominikkoenitzer-inkling-v0.9.3/Inkling-mac.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dominikkoenitzer-inkling-v0.9.3"
+        },
+        {
+          "id": "a7b816147198ebd78a37065808d35bb167193cbb70f2c3ec8f3e4562a77adab6",
+          "filename": "Inkling-Setup.exe",
+          "original_filename": "Inkling-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.9.3",
+          "size_bytes": 133654555,
+          "sha256": "a7b816147198ebd78a37065808d35bb167193cbb70f2c3ec8f3e4562a77adab6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dominikkoenitzer-inkling-v0.9.3/Inkling-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dominikkoenitzer-inkling-v0.9.3"
+        },
+        {
+          "id": "2d61c4df2027e944fb083bee6dee94bb5c4a11f1a261399ad8500dd9b932f010",
+          "filename": "Inkling.AppImage",
+          "original_filename": "Inkling.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.9.3",
+          "size_bytes": 143662771,
+          "sha256": "2d61c4df2027e944fb083bee6dee94bb5c4a11f1a261399ad8500dd9b932f010",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dominikkoenitzer-inkling-v0.9.3/Inkling.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dominikkoenitzer-inkling-v0.9.3"
+        }
+      ],
       "name": "Inkling",
       "summary": "Notes, tasks and study together in a warm, local-first desktop hub. Electron + React + TypeScript + better-sqlite3.",
       "description": "Notes, tasks and study together in a warm, local-first desktop hub. Electron + React + TypeScript + better-sqlite3.",
@@ -49383,8 +49435,12 @@
       ],
       "latest_version": "v0.9.3",
       "release_url": "https://github.com/dominikkoenitzer/Inkling/releases/tag/v0.9.3",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "e13dd56fb6d04672db83ad5a254f3642f62cf2dc",
@@ -49406,7 +49462,9 @@
           "requested_at": "2026-11-26T15:15:41.869782+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dominikkoenitzer-inkling-v0.9.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dominikkoenitzer-inkling-v0.9.3/THIRD-PARTY-NOTICE-dominikkoenitzer-inkling.txt"
     },
     {
       "id": "radiumcn-inkwell",
