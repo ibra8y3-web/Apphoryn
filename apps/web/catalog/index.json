@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:32:58.287281+00:00",
+  "generated_at": "2026-11-29T19:37:21.561281+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -31587,6 +31587,146 @@
         }
       ],
       "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "zhukunpenglinyutong-desktop-cc-gui",
+      "slug": "zhukunpenglinyutong-desktop-cc-gui",
+      "name": "desktop-cc-gui",
+      "summary": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
+      "description": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
+      "translations": {
+        "en": {
+          "summary": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
+          "description": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/zhukunpenglinyutong/desktop-cc-gui/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
+      "github_repo_id": "1148960257",
+      "source_updated_at": "2026-11-29T19:08:59Z",
+      "homepage_url": "https://www.mossx.ai/download",
+      "owner": "zhukunpenglinyutong",
+      "default_branch": "main",
+      "source_commit_sha": "e16263420d84931069e00d74ec7bdfe55607f5bf",
+      "license_text": "MIT License\n\nCopyright (c) 2026 zhukunpenglinyutong（朱昆鹏）\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "dsh",
+        "tauri",
+        "vibe-coding"
+      ],
+      "latest_version": "v1.2.6",
+      "release_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/tag/v1.2.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6/THIRD-PARTY-NOTICE-zhukunpenglinyutong-desktop-cc-gui.txt",
+      "artifacts": [
+        {
+          "id": "5612cad1826ea49867704ee5eac1dc957cdefbd3463c7eaf0a861c3acea27466",
+          "filename": "CC.GUI-1.2.6-1.x86_64.rpm",
+          "original_filename": "CC.GUI-1.2.6-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v1.2.6",
+          "size_bytes": 23553057,
+          "sha256": "5612cad1826ea49867704ee5eac1dc957cdefbd3463c7eaf0a861c3acea27466",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6/CC.GUI-1.2.6-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6"
+        },
+        {
+          "id": "d47fbd4b15283464c45b1442efae5265fcfe7c560f061b939a4edbdc07833d16",
+          "filename": "CC.GUI_1.2.6_amd64.AppImage",
+          "original_filename": "CC.GUI_1.2.6_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.2.6",
+          "size_bytes": 101267960,
+          "sha256": "d47fbd4b15283464c45b1442efae5265fcfe7c560f061b939a4edbdc07833d16",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6/CC.GUI_1.2.6_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6"
+        },
+        {
+          "id": "ce05fa56c6da799d9bed30501457db8e9baa4b89fda2a2680e011d425f3f34c1",
+          "filename": "CC.GUI_1.2.6_x64-setup.exe",
+          "original_filename": "CC.GUI_1.2.6_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.2.6",
+          "size_bytes": 18533649,
+          "sha256": "ce05fa56c6da799d9bed30501457db8e9baa4b89fda2a2680e011d425f3f34c1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6/CC.GUI_1.2.6_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6"
+        },
+        {
+          "id": "be979d513e87337335c2004a19f671fb4b69901a904435f57d632660646a6576",
+          "filename": "ccgui_1.2.6_aarch64.dmg",
+          "original_filename": "ccgui_1.2.6_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.2.6",
+          "size_bytes": 22994927,
+          "sha256": "be979d513e87337335c2004a19f671fb4b69901a904435f57d632660646a6576",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6/ccgui_1.2.6_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6"
+        },
+        {
+          "id": "3bbf4f4196662bf9820a3d3dc64ade39ae9dcc51906fc33b9c910bf6aba29002",
+          "filename": "ccgui_1.2.6_x86_64.dmg",
+          "original_filename": "ccgui_1.2.6_x86_64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.2.6",
+          "size_bytes": 23193898,
+          "sha256": "3bbf4f4196662bf9820a3d3dc64ade39ae9dcc51906fc33b9c910bf6aba29002",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6/ccgui_1.2.6_x86_64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zhukunpenglinyutong-desktop-cc-gui-v1.2.6"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
         "windows"
       ]
     },
