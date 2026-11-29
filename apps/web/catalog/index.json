@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:03:12.380646+00:00",
+  "generated_at": "2026-11-29T21:04:22.009536+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -51032,6 +51032,144 @@
         }
       ],
       "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "bavoch-gifhop",
+      "slug": "bavoch-gifhop",
+      "name": "GifHop",
+      "summary": "Free open-source desktop animation studio powered by your local Codex CLI (GIF / animated WebP / video)",
+      "description": "Free open-source desktop animation studio powered by your local Codex CLI (GIF / animated WebP / video)",
+      "translations": {
+        "en": {
+          "summary": "Free open-source desktop animation studio powered by your local Codex CLI (GIF / animated WebP / video)",
+          "description": "Free open-source desktop animation studio powered by your local Codex CLI (GIF / animated WebP / video)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Bavoch/GifHop/main/public/assets/gifmaker-icon/web/icon-16.png",
+      "repository_url": "https://github.com/Bavoch/GifHop",
+      "github_repo_id": "1339330490",
+      "source_updated_at": "2026-11-25T08:00:10Z",
+      "homepage_url": null,
+      "owner": "Bavoch",
+      "default_branch": "main",
+      "source_commit_sha": "4035e0e28c252a323b0a64bfdd65219fba823743",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Bavoch\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "animation",
+        "codex",
+        "desktop-app",
+        "electron",
+        "gif",
+        "webp"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/Bavoch/GifHop/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bavoch-gifhop-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bavoch-gifhop-v1.0.0/THIRD-PARTY-NOTICE-bavoch-gifhop.txt",
+      "artifacts": [
+        {
+          "id": "16d1957a217db3d9aff98f6eafbbb429b09604a6e698ccbd8d671608893b315d",
+          "filename": "GifHop-1.0.0-linux-amd64.deb",
+          "original_filename": "GifHop-1.0.0-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 103522840,
+          "sha256": "16d1957a217db3d9aff98f6eafbbb429b09604a6e698ccbd8d671608893b315d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bavoch-gifhop-v1.0.0/GifHop-1.0.0-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bavoch-gifhop-v1.0.0"
+        },
+        {
+          "id": "fb87fd74d060af8462b1e34457a9860cf25377c90e7667c8caddece9dcb76b5d",
+          "filename": "GifHop-1.0.0-linux-x86_64.AppImage",
+          "original_filename": "GifHop-1.0.0-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 128494365,
+          "sha256": "fb87fd74d060af8462b1e34457a9860cf25377c90e7667c8caddece9dcb76b5d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bavoch-gifhop-v1.0.0/GifHop-1.0.0-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bavoch-gifhop-v1.0.0"
+        },
+        {
+          "id": "dfb3674c5cfa89af5fe01fbe3045f98b6c15028b89b4c5cbd919f8ad955d91c7",
+          "filename": "GifHop-1.0.0-mac-arm64.dmg",
+          "original_filename": "GifHop-1.0.0-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.0.0",
+          "size_bytes": 124727909,
+          "sha256": "dfb3674c5cfa89af5fe01fbe3045f98b6c15028b89b4c5cbd919f8ad955d91c7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bavoch-gifhop-v1.0.0/GifHop-1.0.0-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bavoch-gifhop-v1.0.0"
+        },
+        {
+          "id": "4369c408c1dad8fd2b862610c60fdc62dffde1b6dcaba9ede82961091cb5a370",
+          "filename": "GifHop-1.0.0-mac-x64.dmg",
+          "original_filename": "GifHop-1.0.0-mac-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 131932473,
+          "sha256": "4369c408c1dad8fd2b862610c60fdc62dffde1b6dcaba9ede82961091cb5a370",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bavoch-gifhop-v1.0.0/GifHop-1.0.0-mac-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bavoch-gifhop-v1.0.0"
+        },
+        {
+          "id": "33fbeaa5fa2f5f96222c5f83271f5215a90eaa04fb156509896e6c7d7e2b0667",
+          "filename": "GifHop-1.0.0-win-x64.exe",
+          "original_filename": "GifHop-1.0.0-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 124039961,
+          "sha256": "33fbeaa5fa2f5f96222c5f83271f5215a90eaa04fb156509896e6c7d7e2b0667",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bavoch-gifhop-v1.0.0/GifHop-1.0.0-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bavoch-gifhop-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
         "windows"
       ]
     },
