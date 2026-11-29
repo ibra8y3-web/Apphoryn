@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:59:10.957661+00:00",
+  "generated_at": "2026-11-29T18:00:05.518460+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -6066,6 +6066,93 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "algocean1204-algoblock-coding-test-helper",
+      "slug": "algocean1204-algoblock-coding-test-helper",
+      "name": "AlgoBlock-coding-test-helper",
+      "summary": "AlgoBlock — 알고리즘 풀이를 블록으로 나눠 스스로 찾아 가는 코딩테스트 학습 앱",
+      "description": "AlgoBlock — 알고리즘 풀이를 블록으로 나눠 스스로 찾아 가는 코딩테스트 학습 앱",
+      "translations": {
+        "en": {
+          "summary": "AlgoBlock — 알고리즘 풀이를 블록으로 나눠 스스로 찾아 가는 코딩테스트 학습 앱",
+          "description": "AlgoBlock — 알고리즘 풀이를 블록으로 나눠 스스로 찾아 가는 코딩테스트 학습 앱"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/algocean1204/AlgoBlock-coding-test-helper/develop/.github/assets/icon.png",
+      "repository_url": "https://github.com/algocean1204/AlgoBlock-coding-test-helper",
+      "github_repo_id": "1456285192",
+      "source_updated_at": "2026-11-14T14:32:11Z",
+      "homepage_url": null,
+      "owner": "algocean1204",
+      "default_branch": "develop",
+      "source_commit_sha": "25dfb78c1c62eae35046ba82f198a048216df701",
+      "license_text": "MIT License\n\nCopyright (c) 2026 algocean\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "algorithm",
+        "coding-test",
+        "desktop-app",
+        "education",
+        "korean",
+        "python",
+        "tutor"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/algocean1204/AlgoBlock-coding-test-helper/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-algocean1204-algoblock-coding-test-helper-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-algocean1204-algoblock-coding-test-helper-v0.4.0/THIRD-PARTY-NOTICE-algocean1204-algoblock-coding-test-helper.txt",
+      "artifacts": [
+        {
+          "id": "b61c66a3f3cf4e5a2e758fdf90af6a1400bed639ff30d33becf8f25837c219db",
+          "filename": "AlgoBlock-macos-arm64.dmg",
+          "original_filename": "AlgoBlock-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.4.0",
+          "size_bytes": 295614134,
+          "sha256": "b61c66a3f3cf4e5a2e758fdf90af6a1400bed639ff30d33becf8f25837c219db",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-algocean1204-algoblock-coding-test-helper-v0.4.0/AlgoBlock-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-algocean1204-algoblock-coding-test-helper-v0.4.0"
+        },
+        {
+          "id": "e6dec36e811cda0ee324efd3ec9444cdce85a112f3489a7b97490e76becf810a",
+          "filename": "AlgoBlock-windows-x64.exe",
+          "original_filename": "AlgoBlock-windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.4.0",
+          "size_bytes": 288811565,
+          "sha256": "e6dec36e811cda0ee324efd3ec9444cdce85a112f3489a7b97490e76becf810a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-algocean1204-algoblock-coding-test-helper-v0.4.0/AlgoBlock-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-algocean1204-algoblock-coding-test-helper-v0.4.0"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
