@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:47:37.239873+00:00",
+  "generated_at": "2026-11-29T18:48:48.577981+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56566,6 +56566,121 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "ludekvodicka-jamat",
+      "slug": "ludekvodicka-jamat",
+      "name": "jamat",
+      "summary": "Open-source desktop control center for running many Claude Code and Codex sessions at once, on this computer and on the other computers you own. Sessions run in a host process and outlive the window: live status, diffs and usage in one work",
+      "description": "Open-source desktop control center for running many Claude Code and Codex sessions at once, on this computer and on the other computers you own. Sessions run in a host process and outlive the window: live status, diffs and usage in one workspace.",
+      "translations": {
+        "en": {
+          "summary": "Open-source desktop control center for running many Claude Code and Codex sessions at once, on this computer and on the other computers you own. Sessions run in a host process and outlive the window: live status, diffs and usage in one work",
+          "description": "Open-source desktop control center for running many Claude Code and Codex sessions at once, on this computer and on the other computers you own. Sessions run in a host process and outlive the window: live status, diffs and usage in one workspace."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ludekvodicka/jamat/main/configs/testbed/tree/assets/icon.svg",
+      "repository_url": "https://github.com/ludekvodicka/jamat",
+      "github_repo_id": "1286846467",
+      "source_updated_at": "2026-11-07T15:32:25Z",
+      "homepage_url": "https://github.com/ludekvodicka/jamat/releases/latest",
+      "owner": "ludekvodicka",
+      "default_branch": "main",
+      "source_commit_sha": "6708f57ea0cb43bb63808ef499dbdbc38a7d6125",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Jamat contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "codex",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "git-worktree",
+        "multi-agent",
+        "openai",
+        "react",
+        "remote-control",
+        "terminal",
+        "typescript",
+        "xterm"
+      ],
+      "latest_version": "v3.24.1",
+      "release_url": "https://github.com/ludekvodicka/jamat/releases/tag/v3.24.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ludekvodicka-jamat-v3.24.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ludekvodicka-jamat-v3.24.1/THIRD-PARTY-NOTICE-ludekvodicka-jamat.txt",
+      "artifacts": [
+        {
+          "id": "142ca2125d650d1ec57419e758844fea9f570290e06aacb9af917380967c8335",
+          "filename": "Jamat-3.24.1-arm64.dmg",
+          "original_filename": "Jamat-3.24.1-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v3.24.1",
+          "size_bytes": 285821776,
+          "sha256": "142ca2125d650d1ec57419e758844fea9f570290e06aacb9af917380967c8335",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ludekvodicka-jamat-v3.24.1/Jamat-3.24.1-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ludekvodicka-jamat-v3.24.1"
+        },
+        {
+          "id": "50ea486ec0bee4ad5fd02b67d08e9f0188c9581bb515e31fd25d0bf7fe601b3f",
+          "filename": "Jamat-3.24.1.AppImage",
+          "original_filename": "Jamat-3.24.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v3.24.1",
+          "size_bytes": 266923339,
+          "sha256": "50ea486ec0bee4ad5fd02b67d08e9f0188c9581bb515e31fd25d0bf7fe601b3f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ludekvodicka-jamat-v3.24.1/Jamat-3.24.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ludekvodicka-jamat-v3.24.1"
+        },
+        {
+          "id": "cf51cee7962a08035435b15d78d9a8081b6fb338dc4fdf42d91d6a0695986a31",
+          "filename": "Jamat-Setup-3.24.1.exe",
+          "original_filename": "Jamat-Setup-3.24.1.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v3.24.1",
+          "size_bytes": 226865719,
+          "sha256": "cf51cee7962a08035435b15d78d9a8081b6fb338dc4fdf42d91d6a0695986a31",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ludekvodicka-jamat-v3.24.1/Jamat-Setup-3.24.1.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ludekvodicka-jamat-v3.24.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
