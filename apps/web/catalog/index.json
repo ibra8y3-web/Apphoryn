@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:25:09.170304+00:00",
+  "generated_at": "2026-11-29T12:29:50.820945+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -13069,7 +13069,25 @@
     {
       "id": "bananaflow-media-bananaflow",
       "slug": "bananaflow-media-bananaflow",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "8188c59b9573db10a34723f77f1d64bbf7ba346ee40783b7159b016e02f0b0ab",
+          "filename": "BananaFlow-v1.3.0-macos-arm64.dmg",
+          "original_filename": "BananaFlow-v1.3.0-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.3.0",
+          "size_bytes": 519248376,
+          "sha256": "8188c59b9573db10a34723f77f1d64bbf7ba346ee40783b7159b016e02f0b0ab",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bananaflow-media-bananaflow-v1.3.0/BananaFlow-v1.3.0-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bananaflow-media-bananaflow-v1.3.0"
+        }
+      ],
       "name": "BananaFlow",
       "summary": "Download, convert, tag — YouTube, YouTube Music, and Spotify in one desktop app. Windows-first, full Hebrew RTL support.",
       "description": "Download, convert, tag — YouTube, YouTube Music, and Spotify in one desktop app. Windows-first, full Hebrew RTL support.",
@@ -13114,8 +13132,12 @@
       ],
       "latest_version": "v1.3.0",
       "release_url": "https://github.com/BananaFlow-Media/BananaFlow/releases/tag/v1.3.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "macos"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bananaflow-media-bananaflow-v1.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bananaflow-media-bananaflow-v1.3.0/THIRD-PARTY-NOTICE-bananaflow-media-bananaflow.txt"
     },
     {
       "id": "mamun015-bangla-browser",
