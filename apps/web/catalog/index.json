@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:46:36.138733+00:00",
+  "generated_at": "2026-11-29T08:47:14.848125+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56774,7 +56774,7 @@
       "homepage_url": "https://kvistcode.com",
       "owner": "pl0xuee",
       "default_branch": "main",
-      "source_commit_sha": "9dec1305ef3005fe0b4d4d56fa23f19d352265b9",
+      "source_commit_sha": "2e8151017ee8654e92d132b0032f061b26c2443d",
       "license_text": "MIT License\n\nCopyright (c) 2026 pl0xuee\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -56793,10 +56793,10 @@
         "grok",
         "tauri"
       ],
-      "latest_version": "v0.9.0",
-      "release_url": "https://github.com/pl0xuee/kvistcode/releases/tag/v0.9.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.0/THIRD-PARTY-NOTICE-pl0xuee-kvistcode.txt",
+      "latest_version": "v0.9.1",
+      "release_url": "https://github.com/pl0xuee/kvistcode/releases/tag/v0.9.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.1/THIRD-PARTY-NOTICE-pl0xuee-kvistcode.txt",
       "artifacts": [
         {
           "id": "8ed5056802f236642f2cada63090fc2a95d37a40bdc9b1eba5834b4e8e961e65",
@@ -56865,6 +56865,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.0/Kvistcode_0.9.0_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.0"
+        },
+        {
+          "id": "9a6ad295688eae32d2e7a9e52d23ed6dcf71cee1a72f283c3b604503342ccca8",
+          "filename": "Kvistcode-0.9.1-1.x86_64.rpm",
+          "original_filename": "Kvistcode-0.9.1-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.9.1",
+          "size_bytes": 18880405,
+          "sha256": "9a6ad295688eae32d2e7a9e52d23ed6dcf71cee1a72f283c3b604503342ccca8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.1/Kvistcode-0.9.1-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.1"
+        },
+        {
+          "id": "1c16c38b80ba4e678694fda6e3cec07673630c203bace6f2394a9597200109dd",
+          "filename": "Kvistcode_0.9.1_amd64.AppImage",
+          "original_filename": "Kvistcode_0.9.1_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.9.1",
+          "size_bytes": 95967736,
+          "sha256": "1c16c38b80ba4e678694fda6e3cec07673630c203bace6f2394a9597200109dd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.1/Kvistcode_0.9.1_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.1"
+        },
+        {
+          "id": "629c78053da0998e84e989689f44e59b6f503e603b27f5a6c871daf09a9885a4",
+          "filename": "Kvistcode_0.9.1_amd64.deb",
+          "original_filename": "Kvistcode_0.9.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.9.1",
+          "size_bytes": 18874602,
+          "sha256": "629c78053da0998e84e989689f44e59b6f503e603b27f5a6c871daf09a9885a4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.1/Kvistcode_0.9.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.1"
+        },
+        {
+          "id": "051c29f47a67c4d6f9ef993dab535fc5da05226be26edf4efceb4b1bcd2569d0",
+          "filename": "Kvistcode_0.9.1_x64-setup.exe",
+          "original_filename": "Kvistcode_0.9.1_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.9.1",
+          "size_bytes": 13385846,
+          "sha256": "051c29f47a67c4d6f9ef993dab535fc5da05226be26edf4efceb4b1bcd2569d0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pl0xuee-kvistcode-v0.9.1/Kvistcode_0.9.1_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pl0xuee-kvistcode-v0.9.1"
         }
       ],
       "platforms": [
