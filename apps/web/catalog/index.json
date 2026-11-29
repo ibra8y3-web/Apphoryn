@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:02:25.896330+00:00",
+  "generated_at": "2026-11-29T18:02:47.354932+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -43169,7 +43169,25 @@
     {
       "id": "xity4uu-a11y-folklore-crm",
       "slug": "xity4uu-a11y-folklore-crm",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "e1bf0abd1f0c9692a992a33fb1dc3f6b5baca0f921fbb9051ab51f46972deca1",
+          "filename": "folklore-windows-amd64.exe",
+          "original_filename": "folklore-windows-amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 3001382,
+          "sha256": "e1bf0abd1f0c9692a992a33fb1dc3f6b5baca0f921fbb9051ab51f46972deca1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xity4uu-a11y-folklore-crm-v1.0.0/folklore-windows-amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xity4uu-a11y-folklore-crm-v1.0.0"
+        }
+      ],
       "name": "folklore-crm",
       "summary": "Plain-text Markdown CRM backed by Git. Edit a contact in VS Code or Tauri and commit the change.",
       "description": "Plain-text Markdown CRM backed by Git. Edit a contact in VS Code or Tauri and commit the change.",
@@ -43217,8 +43235,12 @@
       ],
       "latest_version": "v1.0.0",
       "release_url": "https://github.com/xity4uu-a11y/folklore-crm/releases/tag/v1.0.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xity4uu-a11y-folklore-crm-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xity4uu-a11y-folklore-crm-v1.0.0/THIRD-PARTY-NOTICE-xity4uu-a11y-folklore-crm.txt"
     },
     {
       "id": "706972745-fontmanager",
