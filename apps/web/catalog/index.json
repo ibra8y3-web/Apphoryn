@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:44:38.656316+00:00",
+  "generated_at": "2026-11-29T00:45:12.285755+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -29571,18 +29571,19 @@
       "id": "uchiha086-dshremote",
       "slug": "uchiha086-dshremote",
       "name": "dshremote",
-      "summary": "用手机（鸿蒙 NEXT / 安卓）远程指挥电脑上的 DeepSeek Harness：全屏 WebView + 回合完成通知，局域网直连或 Cloudflare 隧道。只发源码，鸿蒙包需用自己的账号签名。",
-      "description": "用手机（鸿蒙 NEXT / 安卓）远程指挥电脑上的 DeepSeek Harness：全屏 WebView + 回合完成通知，局域网直连或 Cloudflare 隧道。只发源码，鸿蒙包需用自己的账号签名。",
+      "summary": "Unofficial phone remote for DeepSeek Harness: HarmonyOS/Android WebView shell app plus a desktop bridge plugin, with turn-done notifications over LAN or Cloudflare tunnel.",
+      "description": "DSH Remote is an unofficial community project (not affiliated with DeepSeek) that turns a phone into a remote control for DeepSeek Harness, a desktop coding agent. It has two parts: a zero-dependency ESM desktop plugin (dshremote-bridge) that reverse-proxies the DSH web UI, exposes a control port (/pair, /events), shows a pairing QR after an environment self-check, and guards the tunnel; and a phone shell app (HarmonyOS NEXT ArkTS + Android Java) that runs the full DSH Web UI in a full-screen WebView and posts a local notification when a turn finishes. The phone only polls /events every 3 seconds—it does not implement the DSH protocol. Connectivity is LAN direct or a Cloudflare/Tailscale Funnel fixed address; the QR carries a 60-second one-time pairing code, not a token. Build: Android via build.ps1 (Android SDK build-tools 34 + JDK); HarmonyOS via hvigor (needs your own Huawei signing account); the bridge installs from source into the DSH profile. Limits: notifications need the app alive (3s polling, not push), the PC must stay awake, and the Android APK was only statically verified, with no real-device testing. License: MIT.",
       "translations": {
-        "en": {
-          "summary": "用手机（鸿蒙 NEXT / 安卓）远程指挥电脑上的 DeepSeek Harness：全屏 WebView + 回合完成通知，局域网直连或 Cloudflare 隧道。只发源码，鸿蒙包需用自己的账号签名。",
-          "description": "用手机（鸿蒙 NEXT / 安卓）远程指挥电脑上的 DeepSeek Harness：全屏 WebView + 回合完成通知，局域网直连或 Cloudflare 隧道。只发源码，鸿蒙包需用自己的账号签名。"
-        }
+        "en": "Unofficial phone remote for DeepSeek Harness: HarmonyOS/Android WebView shell app plus a desktop bridge plugin, with turn-done notifications over LAN or Cloudflare tunnel.",
+        "ar": "مشروع غير رسمي يتيح التحكم في DeepSeek Harness من الهاتف: تطبيق غلاف WebView لـ HarmonyOS وAndroid مع إضافة جسر على الحاسوب، وإشعارات عند اكتمال الدور عبر الشبكة المحلية أو نفق Cloudflare."
       },
-      "description_translations": {},
-      "translation_status": "pending",
-      "ai_provider": null,
-      "ai_model": null,
+      "description_translations": {
+        "en": "DSH Remote is an unofficial community project (not affiliated with DeepSeek) that turns a phone into a remote control for DeepSeek Harness, a desktop coding agent. It has two parts: a zero-dependency ESM desktop plugin (dshremote-bridge) that reverse-proxies the DSH web UI, exposes a control port (/pair, /events), shows a pairing QR after an environment self-check, and guards the tunnel; and a phone shell app (HarmonyOS NEXT ArkTS + Android Java) that runs the full DSH Web UI in a full-screen WebView and posts a local notification when a turn finishes. The phone only polls /events every 3 seconds—it does not implement the DSH protocol. Connectivity is LAN direct or a Cloudflare/Tailscale Funnel fixed address; the QR carries a 60-second one-time pairing code, not a token. Build: Android via build.ps1 (Android SDK build-tools 34 + JDK); HarmonyOS via hvigor (needs your own Huawei signing account); the bridge installs from source into the DSH profile. Limits: notifications need the app alive (3s polling, not push), the PC must stay awake, and the Android APK was only statically verified, with no real-device testing. License: MIT.",
+        "ar": "DSH Remote مشروع مجتمعي غير رسمي (غير تابع لـ DeepSeek) يحوّل الهاتف إلى جهاز تحكم عن بُعد في DeepSeek Harness، وهو وكيل برمجي يعمل على الحاسوب. يتكوّن من جزأين: إضافة حاسوبية مكتوبة بـ ESM دون أي اعتماديات (dshremote-bridge) تعمل كوسيط عكسي لواجهة الويب الخاصة بـ DSH، وتوفّر منفذ تحكم (/pair و/events)، وتعرض رمز QR للاقتران بعد فحص ذاتي للبيئة، وتحرس النفق؛ وتطبيق غلاف للهاتف (HarmonyOS NEXT بلغة ArkTS وAndroid بلغة Java) يشغّل واجهة الويب الكاملة لـ DSH داخل WebView ملء الشاشة، وينشر إشعارًا محليًا عند انتهاء الدور. يقتصر الهاتف على الاستقصاء عبر /events كل 3 ثوانٍ، ولا يطبّق بروتوكول DSH. الاتصال يكون مباشرًا عبر الشبكة المحلية أو عبر عنوان ثابت من Cloudflare/Tailscale Funnel؛ ويحمل رمز QR رمز اقتران لمرة واحدة صالحًا لمدة 60 ثانية، وليس رمزًا مميزًا (token). البناء: لنظام Android عبر build.ps1 (يتطلب Android SDK build-tools 34 وJDK)؛ ولـ HarmonyOS عبر hvigor (يتطلب حساب توقيع Huawei الخاص بك)؛ وتُثبَّت الإضافة من المصدر داخل ملف تعريف DSH. القيود: تتطلب الإشعارات بقاء التطبيق قيد التشغيل (استقصاء كل 3 ثوانٍ وليس دفعًا فوريًا)، ويجب أن يبقى الحاسوب مستيقظًا، كما أن حزمة Android تم التحقق منها بشكل ساكن فقط دون اختبار على جهاز حقيقي. الترخيص: MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/uchiha086/dshremote/main/android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "repository_url": "https://github.com/uchiha086/dshremote",
       "github_repo_id": "1465041585",
@@ -29594,10 +29595,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 uchiha086\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "library",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "project_kind is application because the primary deliverable is an end-user mobile app (HarmonyOS ArkTS and Android Java WebView shells) plus a companion desktop bridge plugin, used to remotely operate DeepSeek Harness rather than serving as a library or framework. build_recommended is true because it is a standalone end-user application with documented, supported build paths: Android via build.ps1",
       "project_status": "installable",
       "category": "other",
       "topics": [
