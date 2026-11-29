@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:41:03.814419+00:00",
+  "generated_at": "2026-11-29T17:41:50.616054+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66833,6 +66833,106 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "l1xiaolong-lumen",
+      "slug": "l1xiaolong-lumen",
+      "name": "Lumen",
+      "summary": "Fast, lightweight image viewer and comparison tool for macOS & Windows — Canon CR2/CR3/DNG, Bayer RAW, YUV, JPEG XL, OpenEXR. Pixel readout, histograms and synchronized side-by-side comparison of up to 4 folders. Built for photographers and",
+      "description": "Fast, lightweight image viewer and comparison tool for macOS & Windows — Canon CR2/CR3/DNG, Bayer RAW, YUV, JPEG XL, OpenEXR. Pixel readout, histograms and synchronized side-by-side comparison of up to 4 folders. Built for photographers and imaging engineers.",
+      "translations": {
+        "en": {
+          "summary": "Fast, lightweight image viewer and comparison tool for macOS & Windows — Canon CR2/CR3/DNG, Bayer RAW, YUV, JPEG XL, OpenEXR. Pixel readout, histograms and synchronized side-by-side comparison of up to 4 folders. Built for photographers and",
+          "description": "Fast, lightweight image viewer and comparison tool for macOS & Windows — Canon CR2/CR3/DNG, Bayer RAW, YUV, JPEG XL, OpenEXR. Pixel readout, histograms and synchronized side-by-side comparison of up to 4 folders. Built for photographers and imaging engineers."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/L1xiaolong/Lumen/main/assets/brand/logo.svg",
+      "repository_url": "https://github.com/L1xiaolong/Lumen",
+      "github_repo_id": "1302945039",
+      "source_updated_at": "2026-11-26T12:04:55Z",
+      "homepage_url": "https://lumen-image-viewer.pages.dev/",
+      "owner": "L1xiaolong",
+      "default_branch": "main",
+      "source_commit_sha": "27aec809743123337b34fe6a55616952b2566e74",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Lumen contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "camera-raw",
+        "cpp",
+        "cpp20",
+        "cross-platform",
+        "desktop-app",
+        "exif",
+        "image-comparison",
+        "image-processing",
+        "image-viewer",
+        "jpeg-xl",
+        "macos",
+        "openexr",
+        "photo-viewer",
+        "photography",
+        "qml",
+        "qt",
+        "qt6",
+        "raw",
+        "windows",
+        "yuv"
+      ],
+      "latest_version": "v1.1.2",
+      "release_url": "https://github.com/L1xiaolong/Lumen/releases/tag/v1.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-l1xiaolong-lumen-v1.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-l1xiaolong-lumen-v1.1.2/THIRD-PARTY-NOTICE-l1xiaolong-lumen.txt",
+      "artifacts": [
+        {
+          "id": "7b9f3ed29af99b81c8c9959af55ba036d1300e756636a7db5e45d144b74752c9",
+          "filename": "Lumen-v1.1.2-macos-arm64.dmg",
+          "original_filename": "Lumen-v1.1.2-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.1.2",
+          "size_bytes": 48183152,
+          "sha256": "7b9f3ed29af99b81c8c9959af55ba036d1300e756636a7db5e45d144b74752c9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-l1xiaolong-lumen-v1.1.2/Lumen-v1.1.2-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-l1xiaolong-lumen-v1.1.2"
+        },
+        {
+          "id": "c8b545cecf3d0a8b984189e423df616d5c046815ed630ed67e628f628f7a53e0",
+          "filename": "Lumen-v1.1.2-windows-x64-setup.exe",
+          "original_filename": "Lumen-v1.1.2-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.1.2",
+          "size_bytes": 39123381,
+          "sha256": "c8b545cecf3d0a8b984189e423df616d5c046815ed630ed67e628f628f7a53e0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-l1xiaolong-lumen-v1.1.2/Lumen-v1.1.2-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-l1xiaolong-lumen-v1.1.2"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
