@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:37:21.561281+00:00",
+  "generated_at": "2026-11-29T19:37:57.210041+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -16253,6 +16253,127 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "bimeron-bimeron-desktop",
+      "slug": "bimeron-bimeron-desktop",
+      "name": "bimeron-desktop",
+      "summary": "Bimeron Desktop — a cross-platform VPN client for Windows and Linux, built with C++20 and Qt 6.",
+      "description": "Bimeron Desktop — a cross-platform VPN client for Windows and Linux, built with C++20 and Qt 6.",
+      "translations": {
+        "en": {
+          "summary": "Bimeron Desktop — a cross-platform VPN client for Windows and Linux, built with C++20 and Qt 6.",
+          "description": "Bimeron Desktop — a cross-platform VPN client for Windows and Linux, built with C++20 and Qt 6."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/343829395?v=4",
+      "repository_url": "https://github.com/bimeron/bimeron-desktop",
+      "github_repo_id": "1425991476",
+      "source_updated_at": "2026-11-12T11:13:17Z",
+      "homepage_url": null,
+      "owner": "bimeron",
+      "default_branch": "main",
+      "source_commit_sha": "60113b13f89d3dfc744b26ba45b16c259cf19faa",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Bimeron Network\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "cpp",
+        "desktop-app",
+        "linux",
+        "qt",
+        "vpn",
+        "vpn-client",
+        "windows"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/bimeron/bimeron-desktop/releases/tag/v0.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bimeron-bimeron-desktop-v0.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bimeron-bimeron-desktop-v0.4.1/THIRD-PARTY-NOTICE-bimeron-bimeron-desktop.txt",
+      "artifacts": [
+        {
+          "id": "6b992d7144d5b371425993886778322c71ac24164eaf1f518d5fa46d2273358c",
+          "filename": "bimeron-desktop-0.4.1-linux-amd64.deb",
+          "original_filename": "bimeron-desktop-0.4.1-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.4.1",
+          "size_bytes": 39785718,
+          "sha256": "6b992d7144d5b371425993886778322c71ac24164eaf1f518d5fa46d2273358c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bimeron-bimeron-desktop-v0.4.1/bimeron-desktop-0.4.1-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bimeron-bimeron-desktop-v0.4.1"
+        },
+        {
+          "id": "7b70e177deba9706a57dcdd091dd42f0cd30a299c653ebeed9f8eeb6f15e2949",
+          "filename": "bimeron-desktop-0.4.1-linux-arm64.deb",
+          "original_filename": "bimeron-desktop-0.4.1-linux-arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.4.1",
+          "size_bytes": 36869964,
+          "sha256": "7b70e177deba9706a57dcdd091dd42f0cd30a299c653ebeed9f8eeb6f15e2949",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bimeron-bimeron-desktop-v0.4.1/bimeron-desktop-0.4.1-linux-arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bimeron-bimeron-desktop-v0.4.1"
+        },
+        {
+          "id": "4acc735f2014a124ae7ddeedb6d0103be27a83d7537d0671462779572cb4fab3",
+          "filename": "bimeron-desktop-0.4.1-windows-amd64.msi",
+          "original_filename": "bimeron-desktop-0.4.1-windows-amd64.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.4.1",
+          "size_bytes": 50232613,
+          "sha256": "4acc735f2014a124ae7ddeedb6d0103be27a83d7537d0671462779572cb4fab3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bimeron-bimeron-desktop-v0.4.1/bimeron-desktop-0.4.1-windows-amd64.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bimeron-bimeron-desktop-v0.4.1"
+        },
+        {
+          "id": "5aa1d2ea7651cf852cae77f584b543163eb892997cec85e9ede4a244877436db",
+          "filename": "bimeron-desktop-0.4.1-windows-arm64.msi",
+          "original_filename": "bimeron-desktop-0.4.1-windows-arm64.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "arm64",
+          "version": "v0.4.1",
+          "size_bytes": 38699008,
+          "sha256": "5aa1d2ea7651cf852cae77f584b543163eb892997cec85e9ede4a244877436db",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bimeron-bimeron-desktop-v0.4.1/bimeron-desktop-0.4.1-windows-arm64.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bimeron-bimeron-desktop-v0.4.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
