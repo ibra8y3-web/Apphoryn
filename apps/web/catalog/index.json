@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:02:57.156401+00:00",
+  "generated_at": "2026-11-29T20:03:30.439326+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -49237,6 +49237,129 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-0xvasanth-gespan-v0.3.5/Gespan_0.3.5_x64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-0xvasanth-gespan-v0.3.5"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "khanshaheb34-gg",
+      "slug": "khanshaheb34-gg",
+      "name": "gg",
+      "summary": "A small, fast desktop Git client: commit graph, worktrees and pull requests. Built with Tauri, Rust and Svelte.",
+      "description": "A small, fast desktop Git client: commit graph, worktrees and pull requests. Built with Tauri, Rust and Svelte.",
+      "translations": {
+        "en": {
+          "summary": "A small, fast desktop Git client: commit graph, worktrees and pull requests. Built with Tauri, Rust and Svelte.",
+          "description": "A small, fast desktop Git client: commit graph, worktrees and pull requests. Built with Tauri, Rust and Svelte."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/KhanShaheb34/gg/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/KhanShaheb34/gg",
+      "github_repo_id": "1455653760",
+      "source_updated_at": "2026-11-19T10:18:26Z",
+      "homepage_url": "https://gg.shakirul.com",
+      "owner": "KhanShaheb34",
+      "default_branch": "main",
+      "source_commit_sha": "e4b1cca6c4b613a3cb46079970b37a4da3782736",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shakirul\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "git",
+        "git-client",
+        "git-gui",
+        "rust",
+        "svelte",
+        "tauri",
+        "worktrees"
+      ],
+      "latest_version": "v0.6.0",
+      "release_url": "https://github.com/KhanShaheb34/gg/releases/tag/v0.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-khanshaheb34-gg-v0.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-khanshaheb34-gg-v0.6.0/THIRD-PARTY-NOTICE-khanshaheb34-gg.txt",
+      "artifacts": [
+        {
+          "id": "4000712d37355f595943fd3e3e82fe4c1762f80a512660ee8b7d5a5abf064213",
+          "filename": "gg-linux-amd64.deb",
+          "original_filename": "gg-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 6494552,
+          "sha256": "4000712d37355f595943fd3e3e82fe4c1762f80a512660ee8b7d5a5abf064213",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-khanshaheb34-gg-v0.6.0/gg-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-khanshaheb34-gg-v0.6.0"
+        },
+        {
+          "id": "244657e880aa83329fb74777ad4a928c1763cb8a3aa58c71c355433ff59ca0a8",
+          "filename": "gg-linux-x86_64.AppImage",
+          "original_filename": "gg-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 84564472,
+          "sha256": "244657e880aa83329fb74777ad4a928c1763cb8a3aa58c71c355433ff59ca0a8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-khanshaheb34-gg-v0.6.0/gg-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-khanshaheb34-gg-v0.6.0"
+        },
+        {
+          "id": "3d0148a84e7c7309740cadc985f61d5a4d8bd49a819e3a200ed0493901ae9592",
+          "filename": "gg-macos-universal.dmg",
+          "original_filename": "gg-macos-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.6.0",
+          "size_bytes": 11886661,
+          "sha256": "3d0148a84e7c7309740cadc985f61d5a4d8bd49a819e3a200ed0493901ae9592",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-khanshaheb34-gg-v0.6.0/gg-macos-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-khanshaheb34-gg-v0.6.0"
+        },
+        {
+          "id": "344cc1ef2a232be6df52d2c5aa59d94ac56a5e531a5e3f75762ad0c709109b00",
+          "filename": "gg-windows-x64-setup.exe",
+          "original_filename": "gg-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 3874747,
+          "sha256": "344cc1ef2a232be6df52d2c5aa59d94ac56a5e531a5e3f75762ad0c709109b00",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-khanshaheb34-gg-v0.6.0/gg-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-khanshaheb34-gg-v0.6.0"
         }
       ],
       "platforms": [
