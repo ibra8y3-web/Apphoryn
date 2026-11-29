@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:28:26.454564+00:00",
+  "generated_at": "2026-11-29T00:29:12.483254+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -186,15 +186,15 @@
       "slug": "2fast-team-2fast",
       "artifacts": [],
       "name": "2fast",
-      "summary": "2fast is an open-source TOTP two-factor authenticator for Windows 10+ with encrypted local storage and WebDAV sync; Android, iOS, Linux, and macOS versions are in development.",
-      "description": "2fast (Two Factor Authenticator Supporting TOTP) is an open-source two-factor authentication application. It stores account data in a single encrypted file using AES with a password-based key derived via PBKDF2, supports backup and restore, and allows sharing that file. It can synchronize via a WebDAV server such as ownCloud or Nextcloud. The app uses the TOTP algorithm (RFC 6238) and works with accounts from services such as Google, Microsoft, Facebook, and PayPal. The released app targets Windows 10+ (UWP .NET native); Android, iOS, Linux, and macOS versions are under development with the Uno Platform. The repository provides Visual Studio build instructions and prerequisites. It is licensed under GNU GPLv3.",
+      "summary": "2fast is an open-source TOTP two-factor authenticator that stores encrypted data locally or on WebDAV. It is released for Windows 10+; Android, iOS, Linux, and macOS versions are under development.",
+      "description": "2fast (two factor authenticator supporting TOTP) is a free, open-source TOTP authenticator. It stores all data in a single encrypted file using AES with a password-based key derived via PBKDF2, enabling local storage, backup/restore, and sharing. No account or registration is required, and no Internet connection is needed except for WebDAV synchronization (e.g., ownCloud or Nextcloud). It uses the RFC 6238 TOTP algorithm and works with accounts from services such as Google, Microsoft, Facebook, and PayPal. The released app targets Windows 10+ as a UWP .NET native application; Android, iOS, Linux, and macOS versions are under development with the Uno platform. The repository provides Visual Studio build instructions, a .slnx solution, and platform prerequisites. Licensed under GNU GPLv3.",
       "translations": {
-        "en": "2fast is an open-source TOTP two-factor authenticator for Windows 10+ with encrypted local storage and WebDAV sync; Android, iOS, Linux, and macOS versions are in development.",
-        "ar": "‏2fast تطبيق مفتوح المصدر للمصادقة الثنائية بتقنية TOTP لنظام Windows 10+، يخزّن البيانات محليًا في ملف مشفّر ويدعم المزامنة عبر WebDAV؛ وتجري حاليًا تطوير إصدارات Android وiOS وLinux وmacOS."
+        "en": "2fast is an open-source TOTP two-factor authenticator that stores encrypted data locally or on WebDAV. It is released for Windows 10+; Android, iOS, Linux, and macOS versions are under development.",
+        "ar": "‏2fast هو تطبيق مصادقة ثنائية مفتوح المصدر يدعم TOTP ويخزّن بيانات مشفرة محليًا أو على WebDAV. صدر لنظام Windows 10+، وتُطوّر إصدارات Android وiOS وLinux وmacOS."
       },
       "description_translations": {
-        "en": "2fast (Two Factor Authenticator Supporting TOTP) is an open-source two-factor authentication application. It stores account data in a single encrypted file using AES with a password-based key derived via PBKDF2, supports backup and restore, and allows sharing that file. It can synchronize via a WebDAV server such as ownCloud or Nextcloud. The app uses the TOTP algorithm (RFC 6238) and works with accounts from services such as Google, Microsoft, Facebook, and PayPal. The released app targets Windows 10+ (UWP .NET native); Android, iOS, Linux, and macOS versions are under development with the Uno Platform. The repository provides Visual Studio build instructions and prerequisites. It is licensed under GNU GPLv3.",
-        "ar": "‏2fast (اختصار Two Factor Authenticator Supporting TOTP) تطبيق مفتوح المصدر للمصادقة الثنائية. يخزّن بيانات الحسابات في ملف واحد مشفّر باستخدام AES بمفتاح مشتق من كلمة مرور عبر PBKDF2، ويدعم النسخ الاحتياطي والاستعادة ومشاركة الملف. يمكنه المزامنة عبر خادم WebDAV مثل ownCloud أو Nextcloud. يستخدم خوارزمية TOTP وفق RFC 6238 ويعمل مع حسابات خدمات مثل Google وMicrosoft وFacebook وPayPal. الإصدار المنشور يستهدف Windows 10+ (UWP .NET native)، بينما إصدارات Android وiOS وLinux وmacOS قيد التطوير باستخدام Uno Platform. يتضمن المستودع تعليمات ومتطلبات البناء عبر Visual Studio، وهو مرخّص بموجب GNU GPLv3."
+        "en": "2fast (two factor authenticator supporting TOTP) is a free, open-source TOTP authenticator. It stores all data in a single encrypted file using AES with a password-based key derived via PBKDF2, enabling local storage, backup/restore, and sharing. No account or registration is required, and no Internet connection is needed except for WebDAV synchronization (e.g., ownCloud or Nextcloud). It uses the RFC 6238 TOTP algorithm and works with accounts from services such as Google, Microsoft, Facebook, and PayPal. The released app targets Windows 10+ as a UWP .NET native application; Android, iOS, Linux, and macOS versions are under development with the Uno platform. The repository provides Visual Studio build instructions, a .slnx solution, and platform prerequisites. Licensed under GNU GPLv3.",
+        "ar": "‏2fast (اختصار لـ two factor authenticator supporting TOTP) هو تطبيق مصادقة ثنائية مجاني ومفتوح المصدر يدعم TOTP. يخزّن جميع البيانات في ملف واحد مشفّر باستخدام AES بمفتاح مشتق من كلمة المرور عبر PBKDF2، مما يتيح التخزين المحلي والنسخ الاحتياطي والاستعادة ومشاركة الملف. لا يتطلب حسابًا أو تسجيلًا، ولا يحتاج إلى اتصال بالإنترنت إلا عند استخدام مزامنة WebDAV (مثل ownCloud أو Nextcloud). يستخدم خوارزمية TOTP وفق RFC 6238 ويعمل مع حسابات خدمات مثل Google وMicrosoft وFacebook وPayPal. الإصدار المنشور يستهدف Windows 10+ كتطبيق UWP .NET native، بينما إصدارات Android وiOS وLinux وmacOS قيد التطوير باستخدام منصة Uno. يوفّر المستودع تعليمات بناء في Visual Studio وملف حل .slnx ومتطلبات المنصات. مرخّص بموجب GNU GPLv3."
       },
       "translation_status": "complete",
       "ai_provider": "openrouter",
@@ -213,7 +213,7 @@
       "project_kind": "application",
       "build_recommended": true,
       "classification_source": "ai",
-      "classification_reason": "Standalone end-user TOTP authenticator application; the README documents Visual Studio build prerequisites and steps.",
+      "classification_reason": "Standalone end-user TOTP authenticator application with documented Visual Studio/.slnx build instructions and platform prerequisites.",
       "category": "security",
       "topics": [
         "android-app",
