@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:41:43.646751+00:00",
+  "generated_at": "2026-11-29T20:42:06.450122+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -93201,6 +93201,100 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "th3gold3nrainbow-octoheft",
+      "slug": "th3gold3nrainbow-octoheft",
+      "name": "OctoHeft",
+      "summary": "Ultra-fast, zero-assembly parallel download accelerator for Windows built with Rust (Tauri v2) and React. Features true direct I/O sparse file allocation (0ms finish), Native Messaging browser interception, OLE drag-and-drop, and 4K media e",
+      "description": "Ultra-fast, zero-assembly parallel download accelerator for Windows built with Rust (Tauri v2) and React. Features true direct I/O sparse file allocation (0ms finish), Native Messaging browser interception, OLE drag-and-drop, and 4K media extraction. Modern lightweight alternative to IDM.",
+      "translations": {
+        "en": {
+          "summary": "Ultra-fast, zero-assembly parallel download accelerator for Windows built with Rust (Tauri v2) and React. Features true direct I/O sparse file allocation (0ms finish), Native Messaging browser interception, OLE drag-and-drop, and 4K media e",
+          "description": "Ultra-fast, zero-assembly parallel download accelerator for Windows built with Rust (Tauri v2) and React. Features true direct I/O sparse file allocation (0ms finish), Native Messaging browser interception, OLE drag-and-drop, and 4K media extraction. Modern lightweight alternative to IDM."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Th3Gold3nRainbow/OctoHeft/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Th3Gold3nRainbow/OctoHeft",
+      "github_repo_id": "1461352424",
+      "source_updated_at": "2026-11-28T21:00:56Z",
+      "homepage_url": "https://th3gold3nrainbow.github.io/OctoHeft/",
+      "owner": "Th3Gold3nRainbow",
+      "default_branch": "main",
+      "source_commit_sha": "de0746ad7982bb2695f6a4ddbe65005d770fc241",
+      "license_text": "﻿MIT License\n\nCopyright (c) 2026 OctoHeft\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "desktop-app",
+        "download-accelerator",
+        "download-manager",
+        "high-speed-download",
+        "idm-alternative",
+        "media-downloader",
+        "native-messaging",
+        "open-source",
+        "parallel-downloader",
+        "react",
+        "rust",
+        "sparse-files",
+        "tauri",
+        "tauri-v2",
+        "windows-11"
+      ],
+      "latest_version": "v2.0.3",
+      "release_url": "https://github.com/Th3Gold3nRainbow/OctoHeft/releases/tag/v2.0.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-th3gold3nrainbow-octoheft-v2.0.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-th3gold3nrainbow-octoheft-v2.0.3/THIRD-PARTY-NOTICE-th3gold3nrainbow-octoheft.txt",
+      "artifacts": [
+        {
+          "id": "5233c367bc4a473ba440644613cb0ea5140515bec348ba5e39c2761bb410b3c4",
+          "filename": "OctoHeft_2.0.3_standalone.exe",
+          "original_filename": "OctoHeft_2.0.3_standalone.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.0.3",
+          "size_bytes": 5947392,
+          "sha256": "5233c367bc4a473ba440644613cb0ea5140515bec348ba5e39c2761bb410b3c4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-th3gold3nrainbow-octoheft-v2.0.3/OctoHeft_2.0.3_standalone.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-th3gold3nrainbow-octoheft-v2.0.3"
+        },
+        {
+          "id": "564d62f83ec2c5039b9494b141f6fc24f004ed09e4c1eb1affa8a0dbde2a2072",
+          "filename": "OctoHeft_2.0.3_x64-setup.exe",
+          "original_filename": "OctoHeft_2.0.3_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.0.3",
+          "size_bytes": 2655771,
+          "sha256": "564d62f83ec2c5039b9494b141f6fc24f004ed09e4c1eb1affa8a0dbde2a2072",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-th3gold3nrainbow-octoheft-v2.0.3/OctoHeft_2.0.3_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-th3gold3nrainbow-octoheft-v2.0.3"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
