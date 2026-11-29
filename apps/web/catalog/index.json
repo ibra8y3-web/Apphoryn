@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:00:31.829242+00:00",
+  "generated_at": "2026-11-29T21:01:28.737058+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -35475,6 +35475,111 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "borisovodov-doru",
+      "slug": "borisovodov-doru",
+      "name": "doru",
+      "summary": "Genealogy for the AI era",
+      "description": "Genealogy for the AI era",
+      "translations": {
+        "en": {
+          "summary": "Genealogy for the AI era",
+          "description": "Genealogy for the AI era"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/borisovodov/doru/main/apps/desktop/build/Icon.icon/Assets/icon-light.svg",
+      "repository_url": "https://github.com/borisovodov/doru",
+      "github_repo_id": "1409151934",
+      "source_updated_at": "2026-11-12T12:45:45Z",
+      "homepage_url": "https://doru.family",
+      "owner": "borisovodov",
+      "default_branch": "main",
+      "source_commit_sha": "4d7ca6c8a31c26f852af330d6cd54c56ac38f117",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Boris Ovodov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "acp",
+        "desktop-app",
+        "family-history",
+        "family-tree",
+        "gedcom",
+        "genealogy",
+        "local-first",
+        "mcp"
+      ],
+      "latest_version": "v0.0.39",
+      "release_url": "https://github.com/borisovodov/doru/releases/tag/v0.0.39",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-borisovodov-doru-v0.0.39",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-borisovodov-doru-v0.0.39/THIRD-PARTY-NOTICE-borisovodov-doru.txt",
+      "artifacts": [
+        {
+          "id": "2317ee9b4cfe979d5329678022df383705a97d7d5a045c50d3191a2e8ba55fa7",
+          "filename": "doru-linux-arm64.AppImage",
+          "original_filename": "doru-linux-arm64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "arm64",
+          "version": "v0.0.39",
+          "size_bytes": 153891658,
+          "sha256": "2317ee9b4cfe979d5329678022df383705a97d7d5a045c50d3191a2e8ba55fa7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-borisovodov-doru-v0.0.39/doru-linux-arm64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-borisovodov-doru-v0.0.39"
+        },
+        {
+          "id": "8c254eb6894864e9d5b87ae1fc6d1c73c7536352585fe796d4a0d6f685f734f0",
+          "filename": "doru-linux-x86_64.AppImage",
+          "original_filename": "doru-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.0.39",
+          "size_bytes": 157454340,
+          "sha256": "8c254eb6894864e9d5b87ae1fc6d1c73c7536352585fe796d4a0d6f685f734f0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-borisovodov-doru-v0.0.39/doru-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-borisovodov-doru-v0.0.39"
+        },
+        {
+          "id": "50fc7f4f393efff1a377c19b47b7c415700d281f78606a015fe85e70dabdb8a4",
+          "filename": "doru-mac-arm64.dmg",
+          "original_filename": "doru-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.0.39",
+          "size_bytes": 164662338,
+          "sha256": "50fc7f4f393efff1a377c19b47b7c415700d281f78606a015fe85e70dabdb8a4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-borisovodov-doru-v0.0.39/doru-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-borisovodov-doru-v0.0.39"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos"
       ]
     },
     {
