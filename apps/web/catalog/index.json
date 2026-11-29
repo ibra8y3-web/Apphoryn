@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:40:56.597304+00:00",
+  "generated_at": "2026-11-29T00:41:27.959819+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -63205,21 +63205,19 @@
       "id": "aiixibear-media-control",
       "slug": "aiixibear-media-control",
       "name": "media_control",
-      "summary": "一個Android App。可用WebUI控制手機媒體，也提供API",
-      "description": "一個Android App。可用WebUI控制手機媒體，也提供API",
+      "summary": "Android Flutter app that exposes a local Web UI and Home Assistant-style REST API to inspect and control active media sessions on the phone.",
+      "description": "media_control is an Android Flutter application that runs a local web server on the phone. It uses Android notification access to discover active media sessions and displays title, artist, album, artwork, progress, and playback state in a browser-based Web UI. The Web UI supports play, pause, previous track, next track, and seeking by clicking the progress bar. Updates use Server-Sent Events by default, with a one-second polling fallback. The app also exposes Home Assistant-style REST endpoints for media-player state, commands, raw snapshots, events, and authentication checks. Optional password protection can be required for both the Web UI and API, using a bearer token, API key header, or URL prefix. The README documents Flutter build and test commands, including release APK builds. Android notification access is required, and the service is intended for local-network HTTP use.",
       "translations": {
-        "en": {
-          "summary": "一個Android App。可用WebUI控制手機媒體，也提供API",
-          "description": "一個Android App。可用WebUI控制手機媒體，也提供API"
-        }
+        "en": "Android Flutter app that exposes a local Web UI and Home Assistant-style REST API to inspect and control active media sessions on the phone.",
+        "ar": "تطبيق أندرويد مبني بـ Flutter يوفر واجهة ويب محلية وواجهة REST بأسلوب Home Assistant لفحص جلسات الوسائط النشطة والتحكم فيها على الهاتف."
       },
       "description_translations": {
-        "en": "This is an Android Flutter application that runs a local HTTP server on the phone. Its browser-based Web UI shows the active media session, including title, artist, album, artwork, progress, and playback state. Users can play, pause, skip tracks, and seek. The app also exposes Home Assistant-style REST endpoints and an SSE event stream, with optional password protection for the Web UI and API. Android notification access is required to discover media sessions. The README documents building with `flutter build apk --release` and testing with `flutter test`. The service uses local-network HTTP without TLS, and the README warns against exposing the port to the internet. The app is primarily in Traditional Chinese.",
-        "ar": "تطبيق Android مبني بـFlutter يشغّل خادم HTTP محليًا على الهاتف. تعرض واجهة Web UI التي تعمل في المتصفح جلسة الوسائط النشطة، بما في ذلك العنوان والفنان والألبوم وصورة الغلاف والتقدم وحالة التشغيل. ويمكن للمستخدم التشغيل والإيقاف المؤقت وتخطي المقاطع والانتقال إلى موضع محدد. كما يوفر التطبيق نقاط نهاية REST بأسلوب Home Assistant وبث أحداث SSE، مع حماية اختيارية بكلمة مرور لواجهة Web UI وواجهة API. يلزم منح إذن الوصول إلى الإشعارات في Android لاكتشاف جلسات الوسائط. توثّق ملفات README البناء باستخدام `flutter build apk --release` والاختبار باستخدام `flutter test`. تعمل الخدمة عبر HTTP على الشبكة المحلية دون TLS، ويحذّر README من تعريض المنفذ للإنترنت. واجهة التطبيق بالصينية التقليدية بشكل أساسي."
+        "en": "media_control is an Android Flutter application that runs a local web server on the phone. It uses Android notification access to discover active media sessions and displays title, artist, album, artwork, progress, and playback state in a browser-based Web UI. The Web UI supports play, pause, previous track, next track, and seeking by clicking the progress bar. Updates use Server-Sent Events by default, with a one-second polling fallback. The app also exposes Home Assistant-style REST endpoints for media-player state, commands, raw snapshots, events, and authentication checks. Optional password protection can be required for both the Web UI and API, using a bearer token, API key header, or URL prefix. The README documents Flutter build and test commands, including release APK builds. Android notification access is required, and the service is intended for local-network HTTP use.",
+        "ar": "media_control هو تطبيق أندرويد مبني باستخدام Flutter، ويشغّل خادم ويب محليًا على الهاتف. يستخدم إذن الوصول إلى الإشعارات في أندرويد لاكتشاف جلسات الوسائط النشطة، ويعرض العنوان والفنان والألبوم وصورة الغلاف والتقدم وحالة التشغيل في واجهة ويب. تدعم الواجهة التشغيل والإيقاف المؤقت والمقطع السابق والتالي والقفز إلى موضع عبر شريط التقدم. تُحدث البيانات افتراضيًا عبر Server-Sent Events، مع الرجوع إلى الاستقصاء كل ثانية. يوفر التطبيق أيضًا نقاط REST بأسلوب Home Assistant لحالة مشغل الوسائط والأوامر واللقطات الخام والأحداث والتحقق من المصادقة. يمكن تفعيل حماية اختيارية بكلمة مرور لواجهة ويب وواجهة API باستخدام رمز Bearer أو ترويسة X-Api-Key أو بادئة في عنوان URL. يوثق README أوامر البناء والاختبار باستخدام Flutter، بما في ذلك بناء ملفات APK للإصدار. يلزم إذن الوصول إلى الإشعارات، والخدمة مخصصة للاستخدام المحلي عبر HTTP."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
-      "ai_model": "particle-ai/particle-1:free",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/AiixiBear/media_control/master/assets/images/icon.png",
       "repository_url": "https://github.com/AiixiBear/media_control",
       "github_repo_id": "1294875222",
@@ -63233,8 +63231,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "heuristic",
-      "classification_reason": "Standalone application indicated by repository evidence.",
+      "classification_source": "ai",
+      "classification_reason": "Standalone Android end-user application built with Flutter; the README provides supported Flutter build commands and release APK build instructions.",
       "project_status": "installable",
       "category": "multimedia",
       "topics": [
