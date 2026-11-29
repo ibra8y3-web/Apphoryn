@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:39:09.128824+00:00",
+  "generated_at": "2026-11-29T00:39:37.031268+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -32914,19 +32914,17 @@
       "id": "mayusi-emuhelper",
       "slug": "mayusi-emuhelper",
       "name": "EmuHelper",
-      "summary": "Android download manager for browsing and retrieving files from user-configured HTTP endpoints. Ships with no sources or content.",
-      "description": "Android download manager for browsing and retrieving files from user-configured HTTP endpoints. Ships with no sources or content.",
+      "summary": "EmuHelper is an Android and Windows download manager for the Internet Archive, with multi-connection transfers, saved selections, and per-category folders.",
+      "description": "EmuHelper is a download manager for the Internet Archive, available for Android (10+) and Windows (10+). Sign in with a free Internet Archive account to browse configured collections, assemble and save selections, and download files using multiple parallel connections with automatic mirror fail-over. Features include a safe connection cap, resumable transfers with .part staging and size validation, per-category output folders, optional ZIP extraction, download history and re-download, a network speed test, and a source health check. A best-effort on-device security scan (known-bad hash lookup, file-type checks, archive safety, executable heuristics) flags suspicious files to a Quarantine; it is not a guarantee. Built with Kotlin, Jetpack Compose, Material 3, Hilt, and OkHttp, sharing a Kotlin Multiplatform engine. The repository ships with no collections; endpoints are supplied at build time via Catalog.kt. MIT licensed.",
       "translations": {
-        "en": {
-          "summary": "Android download manager for browsing and retrieving files from user-configured HTTP endpoints. Ships with no sources or content.",
-          "description": "Android download manager for browsing and retrieving files from user-configured HTTP endpoints. Ships with no sources or content."
-        }
+        "en": "EmuHelper is an Android and Windows download manager for the Internet Archive, with multi-connection transfers, saved selections, and per-category folders.",
+        "ar": "EmuHelper هو مدير تنزيل لأرشيف الإنترنت (Internet Archive) متاح على Android وWindows، مع عمليات نقل متعددة الاتصالات وقوائم محفوظة ومجلدات مصنّفة."
       },
       "description_translations": {
-        "en": "EmuHelper is an independent, unofficial download manager for the Internet Archive, available for Android 10+ and Windows. It lets users browse configured collections, assemble and save selections, and download files using parallel range-segmented connections with mirror fail-over, connection caps, resumable transfers, and per-category folders. It supports Internet Archive sign-in, optional ZIP extraction, download history, network speed testing, source health checks, and a best-effort on-device security scan with quarantine for flagged files. The repository intentionally contains no endpoint catalog; users supply collection URLs via a template before building. Prebuilt Android APK and Windows MSI/portable releases are described, and a supported Gradle build path is documented.",
-        "ar": "EmuHelper هو مدير تنزيلات مستقل وغير رسمي لـ Internet Archive، متوفر لنظامي Android 10+ وWindows. يتيح للمستخدمين تصفح المجموعات المهيأة، وتجميع اختيارات وحفظها، وتنزيل الملفات باستخدام اتصالات متوازية مقسمة حسب المدى مع تجاوز الفشل إلى المرايا، وحدود للاتصالات، ودعم استئناف التنزيل، ومجلدات مصنفة حسب الفئة. يدعم تسجيل الدخول إلى Internet Archive، واستخراج ملفات ZIP اختياريًا، وسجل التنزيلات، واختبار سرعة الشبكة، وفحص صحة المصدر، وفحص أمان محلي بأفضل جهد مع عزل الملفات المعلّمة. المستودع لا يتضمن فهرس نقاط النهاية عمدًا؛ يوفر المستخدم عناوين URL للمجموعات عبر قالب قبل البناء. تصف الوثائق إصدارات مُعدة مسبقًا بصيغة APK لـ Android وMSI أو تطبيق محمول لـ Windows، ومسار بناء Gradle مدعوم."
+        "en": "EmuHelper is a download manager for the Internet Archive, available for Android (10+) and Windows (10+). Sign in with a free Internet Archive account to browse configured collections, assemble and save selections, and download files using multiple parallel connections with automatic mirror fail-over. Features include a safe connection cap, resumable transfers with .part staging and size validation, per-category output folders, optional ZIP extraction, download history and re-download, a network speed test, and a source health check. A best-effort on-device security scan (known-bad hash lookup, file-type checks, archive safety, executable heuristics) flags suspicious files to a Quarantine; it is not a guarantee. Built with Kotlin, Jetpack Compose, Material 3, Hilt, and OkHttp, sharing a Kotlin Multiplatform engine. The repository ships with no collections; endpoints are supplied at build time via Catalog.kt. MIT licensed.",
+        "ar": "EmuHelper هو مدير تنزيل لـ Internet Archive، متاح على Android (الإصدار 10 فأحدث) وWindows (الإصدار 10 فأحدث). سجّل الدخول بحساب مجاني على Internet Archive لتصفّح المجموعات المُهيّأة، وتجميع الاختيارات وحفظها، وتنزيل الملفات باستخدام اتصالات متوازية متعددة مع التحويل التلقائي إلى خادم بديل عند الفشل. تتضمن الميزات حدًا آمنًا للاتصالات، وعمليات نقل قابلة للاستئناف مع ملفات .part مؤقتة والتحقق من الحجم، ومجلدات إخراج مصنّفة حسب الفئة، واستخراج ZIP اختياري، وسجل التنزيلات وإعادة التنزيل، واختبار سرعة الشبكة، وفحص حالة المصدر. يُجري التطبيق فحصًا أمنيًا على الجهاز بأفضل جهد ممكن (البحث عن بصمات ضارة، والتحقق من نوع الملف، وسلامة الأرشيف، وتقدير قابلية التنفيذ) للإشارة إلى الملفات المشبوهة ونقلها إلى الحجر الصحي؛ وهو ليس ضمانًا. مبني باستخدام Kotlin وJetpack Compose وMaterial 3 وHilt وOkHttp، مع محرك مشترك مبني على Kotlin Multiplatform. لا يتضمن المستودع أي مجموعات؛ ويتم توفير نقاط النهاية (endpoints) وقت البناء عبر Catalog.kt. مرخّص بموجب MIT."
       },
-      "translation_status": "pending",
+      "translation_status": "complete",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/mayusi/EmuHelper/main/docs/logo.png",
@@ -32940,10 +32938,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 mayusi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "framework",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "EmuHelper is a standalone end-user application (an Android and Windows download manager), not a library, framework, or developer tool. The README documents a supported build path: copy Catalog.kt.template to Catalog.kt, optionally add endpoints, then run ./gradlew :app:assembleDebug, which compiles and runs with empty endpoint lists. This explicit, working build path supports build_recommended=tru",
       "project_status": "installable",
       "category": "other",
       "topics": [
