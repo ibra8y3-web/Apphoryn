@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:52:06.330964+00:00",
+  "generated_at": "2026-11-29T12:52:31.166506+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110753,6 +110753,72 @@
       ],
       "platforms": [
         "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "finelagusaz-snotra",
+      "slug": "finelagusaz-snotra",
+      "name": "Snotra",
+      "summary": "Windows用コマンドライン型ランチャー",
+      "description": "Windows用コマンドライン型ランチャー",
+      "translations": {
+        "en": {
+          "summary": "Windows用コマンドライン型ランチャー",
+          "description": "Windows用コマンドライン型ランチャー"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/finelagusaz/Snotra/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/finelagusaz/Snotra",
+      "github_repo_id": "1159166868",
+      "source_updated_at": "2026-11-11T16:52:45Z",
+      "homepage_url": null,
+      "owner": "finelagusaz",
+      "default_branch": "main",
+      "source_commit_sha": "31f4f43d0cbc3eefe96b7adabfc9c5447cc9c69d",
+      "license_text": "MIT License\n\nCopyright (c) 2025 finelagusaz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "rust",
+        "tauri",
+        "tauri-app"
+      ],
+      "latest_version": "v0.19.5",
+      "release_url": "https://github.com/finelagusaz/Snotra/releases/tag/v0.19.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-finelagusaz-snotra-v0.19.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-finelagusaz-snotra-v0.19.5/THIRD-PARTY-NOTICE-finelagusaz-snotra.txt",
+      "artifacts": [
+        {
+          "id": "329ed128f0b1a8ca9022994b3239e2ce10a59f501dfc68767e9d11fd23404eef",
+          "filename": "Snotra_0.19.5_x64-setup.exe",
+          "original_filename": "Snotra_0.19.5_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.19.5",
+          "size_bytes": 4639481,
+          "sha256": "329ed128f0b1a8ca9022994b3239e2ce10a59f501dfc68767e9d11fd23404eef",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-finelagusaz-snotra-v0.19.5/Snotra_0.19.5_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-finelagusaz-snotra-v0.19.5"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
