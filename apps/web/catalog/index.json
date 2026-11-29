@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:03:11.154045+00:00",
+  "generated_at": "2026-11-29T17:07:56.912108+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11012,6 +11012,125 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aidevs-pt-arrumo-video-editor-v0.1.14/Arrumo.AI.Video.Editor_0.1.14_x64_en-US.msi",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aidevs-pt-arrumo-video-editor-v0.1.14"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "firslov-ashub",
+      "slug": "firslov-ashub",
+      "name": "asHub",
+      "summary": "A lightweight, high-efficiency desktop Agent assistant with multi-task parallel capability.",
+      "description": "A lightweight, high-efficiency desktop Agent assistant with multi-task parallel capability.",
+      "translations": {
+        "en": {
+          "summary": "A lightweight, high-efficiency desktop Agent assistant with multi-task parallel capability.",
+          "description": "A lightweight, high-efficiency desktop Agent assistant with multi-task parallel capability."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/firslov/asHub/main/web/assets/brand/icon.svg",
+      "repository_url": "https://github.com/firslov/asHub",
+      "github_repo_id": "1224066068",
+      "source_updated_at": "2026-11-12T08:21:52Z",
+      "homepage_url": null,
+      "owner": "firslov",
+      "default_branch": "main",
+      "source_commit_sha": "98650a584805671d9ba7325b1dc704db48d264ab",
+      "license_text": "MIT License\n\nCopyright (c) 2024-2026 firslov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "agent",
+        "coding",
+        "desktop-app",
+        "llm"
+      ],
+      "latest_version": "v0.21.10",
+      "release_url": "https://github.com/firslov/asHub/releases/tag/v0.21.10",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-firslov-ashub-v0.21.10",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-firslov-ashub-v0.21.10/THIRD-PARTY-NOTICE-firslov-ashub.txt",
+      "artifacts": [
+        {
+          "id": "38470f39dfb36c14c48459de914cacf07d6336937be2321d7918ef9968a87873",
+          "filename": "asHub-0.21.10-arm64.dmg",
+          "original_filename": "asHub-0.21.10-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.21.10",
+          "size_bytes": 149162777,
+          "sha256": "38470f39dfb36c14c48459de914cacf07d6336937be2321d7918ef9968a87873",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-firslov-ashub-v0.21.10/asHub-0.21.10-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-firslov-ashub-v0.21.10"
+        },
+        {
+          "id": "dc4f48da09890bbddac94cb1f392733f15f53ee4c3471b4024246580c80fe553",
+          "filename": "asHub-0.21.10-x64.dmg",
+          "original_filename": "asHub-0.21.10-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.21.10",
+          "size_bytes": 156878396,
+          "sha256": "dc4f48da09890bbddac94cb1f392733f15f53ee4c3471b4024246580c80fe553",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-firslov-ashub-v0.21.10/asHub-0.21.10-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-firslov-ashub-v0.21.10"
+        },
+        {
+          "id": "55b5647bad33952f398477420a14538ae03c2ac922f31465d442484171fcd032",
+          "filename": "asHub-0.21.10.AppImage",
+          "original_filename": "asHub-0.21.10.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.21.10",
+          "size_bytes": 148458160,
+          "sha256": "55b5647bad33952f398477420a14538ae03c2ac922f31465d442484171fcd032",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-firslov-ashub-v0.21.10/asHub-0.21.10.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-firslov-ashub-v0.21.10"
+        },
+        {
+          "id": "de271be855cfea1b74840a0f4f35fb9a7d4e0d05cb5432326cda974edefa049a",
+          "filename": "asHub-Setup-0.21.10.exe",
+          "original_filename": "asHub-Setup-0.21.10.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.21.10",
+          "size_bytes": 128423728,
+          "sha256": "de271be855cfea1b74840a0f4f35fb9a7d4e0d05cb5432326cda974edefa049a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-firslov-ashub-v0.21.10/asHub-Setup-0.21.10.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-firslov-ashub-v0.21.10"
         }
       ],
       "platforms": [
