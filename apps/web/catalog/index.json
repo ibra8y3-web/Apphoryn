@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:08:53.125412+00:00",
+  "generated_at": "2026-11-29T20:09:33.360644+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -28167,6 +28167,80 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "rhazieh-coconut",
+      "slug": "rhazieh-coconut",
+      "name": "coconut",
+      "summary": "Minimalist, local-first, eye-comfort Markdown viewer for Linux (Wayland & X11)",
+      "description": "Minimalist, local-first, eye-comfort Markdown viewer for Linux (Wayland & X11)",
+      "translations": {
+        "en": {
+          "summary": "Minimalist, local-first, eye-comfort Markdown viewer for Linux (Wayland & X11)",
+          "description": "Minimalist, local-first, eye-comfort Markdown viewer for Linux (Wayland & X11)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/179882239?v=4",
+      "repository_url": "https://github.com/Rhazieh/coconut",
+      "github_repo_id": "1463577014",
+      "source_updated_at": "2026-11-19T03:49:25Z",
+      "homepage_url": null,
+      "owner": "Rhazieh",
+      "default_branch": "main",
+      "source_commit_sha": "c4eaba9efb2dabc0ec826779fe6ea710a860da4b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Maximiliano Cano (Rhazieh)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "eye-comfort",
+        "kde-plasma",
+        "linux",
+        "local-first",
+        "markdown-reader",
+        "markdown-viewer",
+        "minimal",
+        "offline",
+        "pyqt6",
+        "wayland",
+        "x11"
+      ],
+      "latest_version": "v1.3.1",
+      "release_url": "https://github.com/Rhazieh/coconut/releases/tag/v1.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rhazieh-coconut-v1.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rhazieh-coconut-v1.3.1/THIRD-PARTY-NOTICE-rhazieh-coconut.txt",
+      "artifacts": [
+        {
+          "id": "f4ee3d9587f37e717f812032fd2c8494af7ad447aa2f030587e3a5c74e9831fb",
+          "filename": "coconut_1.3.1_all.deb",
+          "original_filename": "coconut_1.3.1_all.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v1.3.1",
+          "size_bytes": 133504,
+          "sha256": "f4ee3d9587f37e717f812032fd2c8494af7ad447aa2f030587e3a5c74e9831fb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rhazieh-coconut-v1.3.1/coconut_1.3.1_all.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rhazieh-coconut-v1.3.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
