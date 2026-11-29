@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:34:23.987794+00:00",
+  "generated_at": "2026-11-29T23:34:53.420682+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -96868,6 +96868,130 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "3274375092-nnplayer",
+      "slug": "3274375092-nnplayer",
+      "name": "nnplayer",
+      "summary": "一个跨平台，体积小，占用低的音乐播放器，基于tauri+rust。(还是没战胜网易云音乐，内存占用大头在GPU渲染进程）",
+      "description": "一个跨平台，体积小，占用低的音乐播放器，基于tauri+rust。(还是没战胜网易云音乐，内存占用大头在GPU渲染进程）",
+      "translations": {
+        "en": {
+          "summary": "一个跨平台，体积小，占用低的音乐播放器，基于tauri+rust。(还是没战胜网易云音乐，内存占用大头在GPU渲染进程）",
+          "description": "一个跨平台，体积小，占用低的音乐播放器，基于tauri+rust。(还是没战胜网易云音乐，内存占用大头在GPU渲染进程）"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/3274375092/nnplayer/v0.1/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/3274375092/nnplayer",
+      "github_repo_id": "1269790256",
+      "source_updated_at": "2026-11-10T04:54:11Z",
+      "homepage_url": null,
+      "owner": "3274375092",
+      "default_branch": "v0.1",
+      "source_commit_sha": "d3c642dad47ae0b0f40fc85a5bfa5bae0c529a94",
+      "license_text": "MIT License\n\nCopyright (c) 2026 3274375092\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux-app",
+        "linux-music-player",
+        "music",
+        "music-player",
+        "player",
+        "rust",
+        "rust-lang",
+        "tauri",
+        "tauri-app",
+        "windows-music-player"
+      ],
+      "latest_version": "v0.5.7",
+      "release_url": "https://github.com/3274375092/nnplayer/releases/tag/v0.5.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-3274375092-nnplayer-v0.5.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-3274375092-nnplayer-v0.5.7/THIRD-PARTY-NOTICE-3274375092-nnplayer.txt",
+      "artifacts": [
+        {
+          "id": "b0edb60cd1f2ce41e3f7ea7e8428762e80e2b90b052bfa176f1ca30050025d67",
+          "filename": "nnplayer-0.5.7-1.x86_64.rpm",
+          "original_filename": "nnplayer-0.5.7-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.5.7",
+          "size_bytes": 4915016,
+          "sha256": "b0edb60cd1f2ce41e3f7ea7e8428762e80e2b90b052bfa176f1ca30050025d67",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-3274375092-nnplayer-v0.5.7/nnplayer-0.5.7-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-3274375092-nnplayer-v0.5.7"
+        },
+        {
+          "id": "a91e05d3c08268e5b1217954479e293e39c29b525fcbd0ec018e77c1257e6e54",
+          "filename": "nnplayer_0.5.7_amd64.AppImage",
+          "original_filename": "nnplayer_0.5.7_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.5.7",
+          "size_bytes": 83065336,
+          "sha256": "a91e05d3c08268e5b1217954479e293e39c29b525fcbd0ec018e77c1257e6e54",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-3274375092-nnplayer-v0.5.7/nnplayer_0.5.7_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-3274375092-nnplayer-v0.5.7"
+        },
+        {
+          "id": "5711985b35e721cf0a1aa9c0f29d4af40615bfb3406269e5fce4208ddde2e26d",
+          "filename": "nnplayer_0.5.7_amd64.deb",
+          "original_filename": "nnplayer_0.5.7_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.5.7",
+          "size_bytes": 4913640,
+          "sha256": "5711985b35e721cf0a1aa9c0f29d4af40615bfb3406269e5fce4208ddde2e26d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-3274375092-nnplayer-v0.5.7/nnplayer_0.5.7_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-3274375092-nnplayer-v0.5.7"
+        },
+        {
+          "id": "bf16ada96eab845d0fbf11f4844b149f96bf0a4ec5e6dbe142781513a104203d",
+          "filename": "nnplayer_0.5.7_x64-setup.exe",
+          "original_filename": "nnplayer_0.5.7_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.5.7",
+          "size_bytes": 3107845,
+          "sha256": "bf16ada96eab845d0fbf11f4844b149f96bf0a4ec5e6dbe142781513a104203d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-3274375092-nnplayer-v0.5.7/nnplayer_0.5.7_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-3274375092-nnplayer-v0.5.7"
+        }
+      ],
+      "platforms": [
+        "linux",
         "windows"
       ]
     },
