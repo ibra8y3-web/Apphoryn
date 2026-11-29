@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:29:13.830392+00:00",
+  "generated_at": "2026-11-29T07:29:32.701407+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -43509,17 +43509,19 @@
       "id": "eggplants-godlo",
       "slug": "eggplants-godlo",
       "name": "godlo",
-      "summary": "Godlo is an Android app that runs yt-dlp, gallery-dl and getjmanga on-device to download video, audio, images and manga, with a built-in library, reader and players.",
-      "description": "Godlo is an Android app (Kotlin, Material Design, Python tools via Chaquopy) that runs yt-dlp, gallery-dl and getjmanga on the device. Paste or share a URL: Godlo detects which tool handles it and whether it is video, audio or images, then queues the download and runs it in the background with a progress notification. yt-dlp downloads video (selectable quality) or audio (selectable format) and whole playlists; gallery-dl downloads images from supported sites; getjmanga fetches manga episodes, including next and previous ones, with optional CBZ output, and works can be stored for patrol to fetch new episodes later. The library lists image, audio and video files from the save directories, grouped by site and then by title, user or playlist, including files added or deleted by other apps. The reader supports right-to-left, left-to-right or vertical reading, single pages or two-page spreads. An audio player offers background playback; the video player supports picture-in-picture. Bundled tools can be updated in-app without a new APK. UI is in English and Japanese, with light and dark themes and dynamic color. Source builds use mise (mise run build).",
+      "summary": "A downloader using yt-dlp / gallery-dl / getjmanga for Android",
+      "description": "A downloader using yt-dlp / gallery-dl / getjmanga for Android",
       "translations": {
-        "en": "Godlo is an Android app that runs yt-dlp, gallery-dl and getjmanga on-device to download video, audio, images and manga, with a built-in library, reader and players.",
-        "ar": "جودلو تطبيق أندرويد يشغّل yt-dlp وgallery-dl وgetjmanga على الجهاز لتنزيل الفيديو والصوت والصور والمانغا، مع مكتبة وقارئ ومشغّلات مدمجة."
+        "en": {
+          "summary": "A downloader using yt-dlp / gallery-dl / getjmanga for Android",
+          "description": "A downloader using yt-dlp / gallery-dl / getjmanga for Android"
+        }
       },
       "description_translations": {
         "en": "Godlo is an Android app (Kotlin, Material Design, Python tools via Chaquopy) that runs yt-dlp, gallery-dl and getjmanga on the device. Paste or share a URL: Godlo detects which tool handles it and whether it is video, audio or images, then queues the download and runs it in the background with a progress notification. yt-dlp downloads video (selectable quality) or audio (selectable format) and whole playlists; gallery-dl downloads images from supported sites; getjmanga fetches manga episodes, including next and previous ones, with optional CBZ output, and works can be stored for patrol to fetch new episodes later. The library lists image, audio and video files from the save directories, grouped by site and then by title, user or playlist, including files added or deleted by other apps. The reader supports right-to-left, left-to-right or vertical reading, single pages or two-page spreads. An audio player offers background playback; the video player supports picture-in-picture. Bundled tools can be updated in-app without a new APK. UI is in English and Japanese, with light and dark themes and dynamic color. Source builds use mise (mise run build).",
         "ar": "جودلو تطبيق أندرويد (Kotlin بتصميم Material وأدوات Python عبر Chaquopy) يشغّل yt-dlp وgallery-dl وgetjmanga على الجهاز. ألصق رابطًا أو شاركه من المتصفح أو أي تطبيق آخر: يكتشف جودلو الأداة التي تتولاه ونوع المحتوى (فيديو أو صوت أو صور)، ثم يضعه في قائمة الانتظار وينفّذه في الخلفية مع إشعار بالتقدّم. yt-dlp ينزّل الفيديو (بجودة اختيارية) أو الصوت (بصيغة اختيارية) وقوائم التشغيل كاملة؛ وgallery-dl ينزّل الصور من المواقع المدعومة؛ وgetjmanga يجلب حلقات المانغا، بما فيها التالية والسابقة، مع إخراج CBZ اختياري، ويمكن حفظ الأعمال في «patrol» لجلب حلقاتها الجديدة لاحقًا. تعرض المكتبة ملفات الصور والصوت والفيديو في مجلدات الحفظ مجمّعة حسب الموقع ثم العنوان أو المستخدم أو قائمة التشغيل، بما فيها ما تضيفه التطبيقات الأخرى أو تحذفه. يدعم القارئ الاتجاه من اليمين إلى اليسار ومن اليسار إلى اليمين أو العمودي، بصفحة واحدة أو صفحتين متجاورتين. مشغّل الصوت يدعم التشغيل في الخلفية ومشغّل الفيديو يدعم الصورة داخل الصورة. يمكن تحديث الأدوات المدمجة داخل التطبيق دون APK جديد. الواجهة بالإنجليزية واليابانية مع سمة فاتحة وداكنة وألوان ديناميكية. يُبنى من المصدر باستخدام mise (mise run build)."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/eggplants/godlo/master/fastlane/metadata/android/en-US/images/icon.png",
@@ -43535,8 +43537,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "The README describes Godlo as an Android app for end users, with download queues, a media library, a manga reader, audio and video players, in-app tool updates and English/Japanese UI; topics (android-app, kotlin, material-design) and fastlane Android listing metadata agree. build_recommended is true because it is a standalone end-user application with a documented build path: mise is required, 'm",
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
       "project_status": "installable",
       "category": "other",
       "topics": [
