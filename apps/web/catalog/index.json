@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:27:52.804700+00:00",
+  "generated_at": "2026-11-29T07:28:08.964092+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -85453,17 +85453,19 @@
       "slug": "alsaeeddev-payrelay-woo-autoverify",
       "artifacts": [],
       "name": "payrelay-woo-autoverify",
-      "summary": "WordPress/WooCommerce plugin plus companion Android app that auto-verifies manual JazzCash, Easypaisa and bank-transfer payments by matching customer transaction IDs against relayed payment SMS.",
-      "description": "PayRelay automates verification of manual mobile-wallet and bank-transfer payments in WooCommerce. A merchant installs the Manual Payment Auto-Verify plugin (PHP 7.4+, WordPress 6.0+, WooCommerce 8.0+) and pairs an Android phone running the PayRelay app (Kotlin, Jetpack Compose) by QR code. When a customer pays a JazzCash, Easypaisa or bank account and enters the Transaction ID at checkout, the plugin creates a pending claim. The app forwards the incoming credit SMS to the store over HTTPS using per-device HMAC-SHA256 signatures, nonces and timestamps for replay protection. The plugin parses the SMS (credit-only, PKR-only), matches TID, exact amount and time window, and moves the order to Processing; mismatches are flagged in a verification queue for manual review. SMS and claim can arrive in either order. Includes device management, audit log, claim expiry, GDPR export/erase tooling, and privacy controls in the app (biometric lock, FLAG_SECURE, unpair-and-wipe). Raw SMS text is never stored. The app is distributed as an APK, not on Google Play. License: GPL-2.0-or-later.",
+      "summary": "Auto-verify manual JazzCash, Easypaisa & bank payments in WooCommerce. A WordPress plugin matches customer Transaction IDs with payment SMS relayed by a companion Android app (PayRelay) over HMAC-signed, replay-protected REST. PHP + Kotlin.",
+      "description": "Auto-verify manual JazzCash, Easypaisa & bank payments in WooCommerce. A WordPress plugin matches customer Transaction IDs with payment SMS relayed by a companion Android app (PayRelay) over HMAC-signed, replay-protected REST. PHP + Kotlin. Privacy-first, works with any SMS order, no SMS gateway fees.",
       "translations": {
-        "en": "WordPress/WooCommerce plugin plus companion Android app that auto-verifies manual JazzCash, Easypaisa and bank-transfer payments by matching customer transaction IDs against relayed payment SMS.",
-        "ar": "إضافة ووردبريس/ووكومرس مع تطبيق أندرويد مرافق للتحقق الآلي من مدفوعات جاز كاش وإيزي بيزا والتحويلات البنكية اليدوية بمطابقة معرّف التحويل مع رسائل الدفع المُعاد توجيهها."
+        "en": {
+          "summary": "Auto-verify manual JazzCash, Easypaisa & bank payments in WooCommerce. A WordPress plugin matches customer Transaction IDs with payment SMS relayed by a companion Android app (PayRelay) over HMAC-signed, replay-protected REST. PHP + Kotlin.",
+          "description": "Auto-verify manual JazzCash, Easypaisa & bank payments in WooCommerce. A WordPress plugin matches customer Transaction IDs with payment SMS relayed by a companion Android app (PayRelay) over HMAC-signed, replay-protected REST. PHP + Kotlin. Privacy-first, works with any SMS order, no SMS gateway fees."
+        }
       },
       "description_translations": {
         "en": "PayRelay automates verification of manual mobile-wallet and bank-transfer payments in WooCommerce. A merchant installs the Manual Payment Auto-Verify plugin (PHP 7.4+, WordPress 6.0+, WooCommerce 8.0+) and pairs an Android phone running the PayRelay app (Kotlin, Jetpack Compose) by QR code. When a customer pays a JazzCash, Easypaisa or bank account and enters the Transaction ID at checkout, the plugin creates a pending claim. The app forwards the incoming credit SMS to the store over HTTPS using per-device HMAC-SHA256 signatures, nonces and timestamps for replay protection. The plugin parses the SMS (credit-only, PKR-only), matches TID, exact amount and time window, and moves the order to Processing; mismatches are flagged in a verification queue for manual review. SMS and claim can arrive in either order. Includes device management, audit log, claim expiry, GDPR export/erase tooling, and privacy controls in the app (biometric lock, FLAG_SECURE, unpair-and-wipe). Raw SMS text is never stored. The app is distributed as an APK, not on Google Play. License: GPL-2.0-or-later.",
         "ar": "يؤتمت PayRelay التحقق من المدفوعات اليدوية عبر المحافظ الجوّالة والتحويلات البنكية في ووكومرس. يثبّت التاجر إضافة Manual Payment Auto-Verify (PHP 7.4+، ووردبريس 6.0+، ووكومرس 8.0+) ويقرن هاتف أندرويد يعمل بتطبيق PayRelay (Kotlin وJetpack Compose) بمسح رمز QR. وعندما يدفع العميل إلى حساب جاز كاش أو إيزي بيزا أو حسابه البنكي ويُدخل معرّف التحويل عند إتمام الطلب، تُنشئ الإضافة مطالبة معلّقة. ويعيد التطبيق توجيه رسالة الدفع الواردة إلى المتجر عبر HTTPS باستخدام توقيعات HMAC-SHA256 خاصة بكل جهاز ورموز nonce وطوابع زمنية للحماية من إعادة التشغيل. تحلّل الإضافة الرسالة (الدائنة فقط، بالروبية الباكستانية فقط) وتطابق المعرّف والمبلغ بدقة والنافذة الزمنية، ثم تنقل الطلب إلى «قيد المعالجة»؛ وأي عدم تطابق يُعلَّم في قائمة تحقق للمراجعة اليدوية. وقد تصل الرسالة والمطالبة بأي ترتيب. تتضمن الإضافة إدارة الأجهزة وسجل تدقيق وانتهاء صلاحية المطالبات وأدوات تصدير/حذف بيانات GDPR، وضوابط خصوصية في التطبيق (قفل حيوي، FLAG_SECURE، إلغاء الاقتران ومسح البيانات). لا يُخزَّن نص الرسالة الخام. يُوزَّع التطبيق كملف APK وليس على Google Play. الترخيص: GPL-2.0-or-later."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/alsaeeddev/payrelay-woo-autoverify/main/android-app/PayRelay/app/src/main/res/mipmap-hdpi/ic_launcher.png",
@@ -85479,8 +85481,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Repository evidence describes a standalone end-user system: a WordPress/WooCommerce plugin (PHP) plus a companion Android app (Kotlin, Jetpack Compose) distributed as an APK. Documented build/install paths exist: copy plugin/manual-payment-autoverify to wp-content/plugins or upload as a zip, open android-app/ in Android Studio with Gradle sync, and run ./gradlew testDebugUnitTest. It is not a libr",
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
       "category": "security",
       "topics": [
         "android-app",
