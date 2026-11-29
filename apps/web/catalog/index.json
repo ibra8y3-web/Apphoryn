@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T11:42:48.187262+00:00",
+  "generated_at": "2026-11-29T11:43:38.470097+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -5881,19 +5881,56 @@
     {
       "id": "higale-anas-agent",
       "slug": "higale-anas-agent",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "5178c6e109ae19d8d5934b44be58e338e6cc1a83c50d5c099de2cf950024e759",
+          "filename": "Anas-5.2.31-macos-arm64.dmg",
+          "original_filename": "Anas-5.2.31-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v5.2.31",
+          "size_bytes": 182930166,
+          "sha256": "5178c6e109ae19d8d5934b44be58e338e6cc1a83c50d5c099de2cf950024e759",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-higale-anas-agent-v5.2.31/Anas-5.2.31-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-higale-anas-agent-v5.2.31"
+        },
+        {
+          "id": "ace534258981bd4aa9e0b89817538369b941fb31f796e9631f8414ccb5488e40",
+          "filename": "Anas-5.2.31-macos-x64.dmg",
+          "original_filename": "Anas-5.2.31-macos-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v5.2.31",
+          "size_bytes": 187869597,
+          "sha256": "ace534258981bd4aa9e0b89817538369b941fb31f796e9631f8414ccb5488e40",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-higale-anas-agent-v5.2.31/Anas-5.2.31-macos-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-higale-anas-agent-v5.2.31"
+        }
+      ],
       "name": "anas-agent",
-      "summary": "Local desktop AI agent for project-based work: multi-model chat, tools, skills, MCP servers, subagents, plugins, and local data storage. Electron app for Windows and macOS, MIT licensed.",
-      "description": "Anas is a local desktop AI agent for project-based work, built with Electron and distributed for Windows and macOS. Each project has its own working directory, context, and capabilities, and conversations, configuration, and sessions are stored locally in ~/.anas (overridable with --data-dir). It connects to OpenAI-compatible and Anthropic-compatible model providers with streaming replies and context compression; you supply your own API address and key, since no credentials are bundled. Features include file, image, network, memory, and command tools; MCP servers, custom toolkits, and Skills; per-subagent models and tools; text, image, and voice input/output; offline PDF/DOCX/PPTX-to-Markdown conversion with image export; plugins that add sidebar pages, windows, tools, skills, and prompts; tool-execution permission controls; and backup/restore. Since 5.0 execution and session storage use a native implementation (LangChain, LangGraph, and Deep Agents were removed), and 5.2.0 introduced a new session database (v3) that does not migrate v1/v2 conversations. Source builds use Node.js 24 with npm ci and npm run dev; MIT licensed.",
+      "summary": "Local desktop AI assistant for project-based work, with customizable models, tools, skills, MCP servers, and subagents. 本地桌面 AI 助手，围绕项目管理对话与上下文，灵活配置模型、工具、技能、MCP 服务和子 Agent。",
+      "description": "Local desktop AI assistant for project-based work, with customizable models, tools, skills, MCP servers, and subagents. 本地桌面 AI 助手，围绕项目管理对话与上下文，灵活配置模型、工具、技能、MCP 服务和子 Agent。",
       "translations": {
-        "en": "Local desktop AI agent for project-based work: multi-model chat, tools, skills, MCP servers, subagents, plugins, and local data storage. Electron app for Windows and macOS, MIT licensed.",
-        "ar": "مساعد ذكاء اصطناعي محلي على سطح المكتب لإدارة المشاريع، يتيح نماذج وأدوات ومهارات وخوادم MCP ووكلاء فرعيين متعددين، مع تخزين محلي للبيانات. تطبيق Electron لويندوز وماك بترخيص MIT."
+        "en": {
+          "summary": "Local desktop AI assistant for project-based work, with customizable models, tools, skills, MCP servers, and subagents. 本地桌面 AI 助手，围绕项目管理对话与上下文，灵活配置模型、工具、技能、MCP 服务和子 Agent。",
+          "description": "Local desktop AI assistant for project-based work, with customizable models, tools, skills, MCP servers, and subagents. 本地桌面 AI 助手，围绕项目管理对话与上下文，灵活配置模型、工具、技能、MCP 服务和子 Agent。"
+        }
       },
       "description_translations": {
         "en": "Anas is a local desktop AI agent for project-based work, built with Electron and distributed for Windows and macOS. Each project has its own working directory, context, and capabilities, and conversations, configuration, and sessions are stored locally in ~/.anas (overridable with --data-dir). It connects to OpenAI-compatible and Anthropic-compatible model providers with streaming replies and context compression; you supply your own API address and key, since no credentials are bundled. Features include file, image, network, memory, and command tools; MCP servers, custom toolkits, and Skills; per-subagent models and tools; text, image, and voice input/output; offline PDF/DOCX/PPTX-to-Markdown conversion with image export; plugins that add sidebar pages, windows, tools, skills, and prompts; tool-execution permission controls; and backup/restore. Since 5.0 execution and session storage use a native implementation (LangChain, LangGraph, and Deep Agents were removed), and 5.2.0 introduced a new session database (v3) that does not migrate v1/v2 conversations. Source builds use Node.js 24 with npm ci and npm run dev; MIT licensed.",
         "ar": "Anas مساعد ذكاء اصطناعي محلي على سطح المكتب مخصص للعمل القائم على المشاريع، وهو مبني باستخدام Electron ويُوزَّع كحزم تثبيت لويندوز وماك. لكل مشروع دليل عمل وسياق وقدرات خاصة به، وتُخزَّن المحادثات والإعدادات والجلسات محليًا في ~/.anas (يمكن تغييره عبر --data-dir). يتصل بمزوّدي نماذج متوافقين مع OpenAI وAnthropic مع ردود متدفقة وضغط للسياق؛ وأنت من يوفّر عنوان API والمفتاح، إذ لا يتضمن التطبيق أي بيانات اعتماد. تشمل الميزات أدوات الملفات والصور والشبكة والذاكرة والأوامر، وخوادم MCP وحزم الأدوات المخصصة وSkills، ونماذج وأدوات مستقلة لكل وكيل فرعي، وإدخال وإخراج نصي وصوري وصوتي، وتحويل PDF وDOCX وPPTX إلى Markdown دون اتصال مع تصدير الصور، وإضافات تضيف صفحات جانبية ونوافذ وأدوات ومهارات وتوجيهات، وضوابط صلاحيات تنفيذ الأدوات، والنسخ الاحتياطي والاستعادة. منذ الإصدار 5.0 أصبح التنفيذ وتخزين الجلسات تنفيذًا أصليًا (أُزيلت LangChain وLangGraph وDeep Agents)، وأدخل الإصدار 5.2.0 قاعدة بيانات جلسات جديدة (v3) لا ترحّل محادثات v1/v2. يُبنى المصدر باستخدام Node.js 24 مع npm ci وnpm run dev، والترخيص MIT."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://avatars.githubusercontent.com/u/11787704?v=4",
@@ -5903,14 +5940,14 @@
       "homepage_url": null,
       "owner": "higale",
       "default_branch": "main",
-      "source_commit_sha": "33dae3c83137c08c8fc8f3e15ada5d914abec4f1",
+      "source_commit_sha": "d2fa609e8d441e5a61f3d20d541943ed85005214",
       "license_text": "MIT License\n\nCopyright (c) 2026 gale\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "The README describes a standalone end-user desktop application (Electron; Windows Anas.exe and macOS DMG downloads from GitHub Releases) with a documented source build path (Node.js 24, npm ci, npm run dev) and packaging guidance in CONTRIBUTING.md, so build_recommended is true. The 'network' category and the LangChain/LangGraph/Deep Agents topics are not treated as evidence of the current archite",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "category": "network",
       "topics": [
         "ai-agent",
@@ -5921,10 +5958,12 @@
         "langgraph",
         "mcp"
       ],
-      "latest_version": "v5.2.28",
-      "release_url": "https://github.com/higale/anas-agent/releases/tag/v5.2.28",
-      "platforms": [],
-      "project_status": "source_available",
+      "latest_version": "v5.2.31",
+      "release_url": "https://github.com/higale/anas-agent/releases/tag/v5.2.31",
+      "platforms": [
+        "macos"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "33dae3c83137c08c8fc8f3e15ada5d914abec4f1",
@@ -5936,7 +5975,9 @@
           "requested_at": "2026-11-27T00:23:12.174909+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-higale-anas-agent-v5.2.31",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-higale-anas-agent-v5.2.31/THIRD-PARTY-NOTICE-higale-anas-agent.txt"
     },
     {
       "id": "home-assistant-android",
