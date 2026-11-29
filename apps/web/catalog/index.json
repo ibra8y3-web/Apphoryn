@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T22:59:24.132818+00:00",
+  "generated_at": "2026-11-29T23:00:03.543626+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -141991,6 +141991,87 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "pungme-superagent-desktop",
+      "slug": "pungme-superagent-desktop",
+      "name": "superagent-desktop",
+      "summary": "Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an iPhone app. No API key.",
+      "description": "Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an iPhone app. No API key.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an iPhone app. No API key.",
+          "description": "Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an iPhone app. No API key."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/pungme/superagent-desktop/main/app/resources/icon.png",
+      "repository_url": "https://github.com/pungme/superagent-desktop",
+      "github_repo_id": "1315151205",
+      "source_updated_at": "2026-11-26T11:17:59Z",
+      "homepage_url": "https://superagent.computer",
+      "owner": "pungme",
+      "default_branch": "main",
+      "source_commit_sha": "f35835bf4f5c92e8c2f857be9163bef9daf2cb60",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Superagent contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-coding-assistant",
+        "antigravity",
+        "browser-automation",
+        "claude",
+        "claude-code",
+        "claude-code-gui",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "ios-simulator",
+        "local-first",
+        "macos",
+        "macos-app",
+        "mcp",
+        "openai-codex"
+      ],
+      "latest_version": "v2.1.2",
+      "release_url": "https://github.com/pungme/superagent-desktop/releases/tag/v2.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pungme-superagent-desktop-v2.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pungme-superagent-desktop-v2.1.2/THIRD-PARTY-NOTICE-pungme-superagent-desktop.txt",
+      "artifacts": [
+        {
+          "id": "320bb50fe144d01247ce1e57e377d6052b01beae9e0911c4fef434efca775d71",
+          "filename": "SuperAgent.dmg",
+          "original_filename": "SuperAgent.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.1.2",
+          "size_bytes": 230525277,
+          "sha256": "320bb50fe144d01247ce1e57e377d6052b01beae9e0911c4fef434efca775d71",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pungme-superagent-desktop-v2.1.2/SuperAgent.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pungme-superagent-desktop-v2.1.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
