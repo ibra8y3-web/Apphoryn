@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:52:49.371993+00:00",
+  "generated_at": "2026-11-29T20:53:13.358159+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -54113,6 +54113,83 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "aodilab-gravitypulse",
+      "slug": "aodilab-gravitypulse",
+      "name": "GravityPulse",
+      "summary": "Local-only Windows & macOS desktop monitor for Google Antigravity — tracks active work time, 7d/5h rolling quota, and implicit KV cache warmth.",
+      "description": "Local-only Windows & macOS desktop monitor for Google Antigravity — tracks active work time, 7d/5h rolling quota, and implicit KV cache warmth.",
+      "translations": {
+        "en": {
+          "summary": "Local-only Windows & macOS desktop monitor for Google Antigravity — tracks active work time, 7d/5h rolling quota, and implicit KV cache warmth.",
+          "description": "Local-only Windows & macOS desktop monitor for Google Antigravity — tracks active work time, 7d/5h rolling quota, and implicit KV cache warmth."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/63658268?v=4",
+      "repository_url": "https://github.com/aodilab/GravityPulse",
+      "github_repo_id": "1466874393",
+      "source_updated_at": "2026-11-23T04:50:14Z",
+      "homepage_url": null,
+      "owner": "aodilab",
+      "default_branch": "main",
+      "source_commit_sha": "32a311dacef3f9d4731a05f99d57566e39f1b8c9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 GravityPulse Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "antigravity",
+        "antigravity-ide",
+        "desktop-app",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "kv-cache",
+        "macos",
+        "menubar",
+        "python",
+        "quota-monitor",
+        "time-tracking",
+        "token-monitor",
+        "usage-monitor",
+        "windows"
+      ],
+      "latest_version": "v1.3.0",
+      "release_url": "https://github.com/aodilab/GravityPulse/releases/tag/v1.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aodilab-gravitypulse-v1.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aodilab-gravitypulse-v1.3.0/THIRD-PARTY-NOTICE-aodilab-gravitypulse.txt",
+      "artifacts": [
+        {
+          "id": "ad948840fafd3f07acd96f0dbb9ecd5cd371f81eed54e1e8db460af29efcf7f0",
+          "filename": "GravityPulse-macos-arm64.dmg",
+          "original_filename": "GravityPulse-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.3.0",
+          "size_bytes": 21108388,
+          "sha256": "ad948840fafd3f07acd96f0dbb9ecd5cd371f81eed54e1e8db460af29efcf7f0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aodilab-gravitypulse-v1.3.0/GravityPulse-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aodilab-gravitypulse-v1.3.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
