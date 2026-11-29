@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:51:26.326576+00:00",
+  "generated_at": "2026-11-29T17:52:07.975595+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -94233,7 +94233,25 @@
     {
       "id": "wandersu-pdf2epub",
       "slug": "wandersu-pdf2epub",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "93d8fcf39ffa645cda35dffe2f09b0e6ea1e79dc37e81d58f110878a9137080a",
+          "filename": "pdf2epub-v0.6.2-win-x64-setup.exe",
+          "original_filename": "pdf2epub-v0.6.2-win-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.6.2",
+          "size_bytes": 80678405,
+          "sha256": "93d8fcf39ffa645cda35dffe2f09b0e6ea1e79dc37e81d58f110878a9137080a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wandersu-pdf2epub-v0.6.2/pdf2epub-v0.6.2-win-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wandersu-pdf2epub-v0.6.2"
+        }
+      ],
       "name": "pdf2epub",
       "summary": "Convert PDF and Markdown into high-quality EPUB on Windows — electronic and scanned PDFs, optional cloud OCR (MinerU / PaddleOCR-VL), CJK typography cleanup, with a desktop app and a CLI.",
       "description": "Convert PDF and Markdown into high-quality EPUB on Windows — electronic and scanned PDFs, optional cloud OCR (MinerU / PaddleOCR-VL), CJK typography cleanup, with a desktop app and a CLI.",
@@ -94285,8 +94303,12 @@
       ],
       "latest_version": "v0.6.2",
       "release_url": "https://github.com/WanderSu/pdf2epub/releases/tag/v0.6.2",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wandersu-pdf2epub-v0.6.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wandersu-pdf2epub-v0.6.2/THIRD-PARTY-NOTICE-wandersu-pdf2epub.txt"
     },
     {
       "id": "tomermayost-pdf2musescore",
