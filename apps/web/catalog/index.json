@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:34:03.521145+00:00",
+  "generated_at": "2026-11-29T12:34:43.013372+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110178,9 +110178,95 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maxwilldoit-snapshot-v0.3.0/snapshot-0.3.0-windows-arm64.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maxwilldoit-snapshot-v0.3.0"
+        },
+        {
+          "id": "7ccf3d651a3dd4430d527f4e8ebb56886c5ece428685c9ca3e7a25b569453ec7",
+          "filename": "snapshot-0.3.0-linux-aarch64.AppImage",
+          "original_filename": "snapshot-0.3.0-linux-aarch64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "arm64",
+          "version": "v0.3.0",
+          "size_bytes": 81394184,
+          "sha256": "7ccf3d651a3dd4430d527f4e8ebb56886c5ece428685c9ca3e7a25b569453ec7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maxwilldoit-snapshot-v0.3.0/snapshot-0.3.0-linux-aarch64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maxwilldoit-snapshot-v0.3.0"
+        },
+        {
+          "id": "61c2d643d676125c83beb2a3303a2092144a46e3bd4e5e9bd957c52afc19c02f",
+          "filename": "snapshot-0.3.0-linux-aarch64.deb",
+          "original_filename": "snapshot-0.3.0-linux-aarch64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.3.0",
+          "size_bytes": 4626956,
+          "sha256": "61c2d643d676125c83beb2a3303a2092144a46e3bd4e5e9bd957c52afc19c02f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maxwilldoit-snapshot-v0.3.0/snapshot-0.3.0-linux-aarch64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maxwilldoit-snapshot-v0.3.0"
+        },
+        {
+          "id": "90d5d1a909e6f442f902291a3fae0ab120741cf176f5c6719da2ab4a31fceb62",
+          "filename": "snapshot-0.3.0-linux-x86_64.AppImage",
+          "original_filename": "snapshot-0.3.0-linux-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 83356152,
+          "sha256": "90d5d1a909e6f442f902291a3fae0ab120741cf176f5c6719da2ab4a31fceb62",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maxwilldoit-snapshot-v0.3.0/snapshot-0.3.0-linux-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maxwilldoit-snapshot-v0.3.0"
+        },
+        {
+          "id": "fc4ccda8b5f45bff6bbcedea300c4d6a10a7b04b7ce1101f4d43829de4d86dbd",
+          "filename": "snapshot-0.3.0-linux-x86_64.deb",
+          "original_filename": "snapshot-0.3.0-linux-x86_64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 4831534,
+          "sha256": "fc4ccda8b5f45bff6bbcedea300c4d6a10a7b04b7ce1101f4d43829de4d86dbd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maxwilldoit-snapshot-v0.3.0/snapshot-0.3.0-linux-x86_64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maxwilldoit-snapshot-v0.3.0"
+        },
+        {
+          "id": "856042c2d34d309934b9a576f709fb326ede07b9e5ba51d03b11db4d53fb3fec",
+          "filename": "snapshot-0.3.0-windows-x64.exe",
+          "original_filename": "snapshot-0.3.0-windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.0",
+          "size_bytes": 2785091,
+          "sha256": "856042c2d34d309934b9a576f709fb326ede07b9e5ba51d03b11db4d53fb3fec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maxwilldoit-snapshot-v0.3.0/snapshot-0.3.0-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maxwilldoit-snapshot-v0.3.0"
         }
       ],
       "platforms": [
+        "linux",
         "windows"
       ]
     },
