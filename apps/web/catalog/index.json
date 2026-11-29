@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:35:23.770514+00:00",
+  "generated_at": "2026-11-29T21:35:56.970958+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -32117,6 +32117,149 @@
         }
       ],
       "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "alfredollaquet-crumbwriter",
+      "slug": "alfredollaquet-crumbwriter",
+      "name": "crumbwriter",
+      "summary": "The Crumb Writer. A writer's editor for writing crumbs, novels, essays, and generic prose.",
+      "description": "The Crumb Writer. A writer's editor for writing crumbs, novels, essays, and generic prose.",
+      "translations": {
+        "en": {
+          "summary": "The Crumb Writer. A writer's editor for writing crumbs, novels, essays, and generic prose.",
+          "description": "The Crumb Writer. A writer's editor for writing crumbs, novels, essays, and generic prose."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/13706619?v=4",
+      "repository_url": "https://github.com/AlfredoLlaquet/crumbwriter",
+      "github_repo_id": "1465511967",
+      "source_updated_at": "2026-11-22T12:17:42Z",
+      "homepage_url": null,
+      "owner": "AlfredoLlaquet",
+      "default_branch": "main",
+      "source_commit_sha": "35601440090a6f804d2ea12e1f353284179ac13a",
+      "license_text": "This is free and unencumbered software released into the public domain.\n\nAnyone is free to copy, modify, publish, use, compile, sell, or\ndistribute this software, either in source code form or as a compiled\nbinary, for any purpose, commercial or non-commercial, and by any\nmeans.\n\nIn jurisdictions that recognize copyright laws, the author or authors\nof this software dedicate any and all copyright interest in the\nsoftware to the public domain. We make this dedication for the benefit\nof the public at large and to the detriment of our heirs and\nsuccessors. We intend this dedication to be an overt act of\nrelinquishment in perpetuity of all present and future rights to this\nsoftware under copyright law.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\nIN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR\nOTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,\nARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n\nFor more information, please refer to <https://unlicense.org>\n",
+      "license_spdx": "Unlicense",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "freebsd",
+        "linux",
+        "linux-app",
+        "macos",
+        "macos-app",
+        "text-editor",
+        "windows-10",
+        "windows-11",
+        "windows-app",
+        "windows-tools",
+        "writer-tools"
+      ],
+      "latest_version": "v3.3",
+      "release_url": "https://github.com/AlfredoLlaquet/crumbwriter/releases/tag/v3.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfredollaquet-crumbwriter-v3.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfredollaquet-crumbwriter-v3.3/THIRD-PARTY-NOTICE-alfredollaquet-crumbwriter.txt",
+      "artifacts": [
+        {
+          "id": "8fd7e12213275c9b7045e2f3b8b4fdeb7e399834d7d8f98c861378d35afbd679",
+          "filename": "CrumbWriter-3.3-macOS-Universal.dmg",
+          "original_filename": "CrumbWriter-3.3-macOS-Universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v3.3",
+          "size_bytes": 38880792,
+          "sha256": "8fd7e12213275c9b7045e2f3b8b4fdeb7e399834d7d8f98c861378d35afbd679",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfredollaquet-crumbwriter-v3.3/CrumbWriter-3.3-macOS-Universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfredollaquet-crumbwriter-v3.3"
+        },
+        {
+          "id": "a9efd8d69c29493cc013f691bfded5016b1684d2c2dabe9eef4d4467a8a281a9",
+          "filename": "CrumbWriter-3.3-Windows-x64-Setup.exe",
+          "original_filename": "CrumbWriter-3.3-Windows-x64-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v3.3",
+          "size_bytes": 38493698,
+          "sha256": "a9efd8d69c29493cc013f691bfded5016b1684d2c2dabe9eef4d4467a8a281a9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfredollaquet-crumbwriter-v3.3/CrumbWriter-3.3-Windows-x64-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfredollaquet-crumbwriter-v3.3"
+        },
+        {
+          "id": "eb14691782a4b12d64e1f461c49f49d44bf099ac743449c78a64032794863d1f",
+          "filename": "crumbwriter_3.3-debian13_amd64.deb",
+          "original_filename": "crumbwriter_3.3-debian13_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v3.3",
+          "size_bytes": 929472,
+          "sha256": "eb14691782a4b12d64e1f461c49f49d44bf099ac743449c78a64032794863d1f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfredollaquet-crumbwriter-v3.3/crumbwriter_3.3-debian13_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfredollaquet-crumbwriter-v3.3"
+        },
+        {
+          "id": "a223feb02bf415c009ccf3086b5e62ddcc1187a590decb539a17bd2d5169c07a",
+          "filename": "crumbwriter_3.3-ubuntu24.04_amd64.deb",
+          "original_filename": "crumbwriter_3.3-ubuntu24.04_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v3.3",
+          "size_bytes": 1003672,
+          "sha256": "a223feb02bf415c009ccf3086b5e62ddcc1187a590decb539a17bd2d5169c07a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfredollaquet-crumbwriter-v3.3/crumbwriter_3.3-ubuntu24.04_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfredollaquet-crumbwriter-v3.3"
+        },
+        {
+          "id": "c447b13f7ea18f9276d35a0771150966ee98a20caed5568432b7b863a839f84c",
+          "filename": "crumbwriter_3.3-ubuntu26.04_amd64.deb",
+          "original_filename": "crumbwriter_3.3-ubuntu26.04_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v3.3",
+          "size_bytes": 1040066,
+          "sha256": "c447b13f7ea18f9276d35a0771150966ee98a20caed5568432b7b863a839f84c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alfredollaquet-crumbwriter-v3.3/crumbwriter_3.3-ubuntu26.04_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alfredollaquet-crumbwriter-v3.3"
+        }
+      ],
+      "platforms": [
+        "linux",
         "macos",
         "windows"
       ]
