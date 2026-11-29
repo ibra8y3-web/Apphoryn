@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:34:18.785459+00:00",
+  "generated_at": "2026-11-29T17:34:58.796573+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -80850,7 +80850,59 @@
     {
       "id": "awalgawe-noh",
       "slug": "awalgawe-noh",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "626bd5396d02b8bfef0cf484da7af8d30e5c9649a01869ad28a0fb5ee066cfee",
+          "filename": "NOH-0.5.0-windows-x64-Minimal-Setup.exe",
+          "original_filename": "NOH-0.5.0-windows-x64-Minimal-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.5.0",
+          "size_bytes": 53468399,
+          "sha256": "626bd5396d02b8bfef0cf484da7af8d30e5c9649a01869ad28a0fb5ee066cfee",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-awalgawe-noh-v0.5.0/NOH-0.5.0-windows-x64-Minimal-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-awalgawe-noh-v0.5.0"
+        },
+        {
+          "id": "b9262b41bfa5a51c9450dfe60a4945ce8226e6f61b973900a34e7b372dee4459",
+          "filename": "NOH-0.5.0-windows-x64-Standard-Setup.exe",
+          "original_filename": "NOH-0.5.0-windows-x64-Standard-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.5.0",
+          "size_bytes": 162661293,
+          "sha256": "b9262b41bfa5a51c9450dfe60a4945ce8226e6f61b973900a34e7b372dee4459",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-awalgawe-noh-v0.5.0/NOH-0.5.0-windows-x64-Standard-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-awalgawe-noh-v0.5.0"
+        },
+        {
+          "id": "8ca47f68a6402eaa3e352b5a0817755dae02569e90a3f9d1182b6a4d7ff7a938",
+          "filename": "NOH-0.5.0-windows-x64-Web-Setup.exe",
+          "original_filename": "NOH-0.5.0-windows-x64-Web-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.5.0",
+          "size_bytes": 53468247,
+          "sha256": "8ca47f68a6402eaa3e352b5a0817755dae02569e90a3f9d1182b6a4d7ff7a938",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-awalgawe-noh-v0.5.0/NOH-0.5.0-windows-x64-Web-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-awalgawe-noh-v0.5.0"
+        }
+      ],
       "name": "noh",
       "summary": "Your photos, your clips, your favorite song. Bring them together in a video with one simple desktop app.",
       "description": "Your photos, your clips, your favorite song. Bring them together in a video with one simple desktop app.",
@@ -80891,8 +80943,12 @@
       ],
       "latest_version": "v0.5.0",
       "release_url": "https://github.com/Awalgawe/noh/releases/tag/v0.5.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-awalgawe-noh-v0.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-awalgawe-noh-v0.5.0/THIRD-PARTY-NOTICE-awalgawe-noh.txt"
     },
     {
       "id": "thetemirbolatov-noirestore",
