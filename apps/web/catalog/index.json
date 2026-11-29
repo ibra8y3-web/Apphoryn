@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:13:05.552879+00:00",
+  "generated_at": "2026-11-29T21:13:59.087321+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -7056,6 +7056,114 @@
       "release_url": "https://github.com/AsuraAce/ambit/releases/tag/v0.16.2",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "e-zequiel-analecta",
+      "slug": "e-zequiel-analecta",
+      "name": "analecta",
+      "summary": "A read-it-later app for Linux that runs entirely on your machine. Web articles, YouTube, Substack & X threads become clean Markdown in your PKM vault. No cloud, no tracking.",
+      "description": "A read-it-later app for Linux that runs entirely on your machine. Web articles, YouTube, Substack & X threads become clean Markdown in your PKM vault. No cloud, no tracking.",
+      "translations": {
+        "en": {
+          "summary": "A read-it-later app for Linux that runs entirely on your machine. Web articles, YouTube, Substack & X threads become clean Markdown in your PKM vault. No cloud, no tracking.",
+          "description": "A read-it-later app for Linux that runs entirely on your machine. Web articles, YouTube, Substack & X threads become clean Markdown in your PKM vault. No cloud, no tracking."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/E-zequiel/analecta/main/electron/build-resources/tray-icon-dark.png",
+      "repository_url": "https://github.com/E-zequiel/analecta",
+      "github_repo_id": "1225907337",
+      "source_updated_at": "2026-11-24T15:25:22Z",
+      "homepage_url": null,
+      "owner": "E-zequiel",
+      "default_branch": "main",
+      "source_commit_sha": "18e1a96bb71b324607698faa2a2d12581ff030e5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ezequiel Lazzari\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "backlinks",
+        "full-text-search",
+        "knowledge-graph",
+        "linux-app",
+        "linux-desktop",
+        "markdown-language",
+        "note-taking",
+        "personal-knowledge-management",
+        "privacy",
+        "read-it-later",
+        "web-clipper",
+        "web-reading"
+      ],
+      "latest_version": "v0.6.1",
+      "release_url": "https://github.com/E-zequiel/analecta/releases/tag/v0.6.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-e-zequiel-analecta-v0.6.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-e-zequiel-analecta-v0.6.1/THIRD-PARTY-NOTICE-e-zequiel-analecta.txt",
+      "artifacts": [
+        {
+          "id": "58ca50d0ee149d59d0912544cedea1feb09c4336af5f640cf568bb0e65de1286",
+          "filename": "Analecta-0.6.1.AppImage",
+          "original_filename": "Analecta-0.6.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.6.1",
+          "size_bytes": 181974537,
+          "sha256": "58ca50d0ee149d59d0912544cedea1feb09c4336af5f640cf568bb0e65de1286",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-e-zequiel-analecta-v0.6.1/Analecta-0.6.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-e-zequiel-analecta-v0.6.1"
+        },
+        {
+          "id": "75fcfca79fd03f3d5f04d4b60207176e450fc3464eac3cd2db3113c4340a9801",
+          "filename": "analecta-0.6.1.x86_64.rpm",
+          "original_filename": "analecta-0.6.1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.6.1",
+          "size_bytes": 132356101,
+          "sha256": "75fcfca79fd03f3d5f04d4b60207176e450fc3464eac3cd2db3113c4340a9801",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-e-zequiel-analecta-v0.6.1/analecta-0.6.1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-e-zequiel-analecta-v0.6.1"
+        },
+        {
+          "id": "6e0618956d3258a71dd9f000e076a1bbc5aa20e2e2a782ac8e9229255325a325",
+          "filename": "analecta_0.6.1_amd64.deb",
+          "original_filename": "analecta_0.6.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.6.1",
+          "size_bytes": 147330828,
+          "sha256": "6e0618956d3258a71dd9f000e076a1bbc5aa20e2e2a782ac8e9229255325a325",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-e-zequiel-analecta-v0.6.1/analecta_0.6.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-e-zequiel-analecta-v0.6.1"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "higale-anas-agent",
