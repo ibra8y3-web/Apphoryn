@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:40:56.620701+00:00",
+  "generated_at": "2026-11-29T07:41:24.346233+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -26801,17 +26801,19 @@
       "id": "jaypsmall-demonitalk",
       "slug": "jaypsmall-demonitalk",
       "name": "DemoniTalk",
-      "summary": "DemoniTalk is an Android voice assistant and automation engine in Kotlin that combines AI/LLM voice commands, AccessibilityService automation, a floating overlay, and root-powered triggers.",
-      "description": "DemoniTalk (v2.0.2, DemonicAI Edition) is an Android application written in Kotlin that acts as a voice assistant and multi-level automation engine. It processes voice commands with AI/NLP, using local models or an LLM API, and executes actions through Android's AccessibilityService API, which reads on-screen UI nodes and interacts with elements without fixed coordinates. A floating overlay button provides always-visible listening over any app or game. With root access (Magisk or KernelSU), it can force-stop apps, kill processes by PID, simulate taps and swipes, chain macros with timers, and inject system key events. Capture modes include continuous listening and push-to-talk. The interface is a dark 'Demonic Edition' theme with a dictionary manager for importing/exporting profiles and theme support. Requirements include Android, Kotlin, Android SDK, coroutines, SYSTEM_ALERT_WINDOW permission, and root for privileged commands. Prebuilt APKs are linked in the README. The source is proprietary: all rights reserved, with reproduction, redistribution, reverse engineering, and unauthorized modification prohibited.",
+      "summary": "😈 DemoniTalk Apk 🎙️ Asistente de voz avanzado y motor de automatización para Android con acceso root. Activadores de voz personalizados, automatización del sistema y superposición interactiva.",
+      "description": "😈 DemoniTalk Apk 🎙️ Asistente de voz avanzado y motor de automatización para Android con acceso root. Activadores de voz personalizados, automatización del sistema y superposición interactiva.",
       "translations": {
-        "en": "DemoniTalk is an Android voice assistant and automation engine in Kotlin that combines AI/LLM voice commands, AccessibilityService automation, a floating overlay, and root-powered triggers.",
-        "ar": "DemoniTalk هو مساعد صوتي ومحرك أتمتة لنظام Android مكتوب بلغة Kotlin، يجمع بين الأوامر الصوتية المدعومة بالذكاء الاصطناعي وأتمتة AccessibilityService وطبقة عائمة وأوامر تعمل بصلاحيات الروت."
+        "en": {
+          "summary": "😈 DemoniTalk Apk 🎙️ Asistente de voz avanzado y motor de automatización para Android con acceso root. Activadores de voz personalizados, automatización del sistema y superposición interactiva.",
+          "description": "😈 DemoniTalk Apk 🎙️ Asistente de voz avanzado y motor de automatización para Android con acceso root. Activadores de voz personalizados, automatización del sistema y superposición interactiva."
+        }
       },
       "description_translations": {
         "en": "DemoniTalk (v2.0.2, DemonicAI Edition) is an Android application written in Kotlin that acts as a voice assistant and multi-level automation engine. It processes voice commands with AI/NLP, using local models or an LLM API, and executes actions through Android's AccessibilityService API, which reads on-screen UI nodes and interacts with elements without fixed coordinates. A floating overlay button provides always-visible listening over any app or game. With root access (Magisk or KernelSU), it can force-stop apps, kill processes by PID, simulate taps and swipes, chain macros with timers, and inject system key events. Capture modes include continuous listening and push-to-talk. The interface is a dark 'Demonic Edition' theme with a dictionary manager for importing/exporting profiles and theme support. Requirements include Android, Kotlin, Android SDK, coroutines, SYSTEM_ALERT_WINDOW permission, and root for privileged commands. Prebuilt APKs are linked in the README. The source is proprietary: all rights reserved, with reproduction, redistribution, reverse engineering, and unauthorized modification prohibited.",
         "ar": "DemoniTalk (الإصدار 2.0.2، نسخة DemonicAI) هو تطبيق Android مكتوب بلغة Kotlin يعمل كمساعد صوتي ومحرك أتمتة متعدد المستويات. يعالج الأوامر الصوتية باستخدام الذكاء الاصطناعي ومعالجة اللغة الطبيعية، عبر نماذج محلية أو واجهة LLM، وينفّذ الإجراءات من خلال واجهة AccessibilityService API في Android التي تقرأ عناصر واجهة المستخدم على الشاشة وتتفاعل معها دون إحداثيات ثابتة. يوفر زر عائم للاستماع الدائم فوق أي تطبيق أو لعبة. وبصلاحيات الروت (Magisk أو KernelSU) يمكنه إيقاف التطبيقات إجبارياً، وإنهاء العمليات بحسب PID، ومحاكاة النقر والسحب، وتسلسل وحدات الماكرو مع مؤقتات، وحقن أحداث النظام. تشمل أوضاع الالتقاط الاستماع المستمر والضغط للتحدث. الواجهة بنمط داكن «Demonic Edition» مع مدير معاجم لاستيراد وتصدير ملفات التعريف ودعم السمات. تشمل المتطلبات Android وKotlin وAndroid SDK وcoroutines وإذن SYSTEM_ALERT_WINDOW والروت للأوامر المميزة. توجد ملفات APK مسبقة البناء مرتبطة في README. المصدر خاص: جميع الحقوق محفوظة، ويُحظر النسخ وإعادة التوزيع والهندسة العكسية والتعديل غير المصرح به."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/Jaypsmall/DemoniTalk/master-v2.0.2/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
@@ -26825,10 +26827,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 Architect_D4d\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone end-user Android application written in Kotlin, with Android Studio project topics, Android SDK requirements, and published APK releases; it is not a library, framework, service, or documentation project. Build recommended because it is a standalone end-user app with a supported Android/Kotlin build path and released APKs, despite its proprietary all-rights-reserved license.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "other",
       "topics": [
