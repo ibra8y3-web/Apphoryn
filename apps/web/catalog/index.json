@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:42:55.505411+00:00",
+  "generated_at": "2026-11-29T19:43:22.220318+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -15293,6 +15293,78 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "yuchen0x1-base64-encode-encoding",
+      "slug": "yuchen0x1-base64-encode-encoding",
+      "name": "Base64-encode-encoding",
+      "summary": "极客工具箱是 Windows 离线桌面工具集，提供 Base64 编解码、文本处理、时间戳转换与文件批量处理。",
+      "description": "极客工具箱是 Windows 离线桌面工具集，提供 Base64 编解码、文本处理、时间戳转换与文件批量处理。",
+      "translations": {
+        "en": {
+          "summary": "极客工具箱是 Windows 离线桌面工具集，提供 Base64 编解码、文本处理、时间戳转换与文件批量处理。",
+          "description": "极客工具箱是 Windows 离线桌面工具集，提供 Base64 编解码、文本处理、时间戳转换与文件批量处理。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/yuchen0x1/Base64-encode-encoding/main/build/icon.png",
+      "repository_url": "https://github.com/yuchen0x1/Base64-encode-encoding",
+      "github_repo_id": "1448861026",
+      "source_updated_at": "2026-11-18T11:13:58Z",
+      "homepage_url": "https://github.com/yuchen0x1/Base64-encode-encoding",
+      "owner": "yuchen0x1",
+      "default_branch": "main",
+      "source_commit_sha": "456bcaae44722c7efe19c80bdaf8875ae34d2b1f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 yuchen0x1\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "base64",
+        "batch-processing",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "encoding",
+        "offline-tools",
+        "toolbox",
+        "vue",
+        "windows"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/yuchen0x1/Base64-encode-encoding/releases/tag/v0.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yuchen0x1-base64-encode-encoding-v0.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yuchen0x1-base64-encode-encoding-v0.1.4/THIRD-PARTY-NOTICE-yuchen0x1-base64-encode-encoding.txt",
+      "artifacts": [
+        {
+          "id": "a60db398fc145787e0df118a0d376dcf839ab86be9a3e449633598acb62c4e2a",
+          "filename": "GeekToolbox-Setup-0.1.4.exe",
+          "original_filename": "GeekToolbox-Setup-0.1.4.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.1.4",
+          "size_bytes": 111924863,
+          "sha256": "a60db398fc145787e0df118a0d376dcf839ab86be9a3e449633598acb62c4e2a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yuchen0x1-base64-encode-encoding-v0.1.4/GeekToolbox-Setup-0.1.4.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yuchen0x1-base64-encode-encoding-v0.1.4"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
