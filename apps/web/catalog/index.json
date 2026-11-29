@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:59:42.695450+00:00",
+  "generated_at": "2026-11-29T20:00:14.904996+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -22964,6 +22964,91 @@
         }
       ],
       "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "x1rain0-chaoxing-studio",
+      "slug": "x1rain0-chaoxing-studio",
+      "name": "chaoxing-studio",
+      "summary": "学习通签到工坊 — Windows 桌面版 + Android 版超星学习通签到助手（Go + Wails v2 / Kotlin+Compose，纸感点名册界面，六类签到全支持）",
+      "description": "学习通签到工坊 — Windows 桌面版 + Android 版超星学习通签到助手（Go + Wails v2 / Kotlin+Compose，纸感点名册界面，六类签到全支持）",
+      "translations": {
+        "en": {
+          "summary": "学习通签到工坊 — Windows 桌面版 + Android 版超星学习通签到助手（Go + Wails v2 / Kotlin+Compose，纸感点名册界面，六类签到全支持）",
+          "description": "学习通签到工坊 — Windows 桌面版 + Android 版超星学习通签到助手（Go + Wails v2 / Kotlin+Compose，纸感点名册界面，六类签到全支持）"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/X1Rain0/chaoxing-studio/main/android/app/src/main/res/drawable-nodpi/ic_launcher.png",
+      "repository_url": "https://github.com/X1Rain0/chaoxing-studio",
+      "github_repo_id": "1471790265",
+      "source_updated_at": "2026-11-27T07:40:08Z",
+      "homepage_url": null,
+      "owner": "X1Rain0",
+      "default_branch": "main",
+      "source_commit_sha": "8c24186b959d5d42bb5b0b48f05efe84fb2961d1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Chaoxing Studio contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "chaoxing",
+        "desktop-app",
+        "golang",
+        "wails",
+        "windows"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/X1Rain0/chaoxing-studio/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x1rain0-chaoxing-studio-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x1rain0-chaoxing-studio-v1.2.0/THIRD-PARTY-NOTICE-x1rain0-chaoxing-studio.txt",
+      "artifacts": [
+        {
+          "id": "547d79f0c59f830a14d8fb892113a07c520854c25407f0ce48ee82cb0b218d47",
+          "filename": "ChaoxingStudio-android.apk",
+          "original_filename": "ChaoxingStudio-android.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.2.0",
+          "size_bytes": 77155180,
+          "sha256": "547d79f0c59f830a14d8fb892113a07c520854c25407f0ce48ee82cb0b218d47",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "b56c3e38e240fd01910fcfdb449a74a7ee48c9859a697359dae5e350bfec4f94",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x1rain0-chaoxing-studio-v1.2.0/ChaoxingStudio-android.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x1rain0-chaoxing-studio-v1.2.0"
+        },
+        {
+          "id": "6ba6f209d2791e31e067ff3ea89c74e94480f1925dac33da3fe21d10099d8fe6",
+          "filename": "ChaoxingStudio.exe",
+          "original_filename": "ChaoxingStudio.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.2.0",
+          "size_bytes": 11784704,
+          "sha256": "6ba6f209d2791e31e067ff3ea89c74e94480f1925dac33da3fe21d10099d8fe6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-x1rain0-chaoxing-studio-v1.2.0/ChaoxingStudio.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-x1rain0-chaoxing-studio-v1.2.0"
+        }
+      ],
+      "platforms": [
+        "android",
         "windows"
       ]
     },
