@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:34:58.796573+00:00",
+  "generated_at": "2026-11-29T17:39:17.657290+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -73252,7 +73252,42 @@
     {
       "id": "nirajkhetre-mondegreen",
       "slug": "nirajkhetre-mondegreen",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "9dba500dba3b6c665e5d0948372676a95532213babc0ccf793bb11e9bef037f0",
+          "filename": "mondegreen-portable-0.5.0.exe",
+          "original_filename": "mondegreen-portable-0.5.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.5.0",
+          "size_bytes": 103744918,
+          "sha256": "9dba500dba3b6c665e5d0948372676a95532213babc0ccf793bb11e9bef037f0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nirajkhetre-mondegreen-v0.5.0/mondegreen-portable-0.5.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nirajkhetre-mondegreen-v0.5.0"
+        },
+        {
+          "id": "98c82f9bbfdb5d0ba49f7b2c561286c2187463d85e798f96b8e26dccf40b0624",
+          "filename": "mondegreen-setup-0.5.0.exe",
+          "original_filename": "mondegreen-setup-0.5.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.5.0",
+          "size_bytes": 113862735,
+          "sha256": "98c82f9bbfdb5d0ba49f7b2c561286c2187463d85e798f96b8e26dccf40b0624",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nirajkhetre-mondegreen-v0.5.0/mondegreen-setup-0.5.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nirajkhetre-mondegreen-v0.5.0"
+        }
+      ],
       "name": "mondegreen",
       "summary": "Free synced lyrics overlay for Spotify on Windows: word-by-word karaoke lyrics on top of your screen, moving with the beat, plus a full-screen lyrics visualizer.",
       "description": "Free synced lyrics overlay for Spotify on Windows: word-by-word karaoke lyrics on top of your screen, moving with the beat, plus a full-screen lyrics visualizer.",
@@ -73298,8 +73333,10 @@
       ],
       "latest_version": "v0.5.0",
       "release_url": "https://github.com/nirajkhetre/mondegreen/releases/tag/v0.5.0",
-      "platforms": [],
-      "project_status": "source_available",
+      "platforms": [
+        "windows"
+      ],
+      "project_status": "installable",
       "build_attempts": [
         {
           "git_ref": "7ba46d21e4eab6955ea9f972f41ccd8d5bd03b55",
@@ -73311,7 +73348,9 @@
           "requested_at": "2026-11-27T23:50:01.302217+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
-      ]
+      ],
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nirajkhetre-mondegreen-v0.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nirajkhetre-mondegreen-v0.5.0/THIRD-PARTY-NOTICE-nirajkhetre-mondegreen.txt"
     },
     {
       "id": "sebastienpiconnier-mondowrite",
