@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:42:06.450122+00:00",
+  "generated_at": "2026-11-29T20:49:58.390757+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -8108,6 +8108,78 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "danihre-animonkey-electron",
+      "slug": "danihre-animonkey-electron",
+      "name": "animonkey-electron",
+      "summary": "Anime discovery and personal-library desktop app: browse AniList, track your library offline, optionally sync, and play episodes from available Anivexa sources.",
+      "description": "Anime discovery and personal-library desktop app: browse AniList, track your library offline, optionally sync, and play episodes from available Anivexa sources.",
+      "translations": {
+        "en": {
+          "summary": "Anime discovery and personal-library desktop app: browse AniList, track your library offline, optionally sync, and play episodes from available Anivexa sources.",
+          "description": "Anime discovery and personal-library desktop app: browse AniList, track your library offline, optionally sync, and play episodes from available Anivexa sources."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/DaniHRE/animonkey-electron/main/src/assets/brand/animonkey-app-icon.png",
+      "repository_url": "https://github.com/DaniHRE/animonkey-electron",
+      "github_repo_id": "1440391203",
+      "source_updated_at": "2026-11-23T03:50:40Z",
+      "homepage_url": null,
+      "owner": "DaniHRE",
+      "default_branch": "main",
+      "source_commit_sha": "8e9a3172c3649ea3109475a39f5ca01ab3f1ca3f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 DaniHRE\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "anilist",
+        "anime",
+        "anivexa",
+        "desktop-app",
+        "electron",
+        "offline-first",
+        "react",
+        "streaming",
+        "typescript",
+        "vidstack"
+      ],
+      "latest_version": "v1.3.0",
+      "release_url": "https://github.com/DaniHRE/animonkey-electron/releases/tag/v1.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danihre-animonkey-electron-v1.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danihre-animonkey-electron-v1.3.0/THIRD-PARTY-NOTICE-danihre-animonkey-electron.txt",
+      "artifacts": [
+        {
+          "id": "188e34a25b817c1e60e3915e42f7826897287a747085067e08dbeb969cd78c32",
+          "filename": "Animonkey-1.3.0-win32-x64.exe",
+          "original_filename": "Animonkey-1.3.0-win32-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.3.0",
+          "size_bytes": 149705728,
+          "sha256": "188e34a25b817c1e60e3915e42f7826897287a747085067e08dbeb969cd78c32",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danihre-animonkey-electron-v1.3.0/Animonkey-1.3.0-win32-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danihre-animonkey-electron-v1.3.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
