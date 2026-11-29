@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:52:56.578070+00:00",
+  "generated_at": "2026-11-29T17:53:29.690952+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -91732,7 +91732,59 @@
     {
       "id": "sp-yduck-overlaysubs",
       "slug": "sp-yduck-overlaysubs",
-      "artifacts": [],
+      "artifacts": [
+        {
+          "id": "0f94a601a782a7f7261aff54438f799c78192dc6c22c06594549ca89c8b046c4",
+          "filename": "overlaysubs-macos-arm64.dmg",
+          "original_filename": "overlaysubs-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.9.0",
+          "size_bytes": 60858613,
+          "sha256": "0f94a601a782a7f7261aff54438f799c78192dc6c22c06594549ca89c8b046c4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sp-yduck-overlaysubs-v0.9.0/overlaysubs-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sp-yduck-overlaysubs-v0.9.0"
+        },
+        {
+          "id": "a58a8fbf34e36f3127f82b73774efa4d91821cc32e6376fedd65fafcf74812df",
+          "filename": "overlaysubs-windows-x64-setup.exe",
+          "original_filename": "overlaysubs-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 52218389,
+          "sha256": "a58a8fbf34e36f3127f82b73774efa4d91821cc32e6376fedd65fafcf74812df",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sp-yduck-overlaysubs-v0.9.0/overlaysubs-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sp-yduck-overlaysubs-v0.9.0"
+        },
+        {
+          "id": "8386d45e8b6b1f6b4a76df08b111865bd75a81ff1915fb0dbfc3ea7cedb40528",
+          "filename": "overlaysubs-windows-x64.msi",
+          "original_filename": "overlaysubs-windows-x64.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.9.0",
+          "size_bytes": 77914112,
+          "sha256": "8386d45e8b6b1f6b4a76df08b111865bd75a81ff1915fb0dbfc3ea7cedb40528",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sp-yduck-overlaysubs-v0.9.0/overlaysubs-windows-x64.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sp-yduck-overlaysubs-v0.9.0"
+        }
+      ],
       "name": "overlaysubs",
       "summary": "A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.",
       "description": "A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.",
@@ -91779,8 +91831,13 @@
       ],
       "latest_version": "v0.9.0",
       "release_url": "https://github.com/sp-yduck/overlaysubs/releases/tag/v0.9.0",
-      "platforms": [],
-      "project_status": "source_available"
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "project_status": "installable",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sp-yduck-overlaysubs-v0.9.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sp-yduck-overlaysubs-v0.9.0/THIRD-PARTY-NOTICE-sp-yduck-overlaysubs.txt"
     },
     {
       "id": "aic0d3r-oxbow",
