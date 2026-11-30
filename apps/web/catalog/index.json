@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:56:00.924463+00:00",
+  "generated_at": "2026-11-30T03:57:29.570650+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -167053,6 +167053,100 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-smkwray-tiddl-gui-v0.2.0/tiddl-gui_0.2.0_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-smkwray-tiddl-gui-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "ilemon18-tide",
+      "slug": "ilemon18-tide",
+      "name": "tide",
+      "summary": "A lightweight code editor , with built-in Git, terminal, and AI coding agents | 一个轻量级代码编辑器，内置 Git、终端和 AI 编程助手",
+      "description": "A lightweight code editor , with built-in Git, terminal, and AI coding agents | 一个轻量级代码编辑器，内置 Git、终端和 AI 编程助手",
+      "translations": {
+        "en": {
+          "summary": "A lightweight code editor , with built-in Git, terminal, and AI coding agents | 一个轻量级代码编辑器，内置 Git、终端和 AI 编程助手",
+          "description": "A lightweight code editor , with built-in Git, terminal, and AI coding agents | 一个轻量级代码编辑器，内置 Git、终端和 AI 编程助手"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ilemon18/tide/main/assets/icon.png",
+      "repository_url": "https://github.com/ilemon18/tide",
+      "github_repo_id": "1459837571",
+      "source_updated_at": "2026-11-27T06:13:54Z",
+      "homepage_url": "https://tide.pinme.dev",
+      "owner": "ilemon18",
+      "default_branch": "main",
+      "source_commit_sha": "1b1d8ef4c2d97b3e64ebe8c95f0ea5bf28f0fcab",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ilemon18\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "code-editor",
+        "custom-theme",
+        "desktop-app",
+        "development",
+        "git",
+        "ide",
+        "macos-app",
+        "react",
+        "rust",
+        "tauri-app",
+        "terminal",
+        "vscode",
+        "vscode-theme",
+        "windows-app"
+      ],
+      "latest_version": "v0.0.20",
+      "release_url": "https://github.com/ilemon18/tide/releases/tag/v0.0.20",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ilemon18-tide-v0.0.20",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ilemon18-tide-v0.0.20/THIRD-PARTY-NOTICE-ilemon18-tide.txt",
+      "artifacts": [
+        {
+          "id": "93d103bce315fbe3e564202b9f94c396d8dd982dac2f47baba4c5a1686862432",
+          "filename": "tide-macos-0.0.20.dmg",
+          "original_filename": "tide-macos-0.0.20.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.0.20",
+          "size_bytes": 11876175,
+          "sha256": "93d103bce315fbe3e564202b9f94c396d8dd982dac2f47baba4c5a1686862432",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ilemon18-tide-v0.0.20/tide-macos-0.0.20.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ilemon18-tide-v0.0.20"
+        },
+        {
+          "id": "8fb29bdda8d5f34258bd4876bc07710e1dfd468bd5d45d88a8e1077230d78736",
+          "filename": "tide-win-0.0.20.exe",
+          "original_filename": "tide-win-0.0.20.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.0.20",
+          "size_bytes": 5206528,
+          "sha256": "8fb29bdda8d5f34258bd4876bc07710e1dfd468bd5d45d88a8e1077230d78736",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ilemon18-tide-v0.0.20/tide-win-0.0.20.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ilemon18-tide-v0.0.20"
         }
       ],
       "platforms": [
