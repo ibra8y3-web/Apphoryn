@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:02:58.394565+00:00",
+  "generated_at": "2026-11-30T01:03:26.124981+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -80104,6 +80104,106 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-psygreg-linuxtoys-7.12.4/linuxtoys_7.12.4-1_arm64.deb",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-psygreg-linuxtoys-7.12.4"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "swadhinbiswas-linuxy",
+      "slug": "swadhinbiswas-linuxy",
+      "name": "linuxy",
+      "summary": "One click AppImage Runner",
+      "description": "One click AppImage Runner",
+      "translations": {
+        "en": {
+          "summary": "One click AppImage Runner",
+          "description": "One click AppImage Runner"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/swadhinbiswas/linuxy/main/flatpak/icons/icon.png",
+      "repository_url": "https://github.com/swadhinbiswas/linuxy",
+      "github_repo_id": "1095689757",
+      "source_updated_at": "2026-11-14T03:41:34Z",
+      "homepage_url": "https://linuxy.eu.cc",
+      "owner": "swadhinbiswas",
+      "default_branch": "main",
+      "source_commit_sha": "fc705d279a81ce112517bd04ae416f7162e733fd",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Swadhin Biswas\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "appimage",
+        "linux",
+        "linux-app",
+        "linuxapplication"
+      ],
+      "latest_version": "v2.0.4",
+      "release_url": "https://github.com/swadhinbiswas/linuxy/releases/tag/v2.0.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-swadhinbiswas-linuxy-v2.0.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-swadhinbiswas-linuxy-v2.0.4/THIRD-PARTY-NOTICE-swadhinbiswas-linuxy.txt",
+      "artifacts": [
+        {
+          "id": "829224484b442a8587a52bc0f6594a70ee5ee23686710c510ff0d4470fbc7249",
+          "filename": "linuxy-2.0.4-1.x86_64.rpm",
+          "original_filename": "linuxy-2.0.4-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v2.0.4",
+          "size_bytes": 9362086,
+          "sha256": "829224484b442a8587a52bc0f6594a70ee5ee23686710c510ff0d4470fbc7249",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-swadhinbiswas-linuxy-v2.0.4/linuxy-2.0.4-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-swadhinbiswas-linuxy-v2.0.4"
+        },
+        {
+          "id": "0cd35f52e8d815adf5958edc933059ae18218f7cc0a44c8da20dd89554dcdc01",
+          "filename": "Linuxy_2.0.4_amd64.AppImage",
+          "original_filename": "Linuxy_2.0.4_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v2.0.4",
+          "size_bytes": 97712632,
+          "sha256": "0cd35f52e8d815adf5958edc933059ae18218f7cc0a44c8da20dd89554dcdc01",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-swadhinbiswas-linuxy-v2.0.4/Linuxy_2.0.4_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-swadhinbiswas-linuxy-v2.0.4"
+        },
+        {
+          "id": "1ffe2b3ff9a5a6df9947977eb9fdda7e80b0076935a5de3f3cf9744c1433f322",
+          "filename": "Linuxy_2.0.4_amd64.deb",
+          "original_filename": "Linuxy_2.0.4_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v2.0.4",
+          "size_bytes": 9620608,
+          "sha256": "1ffe2b3ff9a5a6df9947977eb9fdda7e80b0076935a5de3f3cf9744c1433f322",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-swadhinbiswas-linuxy-v2.0.4/Linuxy_2.0.4_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-swadhinbiswas-linuxy-v2.0.4"
         }
       ],
       "platforms": [
