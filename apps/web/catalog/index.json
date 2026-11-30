@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T16:21:35.686040+00:00",
+  "generated_at": "2026-11-30T16:22:03.390628+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -14447,6 +14447,86 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-reyansh-varshney-armcheck-v0.1.0/ArmCheck_0.1.0_arm64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-reyansh-varshney-armcheck-v0.1.0"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "alimwork85-web-array",
+      "slug": "alimwork85-web-array",
+      "name": "Array",
+      "summary": "Offline Windows file organizer — photos and videos by year, music by artist. Preview first, undo anytime. Arabic & English. | منظّم ملفات لويندوز يعمل دون إنترنت",
+      "description": "Offline Windows file organizer — photos and videos by year, music by artist. Preview first, undo anytime. Arabic & English. | منظّم ملفات لويندوز يعمل دون إنترنت",
+      "translations": {
+        "en": {
+          "summary": "Offline Windows file organizer — photos and videos by year, music by artist. Preview first, undo anytime. Arabic & English. | منظّم ملفات لويندوز يعمل دون إنترنت",
+          "description": "Offline Windows file organizer — photos and videos by year, music by artist. Preview first, undo anytime. Arabic & English. | منظّم ملفات لويندوز يعمل دون إنترنت"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/309540469?v=4",
+      "repository_url": "https://github.com/alimwork85-web/Array",
+      "github_repo_id": "1390936375",
+      "source_updated_at": "2026-11-25T10:12:36Z",
+      "homepage_url": null,
+      "owner": "alimwork85-web",
+      "default_branch": "main",
+      "source_commit_sha": "a74da2ba2656ed246574e4f6ca1d9483a6d7d84e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ali Alhumedi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "arabic",
+        "arabic-language",
+        "declutter",
+        "desktop-app",
+        "duplicate-finder",
+        "egui",
+        "file-manager",
+        "file-organization",
+        "file-organizer",
+        "music-organizer",
+        "offline",
+        "photo-organizer",
+        "portable",
+        "privacy",
+        "rtl",
+        "rust",
+        "windows",
+        "windows-app"
+      ],
+      "latest_version": "v2.2.0",
+      "release_url": "https://github.com/alimwork85-web/Array/releases/tag/v2.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alimwork85-web-array-v2.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alimwork85-web-array-v2.2.0/THIRD-PARTY-NOTICE-alimwork85-web-array.txt",
+      "artifacts": [
+        {
+          "id": "a590f47dcbcead25d79265673827c86a76737f8ac72cdc2ec7f0d64571cacd60",
+          "filename": "Array-2.2.0.exe",
+          "original_filename": "Array-2.2.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.2.0",
+          "size_bytes": 12910080,
+          "sha256": "a590f47dcbcead25d79265673827c86a76737f8ac72cdc2ec7f0d64571cacd60",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alimwork85-web-array-v2.2.0/Array-2.2.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alimwork85-web-array-v2.2.0"
         }
       ],
       "platforms": [
