@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:22:57.465835+00:00",
+  "generated_at": "2026-11-30T02:23:21.258895+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66133,6 +66133,70 @@
       "release_url": "https://github.com/horilla/horilla-hr/releases/tag/2.4.0",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "derycktheaiguy-horizon-drive",
+      "slug": "derycktheaiguy-horizon-drive",
+      "name": "Horizon-Drive",
+      "summary": "Horizon Drive is a premium, native Google Drive desktop client for Linux. Designed for power users transitioning from Windows, it brings the \"Fluent Design\" aesthetic and bulletproof syncing to the Linux desktop.",
+      "description": "Horizon Drive is a premium, native Google Drive desktop client for Linux. Designed for power users transitioning from Windows, it brings the \"Fluent Design\" aesthetic and bulletproof syncing to the Linux desktop.",
+      "translations": {
+        "en": {
+          "summary": "Horizon Drive is a premium, native Google Drive desktop client for Linux. Designed for power users transitioning from Windows, it brings the \"Fluent Design\" aesthetic and bulletproof syncing to the Linux desktop.",
+          "description": "Horizon Drive is a premium, native Google Drive desktop client for Linux. Designed for power users transitioning from Windows, it brings the \"Fluent Design\" aesthetic and bulletproof syncing to the Linux desktop."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/247696146?v=4",
+      "repository_url": "https://github.com/derycktheaiguy/Horizon-Drive",
+      "github_repo_id": "1140244998",
+      "source_updated_at": "2026-08-28T01:05:28Z",
+      "homepage_url": "no website yet",
+      "owner": "derycktheaiguy",
+      "default_branch": "main",
+      "source_commit_sha": "56c7f2642a5410b59c8f505165449025bbcfaebb",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Horizon Hub Media\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "googledrive",
+        "linux-app"
+      ],
+      "latest_version": "v0.2.3",
+      "release_url": "https://github.com/derycktheaiguy/Horizon-Drive/releases/tag/v0.2.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-derycktheaiguy-horizon-drive-v0.2.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-derycktheaiguy-horizon-drive-v0.2.3/THIRD-PARTY-NOTICE-derycktheaiguy-horizon-drive.txt",
+      "artifacts": [
+        {
+          "id": "1599454a677da9c4ab908ad6e445007d101f4a32c57e332ea88a6043e9774623",
+          "filename": "HorizonDrive-0.2.3-x86_64.AppImage",
+          "original_filename": "HorizonDrive-0.2.3-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.3",
+          "size_bytes": 56236536,
+          "sha256": "1599454a677da9c4ab908ad6e445007d101f4a32c57e332ea88a6043e9774623",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-derycktheaiguy-horizon-drive-v0.2.3/HorizonDrive-0.2.3-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-derycktheaiguy-horizon-drive-v0.2.3"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "rzh-98-hostlane",
