@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:28:40.370766+00:00",
+  "generated_at": "2026-11-30T04:29:01.765922+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -95142,6 +95142,88 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "farukzbek-mate-notch",
+      "slug": "farukzbek-mate-notch",
+      "name": "Mate-Notch",
+      "summary": "A notch companion for macOS: music with synced lyrics, AirDrop shelf, battery alerts, clipboard history, on-device AI and more. / macOS notch için müzik, söz, AirDrop rafı, pil uyarıları, pano ve yapay zeka.",
+      "description": "A notch companion for macOS: music with synced lyrics, AirDrop shelf, battery alerts, clipboard history, on-device AI and more. / macOS notch için müzik, söz, AirDrop rafı, pil uyarıları, pano ve yapay zeka.",
+      "translations": {
+        "en": {
+          "summary": "A notch companion for macOS: music with synced lyrics, AirDrop shelf, battery alerts, clipboard history, on-device AI and more. / macOS notch için müzik, söz, AirDrop rafı, pil uyarıları, pano ve yapay zeka.",
+          "description": "A notch companion for macOS: music with synced lyrics, AirDrop shelf, battery alerts, clipboard history, on-device AI and more. / macOS notch için müzik, söz, AirDrop rafı, pil uyarıları, pano ve yapay zeka."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Farukzbek/Mate-Notch/main/Resources/AppIcon.iconset/icon_16x16.png",
+      "repository_url": "https://github.com/Farukzbek/Mate-Notch",
+      "github_repo_id": "1461386317",
+      "source_updated_at": "2026-11-23T11:53:09Z",
+      "homepage_url": "https://farukzbek.github.io/Mate-Notch/",
+      "owner": "Farukzbek",
+      "default_branch": "main",
+      "source_commit_sha": "5cb5393d54571178fd86dfa37b1129b5b16fca6d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Farukzbek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "airdrop",
+        "apple-music",
+        "clipboard-manager",
+        "dynamic-island",
+        "homebrew",
+        "lyrics",
+        "mac",
+        "macbook",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menu-bar-app",
+        "menubar",
+        "notch",
+        "open-source",
+        "productivity",
+        "spotify",
+        "swift",
+        "swiftui",
+        "utility"
+      ],
+      "latest_version": "v1.0.15",
+      "release_url": "https://github.com/Farukzbek/Mate-Notch/releases/tag/v1.0.15",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-farukzbek-mate-notch-v1.0.15",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-farukzbek-mate-notch-v1.0.15/THIRD-PARTY-NOTICE-farukzbek-mate-notch.txt",
+      "artifacts": [
+        {
+          "id": "884d6aa5fafdb78effe3822aa85aebc80ee6586de905fbfd17fdaddb4060e11e",
+          "filename": "Mate-Notch.dmg",
+          "original_filename": "Mate-Notch.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.15",
+          "size_bytes": 6030846,
+          "sha256": "884d6aa5fafdb78effe3822aa85aebc80ee6586de905fbfd17fdaddb4060e11e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-farukzbek-mate-notch-v1.0.15/Mate-Notch.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-farukzbek-mate-notch-v1.0.15"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
