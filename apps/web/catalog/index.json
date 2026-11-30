@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:24:08.357248+00:00",
+  "generated_at": "2026-11-30T01:24:26.962759+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -99243,6 +99243,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "naganen-naga-zapret",
+      "slug": "naganen-naga-zapret",
+      "name": "naga-zapret",
+      "summary": "Linux'ta internet sansürüne son! Karmaşık scriptler ve terminal komutlarıyla uğraşmadan, kurulumdan teste her aşamayı tamamen grafik arayüz (GUI) üzerinden yönetin.",
+      "description": "Linux'ta internet sansürüne son! Karmaşık scriptler ve terminal komutlarıyla uğraşmadan, kurulumdan teste her aşamayı tamamen grafik arayüz (GUI) üzerinden yönetin.",
+      "translations": {
+        "en": {
+          "summary": "Linux'ta internet sansürüne son! Karmaşık scriptler ve terminal komutlarıyla uğraşmadan, kurulumdan teste her aşamayı tamamen grafik arayüz (GUI) üzerinden yönetin.",
+          "description": "Linux'ta internet sansürüne son! Karmaşık scriptler ve terminal komutlarıyla uğraşmadan, kurulumdan teste her aşamayı tamamen grafik arayüz (GUI) üzerinden yönetin."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Naganen/naga-zapret/main/naga-zapret-logo.svg",
+      "repository_url": "https://github.com/Naganen/naga-zapret",
+      "github_repo_id": "1426043754",
+      "source_updated_at": "2026-10-24T21:07:56Z",
+      "homepage_url": null,
+      "owner": "Naganen",
+      "default_branch": "main",
+      "source_commit_sha": "0434ab78d4281d7793060a8565b827962013add2",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Alper YILDIRIM\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "dpi",
+        "dpi-bypassing",
+        "goodbye-dpi",
+        "goodbyedpi",
+        "goodbyedpi-turkey",
+        "gui",
+        "kde",
+        "linux",
+        "linux-app",
+        "network",
+        "network-tools",
+        "turkey",
+        "turkish",
+        "ubuntu",
+        "user-friendly",
+        "user-friendly-tool",
+        "user-interface",
+        "zapret",
+        "zapret-discord-fix",
+        "zapretui"
+      ],
+      "latest_version": "v0.0.15",
+      "release_url": "https://github.com/Naganen/naga-zapret/releases/tag/v0.0.15",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-naganen-naga-zapret-v0.0.15",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-naganen-naga-zapret-v0.0.15/THIRD-PARTY-NOTICE-naganen-naga-zapret.txt",
+      "artifacts": [
+        {
+          "id": "26faa0485df46262fc36e4cd6cd6dffe9ac22f47a4496686a69a471c8fde6293",
+          "filename": "naga_zapret_v0.0.15_amd64.deb",
+          "original_filename": "naga_zapret_v0.0.15_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.0.15",
+          "size_bytes": 87074,
+          "sha256": "26faa0485df46262fc36e4cd6cd6dffe9ac22f47a4496686a69a471c8fde6293",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-naganen-naga-zapret-v0.0.15/naga_zapret_v0.0.15_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-naganen-naga-zapret-v0.0.15"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
