@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:22:47.429211+00:00",
+  "generated_at": "2026-11-30T01:23:45.456855+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11449,6 +11449,128 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "topluyo-app",
+      "slug": "topluyo-app",
+      "name": "App",
+      "summary": "Topluyo'nun Resmi Bilgisayar Uygulaması",
+      "description": "Topluyo'nun Resmi Bilgisayar Uygulaması",
+      "translations": {
+        "en": {
+          "summary": "Topluyo'nun Resmi Bilgisayar Uygulaması",
+          "description": "Topluyo'nun Resmi Bilgisayar Uygulaması"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/topluyo/App/main/icons/png/TopluyoIcon71x71.png",
+      "repository_url": "https://github.com/topluyo/App",
+      "github_repo_id": "984214901",
+      "source_updated_at": "2026-11-03T17:28:52Z",
+      "homepage_url": "https://apps.microsoft.com/detail/9n9j9wjk7s38",
+      "owner": "topluyo",
+      "default_branch": "main",
+      "source_commit_sha": "b9c8f98184d1355646ef770bdc3bdb4b58bab818",
+      "license_text": "MIT License\n\nCopyright (c) 2025 topluyo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "electron",
+        "electron-app",
+        "linux-app",
+        "macos-app",
+        "microsoft-store-app",
+        "node-gyp",
+        "windows-app"
+      ],
+      "latest_version": "v2026.10.2215",
+      "release_url": "https://github.com/topluyo/App/releases/tag/v2026.10.2215",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-topluyo-app-v2026.10.2215",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-topluyo-app-v2026.10.2215/THIRD-PARTY-NOTICE-topluyo-app.txt",
+      "artifacts": [
+        {
+          "id": "4b9a2071c3b6a0c6e757c35dfc019d9a58ac4f099b3c7e3a547b3e39bbde4b74",
+          "filename": "Topluyo-2026.10.2215.AppImage",
+          "original_filename": "Topluyo-2026.10.2215.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v2026.10.2215",
+          "size_bytes": 131532262,
+          "sha256": "4b9a2071c3b6a0c6e757c35dfc019d9a58ac4f099b3c7e3a547b3e39bbde4b74",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-topluyo-app-v2026.10.2215/Topluyo-2026.10.2215.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-topluyo-app-v2026.10.2215"
+        },
+        {
+          "id": "8717dec98c41a3fac94afecc3d90a143254d26112efa0ebdd9e2cfebc008a5b9",
+          "filename": "Topluyo-2026.10.2215.dmg",
+          "original_filename": "Topluyo-2026.10.2215.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2026.10.2215",
+          "size_bytes": 125645367,
+          "sha256": "8717dec98c41a3fac94afecc3d90a143254d26112efa0ebdd9e2cfebc008a5b9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-topluyo-app-v2026.10.2215/Topluyo-2026.10.2215.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-topluyo-app-v2026.10.2215"
+        },
+        {
+          "id": "b7d19617d6faeffe99e3ff363517b5d0b2a7bf00f046868a5c2aa0bef8d68b11",
+          "filename": "Topluyo-2026.10.2215.pkg",
+          "original_filename": "Topluyo-2026.10.2215.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "v2026.10.2215",
+          "size_bytes": 125549514,
+          "sha256": "b7d19617d6faeffe99e3ff363517b5d0b2a7bf00f046868a5c2aa0bef8d68b11",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-topluyo-app-v2026.10.2215/Topluyo-2026.10.2215.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-topluyo-app-v2026.10.2215"
+        },
+        {
+          "id": "cb0a6b6b71a90eadfe1b1c36c9cc8902c6a432b68ba29397710e89dcfe23b43f",
+          "filename": "Topluyo-Setup-2026.10.2215.exe",
+          "original_filename": "Topluyo-Setup-2026.10.2215.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2026.10.2215",
+          "size_bytes": 115778664,
+          "sha256": "cb0a6b6b71a90eadfe1b1c36c9cc8902c6a432b68ba29397710e89dcfe23b43f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-topluyo-app-v2026.10.2215/Topluyo-Setup-2026.10.2215.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-topluyo-app-v2026.10.2215"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
