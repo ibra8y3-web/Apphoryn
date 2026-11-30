@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:09:57.050469+00:00",
+  "generated_at": "2026-11-30T04:10:43.858956+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -101734,6 +101734,85 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "blinks44-monny",
+      "slug": "blinks44-monny",
+      "name": "monny",
+      "summary": "Native macOS menu bar system monitor, battery charge limit, and AI subscription quota tracker. Free & open source.",
+      "description": "Native macOS menu bar system monitor, battery charge limit, and AI subscription quota tracker. Free & open source.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS menu bar system monitor, battery charge limit, and AI subscription quota tracker. Free & open source.",
+          "description": "Native macOS menu bar system monitor, battery charge limit, and AI subscription quota tracker. Free & open source."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Blinks44/monny/main/.agents/skills/swiftui-pro/assets/swiftui-pro-icon.png",
+      "repository_url": "https://github.com/Blinks44/monny",
+      "github_repo_id": "1424186377",
+      "source_updated_at": "2026-11-26T13:46:57Z",
+      "homepage_url": "https://monny.moduix.dev",
+      "owner": "Blinks44",
+      "default_branch": "main",
+      "source_commit_sha": "16d4eb10a307c3f683b996ea3442983629ef3cb8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Sergey V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "activity-monitor",
+        "ai-limits",
+        "apple-silicon",
+        "battery",
+        "battery-health",
+        "charge-limit",
+        "claude",
+        "codex",
+        "cpu-monitor",
+        "homebrew",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "temperature-monitor"
+      ],
+      "latest_version": "v1.8.5",
+      "release_url": "https://github.com/Blinks44/monny/releases/tag/v1.8.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-blinks44-monny-v1.8.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-blinks44-monny-v1.8.5/THIRD-PARTY-NOTICE-blinks44-monny.txt",
+      "artifacts": [
+        {
+          "id": "7b606fb828222294dd6817d3b56ceba4cb7f81dd19ca66be4181fac6218197b6",
+          "filename": "Monny.dmg",
+          "original_filename": "Monny.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.8.5",
+          "size_bytes": 5258777,
+          "sha256": "7b606fb828222294dd6817d3b56ceba4cb7f81dd19ca66be4181fac6218197b6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-blinks44-monny-v1.8.5/Monny.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-blinks44-monny-v1.8.5"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
