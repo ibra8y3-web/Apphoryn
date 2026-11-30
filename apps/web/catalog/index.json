@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:32:02.000711+00:00",
+  "generated_at": "2026-11-30T00:33:28.244901+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -161790,6 +161790,93 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "panxuc-uur",
+      "slug": "panxuc-uur",
+      "name": "uur",
+      "summary": "Linux compatibility layer for NetEase UU Remote, with Wine-based client integration, native capture/input, and packages for major distributions.",
+      "description": "uur is an unofficial Linux compatibility layer for the official NetEase UU Remote client. It runs the proprietary Windows client in a managed Wine prefix, downloading the official installer only after the user accepts NetEase's EULA. A Rust supervisor handles lifecycle, desktop integration, capability detection, and native services. On Wayland it can use ScreenCast/RemoteDesktop portals and PipeWire; on X11 it uses Wine's native capture and XTest input. Native features include terminal, Quick Launch, wallpaper metadata, proxy synchronization, suspend inhibition, Wake-on-LAN configuration, and file handling. The project provides Arch/pacman, deb, rpm, portable tar.zst, AUR, Nix, and Alpine packaging, plus documented source-build steps requiring Rust, PipeWire development files, and MinGW-w64. Runtime testing is reported on Arch Linux, KDE Plasma, and Wayland, and many capabilities remain untested.",
+      "translations": {
+        "en": "Linux compatibility layer for NetEase UU Remote, with Wine-based client integration, native capture/input, and packages for major distributions.",
+        "ar": "طبقة توافق لينكس لـ NetEase UU Remote، مع تكامل عميل عبر Wine والتقاط وإدخال أصليين وحزم لتوزيعات رئيسية."
+      },
+      "description_translations": {
+        "en": "uur is an unofficial Linux compatibility layer for the official NetEase UU Remote client. It runs the proprietary Windows client in a managed Wine prefix, downloading the official installer only after the user accepts NetEase's EULA. A Rust supervisor handles lifecycle, desktop integration, capability detection, and native services. On Wayland it can use ScreenCast/RemoteDesktop portals and PipeWire; on X11 it uses Wine's native capture and XTest input. Native features include terminal, Quick Launch, wallpaper metadata, proxy synchronization, suspend inhibition, Wake-on-LAN configuration, and file handling. The project provides Arch/pacman, deb, rpm, portable tar.zst, AUR, Nix, and Alpine packaging, plus documented source-build steps requiring Rust, PipeWire development files, and MinGW-w64. Runtime testing is reported on Arch Linux, KDE Plasma, and Wayland, and many capabilities remain untested.",
+        "ar": "‏uur طبقة توافق غير رسمية لنظام لينكس مع عميل NetEase UU Remote الرسمي. يشغّل العميل Windows الاحتكاري داخل بادئة Wine مُدارة، ولا ينزّل المثبّت الرسمي إلا بعد موافقة المستخدم على اتفاقية ترخيص NetEase. يتولى مشرف مكتوب بلغة Rust إدارة دورة الحياة والتكامل مع سطح المكتب واكتشاف الإمكانات والخدمات الأصلية. على Wayland يمكنه استخدام بوابات ScreenCast وRemoteDesktop وPipeWire، وعلى X11 يستخدم التقاط Wine الأصلي وإدخال XTest. تشمل الميزات الأصلية الطرفية وQuick Launch وبيانات الخلفية ومزامنة الوكيل ومنع التعليق وإعداد Wake-on-LAN ومعالجة الملفات. يوفر المشروع حزم Arch/pacman وdeb وrpm وtar.zst المحمولة وAUR وNix وAlpine، إضافة إلى خطوات بناء من المصدر تتطلب Rust وملفات تطوير PipeWire وMinGW-w64. أُجري اختبار التشغيل على Arch Linux وKDE Plasma وWayland، ولا تزال إمكانات كثيرة دون اختبار."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/panxuc/uur/master/assets/uur-icon-master.png",
+      "repository_url": "https://github.com/panxuc/uur",
+      "github_repo_id": "1357583830",
+      "source_updated_at": "2026-11-25T17:10:20Z",
+      "homepage_url": null,
+      "owner": "panxuc",
+      "default_branch": "master",
+      "source_commit_sha": "8d8bff5e0f98f5c195ee58cac043aa6f301a17e7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 panxuc\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Linux desktop application with documented source-build steps and distribution packages; it integrates a proprietary client through Wine.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux-app",
+        "linux-desktop",
+        "remote-desktop",
+        "uu-remote",
+        "uuremote",
+        "uuyc",
+        "wine"
+      ],
+      "latest_version": "v0.1.7",
+      "release_url": "https://github.com/panxuc/uur/releases/tag/v0.1.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-panxuc-uur-v0.1.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-panxuc-uur-v0.1.7/THIRD-PARTY-NOTICE-panxuc-uur.txt",
+      "artifacts": [
+        {
+          "id": "b473f330ac3f079e84fe134ea664c9871fb138903d0cb310e1b6bca81f94a451",
+          "filename": "uur-0.1.7-1.x86_64.rpm",
+          "original_filename": "uur-0.1.7-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.1.7",
+          "size_bytes": 3037241,
+          "sha256": "b473f330ac3f079e84fe134ea664c9871fb138903d0cb310e1b6bca81f94a451",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-panxuc-uur-v0.1.7/uur-0.1.7-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-panxuc-uur-v0.1.7"
+        },
+        {
+          "id": "d412538f5251d8785a8e91faf4a8bbd652ebd5b46f04432d011967a8bb1ae49c",
+          "filename": "uur_0.1.7_amd64.deb",
+          "original_filename": "uur_0.1.7_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.7",
+          "size_bytes": 3050856,
+          "sha256": "d412538f5251d8785a8e91faf4a8bbd652ebd5b46f04432d011967a8bb1ae49c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-panxuc-uur-v0.1.7/uur_0.1.7_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-panxuc-uur-v0.1.7"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
