@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:16:22.360302+00:00",
+  "generated_at": "2026-11-30T19:17:45.842768+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -89881,6 +89881,74 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "narcissus-tazetta-livewallpaper",
+      "slug": "narcissus-tazetta-livewallpaper",
+      "name": "LiveWallpaper",
+      "summary": "A live wallpaper app for macOS.",
+      "description": "A live wallpaper app for macOS.",
+      "translations": {
+        "en": {
+          "summary": "A live wallpaper app for macOS.",
+          "description": "A live wallpaper app for macOS."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Narcissus-tazetta/LiveWallpaper/main/site/static/icon.png",
+      "repository_url": "https://github.com/Narcissus-tazetta/LiveWallpaper",
+      "github_repo_id": "1168159829",
+      "source_updated_at": "2026-11-19T00:58:07Z",
+      "homepage_url": null,
+      "owner": "Narcissus-tazetta",
+      "default_branch": "main",
+      "source_commit_sha": "9a510d7d14860e2fb80da7705d4f5c970add293e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Praosn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "live-wallpaper",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "swiftui",
+        "wallpaper-switcher"
+      ],
+      "latest_version": "v1.5.2",
+      "release_url": "https://github.com/Narcissus-tazetta/LiveWallpaper/releases/tag/v1.5.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-narcissus-tazetta-livewallpaper-v1.5.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-narcissus-tazetta-livewallpaper-v1.5.2/THIRD-PARTY-NOTICE-narcissus-tazetta-livewallpaper.txt",
+      "artifacts": [
+        {
+          "id": "ebf0db07acba4baa6c409305741ee07fffedc39d7b1d5ef42880b0375a88d9ea",
+          "filename": "LiveWallpaper-macos-v1.5.2.dmg",
+          "original_filename": "LiveWallpaper-macos-v1.5.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5.2",
+          "size_bytes": 19979428,
+          "sha256": "ebf0db07acba4baa6c409305741ee07fffedc39d7b1d5ef42880b0375a88d9ea",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-narcissus-tazetta-livewallpaper-v1.5.2/LiveWallpaper-macos-v1.5.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-narcissus-tazetta-livewallpaper-v1.5.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
