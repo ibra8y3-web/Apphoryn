@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:59:51.984505+00:00",
+  "generated_at": "2026-11-30T00:00:15.698379+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -131750,6 +131750,128 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "aranor01-sc",
+      "slug": "aranor01-sc",
+      "name": "sc",
+      "summary": "Sunset Commander, a TUI file manager for linux",
+      "description": "Sunset Commander, a TUI file manager for linux",
+      "translations": {
+        "en": {
+          "summary": "Sunset Commander, a TUI file manager for linux",
+          "description": "Sunset Commander, a TUI file manager for linux"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/38322408?v=4",
+      "repository_url": "https://github.com/aranor01/sc",
+      "github_repo_id": "1276659351",
+      "source_updated_at": "2026-11-07T21:42:17Z",
+      "homepage_url": null,
+      "owner": "aranor01",
+      "default_branch": "main",
+      "source_commit_sha": "36a7c45bc8c9d305b0120174e8ad4b4e1d74c487",
+      "license_text": "MIT License\n\nCopyright (c) 2026 aranor01\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "cli",
+        "dual-panel",
+        "file-manager",
+        "filemanager",
+        "linux-app",
+        "ratatui",
+        "rust-lang",
+        "terminal-app",
+        "tui"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/aranor01/sc/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aranor01-sc-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aranor01-sc-v0.2.0/THIRD-PARTY-NOTICE-aranor01-sc.txt",
+      "artifacts": [
+        {
+          "id": "2b702a0c2daaaa69defddb86f0718487c21cc124b66bc9389921bcb2ec705633",
+          "filename": "scd-x86_64-unknown-linux-gnu.deb",
+          "original_filename": "scd-x86_64-unknown-linux-gnu.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 1178624,
+          "sha256": "2b702a0c2daaaa69defddb86f0718487c21cc124b66bc9389921bcb2ec705633",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aranor01-sc-v0.2.0/scd-x86_64-unknown-linux-gnu.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aranor01-sc-v0.2.0"
+        },
+        {
+          "id": "ac9e5443fc3722073321a7d6704447707943aac32e453ecf424eef65dc49fe7e",
+          "filename": "scd-x86_64-unknown-linux-gnu.rpm",
+          "original_filename": "scd-x86_64-unknown-linux-gnu.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 1437173,
+          "sha256": "ac9e5443fc3722073321a7d6704447707943aac32e453ecf424eef65dc49fe7e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aranor01-sc-v0.2.0/scd-x86_64-unknown-linux-gnu.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aranor01-sc-v0.2.0"
+        },
+        {
+          "id": "2275f8a6c402b11efda1c6e5ba1ff6f5f1b613433256d018b5713df21d36dbd8",
+          "filename": "scd-x86_64-unknown-linux-musl.deb",
+          "original_filename": "scd-x86_64-unknown-linux-musl.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 1233016,
+          "sha256": "2275f8a6c402b11efda1c6e5ba1ff6f5f1b613433256d018b5713df21d36dbd8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aranor01-sc-v0.2.0/scd-x86_64-unknown-linux-musl.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aranor01-sc-v0.2.0"
+        },
+        {
+          "id": "66641fb4959e1ec413a46026dd671fb1814f12e65de66b85be6b4a623e0607e2",
+          "filename": "scd-x86_64-unknown-linux-musl.rpm",
+          "original_filename": "scd-x86_64-unknown-linux-musl.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 1529012,
+          "sha256": "66641fb4959e1ec413a46026dd671fb1814f12e65de66b85be6b4a623e0607e2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aranor01-sc-v0.2.0/scd-x86_64-unknown-linux-musl.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aranor01-sc-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
