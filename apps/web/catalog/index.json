@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:06:17.628293+00:00",
+  "generated_at": "2026-11-30T03:06:34.168632+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -145747,6 +145747,49 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "maik4-0-serverdash",
+      "slug": "maik4-0-serverdash",
+      "artifacts": [],
+      "name": "serverdash",
+      "summary": "Open-source other project maintained by Maik4-0.",
+      "description": "Open-source other project maintained by Maik4-0.",
+      "translations": {
+        "en": {
+          "summary": "Open-source other project maintained by Maik4-0.",
+          "description": "Open-source other project maintained by Maik4-0."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/229093557?v=4",
+      "repository_url": "https://github.com/Maik4-0/serverdash",
+      "github_repo_id": "1196176472",
+      "source_updated_at": "2026-04-13T07:39:11Z",
+      "homepage_url": null,
+      "owner": "Maik4-0",
+      "default_branch": "master",
+      "source_commit_sha": "fafbdfbe56ca307a419d424288645746d7c64ee7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Maik4-0\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "linux",
+        "linux-app",
+        "linux-mint"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "abrarabe-sheaf",
