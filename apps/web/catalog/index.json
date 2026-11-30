@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:13:44.958898+00:00",
+  "generated_at": "2026-11-30T01:14:04.405302+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -7665,6 +7665,65 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-asuraace-ambit-v0.17.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-asuraace-ambit-v0.17.0/THIRD-PARTY-NOTICE-asuraace-ambit.txt"
+    },
+    {
+      "id": "luxs-code-amd-gpu-monitor",
+      "slug": "luxs-code-amd-gpu-monitor",
+      "artifacts": [],
+      "name": "amd_gpu_monitor",
+      "summary": "A Linux command-line tool for monitoring AMD GPU VRAM usage and identifying the programs using it.",
+      "description": "A Linux command-line tool for monitoring AMD GPU VRAM usage and identifying the programs using it.",
+      "translations": {
+        "en": {
+          "summary": "A Linux command-line tool for monitoring AMD GPU VRAM usage and identifying the programs using it.",
+          "description": "A Linux command-line tool for monitoring AMD GPU VRAM usage and identifying the programs using it."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/106543667?v=4",
+      "repository_url": "https://github.com/luxs-code/amd_gpu_monitor",
+      "github_repo_id": "1424620379",
+      "source_updated_at": "2026-10-25T11:59:24Z",
+      "homepage_url": "https://mycoding.uk/a/amd_gpu_monitor.html",
+      "owner": "luxs-code",
+      "default_branch": "main",
+      "source_commit_sha": "f037769b156557ff68bd394b20c5b6837bc74b08",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Luxs\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "amd-gpu",
+        "amd-gpu-monitoring",
+        "amd-gpu-utils",
+        "amd-gpus",
+        "command-line-tool",
+        "command-line-tools",
+        "gpu-monitoring",
+        "linux",
+        "linux-app",
+        "python",
+        "python-script",
+        "python3",
+        "system-monitoring",
+        "system-monitoring-app",
+        "system-monitoring-tool",
+        "system-monitoring-tools",
+        "vram",
+        "vram-monitor",
+        "vram-monitoring"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "e-zequiel-analecta",
