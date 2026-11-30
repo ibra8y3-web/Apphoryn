@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:36:51.648107+00:00",
+  "generated_at": "2026-11-30T00:41:47.150935+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -28489,6 +28489,74 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "rimseg-cirrust",
+      "slug": "rimseg-cirrust",
+      "name": "cirrust",
+      "summary": "Unofficial Linux desktop client for Nextcloud/OwnCloud-compatible WebDAV, CalDAV and CardDAV servers, with file sync, media playback, calendars and contacts. Built with Tauri v2 and Vue 3.",
+      "description": "Cirrust is an unofficial Linux desktop client for Nextcloud, OwnCloud and other WebDAV/CalDAV/CardDAV-compatible servers. Built with Tauri v2 and Vue 3 with a Rust backend, it runs on any desktop environment via freedesktop interfaces (tray, keyring, notifications).\n\nFeatures: WebDAV file manager (upload, search, folders, rename/move, bulk delete); previews for images, video, PDFs and text; public share links; two-way folder sync with progress, speed and activity feed, pause/resume, ignore patterns and conflict resolution; trash bin; two-way CalDAV calendars (agenda/month views); two-way CardDAV contacts with lossless vCard editing; inline audio playback; notifications; autostart; light/dark/system themes. Optional panel widgets for KDE Plasma 6, GNOME and Cinnamon.\n\nDistribution: AppImage (bundled WebKitGTK/GStreamer codecs, glibc 2.41+), Flatpak, or native source build (npm install && npm run tauri build in app/). No .deb/.rpm. Not affiliated with Nextcloud GmbH or KDE e.V.",
+      "translations": {
+        "en": "Unofficial Linux desktop client for Nextcloud/OwnCloud-compatible WebDAV, CalDAV and CardDAV servers, with file sync, media playback, calendars and contacts. Built with Tauri v2 and Vue 3.",
+        "ar": "عميل غير رسمي لسطح مكتب لينكس لخوادم Nextcloud وOwnCloud المتوافقة مع WebDAV وCalDAV وCardDAV، مع مزامنة الملفات وتشغيل الوسائط والتقويمات وجهات الاتصال. مبني باستخدام Tauri v2 وVue 3."
+      },
+      "description_translations": {
+        "en": "Cirrust is an unofficial Linux desktop client for Nextcloud, OwnCloud and other WebDAV/CalDAV/CardDAV-compatible servers. Built with Tauri v2 and Vue 3 with a Rust backend, it runs on any desktop environment via freedesktop interfaces (tray, keyring, notifications).\n\nFeatures: WebDAV file manager (upload, search, folders, rename/move, bulk delete); previews for images, video, PDFs and text; public share links; two-way folder sync with progress, speed and activity feed, pause/resume, ignore patterns and conflict resolution; trash bin; two-way CalDAV calendars (agenda/month views); two-way CardDAV contacts with lossless vCard editing; inline audio playback; notifications; autostart; light/dark/system themes. Optional panel widgets for KDE Plasma 6, GNOME and Cinnamon.\n\nDistribution: AppImage (bundled WebKitGTK/GStreamer codecs, glibc 2.41+), Flatpak, or native source build (npm install && npm run tauri build in app/). No .deb/.rpm. Not affiliated with Nextcloud GmbH or KDE e.V.",
+        "ar": "سيرست (Cirrust) عميل غير رسمي لسطح مكتب لينكس لخوادم Nextcloud وOwnCloud وغيرها من الخوادم المتوافقة مع WebDAV وCalDAV وCardDAV. مبني باستخدام Tauri v2 وVue 3 مع خلفية مكتوبة بلغة Rust، ويعمل على أي بيئة سطح مكتب عبر واجهات freedesktop القياسية (صينية النظام، وخزنة المفاتيح، والإشعارات).\n\nالميزات: مدير ملفات عبر WebDAV (رفع، بحث، إنشاء مجلدات، إعادة تسمية/نقل، حذف جماعي)؛ معاينة الصور والفيديو وPDF والنصوص؛ روابط مشاركة عامة؛ مزامنة مجلدات ثنائية الاتجاه مع عرض التقدم والسرعة وسجل النشاط، والإيقاف والاستئناف، وأنماط التجاهل، وحل التعارضات؛ سلة المحذوفات؛ مزامنة تقويمات CalDAV ثنائية الاتجاه (عرض الأجندة والشهر)؛ مزامنة جهات اتصال CardDAV ثنائية الاتجاه مع تحرير vCard دون فقدان البيانات؛ تشغيل صوتي داخل التطبيق؛ إشعارات؛ بدء تلقائي عند تسجيل الدخول؛ سمات فاتحة وداكنة وحسب النظام. تتوفر أدوات لوحة اختيارية لـ KDE Plasma 6 وGNOME وCinnamon.\n\nالتوزيع: AppImage (يتضمن شيفرات WebKitGTK وGStreamer، ويتطلب glibc 2.41 أو أحدث)، وFlatpak، أو بناء أصلي من المصدر (npm install && npm run tauri build داخل app/). لا تتوفر حزم ‎.deb‎ أو ‎.rpm‎. المشروع غير تابع لشركة Nextcloud GmbH أو KDE e.V."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/rimseg/cirrust/main/app/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/rimseg/cirrust",
+      "github_repo_id": "1309775680",
+      "source_updated_at": "2026-11-08T18:23:28Z",
+      "homepage_url": "https://cirrust.rimsg.com/",
+      "owner": "rimseg",
+      "default_branch": "main",
+      "source_commit_sha": "2df483ef2c2d3d993b8ed361b04145dc9f186cb5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Cirrust contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user Linux desktop application (Tauri v2 + Vue 3 frontend, Rust backend) distributed as AppImage/Flatpak or built from source; the README documents a supported native build path (npm install && npm run tauri build) with prerequisites, so build_recommended is true. It is not a library, framework or service; the 'developer' category in the supplied metadata reflects repository tagging",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "gnome",
+        "kde-plasma",
+        "linux-app",
+        "nextcloud-client",
+        "owncloud-client"
+      ],
+      "latest_version": "v0.2.2",
+      "release_url": "https://github.com/rimseg/cirrust/releases/tag/v0.2.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rimseg-cirrust-v0.2.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rimseg-cirrust-v0.2.2/THIRD-PARTY-NOTICE-rimseg-cirrust.txt",
+      "artifacts": [
+        {
+          "id": "6a62f681c6755c8765024411ec21647d0e8e9e1287ab073d561a3d3207809ac5",
+          "filename": "Cirrust_0.2.2_amd64.AppImage",
+          "original_filename": "Cirrust_0.2.2_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.2",
+          "size_bytes": 195066360,
+          "sha256": "6a62f681c6755c8765024411ec21647d0e8e9e1287ab073d561a3d3207809ac5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rimseg-cirrust-v0.2.2/Cirrust_0.2.2_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rimseg-cirrust-v0.2.2"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
