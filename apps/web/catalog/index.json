@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:02:24.367174+00:00",
+  "generated_at": "2026-11-30T18:02:50.331157+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -101760,6 +101760,76 @@
       "release_url": "https://github.com/hobbyworker/MINIKeyboardLinux/releases/tag/linux/v1.2.7",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "mellamocarl-minikeys",
+      "slug": "mellamocarl-minikeys",
+      "name": "MiniKeys",
+      "summary": "Native macOS app to set up 3-key + knob USB macropads (CH57x, USB 1189:8890): shortcuts, media keys, layers and RGB, without the vendor's Windows tool",
+      "description": "Native macOS app to set up 3-key + knob USB macropads (CH57x, USB 1189:8890): shortcuts, media keys, layers and RGB, without the vendor's Windows tool",
+      "translations": {
+        "en": {
+          "summary": "Native macOS app to set up 3-key + knob USB macropads (CH57x, USB 1189:8890): shortcuts, media keys, layers and RGB, without the vendor's Windows tool",
+          "description": "Native macOS app to set up 3-key + knob USB macropads (CH57x, USB 1189:8890): shortcuts, media keys, layers and RGB, without the vendor's Windows tool"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/MeLlamoCarl/MiniKeys/main/Design/MiniKeys%20Icon%20256.png",
+      "repository_url": "https://github.com/MeLlamoCarl/MiniKeys",
+      "github_repo_id": "1440363200",
+      "source_updated_at": "2026-11-25T02:23:33Z",
+      "homepage_url": null,
+      "owner": "MeLlamoCarl",
+      "default_branch": "main",
+      "source_commit_sha": "060ff4a6a5f9a3c0156a5b43033743a6cb87b8e4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MeLlamoCarl\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "ch57x",
+        "keyboard",
+        "macos",
+        "macos-app",
+        "macropad",
+        "swift",
+        "swiftui",
+        "usb-hid"
+      ],
+      "latest_version": "v1.1.2",
+      "release_url": "https://github.com/MeLlamoCarl/MiniKeys/releases/tag/v1.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mellamocarl-minikeys-v1.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mellamocarl-minikeys-v1.1.2/THIRD-PARTY-NOTICE-mellamocarl-minikeys.txt",
+      "artifacts": [
+        {
+          "id": "fcd6fef64952cdacebd0dcfe9bb706cadc31e80003187ec243ddc5a52986fcd0",
+          "filename": "MiniKeys-1.1.2.dmg",
+          "original_filename": "MiniKeys-1.1.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.1.2",
+          "size_bytes": 9204018,
+          "sha256": "fcd6fef64952cdacebd0dcfe9bb706cadc31e80003187ec243ddc5a52986fcd0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mellamocarl-minikeys-v1.1.2/MiniKeys-1.1.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mellamocarl-minikeys-v1.1.2"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "minimagick-minimagick",
