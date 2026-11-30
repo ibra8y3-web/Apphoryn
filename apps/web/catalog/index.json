@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:55:16.360552+00:00",
+  "generated_at": "2026-11-30T02:55:53.753534+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -13984,6 +13984,54 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "loonystarzz-archbox",
+      "slug": "loonystarzz-archbox",
+      "artifacts": [],
+      "name": "archbox",
+      "summary": "simple way to install dockers and manage dockers of different distros and different architectures",
+      "description": "simple way to install dockers and manage dockers of different distros and different architectures",
+      "translations": {
+        "en": {
+          "summary": "simple way to install dockers and manage dockers of different distros and different architectures",
+          "description": "simple way to install dockers and manage dockers of different distros and different architectures"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/118075407?v=4",
+      "repository_url": "https://github.com/loonystarzz/archbox",
+      "github_repo_id": "1248818442",
+      "source_updated_at": "2026-05-25T05:13:17Z",
+      "homepage_url": null,
+      "owner": "loonystarzz",
+      "default_branch": "main",
+      "source_commit_sha": "1f38f6bf04ac3d8f941e6ed79d1949b2174326f9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 loony\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and\nassociated documentation files (the \"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial\nportions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO\nEVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE\nUSE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "container",
+        "containers",
+        "docker",
+        "helper",
+        "linux",
+        "linux-app",
+        "tool",
+        "tools"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "aolarian-archivatore",
