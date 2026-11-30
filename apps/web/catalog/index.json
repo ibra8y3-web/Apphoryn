@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:04:34.785005+00:00",
+  "generated_at": "2026-11-30T19:05:07.776907+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -132334,6 +132334,81 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "valtteriluomapareto-photo-export",
+      "slug": "valtteriluomapareto-photo-export",
+      "name": "photo-export",
+      "summary": "Export iCloud photos to local storage",
+      "description": "Export iCloud photos to local storage",
+      "translations": {
+        "en": {
+          "summary": "Export iCloud photos to local storage",
+          "description": "Export iCloud photos to local storage"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/valtteriluomapareto/photo-export/main/design/app-icon-master.jpeg",
+      "repository_url": "https://github.com/valtteriluomapareto/photo-export",
+      "github_repo_id": "1046251540",
+      "source_updated_at": "2026-11-29T22:29:14Z",
+      "homepage_url": "https://valtteriluomapareto.github.io/photo-export/",
+      "owner": "valtteriluomapareto",
+      "default_branch": "main",
+      "source_commit_sha": "036835d0d9a38bcd8199aa7d16a69f71bd8bf27d",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Valtteri Luoma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "apple-photos",
+        "apple-photos-export",
+        "backup",
+        "export",
+        "icloud",
+        "icloud-photos",
+        "macos",
+        "macos-app",
+        "photo-backup",
+        "photokit",
+        "photos",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.6.6",
+      "release_url": "https://github.com/valtteriluomapareto/photo-export/releases/tag/v1.6.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valtteriluomapareto-photo-export-v1.6.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valtteriluomapareto-photo-export-v1.6.6/THIRD-PARTY-NOTICE-valtteriluomapareto-photo-export.txt",
+      "artifacts": [
+        {
+          "id": "35fbecb96578c9441cc566638706fd24cc5d625d8af932f5ff6a75c804873e11",
+          "filename": "PhotoExport-1.6.6-universal.dmg",
+          "original_filename": "PhotoExport-1.6.6-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v1.6.6",
+          "size_bytes": 14149557,
+          "sha256": "35fbecb96578c9441cc566638706fd24cc5d625d8af932f5ff6a75c804873e11",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valtteriluomapareto-photo-export-v1.6.6/PhotoExport-1.6.6-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valtteriluomapareto-photo-export-v1.6.6"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
