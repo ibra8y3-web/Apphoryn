@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:56:35.804550+00:00",
+  "generated_at": "2026-11-30T19:04:34.785005+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -144226,6 +144226,88 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "dk-custom-rasklad-macos",
+      "slug": "dk-custom-rasklad-macos",
+      "name": "Rasklad-MacOS",
+      "summary": "Punto Switcher alternative for macOS: auto-switches RU/EN keyboard layout, fixes text typed in the wrong layout, typos and Caps Lock. Аналог Punto Switcher для Mac — автопереключение раскладки клавиатуры.",
+      "description": "Punto Switcher alternative for macOS: auto-switches RU/EN keyboard layout, fixes text typed in the wrong layout, typos and Caps Lock. Аналог Punto Switcher для Mac — автопереключение раскладки клавиатуры.",
+      "translations": {
+        "en": {
+          "summary": "Punto Switcher alternative for macOS: auto-switches RU/EN keyboard layout, fixes text typed in the wrong layout, typos and Caps Lock. Аналог Punto Switcher для Mac — автопереключение раскладки клавиатуры.",
+          "description": "Punto Switcher alternative for macOS: auto-switches RU/EN keyboard layout, fixes text typed in the wrong layout, typos and Caps Lock. Аналог Punto Switcher для Mac — автопереключение раскладки клавиатуры."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/340550454?v=4",
+      "repository_url": "https://github.com/DK-custom/Rasklad-MacOS",
+      "github_repo_id": "1428721267",
+      "source_updated_at": "2026-10-23T15:20:12Z",
+      "homepage_url": "https://dk-custom.github.io/Rasklad-MacOS/",
+      "owner": "DK-custom",
+      "default_branch": "main",
+      "source_commit_sha": "48e66d427265d8bc19594036d3bc3d7dd6289b57",
+      "license_text": "MIT License\n\nCopyright (c) 2026 DK\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "auto-switch",
+        "autocorrect",
+        "caps-lock",
+        "caramba-switcher",
+        "input-source",
+        "keyboard",
+        "keyboard-layout",
+        "keyboard-layout-switcher",
+        "layout-switcher",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "productivity",
+        "punto-switcher",
+        "punto-switcher-alternative",
+        "russian",
+        "russian-keyboard",
+        "swift",
+        "typo-correction",
+        "wrong-layout"
+      ],
+      "latest_version": "v1.9.7",
+      "release_url": "https://github.com/DK-custom/Rasklad-MacOS/releases/tag/v1.9.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dk-custom-rasklad-macos-v1.9.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dk-custom-rasklad-macos-v1.9.7/THIRD-PARTY-NOTICE-dk-custom-rasklad-macos.txt",
+      "artifacts": [
+        {
+          "id": "607502321b07e295b2bdea4ce5443f74a2d09789ca178e6e6b621fb5c18722e9",
+          "filename": "Rasklad.dmg",
+          "original_filename": "Rasklad.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.9.7",
+          "size_bytes": 8266507,
+          "sha256": "607502321b07e295b2bdea4ce5443f74a2d09789ca178e6e6b621fb5c18722e9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dk-custom-rasklad-macos-v1.9.7/Rasklad.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dk-custom-rasklad-macos-v1.9.7"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
