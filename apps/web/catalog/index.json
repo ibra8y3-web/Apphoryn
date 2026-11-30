@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:21:07.759037+00:00",
+  "generated_at": "2026-11-30T00:21:28.858691+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -89551,6 +89551,57 @@
       "topics": [],
       "latest_version": "v5.4.0",
       "release_url": "https://github.com/minimagick/minimagick/releases/tag/v5.4.0",
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "pszemraj-minimalist-list",
+      "slug": "pszemraj-minimalist-list",
+      "artifacts": [],
+      "name": "minimalist-list",
+      "summary": "Minimalist List is a local-first native desktop to-do app for Linux, macOS, and Windows, built in Rust with egui/eframe.",
+      "description": "Minimalist List is a native desktop task list for Linux, macOS, and Windows. It organizes tasks into lists with checklists and notes, supports capturing from other apps, and lets users search active tasks or History. It runs locally without an account or hosted service. The project is built with Rust, egui, and eframe. The README documents building from source with cargo run, platform installers, and verification with cargo test --locked. It requires Rust 1.95+ and platform build dependencies. Documentation covers tasks, subtasks, context, search, history, appearance, keyboard and global shortcuts, JSON storage and syncing, and development checks.",
+      "translations": {
+        "en": "Minimalist List is a local-first native desktop to-do app for Linux, macOS, and Windows, built in Rust with egui/eframe.",
+        "ar": "‏Minimalist List تطبيق مهام مكتبي أصلي يعمل محليًا لأنظمة Linux وmacOS وWindows، مكتوب بلغة Rust باستخدام egui/eframe."
+      },
+      "description_translations": {
+        "en": "Minimalist List is a native desktop task list for Linux, macOS, and Windows. It organizes tasks into lists with checklists and notes, supports capturing from other apps, and lets users search active tasks or History. It runs locally without an account or hosted service. The project is built with Rust, egui, and eframe. The README documents building from source with cargo run, platform installers, and verification with cargo test --locked. It requires Rust 1.95+ and platform build dependencies. Documentation covers tasks, subtasks, context, search, history, appearance, keyboard and global shortcuts, JSON storage and syncing, and development checks.",
+        "ar": "‏Minimalist List تطبيق قائمة مهام مكتبي أصلي لأنظمة Linux وmacOS وWindows. ينظّم المهام في قوائم مع قوائم تحقق وملاحظات، ويدعم الالتقاط من تطبيقات أخرى، ويتيح البحث في المهام النشطة أو السجل. يعمل محليًا دون حساب أو خدمة مستضافة. بُني المشروع بلغة Rust وباستخدام egui وeframe. توثّق ملفات README البناء من المصدر عبر cargo run، ومثبّتات المنصات، والتحقق عبر cargo test --locked. يتطلب Rust 1.95+ وتبعيات بناء خاصة بكل منصة. وتغطي الوثائق المهام والمهام الفرعية والسياق والبحث والسجل والمظهر واختصارات لوحة المفاتيح والاختصارات العامة وتخزين JSON ومزامنته وفحوصات التطوير."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/74869040?v=4",
+      "repository_url": "https://github.com/pszemraj/minimalist-list",
+      "github_repo_id": "1305495684",
+      "source_updated_at": "2026-11-11T02:27:09Z",
+      "homepage_url": null,
+      "owner": "pszemraj",
+      "default_branch": "main",
+      "source_commit_sha": "d3c1e2d1490b0e654cec4648cf636661ec2a2885",
+      "license_text": "MIT License\n\nCopyright (c) 2026\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone native desktop task-list application with documented Rust/cargo build and platform installer scripts.",
+      "category": "productivity",
+      "topics": [
+        "eframe",
+        "egui",
+        "linux-app",
+        "local-first",
+        "offline-first",
+        "rust",
+        "task-manager",
+        "todo",
+        "todo-app",
+        "todo-list"
+      ],
+      "latest_version": "v0.4.2",
+      "release_url": "https://github.com/pszemraj/minimalist-list/releases/tag/v0.4.2",
       "platforms": [],
       "project_status": "source_available"
     },
