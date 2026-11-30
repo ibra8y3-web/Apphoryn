@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T16:43:51.684098+00:00",
+  "generated_at": "2026-11-30T16:53:02.979493+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -93582,6 +93582,78 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sorcrr-macrazer-v0.11.0/MacRazer-0.11.0.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sorcrr-macrazer-v0.11.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "zlichtman-macspaces",
+      "slug": "zlichtman-macspaces",
+      "name": "MacSpaces",
+      "summary": "Free, open-source notch workspace for macOS 13+: music and synced lyrics, widgets, clipboard history, files and coding agents.",
+      "description": "Free, open-source notch workspace for macOS 13+: music and synced lyrics, widgets, clipboard history, files and coding agents.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source notch workspace for macOS 13+: music and synced lyrics, widgets, clipboard history, files and coding agents.",
+          "description": "Free, open-source notch workspace for macOS 13+: music and synced lyrics, widgets, clipboard history, files and coding agents."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/zlichtman/MacSpaces/main/Demos/icon.png",
+      "repository_url": "https://github.com/zlichtman/MacSpaces",
+      "github_repo_id": "1418046759",
+      "source_updated_at": "2026-11-10T06:25:43Z",
+      "homepage_url": "https://zlichtman.com/macspaces",
+      "owner": "zlichtman",
+      "default_branch": "main",
+      "source_commit_sha": "33f41246e2f1aaf31e421a95fee19099f102a535",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MacSpaces contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "clipboard-manager",
+        "dynamic-island",
+        "lyrics",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "notch",
+        "productivity",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v4.35",
+      "release_url": "https://github.com/zlichtman/MacSpaces/releases/tag/v4.35",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zlichtman-macspaces-v4.35",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zlichtman-macspaces-v4.35/THIRD-PARTY-NOTICE-zlichtman-macspaces.txt",
+      "artifacts": [
+        {
+          "id": "acd33819cd06db1732577495a6c726357bc48b8cae64dd0413a3c7e50716d2ff",
+          "filename": "MacSpaces.dmg",
+          "original_filename": "MacSpaces.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v4.35",
+          "size_bytes": 42120452,
+          "sha256": "acd33819cd06db1732577495a6c726357bc48b8cae64dd0413a3c7e50716d2ff",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zlichtman-macspaces-v4.35/MacSpaces.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zlichtman-macspaces-v4.35"
         }
       ],
       "platforms": [
