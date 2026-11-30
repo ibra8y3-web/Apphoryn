@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:34:48.162257+00:00",
+  "generated_at": "2026-11-30T03:35:13.314910+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -57855,6 +57855,75 @@
       ],
       "platforms": [
         "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "dionelvalera-gemini-desktop",
+      "slug": "dionelvalera-gemini-desktop",
+      "name": "Gemini-Desktop",
+      "summary": "Un cliente de escritorio ligero para la IA de Google, \"Gemini\", creado con Electron.",
+      "description": "Un cliente de escritorio ligero para la IA de Google, \"Gemini\", creado con Electron.",
+      "translations": {
+        "en": {
+          "summary": "Un cliente de escritorio ligero para la IA de Google, \"Gemini\", creado con Electron.",
+          "description": "Un cliente de escritorio ligero para la IA de Google, \"Gemini\", creado con Electron."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/DionelValera/Gemini-Desktop/main/icon.png",
+      "repository_url": "https://github.com/DionelValera/Gemini-Desktop",
+      "github_repo_id": "1065576370",
+      "source_updated_at": "2026-01-29T20:08:06Z",
+      "homepage_url": "https://github.com/DionelValera/Gemini-Desktop/releases/download/stable-release/Gemini.Setup.1.0.exe",
+      "owner": "DionelValera",
+      "default_branch": "main",
+      "source_commit_sha": "3da93c0f3c448ded47a84160ff963885dbb38f90",
+      "license_text": "MIT License\n\nCopyright (c) {2025} Dionel Valera\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "electron",
+        "gemini-ai",
+        "google-gemini",
+        "javascript",
+        "linux-app",
+        "windows-app"
+      ],
+      "latest_version": "stable-release",
+      "release_url": "https://github.com/DionelValera/Gemini-Desktop/releases/tag/stable-release",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dionelvalera-gemini-desktop-stable-release",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dionelvalera-gemini-desktop-stable-release/THIRD-PARTY-NOTICE-dionelvalera-gemini-desktop.txt",
+      "artifacts": [
+        {
+          "id": "6b07e05bf9e3148e1104bcb0130cfc90a1d429dc5f1f16f754b6981d3515fe98",
+          "filename": "Gemini.Setup.1.0.exe",
+          "original_filename": "Gemini.Setup.1.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "stable-release",
+          "size_bytes": 89081633,
+          "sha256": "6b07e05bf9e3148e1104bcb0130cfc90a1d429dc5f1f16f754b6981d3515fe98",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dionelvalera-gemini-desktop-stable-release/Gemini.Setup.1.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dionelvalera-gemini-desktop-stable-release"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
