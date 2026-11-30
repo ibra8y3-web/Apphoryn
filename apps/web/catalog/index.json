@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:17:45.842768+00:00",
+  "generated_at": "2026-11-30T19:18:08.976119+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -46067,6 +46067,52 @@
       "platforms": [
         "windows"
       ]
+    },
+    {
+      "id": "wsmonty-easy-backgrounds",
+      "slug": "wsmonty-easy-backgrounds",
+      "artifacts": [],
+      "name": "easy-backgrounds",
+      "summary": "Pull and set wallpaper on a schedule from sub-reddits on Mac.",
+      "description": "Pull and set wallpaper on a schedule from sub-reddits on Mac.",
+      "translations": {
+        "en": {
+          "summary": "Pull and set wallpaper on a schedule from sub-reddits on Mac.",
+          "description": "Pull and set wallpaper on a schedule from sub-reddits on Mac."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/60962673?v=4",
+      "repository_url": "https://github.com/WsMonty/easy-backgrounds",
+      "github_repo_id": "1425447877",
+      "source_updated_at": "2026-11-24T14:09:16Z",
+      "homepage_url": null,
+      "owner": "WsMonty",
+      "default_branch": "main",
+      "source_commit_sha": "f198a8cb9c93b90d299a9d3534187fb32532e7dc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 WsMonty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "mac",
+        "macos",
+        "macos-app",
+        "wallpaper-customization",
+        "wallpaper-switcher",
+        "wallpaper-theme"
+      ],
+      "latest_version": "v2.0",
+      "release_url": "https://github.com/WsMonty/easy-backgrounds/releases/tag/v2.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "ravibh5522-easyide",
