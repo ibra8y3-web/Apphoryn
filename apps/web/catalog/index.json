@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:30:21.306877+00:00",
+  "generated_at": "2026-11-30T03:34:48.162257+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -53946,6 +53946,92 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "nightwalkax-floating-cheatsheets",
+      "slug": "nightwalkax-floating-cheatsheets",
+      "name": "floating_cheatsheets",
+      "summary": "A multi-platform Floating CheatSheet for students, scientists and programmers!",
+      "description": "A multi-platform Floating CheatSheet for students, scientists and programmers!",
+      "translations": {
+        "en": {
+          "summary": "A multi-platform Floating CheatSheet for students, scientists and programmers!",
+          "description": "A multi-platform Floating CheatSheet for students, scientists and programmers!"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/NightWalkAX/floating_cheatsheets/main/assets/icon.png",
+      "repository_url": "https://github.com/NightWalkAX/floating_cheatsheets",
+      "github_repo_id": "1063519459",
+      "source_updated_at": "2025-10-01T15:49:31Z",
+      "homepage_url": "https://nightwalkax.github.io/floating_cheatsheets/",
+      "owner": "NightWalkAX",
+      "default_branch": "main",
+      "source_commit_sha": "4d191b0f74baa095c870cfb7200586d61fa10497",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Floating CheatSheets\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "education",
+        "educational-software",
+        "linux-app",
+        "programming",
+        "science",
+        "windows"
+      ],
+      "latest_version": "v1.2.3",
+      "release_url": "https://github.com/NightWalkAX/floating_cheatsheets/releases/tag/v1.2.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nightwalkax-floating-cheatsheets-v1.2.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nightwalkax-floating-cheatsheets-v1.2.3/THIRD-PARTY-NOTICE-nightwalkax-floating-cheatsheets.txt",
+      "artifacts": [
+        {
+          "id": "e0ae9a5503e9d34d39352853627ddaa508e9471a278aaab1f860585b3056f65f",
+          "filename": "floating-cheatsheets-1.0.0-setup.exe",
+          "original_filename": "floating-cheatsheets-1.0.0-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.2.3",
+          "size_bytes": 10097562,
+          "sha256": "e0ae9a5503e9d34d39352853627ddaa508e9471a278aaab1f860585b3056f65f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nightwalkax-floating-cheatsheets-v1.2.3/floating-cheatsheets-1.0.0-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nightwalkax-floating-cheatsheets-v1.2.3"
+        },
+        {
+          "id": "8fdaa22881d287e515479a9cccc5c8fb7ef0251fa481ba0e04d19538511b47ed",
+          "filename": "floating-cheatsheets_1.1.0_all.deb",
+          "original_filename": "floating-cheatsheets_1.1.0_all.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v1.2.3",
+          "size_bytes": 181732,
+          "sha256": "8fdaa22881d287e515479a9cccc5c8fb7ef0251fa481ba0e04d19538511b47ed",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nightwalkax-floating-cheatsheets-v1.2.3/floating-cheatsheets_1.1.0_all.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nightwalkax-floating-cheatsheets-v1.2.3"
+        }
+      ],
+      "platforms": [
+        "linux",
         "windows"
       ]
     },
