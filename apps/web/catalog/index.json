@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:55:15.349732+00:00",
+  "generated_at": "2026-11-30T19:56:23.809901+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -74968,6 +74968,81 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "canberkys-ipscanner",
+      "slug": "canberkys-ipscanner",
+      "name": "iPScanner",
+      "summary": "Native macOS IPv4 network scanner with device discovery, port scanning, vendor lookup and snapshots. SwiftUI, Apple Silicon + Intel, signed in-app updates.",
+      "description": "Native macOS IPv4 network scanner with device discovery, port scanning, vendor lookup and snapshots. SwiftUI, Apple Silicon + Intel, signed in-app updates.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS IPv4 network scanner with device discovery, port scanning, vendor lookup and snapshots. SwiftUI, Apple Silicon + Intel, signed in-app updates.",
+          "description": "Native macOS IPv4 network scanner with device discovery, port scanning, vendor lookup and snapshots. SwiftUI, Apple Silicon + Intel, signed in-app updates."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/canberkys/iPScanner/main/iPScanner/Assets.xcassets/AppIcon.appiconset/icon_16.png",
+      "repository_url": "https://github.com/canberkys/iPScanner",
+      "github_repo_id": "1222276383",
+      "source_updated_at": "2026-11-24T13:03:50Z",
+      "homepage_url": "https://canberk.me/projects/ipscanner/",
+      "owner": "canberkys",
+      "default_branch": "main",
+      "source_commit_sha": "500cf7c76d3e7d8ada3d0bbc3a51c44eba0635bd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Canberk Kılıçarslan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "bonjour",
+        "ip-scanner",
+        "ipv4",
+        "macos",
+        "macos-app",
+        "mdns",
+        "network-discovery",
+        "network-scanner",
+        "network-tools",
+        "port-scanner",
+        "swift",
+        "swiftui",
+        "wake-on-lan"
+      ],
+      "latest_version": "v1.3.1",
+      "release_url": "https://github.com/canberkys/iPScanner/releases/tag/v1.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-canberkys-ipscanner-v1.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-canberkys-ipscanner-v1.3.1/THIRD-PARTY-NOTICE-canberkys-ipscanner.txt",
+      "artifacts": [
+        {
+          "id": "72757fda0def3bcf865b5c2c21d7b57839c9ccf9ba65b9d6673b32560fa642ec",
+          "filename": "iPScanner-v1.3.1.dmg",
+          "original_filename": "iPScanner-v1.3.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.3.1",
+          "size_bytes": 8269348,
+          "sha256": "72757fda0def3bcf865b5c2c21d7b57839c9ccf9ba65b9d6673b32560fa642ec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-canberkys-ipscanner-v1.3.1/iPScanner-v1.3.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-canberkys-ipscanner-v1.3.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
