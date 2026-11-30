@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:25:54.760153+00:00",
+  "generated_at": "2026-11-30T02:26:21.829772+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -156482,6 +156482,80 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "cavemantechandgamming-subtitle-muxer",
+      "slug": "cavemantechandgamming-subtitle-muxer",
+      "name": "Subtitle-Muxer",
+      "summary": "Desktop app that copies soft subtitle tracks between videos with FFmpeg stream copy—no re-encoding. Windows, Mac, and Linux.",
+      "description": "Desktop app that copies soft subtitle tracks between videos with FFmpeg stream copy—no re-encoding. Windows, Mac, and Linux.",
+      "translations": {
+        "en": {
+          "summary": "Desktop app that copies soft subtitle tracks between videos with FFmpeg stream copy—no re-encoding. Windows, Mac, and Linux.",
+          "description": "Desktop app that copies soft subtitle tracks between videos with FFmpeg stream copy—no re-encoding. Windows, Mac, and Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/CavemanTechandGamming/Subtitle-Muxer/main/assets/subtitle-muxer-icon-steampunk-256.png",
+      "repository_url": "https://github.com/CavemanTechandGamming/Subtitle-Muxer",
+      "github_repo_id": "1301072029",
+      "source_updated_at": "2026-09-10T01:31:09Z",
+      "homepage_url": null,
+      "owner": "CavemanTechandGamming",
+      "default_branch": "main",
+      "source_commit_sha": "e7d70113cf4b6827450f52214dc0c0d77d946a73",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Subtitle Muxer contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "ffmpeg",
+        "ffmpeg-wrapper",
+        "linux-app",
+        "macos-app",
+        "mkv",
+        "mp4",
+        "softsubs",
+        "stream-copy",
+        "subtitles",
+        "video-tools",
+        "windows"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/CavemanTechandGamming/Subtitle-Muxer/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cavemantechandgamming-subtitle-muxer-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cavemantechandgamming-subtitle-muxer-v0.2.0/THIRD-PARTY-NOTICE-cavemantechandgamming-subtitle-muxer.txt",
+      "artifacts": [
+        {
+          "id": "6ef5af6b6b2ed9c6bfc725f3beef0c66b79910d864a8b1e94960125de49832ad",
+          "filename": "SubtitleMuxer-0.2.0-windows-setup.exe",
+          "original_filename": "SubtitleMuxer-0.2.0-windows-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.2.0",
+          "size_bytes": 74611285,
+          "sha256": "6ef5af6b6b2ed9c6bfc725f3beef0c66b79910d864a8b1e94960125de49832ad",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cavemantechandgamming-subtitle-muxer-v0.2.0/SubtitleMuxer-0.2.0-windows-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cavemantechandgamming-subtitle-muxer-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
