@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:19:01.466439+00:00",
+  "generated_at": "2026-11-30T04:20:11.689152+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -146622,6 +146622,88 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "johanneshoppe-schnellbild",
+      "slug": "johanneshoppe-schnellbild",
+      "name": "schnellbild",
+      "summary": "A fast macOS image/video viewer: open a folder, thumbnails, full view, keyboard navigation.",
+      "description": "A fast macOS image/video viewer: open a folder, thumbnails, full view, keyboard navigation.",
+      "translations": {
+        "en": {
+          "summary": "A fast macOS image/video viewer: open a folder, thumbnails, full view, keyboard navigation.",
+          "description": "A fast macOS image/video viewer: open a folder, thumbnails, full view, keyboard navigation."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/JohannesHoppe/schnellbild/main/Resources/icon-256.png",
+      "repository_url": "https://github.com/JohannesHoppe/schnellbild",
+      "github_repo_id": "1273084683",
+      "source_updated_at": "2026-11-26T15:17:38Z",
+      "homepage_url": "https://schnellbild.haushoppe-its.de/",
+      "owner": "JohannesHoppe",
+      "default_branch": "main",
+      "source_commit_sha": "cf23e7e0900b36b4568d6a369e437b33715ff308",
+      "license_text": "MIT License\n\nCopyright (c) 2026 HAUS HOPPE - ITS (Johannes Hoppe)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "7z",
+        "apple-silicon",
+        "archive-viewer",
+        "cbz",
+        "comic-reader",
+        "dual-pane",
+        "image-viewer",
+        "macos",
+        "macos-app",
+        "mkv",
+        "photo-viewer",
+        "quicklook",
+        "rar",
+        "slsa",
+        "swift",
+        "swiftui",
+        "video-player",
+        "vlckit",
+        "webm",
+        "zip"
+      ],
+      "latest_version": "v0.13.5",
+      "release_url": "https://github.com/JohannesHoppe/schnellbild/releases/tag/v0.13.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-johanneshoppe-schnellbild-v0.13.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-johanneshoppe-schnellbild-v0.13.5/THIRD-PARTY-NOTICE-johanneshoppe-schnellbild.txt",
+      "artifacts": [
+        {
+          "id": "7deece356222a904a60ef0375be434304cdd8981cb122a127e8f8ed0651d00f8",
+          "filename": "Schnellbild.dmg",
+          "original_filename": "Schnellbild.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.13.5",
+          "size_bytes": 131308368,
+          "sha256": "7deece356222a904a60ef0375be434304cdd8981cb122a127e8f8ed0651d00f8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-johanneshoppe-schnellbild-v0.13.5/Schnellbild.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-johanneshoppe-schnellbild-v0.13.5"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
