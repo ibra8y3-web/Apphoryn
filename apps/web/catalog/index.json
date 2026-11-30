@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:23:45.456855+00:00",
+  "generated_at": "2026-11-30T01:24:08.357248+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56450,6 +56450,77 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "fatdarkness6-ghssh",
+      "slug": "fatdarkness6-ghssh",
+      "name": "ghssh",
+      "summary": "A CLI system to safely manage GitHub SSH keys, temporarily switch accounts, and restore your previous setup.",
+      "description": "A CLI system to safely manage GitHub SSH keys, temporarily switch accounts, and restore your previous setup.",
+      "translations": {
+        "en": {
+          "summary": "A CLI system to safely manage GitHub SSH keys, temporarily switch accounts, and restore your previous setup.",
+          "description": "A CLI system to safely manage GitHub SSH keys, temporarily switch accounts, and restore your previous setup."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/167010518?v=4",
+      "repository_url": "https://github.com/fatdarkness6/ghssh",
+      "github_repo_id": "1420527377",
+      "source_updated_at": "2026-10-22T12:02:02Z",
+      "homepage_url": null,
+      "owner": "fatdarkness6",
+      "default_branch": "main",
+      "source_commit_sha": "151362fdcf08bc535d9d8e3eb92a2a8099ba748c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ghssh contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "automation",
+        "github",
+        "github-config",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "linux-shell",
+        "powershell",
+        "windows"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/fatdarkness6/ghssh/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fatdarkness6-ghssh-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fatdarkness6-ghssh-v0.4.0/THIRD-PARTY-NOTICE-fatdarkness6-ghssh.txt",
+      "artifacts": [
+        {
+          "id": "5631c362eb30ba271f2b7217fcd0da1807071c8e7e7236de41f51fd57190af5f",
+          "filename": "ghssh-0.4.0-windows-x64-setup.exe",
+          "original_filename": "ghssh-0.4.0-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.4.0",
+          "size_bytes": 12405379,
+          "sha256": "5631c362eb30ba271f2b7217fcd0da1807071c8e7e7236de41f51fd57190af5f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fatdarkness6-ghssh-v0.4.0/ghssh-0.4.0-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fatdarkness6-ghssh-v0.4.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
