@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:49:04.427284+00:00",
+  "generated_at": "2026-11-30T02:53:35.106648+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -15476,6 +15476,56 @@
       ],
       "latest_version": "v1.2.0",
       "release_url": "https://github.com/OthmaneBlial/audio-capture/releases/tag/v1.2.0",
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "arka-bhowmik-audio-to-text",
+      "slug": "arka-bhowmik-audio-to-text",
+      "artifacts": [],
+      "name": "audio-to-text",
+      "summary": "Python app to convert pre-recorded audio or live recording into text file",
+      "description": "Python app to convert pre-recorded audio or live recording into text file",
+      "translations": {
+        "en": {
+          "summary": "Python app to convert pre-recorded audio or live recording into text file",
+          "description": "Python app to convert pre-recorded audio or live recording into text file"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Arka-Bhowmik/audio-to-text/main/main/streamlit_audio2text/assets/app_icon.png",
+      "repository_url": "https://github.com/Arka-Bhowmik/audio-to-text",
+      "github_repo_id": "1205442501",
+      "source_updated_at": "2026-09-26T18:20:12Z",
+      "homepage_url": null,
+      "owner": "Arka-Bhowmik",
+      "default_branch": "main",
+      "source_commit_sha": "1c5dbf956a150667018f42932755c8fe12968e45",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Arka Bhowmik\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "multimedia",
+      "topics": [
+        "app",
+        "audio",
+        "audio-text-modeling",
+        "linux",
+        "linux-app",
+        "python",
+        "streamlit-webapp",
+        "text",
+        "transcription",
+        "windows"
+      ],
+      "latest_version": null,
+      "release_url": null,
       "platforms": [],
       "project_status": "source_available"
     },
