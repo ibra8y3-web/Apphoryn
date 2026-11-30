@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:22:25.100979+00:00",
+  "generated_at": "2026-11-30T01:22:47.429211+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56573,6 +56573,59 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "j3dr-git-conform",
+      "slug": "j3dr-git-conform",
+      "artifacts": [],
+      "name": "git-conform",
+      "summary": "Keep track of your local git repositories",
+      "description": "Keep track of your local git repositories",
+      "translations": {
+        "en": {
+          "summary": "Keep track of your local git repositories",
+          "description": "Keep track of your local git repositories"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/164680506?v=4",
+      "repository_url": "https://github.com/j3dr/git-conform",
+      "github_repo_id": "849589549",
+      "source_updated_at": "2026-10-22T22:52:59Z",
+      "homepage_url": "https://crates.io/crates/git-conform",
+      "owner": "j3dr",
+      "default_branch": "main",
+      "source_commit_sha": "3ed9b4f8007a44a2572540730431c627a8c1cf86",
+      "license_text": "MIT License\n\nCopyright (c) 2024 Jędrzej Strączyński <jedrzej.straczynski@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "command-line",
+        "command-line-app",
+        "command-line-tool",
+        "commandline",
+        "git",
+        "git-commands",
+        "git-extension",
+        "git-extenstions",
+        "linux",
+        "linux-app",
+        "rust",
+        "rust-crate",
+        "rust-lang"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/j3dr/git-conform/releases/tag/v1.0.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "chenzizhen237-crypto-git-graph",
