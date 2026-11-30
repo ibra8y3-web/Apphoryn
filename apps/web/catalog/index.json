@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:34:50.796612+00:00",
+  "generated_at": "2026-11-30T01:35:47.967508+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -172173,6 +172173,108 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "rootacc3ss-whisperglass",
+      "slug": "rootacc3ss-whisperglass",
+      "name": "whisperglass",
+      "summary": "A simple program for private, local speech to text on Linux computers. Works with computers with and without a GPU. Easily speak, transcribe and copy for pasting anywhere.",
+      "description": "A simple program for private, local speech to text on Linux computers. Works with computers with and without a GPU. Easily speak, transcribe and copy for pasting anywhere.",
+      "translations": {
+        "en": {
+          "summary": "A simple program for private, local speech to text on Linux computers. Works with computers with and without a GPU. Easily speak, transcribe and copy for pasting anywhere.",
+          "description": "A simple program for private, local speech to text on Linux computers. Works with computers with and without a GPU. Easily speak, transcribe and copy for pasting anywhere."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/rootacc3ss/whisperglass/main/src/assets/icon.png",
+      "repository_url": "https://github.com/rootacc3ss/whisperglass",
+      "github_repo_id": "1390625551",
+      "source_updated_at": "2026-10-14T13:02:03Z",
+      "homepage_url": null,
+      "owner": "rootacc3ss",
+      "default_branch": "main",
+      "source_commit_sha": "37d9cf8ea496fad9f17db10965ce884dd293d316",
+      "license_text": "MIT License\n\nCopyright (c) 2026 rootacc3ss\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "fedora",
+        "linux",
+        "linux-app",
+        "speech-to-text",
+        "transcription",
+        "whisper-cpp"
+      ],
+      "latest_version": "v0.2.1",
+      "release_url": "https://github.com/rootacc3ss/whisperglass/releases/tag/v0.2.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rootacc3ss-whisperglass-v0.2.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rootacc3ss-whisperglass-v0.2.1/THIRD-PARTY-NOTICE-rootacc3ss-whisperglass.txt",
+      "artifacts": [
+        {
+          "id": "2582faf7c8fb38ccc50690c27bd847b6ae4d34e920c50c0ea32f7dc9d63566a8",
+          "filename": "WhisperGlass-0.2.1.AppImage",
+          "original_filename": "WhisperGlass-0.2.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.2.1",
+          "size_bytes": 124846142,
+          "sha256": "2582faf7c8fb38ccc50690c27bd847b6ae4d34e920c50c0ea32f7dc9d63566a8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rootacc3ss-whisperglass-v0.2.1/WhisperGlass-0.2.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rootacc3ss-whisperglass-v0.2.1"
+        },
+        {
+          "id": "585e7525aa32d3a0ccd0a86634331f11b8c23e1d017ef52096c0eba3ceb85c53",
+          "filename": "whisperglass-0.2.1.x86_64.rpm",
+          "original_filename": "whisperglass-0.2.1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.2.1",
+          "size_bytes": 88608797,
+          "sha256": "585e7525aa32d3a0ccd0a86634331f11b8c23e1d017ef52096c0eba3ceb85c53",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rootacc3ss-whisperglass-v0.2.1/whisperglass-0.2.1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rootacc3ss-whisperglass-v0.2.1"
+        },
+        {
+          "id": "1d6943c32debce6116b2e721db2d1a3529dbe344e4021c7e3023767fe4603fce",
+          "filename": "whisperglass_0.2.1_amd64.deb",
+          "original_filename": "whisperglass_0.2.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.1",
+          "size_bytes": 99304352,
+          "sha256": "1d6943c32debce6116b2e721db2d1a3529dbe344e4021c7e3023767fe4603fce",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rootacc3ss-whisperglass-v0.2.1/whisperglass_0.2.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rootacc3ss-whisperglass-v0.2.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
