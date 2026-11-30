@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:52:58.862271+00:00",
+  "generated_at": "2026-11-30T01:53:28.955768+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -127626,6 +127626,105 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "mayanklad-pokecrt",
+      "slug": "mayanklad-pokecrt",
+      "name": "pokecrt",
+      "summary": "An offline Pokémon terminal app built in Go, featuring colorful sprites, trainer profiles, collectible discoveries, achievements, and an interactive Pokédex.",
+      "description": "An offline Pokémon terminal app built in Go, featuring colorful sprites, trainer profiles, collectible discoveries, achievements, and an interactive Pokédex.",
+      "translations": {
+        "en": {
+          "summary": "An offline Pokémon terminal app built in Go, featuring colorful sprites, trainer profiles, collectible discoveries, achievements, and an interactive Pokédex.",
+          "description": "An offline Pokémon terminal app built in Go, featuring colorful sprites, trainer profiles, collectible discoveries, achievements, and an interactive Pokédex."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mayanklad/pokecrt/main/docs/media/logo.png",
+      "repository_url": "https://github.com/mayanklad/pokecrt",
+      "github_repo_id": "1397447588",
+      "source_updated_at": "2026-11-17T08:54:06Z",
+      "homepage_url": "https://mayanklad.github.io/pokecrt/",
+      "owner": "mayanklad",
+      "default_branch": "main",
+      "source_commit_sha": "e0eba5e9d42c7d3a020fef7ee0f12845f11b681a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mayank Lad\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "cli",
+        "cli-app",
+        "golang",
+        "linux",
+        "linux-app",
+        "offline",
+        "pixel-art",
+        "pixelart",
+        "pokedex",
+        "pokedex-application",
+        "pokemon",
+        "terminal",
+        "terminal-app",
+        "terminal-based",
+        "terminal-colors",
+        "terminal-graphics",
+        "terminal-ui",
+        "tui",
+        "tui-app",
+        "tui-go"
+      ],
+      "latest_version": "v1.0",
+      "release_url": "https://github.com/mayanklad/pokecrt/releases/tag/v1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mayanklad-pokecrt-v1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mayanklad-pokecrt-v1.0/THIRD-PARTY-NOTICE-mayanklad-pokecrt.txt",
+      "artifacts": [
+        {
+          "id": "99f1e90fadfab3d65ccad62c45320d0a1dd9074edc2bc8b698288d85b40bfb87",
+          "filename": "pokecrt-1.0.0-1.x86_64.rpm",
+          "original_filename": "pokecrt-1.0.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v1.0",
+          "size_bytes": 9851064,
+          "sha256": "99f1e90fadfab3d65ccad62c45320d0a1dd9074edc2bc8b698288d85b40bfb87",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mayanklad-pokecrt-v1.0/pokecrt-1.0.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mayanklad-pokecrt-v1.0"
+        },
+        {
+          "id": "72714b16569c5841b1cb349fc1aac385ed35c53cb475aa08e9b36567f16c6d00",
+          "filename": "pokecrt_1.0.0-1_amd64.deb",
+          "original_filename": "pokecrt_1.0.0-1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.0",
+          "size_bytes": 9855690,
+          "sha256": "72714b16569c5841b1cb349fc1aac385ed35c53cb475aa08e9b36567f16c6d00",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mayanklad-pokecrt-v1.0/pokecrt_1.0.0-1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mayanklad-pokecrt-v1.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
