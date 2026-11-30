@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:32:24.485017+00:00",
+  "generated_at": "2026-11-30T17:33:00.852415+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -155011,6 +155011,83 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "dbaazzz-skill-stow",
+      "slug": "dbaazzz-skill-stow",
+      "name": "skill-stow",
+      "summary": "Mac app for the skills of every AI agent (Claude Code, Codex, Cursor, Gemini CLI and 28 more): security check before install, per-agent on/off, updates with a diff, usage stats. Free, offline, no telemetry.",
+      "description": "Mac app for the skills of every AI agent (Claude Code, Codex, Cursor, Gemini CLI and 28 more): security check before install, per-agent on/off, updates with a diff, usage stats. Free, offline, no telemetry.",
+      "translations": {
+        "en": {
+          "summary": "Mac app for the skills of every AI agent (Claude Code, Codex, Cursor, Gemini CLI and 28 more): security check before install, per-agent on/off, updates with a diff, usage stats. Free, offline, no telemetry.",
+          "description": "Mac app for the skills of every AI agent (Claude Code, Codex, Cursor, Gemini CLI and 28 more): security check before install, per-agent on/off, updates with a diff, usage stats. Free, offline, no telemetry."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/DBAAZzz/skill-stow/main/app/assets/welcome/icon.png",
+      "repository_url": "https://github.com/DBAAZzz/skill-stow",
+      "github_repo_id": "1459889778",
+      "source_updated_at": "2026-11-30T04:31:16Z",
+      "homepage_url": "https://skillstow.xyz",
+      "owner": "DBAAZzz",
+      "default_branch": "main",
+      "source_commit_sha": "ce1c9ab68475b26bd720cab78bdf6af992c12609",
+      "license_text": "MIT License\n\nCopyright (c) 2026 DBAAZzz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gemini-cli",
+        "golang",
+        "macos",
+        "macos-app",
+        "opencode",
+        "security-scanner",
+        "skills-manager"
+      ],
+      "latest_version": "v0.7.2",
+      "release_url": "https://github.com/DBAAZzz/skill-stow/releases/tag/v0.7.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dbaazzz-skill-stow-v0.7.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dbaazzz-skill-stow-v0.7.2/THIRD-PARTY-NOTICE-dbaazzz-skill-stow.txt",
+      "artifacts": [
+        {
+          "id": "bb8f7b56ef3ea077969e31e060f30edf748559068eccdf78588f7d5416bc9f2e",
+          "filename": "skill-stow-0.7.2.dmg",
+          "original_filename": "skill-stow-0.7.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.7.2",
+          "size_bytes": 17850368,
+          "sha256": "bb8f7b56ef3ea077969e31e060f30edf748559068eccdf78588f7d5416bc9f2e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dbaazzz-skill-stow-v0.7.2/skill-stow-0.7.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dbaazzz-skill-stow-v0.7.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
