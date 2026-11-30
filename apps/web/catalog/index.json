@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:24:10.055439+00:00",
+  "generated_at": "2026-11-30T03:24:49.529327+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -135126,6 +135126,51 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "blue-lotus-org-pyp-cpp",
+      "slug": "blue-lotus-org-pyp-cpp",
+      "artifacts": [],
+      "name": "pyp-cpp",
+      "summary": "A high-performance, secure Python virtual environment manager written in C++. This is a direct port of the original Python-based pyp tool (mosi-sol), offering improved performance and smaller binary size while maintaining all the security f",
+      "description": "A high-performance, secure Python virtual environment manager written in C++. This is a direct port of the original Python-based pyp tool (mosi-sol), offering improved performance and smaller binary size while maintaining all the security features.",
+      "translations": {
+        "en": {
+          "summary": "A high-performance, secure Python virtual environment manager written in C++. This is a direct port of the original Python-based pyp tool (mosi-sol), offering improved performance and smaller binary size while maintaining all the security f",
+          "description": "A high-performance, secure Python virtual environment manager written in C++. This is a direct port of the original Python-based pyp tool (mosi-sol), offering improved performance and smaller binary size while maintaining all the security features."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/142393655?v=4",
+      "repository_url": "https://github.com/blue-lotus-org/pyp-cpp",
+      "github_repo_id": "1121636724",
+      "source_updated_at": "2025-12-23T21:17:21Z",
+      "homepage_url": "https://lotuschain.org",
+      "owner": "blue-lotus-org",
+      "default_branch": "main",
+      "source_commit_sha": "8ae04b1ae0fd4e450c8ad3c1cca1e2f68fccc49d",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Blue Lotus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "cpp",
+        "linux",
+        "linux-app",
+        "lotus-os",
+        "python"
+      ],
+      "latest_version": "v1",
+      "release_url": "https://github.com/blue-lotus-org/pyp-cpp/releases/tag/v1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "mglourido-pyren",
