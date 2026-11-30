@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:38:01.742214+00:00",
+  "generated_at": "2026-11-30T02:38:21.855984+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -63081,6 +63081,51 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "nocerosoft-habit",
+      "slug": "nocerosoft-habit",
+      "artifacts": [],
+      "name": "habit",
+      "summary": "A command-line habit tracker written in C. It uses SQLite for local data storage.",
+      "description": "A command-line habit tracker written in C. It uses SQLite for local data storage.",
+      "translations": {
+        "en": {
+          "summary": "A command-line habit tracker written in C. It uses SQLite for local data storage.",
+          "description": "A command-line habit tracker written in C. It uses SQLite for local data storage."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/205371306?v=4",
+      "repository_url": "https://github.com/nocerosoft/habit",
+      "github_repo_id": "1305685525",
+      "source_updated_at": "2026-07-19T17:29:51Z",
+      "homepage_url": null,
+      "owner": "nocerosoft",
+      "default_branch": "master",
+      "source_commit_sha": "03de0f1927f9c7a8795501d414550e5e1c4b938b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Rahmat Subekti\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "system",
+      "topics": [
+        "agent-skill",
+        "cli-tool",
+        "habit-tracker",
+        "hermes-skill",
+        "linux-app"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/nocerosoft/habit/releases/tag/v0.1.4",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "livinglist-hacki",
