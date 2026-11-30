@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:38:46.731091+00:00",
+  "generated_at": "2026-11-30T02:39:11.935410+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -163614,6 +163614,56 @@
       "platforms": [
         "linux"
       ]
+    },
+    {
+      "id": "tiwut-tiwut-launcher",
+      "slug": "tiwut-tiwut-launcher",
+      "artifacts": [],
+      "name": "Tiwut-Launcher",
+      "summary": "The centralized hub to manage and launch all desktop applications from the Tiwut project.",
+      "description": "The centralized hub to manage and launch all desktop applications from the Tiwut project.",
+      "translations": {
+        "en": {
+          "summary": "The centralized hub to manage and launch all desktop applications from the Tiwut project.",
+          "description": "The centralized hub to manage and launch all desktop applications from the Tiwut project."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/145930346?v=4",
+      "repository_url": "https://github.com/tiwut/Tiwut-Launcher",
+      "github_repo_id": "1056532103",
+      "source_updated_at": "2026-07-30T11:49:44Z",
+      "homepage_url": null,
+      "owner": "tiwut",
+      "default_branch": "main",
+      "source_commit_sha": "4f4a1eb3e9959f630ef97aed5e799440d9ddd344",
+      "license_text": "MIT License\n\nCopyright (c) 2025-2026 Tiwut\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "cpp",
+        "inno-setup",
+        "launcher",
+        "linux",
+        "linux-app",
+        "macos",
+        "python",
+        "tiwut",
+        "tiwut-launcher",
+        "windows"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "toby-gamez-tkolympapp",
