@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:42:22.969662+00:00",
+  "generated_at": "2026-11-30T15:43:13.793238+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -145507,6 +145507,79 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cosmokud-rust-hover-preview-v0.6.4/rust-hover-preview_0.6.4_x64-setup.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cosmokud-rust-hover-preview-v0.6.4"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "j3dr-rustii",
+      "slug": "j3dr-rustii",
+      "name": "rustii",
+      "summary": "Command line tool for converting images to ASCII art",
+      "description": "Command line tool for converting images to ASCII art",
+      "translations": {
+        "en": {
+          "summary": "Command line tool for converting images to ASCII art",
+          "description": "Command line tool for converting images to ASCII art"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/164680506?v=4",
+      "repository_url": "https://github.com/j3dr/rustii",
+      "github_repo_id": "788669878",
+      "source_updated_at": "2026-10-01T04:08:21Z",
+      "homepage_url": "https://crates.io/crates/rustii",
+      "owner": "j3dr",
+      "default_branch": "main",
+      "source_commit_sha": "0ee63d01a3a0f4baf47534d64a174181c97d9d17",
+      "license_text": "MIT License\n\nCopyright (c) 2024 Jędrzej Strączyński <jedrzej.straczynski@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "ascii",
+        "ascii-art",
+        "ascii-art-generator",
+        "ascii-graphics",
+        "command-line",
+        "command-line-app",
+        "command-line-tool",
+        "commandline",
+        "linux-app",
+        "rust",
+        "windows-app"
+      ],
+      "latest_version": "v0.1.3",
+      "release_url": "https://github.com/j3dr/rustii/releases/tag/v0.1.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-j3dr-rustii-v0.1.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-j3dr-rustii-v0.1.3/THIRD-PARTY-NOTICE-j3dr-rustii.txt",
+      "artifacts": [
+        {
+          "id": "af25d70a163f245660b897dcdac7b7dcb9bdbfcf0df3c341c92b019531b1116b",
+          "filename": "rustii.exe",
+          "original_filename": "rustii.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.1.3",
+          "size_bytes": 10421694,
+          "sha256": "af25d70a163f245660b897dcdac7b7dcb9bdbfcf0df3c341c92b019531b1116b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-j3dr-rustii-v0.1.3/rustii.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-j3dr-rustii-v0.1.3"
         }
       ],
       "platforms": [
