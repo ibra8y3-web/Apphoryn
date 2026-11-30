@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:25:25.626869+00:00",
+  "generated_at": "2026-11-30T04:25:46.797458+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -38936,6 +38936,81 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "qeude-defi",
+      "slug": "qeude-defi",
+      "name": "Defi",
+      "summary": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
+      "description": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
+      "translations": {
+        "en": {
+          "summary": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
+          "description": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/qeude/Defi/main/site/public/media/defi-icon.png",
+      "repository_url": "https://github.com/qeude/Defi",
+      "github_repo_id": "1319670891",
+      "source_updated_at": "2026-11-30T00:24:20Z",
+      "homepage_url": "https://getdefi.app/",
+      "owner": "qeude",
+      "default_branch": "main",
+      "source_commit_sha": "8310b25c6ed8c1cf941d544f520617eec40ef053",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Quentin Eude\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "accessibility",
+        "mac",
+        "macos",
+        "macos-app",
+        "niri",
+        "productivity",
+        "scrolling",
+        "scrolling-window-manager",
+        "swift",
+        "tiling",
+        "tiling-window-manager",
+        "window-manager",
+        "workspace-manager"
+      ],
+      "latest_version": "v0.11.0",
+      "release_url": "https://github.com/qeude/Defi/releases/tag/v0.11.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-qeude-defi-v0.11.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-qeude-defi-v0.11.0/THIRD-PARTY-NOTICE-qeude-defi.txt",
+      "artifacts": [
+        {
+          "id": "2e5d639f1600b9a8c6fa8a79fa3e829c5c4fac1c21a310f880d9238766319b20",
+          "filename": "Defi-v0.11.0.dmg",
+          "original_filename": "Defi-v0.11.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.11.0",
+          "size_bytes": 6457183,
+          "sha256": "2e5d639f1600b9a8c6fa8a79fa3e829c5c4fac1c21a310f880d9238766319b20",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-qeude-defi-v0.11.0/Defi-v0.11.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-qeude-defi-v0.11.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
