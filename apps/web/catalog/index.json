@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:07:56.413236+00:00",
+  "generated_at": "2026-11-30T04:08:18.725701+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -136664,6 +136664,83 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "jithin-sabu-purge-app",
+      "slug": "jithin-sabu-purge-app",
+      "name": "purge-app",
+      "summary": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.",
+      "description": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.",
+      "translations": {
+        "en": {
+          "summary": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.",
+          "description": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/110096782?v=4",
+      "repository_url": "https://github.com/jithin-sabu/purge-app",
+      "github_repo_id": "1235039420",
+      "source_updated_at": "2026-11-29T20:11:34Z",
+      "homepage_url": "https://purgemac.com",
+      "owner": "jithin-sabu",
+      "default_branch": "main",
+      "source_commit_sha": "16ac43a8d4a4d1174af8f243177025389a0611b8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Jithin Sabu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "cache-cleaner",
+        "developer-tools",
+        "disk-cleanup",
+        "free-disk-space",
+        "free-space",
+        "junk-cleaner",
+        "junk-removal",
+        "junk-remover",
+        "mac-cleaner",
+        "macos-app",
+        "open-source",
+        "storage-manager",
+        "swiftui",
+        "telegram-cleanup",
+        "xcode-cleaner"
+      ],
+      "latest_version": "v1.18.1",
+      "release_url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.18.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jithin-sabu-purge-app-v1.18.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jithin-sabu-purge-app-v1.18.1/THIRD-PARTY-NOTICE-jithin-sabu-purge-app.txt",
+      "artifacts": [
+        {
+          "id": "1ee0c822739483670a36c03d07e102e112c4c146eb0d12215e8751a9b828d428",
+          "filename": "Purgev1.18.1.dmg",
+          "original_filename": "Purgev1.18.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.18.1",
+          "size_bytes": 13305095,
+          "sha256": "1ee0c822739483670a36c03d07e102e112c4c146eb0d12215e8751a9b828d428",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jithin-sabu-purge-app-v1.18.1/Purgev1.18.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jithin-sabu-purge-app-v1.18.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
