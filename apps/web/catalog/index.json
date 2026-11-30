@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:54:30.445736+00:00",
+  "generated_at": "2026-11-30T17:55:13.455164+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -72280,6 +72280,119 @@
       "release_url": "https://github.com/mihnea-radulescu/imagenormalizer/releases/tag/1.2026.11.11",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "wangruofeng-imgcompress",
+      "slug": "wangruofeng-imgcompress",
+      "name": "imgcompress",
+      "summary": "基于 MyGo 的 macOS 图片压缩与格式转换工具，支持双 Worker 并发处理及 ZIP 批量导出",
+      "description": "基于 MyGo 的 macOS 图片压缩与格式转换工具，支持双 Worker 并发处理及 ZIP 批量导出",
+      "translations": {
+        "en": {
+          "summary": "基于 MyGo 的 macOS 图片压缩与格式转换工具，支持双 Worker 并发处理及 ZIP 批量导出",
+          "description": "基于 MyGo 的 macOS 图片压缩与格式转换工具，支持双 Worker 并发处理及 ZIP 批量导出"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/wangruofeng/imgcompress/main/resources/icon.png",
+      "repository_url": "https://github.com/wangruofeng/imgcompress",
+      "github_repo_id": "1459790776",
+      "source_updated_at": "2026-11-18T10:19:59Z",
+      "homepage_url": null,
+      "owner": "wangruofeng",
+      "default_branch": "main",
+      "source_commit_sha": "4f2bd167e5e7144f0d2ff3da7a3c23b72778bd47",
+      "license_text": "MIT License\n\nCopyright (c) 2024 ImgCompress Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "apng",
+        "apple-silicon",
+        "avif",
+        "batch-processing",
+        "gif",
+        "golang",
+        "image-compression",
+        "image-converter",
+        "macos",
+        "macos-app",
+        "mygo",
+        "offline",
+        "react",
+        "svg",
+        "typescript",
+        "webp"
+      ],
+      "latest_version": "v0.3.2",
+      "release_url": "https://github.com/wangruofeng/imgcompress/releases/tag/v0.3.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wangruofeng-imgcompress-v0.3.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wangruofeng-imgcompress-v0.3.2/THIRD-PARTY-NOTICE-wangruofeng-imgcompress.txt",
+      "artifacts": [
+        {
+          "id": "c100ab3ee006e40fc0645332952d2ed862a0a4d10dce54433063d8f9946bf799",
+          "filename": "imgcompress-0.3.2-amd64.dmg",
+          "original_filename": "imgcompress-0.3.2-amd64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.3.2",
+          "size_bytes": 5111296,
+          "sha256": "c100ab3ee006e40fc0645332952d2ed862a0a4d10dce54433063d8f9946bf799",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wangruofeng-imgcompress-v0.3.2/imgcompress-0.3.2-amd64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wangruofeng-imgcompress-v0.3.2"
+        },
+        {
+          "id": "8c7688a8bcfb4c342f9ef89cab5243f01c0584ea13ef811dad988a8018e28641",
+          "filename": "imgcompress-0.3.2-arm64.dmg",
+          "original_filename": "imgcompress-0.3.2-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.3.2",
+          "size_bytes": 4556800,
+          "sha256": "8c7688a8bcfb4c342f9ef89cab5243f01c0584ea13ef811dad988a8018e28641",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wangruofeng-imgcompress-v0.3.2/imgcompress-0.3.2-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wangruofeng-imgcompress-v0.3.2"
+        },
+        {
+          "id": "8b862cc508ea6591e15c4c08a2b7a5dc46f2ff98d8a1bfe1b7e9f360593842f9",
+          "filename": "imgcompress-setup-0.3.2-amd64.exe",
+          "original_filename": "imgcompress-setup-0.3.2-amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.2",
+          "size_bytes": 4718125,
+          "sha256": "8b862cc508ea6591e15c4c08a2b7a5dc46f2ff98d8a1bfe1b7e9f360593842f9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-wangruofeng-imgcompress-v0.3.2/imgcompress-setup-0.3.2-amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-wangruofeng-imgcompress-v0.3.2"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ]
     },
     {
       "id": "enieuwy-immich-shuttle",
