@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:25:53.594352+00:00",
+  "generated_at": "2026-11-30T00:26:40.828052+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -26339,6 +26339,61 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "rabfulton-chatgtk",
+      "slug": "rabfulton-chatgtk",
+      "artifacts": [],
+      "name": "ChatGTK",
+      "summary": "GTK3 Linux desktop chat client for OpenAI, Gemini, Grok, Perplexity and Claude APIs, with voice, document mode, image generation and tool use.",
+      "description": "ChatGTK is a GTK3 desktop client for Linux that connects to multiple AI providers: OpenAI, Google Gemini, xAI Grok, Perplexity Sonar, Anthropic Claude, local models and any OpenAI-compatible custom endpoint. Features include voice-to-text input, text-to-speech and real-time voice conversation, syntax-highlighted code blocks, LaTeX formula rendering, a document mode for editing and writing, project organisation, system prompt switching, reasoning-level adjustment, image generation, PDF export, and tool use for music control, web search, Wolfram Alpha queries and read-aloud. An optional vector-database memory system is described. At least one provider API key is required, set via environment variables, the in-app API Keys settings page or the system keyring. Install from the AUR (chatgtk_client-git), run the provided installer script, or set up a virtual environment manually and launch with chatgtk.sh. Linux is the primary target; Windows is documented only as a WSL2/MSYS2 development run.",
+      "translations": {
+        "en": "GTK3 Linux desktop chat client for OpenAI, Gemini, Grok, Perplexity and Claude APIs, with voice, document mode, image generation and tool use.",
+        "ar": "عميل دردشة لسطح مكتب Linux مكتوب بـ GTK3 يدعم OpenAI وGemini وGrok وPerplexity وClaude، مع الإدخال الصوتي ووضع المستندات وتوليد الصور والأدوات."
+      },
+      "description_translations": {
+        "en": "ChatGTK is a GTK3 desktop client for Linux that connects to multiple AI providers: OpenAI, Google Gemini, xAI Grok, Perplexity Sonar, Anthropic Claude, local models and any OpenAI-compatible custom endpoint. Features include voice-to-text input, text-to-speech and real-time voice conversation, syntax-highlighted code blocks, LaTeX formula rendering, a document mode for editing and writing, project organisation, system prompt switching, reasoning-level adjustment, image generation, PDF export, and tool use for music control, web search, Wolfram Alpha queries and read-aloud. An optional vector-database memory system is described. At least one provider API key is required, set via environment variables, the in-app API Keys settings page or the system keyring. Install from the AUR (chatgtk_client-git), run the provided installer script, or set up a virtual environment manually and launch with chatgtk.sh. Linux is the primary target; Windows is documented only as a WSL2/MSYS2 development run.",
+        "ar": "ChatGTK هو عميل سطح مكتب مكتوب بـ GTK3 لنظام Linux يتصل بعدة مزودين للذكاء الاصطناعي: OpenAI وGoogle Gemini وxAI Grok وPerplexity Sonar وAnthropic Claude، إضافة إلى النماذج المحلية وأي نقطة نهاية متوافقة مع OpenAI. تشمل الميزات الإدخال الصوتي عبر تحويل الكلام إلى نص، وتحويل النص إلى كلام، والمحادثة الصوتية الفورية، وإبراز صياغة الشيفرة، وعرض صيغ LaTeX، ووضع المستندات للتحرير والكتابة، وتنظيم المشاريع، وتبديل موجه النظام، وضبط مستوى الاستدلال، وتوليد الصور، والتصدير إلى PDF، واستخدام الأدوات للتحكم في الموسيقى والبحث على الويب واستعلامات Wolfram Alpha والقراءة بصوت عالٍ. ويُذكر نظام ذاكرة اختياري قائم على قاعدة بيانات متجهية. يلزم مفتاح API واحد على الأقل من أحد المزودين، يُضبط عبر متغيرات البيئة أو صفحة إعدادات مفاتيح API داخل التطبيق أو سجل المفاتيح في النظام. يمكن التثبيت من AUR (chatgtk_client-git)، أو تشغيل برنامج التثبيت المرفق، أو إعداد بيئة افتراضية يدويًا ثم التشغيل عبر chatgtk.sh. نظام Linux هو الهدف الأساسي؛ أما Windows فموثق فقط كتشغيل تطويري عبر WSL2/MSYS2."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/rabfulton/ChatGTK/master/src/icon.png",
+      "repository_url": "https://github.com/rabfulton/ChatGTK",
+      "github_repo_id": "926658502",
+      "source_updated_at": "2026-11-19T23:20:45Z",
+      "homepage_url": "https://github.com/rabfulton/ChatGTK",
+      "owner": "rabfulton",
+      "default_branch": "master",
+      "source_commit_sha": "9bb6ee147187e347ccd7ed028cc72ee1d40a5ef3",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Robert Fulton\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository and README describe a standalone GTK3 desktop application for Linux with documented, supported build and install paths (AUR package chatgtk_client-git, an installer script, manual virtual-environment setup with requirements.txt, and a chatgtk.sh launcher), so an automatic source build is appropriate.",
+      "category": "ai",
+      "topics": [
+        "ai",
+        "chatgpt",
+        "chatgpt-api",
+        "chatgpt-desktop",
+        "claude",
+        "gemini",
+        "gtk",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "llm",
+        "nano-banana",
+        "openai",
+        "perplexity"
+      ],
+      "latest_version": "0.4",
+      "release_url": "https://github.com/rabfulton/ChatGTK/releases/tag/0.4",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "kamjin3086-chatless",
