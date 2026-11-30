@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:20:46.268623+00:00",
+  "generated_at": "2026-11-30T00:21:07.759037+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -78170,6 +78170,56 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "jensuuu-linstress",
+      "slug": "jensuuu-linstress",
+      "artifacts": [],
+      "name": "linstress",
+      "summary": "LinStress is a native Linux desktop app for CPU, RAM, and GPU stress testing with live temperatures, error counting, and an automatic safety stop.",
+      "description": "LinStress is a native Rust desktop application with a GPUI interface for Linux system stress testing. It provides CPU stress tests with selectable thread counts, RAM pattern tests that verify writes and count errors, and a GPU stress test using a Vulkan compute shader intended for NVIDIA, AMD, and Intel GPUs. The app displays live CPU usage, frequency, CPU temperature, and GPU temperature. It includes an automatic safety stop at a user-chosen temperature, CPU max-frequency and governor controls via cpufreq, and NVIDIA power/clock controls through nvidia-smi. The repository documents a Make-based build workflow, root execution for tuning features, and packaging as .deb, .rpm, and AppImage. GPU testing requires a working Vulkan driver; software renderers such as llvmpipe are rejected.",
+      "translations": {
+        "en": "LinStress is a native Linux desktop app for CPU, RAM, and GPU stress testing with live temperatures, error counting, and an automatic safety stop.",
+        "ar": "LinStress تطبيق سطح مكتب أصلي لنظام لينكس لاختبار الإجهاد لوحدات CPU وRAM وGPU مع درجات حرارة مباشرة وعدّ للأخطاء وإيقاف أمان تلقائي."
+      },
+      "description_translations": {
+        "en": "LinStress is a native Rust desktop application with a GPUI interface for Linux system stress testing. It provides CPU stress tests with selectable thread counts, RAM pattern tests that verify writes and count errors, and a GPU stress test using a Vulkan compute shader intended for NVIDIA, AMD, and Intel GPUs. The app displays live CPU usage, frequency, CPU temperature, and GPU temperature. It includes an automatic safety stop at a user-chosen temperature, CPU max-frequency and governor controls via cpufreq, and NVIDIA power/clock controls through nvidia-smi. The repository documents a Make-based build workflow, root execution for tuning features, and packaging as .deb, .rpm, and AppImage. GPU testing requires a working Vulkan driver; software renderers such as llvmpipe are rejected.",
+        "ar": "LinStress تطبيق سطح مكتب أصلي مكتوب بلغة Rust وواجهته GPUI، مخصص لاختبار إجهاد أنظمة لينكس. يوفر اختبارات إجهاد للمعالج CPU مع إمكانية اختيار عدد الخيوط، واختبار أنماط للذاكرة RAM يتحقق من الكتابات ويعدّ الأخطاء، واختبار إجهاد لمعالج الرسوميات GPU باستخدام تظليل حسابي Vulkan موجه لبطاقات NVIDIA وAMD وIntel. يعرض التطبيق استخدام المعالج وتردده ودرجة حرارة المعالج ودرجة حرارة GPU بشكل مباشر. يتضمن إيقاف أمان تلقائي عند درجة حرارة يختارها المستخدم، وأدوات للتحكم في الحد الأقصى لتردد CPU والحاكم governor عبر cpufreq، والتحكم في طاقة/تردد NVIDIA عبر nvidia-smi. يوثق المستودع سير بناء قائماً على Make، وتشغيلاً بصلاحيات الجذر لميزات الضبط، وتغليفاً بصيغ .deb و.rpm وAppImage. يتطلب اختبار GPU برنامج تشغيل Vulkan عاملاً؛ ويُرفض عمداً أي عارض برمجي مثل llvmpipe."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/jensuuu/linstress/main/assets/logo.png",
+      "repository_url": "https://github.com/jensuuu/linstress",
+      "github_repo_id": "1453441185",
+      "source_updated_at": "2026-11-11T19:41:56Z",
+      "homepage_url": null,
+      "owner": "jensuuu",
+      "default_branch": "main",
+      "source_commit_sha": "718fab4d14d94cdd9215c3270bfa08dcd9663c4b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Linux Stress OC Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Linux desktop application with documented Make build and packaging commands; source build is supported.",
+      "category": "system",
+      "topics": [
+        "benchmark",
+        "benchmarking",
+        "gpui",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "rust",
+        "stress-test",
+        "stress-testing"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "cybercrime-stoppers-linux-3d-printing-system",
