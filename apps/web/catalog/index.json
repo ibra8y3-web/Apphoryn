@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:23:21.098904+00:00",
+  "generated_at": "2026-11-30T17:24:06.475257+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -55249,6 +55249,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "xmasdong-flipic",
+      "slug": "xmasdong-flipic",
+      "name": "flipic",
+      "summary": "Flipic Lens: free, open-source photo viewer for Mac, built for culling. Double-click a photo and page through the folder with the arrow keys.",
+      "description": "Flipic Lens: free, open-source photo viewer for Mac, built for culling. Double-click a photo and page through the folder with the arrow keys.",
+      "translations": {
+        "en": {
+          "summary": "Flipic Lens: free, open-source photo viewer for Mac, built for culling. Double-click a photo and page through the folder with the arrow keys.",
+          "description": "Flipic Lens: free, open-source photo viewer for Mac, built for culling. Double-click a photo and page through the folder with the arrow keys."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/xmasdong/flipic/main/scripts/icon/Flipic-icon-1024.png",
+      "repository_url": "https://github.com/xmasdong/flipic",
+      "github_repo_id": "1439907984",
+      "source_updated_at": "2026-11-28T11:51:08Z",
+      "homepage_url": "https://flipic.app",
+      "owner": "xmasdong",
+      "default_branch": "main",
+      "source_commit_sha": "dbbfa874cde6bd736c519e9562118ca6cd658384",
+      "license_text": "MIT License\n\nCopyright (c) 2026 xmasdong\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "appkit",
+        "free-software",
+        "heic",
+        "heic-to-jpg",
+        "image-browser",
+        "image-viewer",
+        "image-viewer-mac",
+        "irfanview-alternative",
+        "lightroom",
+        "mac-app",
+        "macos",
+        "macos-app",
+        "photo-culling",
+        "photo-management",
+        "photo-viewer",
+        "photography",
+        "picture-viewer",
+        "raw-photos",
+        "swift",
+        "xmp"
+      ],
+      "latest_version": "v1.0.70",
+      "release_url": "https://github.com/xmasdong/flipic/releases/tag/v1.0.70",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xmasdong-flipic-v1.0.70",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xmasdong-flipic-v1.0.70/THIRD-PARTY-NOTICE-xmasdong-flipic.txt",
+      "artifacts": [
+        {
+          "id": "a02d1b974e1df80f3eba25cfd5248152c5d3fa2a50a8ea0c26e8722157f98228",
+          "filename": "Flipic.dmg",
+          "original_filename": "Flipic.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.70",
+          "size_bytes": 9799937,
+          "sha256": "a02d1b974e1df80f3eba25cfd5248152c5d3fa2a50a8ea0c26e8722157f98228",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xmasdong-flipic-v1.0.70/Flipic.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xmasdong-flipic-v1.0.70"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
