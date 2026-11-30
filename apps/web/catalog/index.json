@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:54:06.307601+00:00",
+  "generated_at": "2026-11-30T00:54:36.760466+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -69100,6 +69100,106 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "danieltucker-jotter",
+      "slug": "danieltucker-jotter",
+      "name": "jotter",
+      "summary": "A Markdown native sticky notes app for Linux, built with Tauri + React + TipTap.",
+      "description": "A Markdown native sticky notes app for Linux, built with Tauri + React + TipTap.",
+      "translations": {
+        "en": {
+          "summary": "A Markdown native sticky notes app for Linux, built with Tauri + React + TipTap.",
+          "description": "A Markdown native sticky notes app for Linux, built with Tauri + React + TipTap."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/danieltucker/jotter/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/danieltucker/jotter",
+      "github_repo_id": "1344507768",
+      "source_updated_at": "2026-11-06T17:18:26Z",
+      "homepage_url": "jotter.rocks",
+      "owner": "danieltucker",
+      "default_branch": "main",
+      "source_commit_sha": "53c7cc7b50a1e8c92e75e426c54edcf378906ecd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Daniel Tucker\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "linux",
+        "linux-app",
+        "sticky-notes",
+        "tauri"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/danieltucker/jotter/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danieltucker-jotter-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danieltucker-jotter-v0.2.0/THIRD-PARTY-NOTICE-danieltucker-jotter.txt",
+      "artifacts": [
+        {
+          "id": "8a9aec33abe3cf7a1ace40c6baf6231e1199191027ef73c93a4e0b5524608754",
+          "filename": "Jotter-0.2.0-1.x86_64.rpm",
+          "original_filename": "Jotter-0.2.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 4486039,
+          "sha256": "8a9aec33abe3cf7a1ace40c6baf6231e1199191027ef73c93a4e0b5524608754",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danieltucker-jotter-v0.2.0/Jotter-0.2.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danieltucker-jotter-v0.2.0"
+        },
+        {
+          "id": "0bbdad35b5365a997ec0f0ce182c70224baf0cccabebf83a4bf940b0a4d60f71",
+          "filename": "Jotter_0.2.0_amd64.AppImage",
+          "original_filename": "Jotter_0.2.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 82536952,
+          "sha256": "0bbdad35b5365a997ec0f0ce182c70224baf0cccabebf83a4bf940b0a4d60f71",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danieltucker-jotter-v0.2.0/Jotter_0.2.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danieltucker-jotter-v0.2.0"
+        },
+        {
+          "id": "8272585c4bec81627340a48b4fb4f25ed5ae91422b89f0f6fd41292fd3c32e3f",
+          "filename": "Jotter_0.2.0_amd64.deb",
+          "original_filename": "Jotter_0.2.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.2.0",
+          "size_bytes": 4486242,
+          "sha256": "8272585c4bec81627340a48b4fb4f25ed5ae91422b89f0f6fd41292fd3c32e3f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danieltucker-jotter-v0.2.0/Jotter_0.2.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danieltucker-jotter-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
