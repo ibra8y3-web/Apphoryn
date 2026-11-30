@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:15:17.965307+00:00",
+  "generated_at": "2026-11-30T04:16:54.088490+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -70662,6 +70662,78 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/THIRD-PARTY-NOTICE-fabiocmazzo-idetea.txt"
+    },
+    {
+      "id": "howtoexitvim-imagededupe",
+      "slug": "howtoexitvim-imagededupe",
+      "name": "ImageDedupe",
+      "summary": "Local, Mac-native app for reviewing, deduplicating, and cleaning up media on a connected iPhone. No cloud, no account.",
+      "description": "Local, Mac-native app for reviewing, deduplicating, and cleaning up media on a connected iPhone. No cloud, no account.",
+      "translations": {
+        "en": {
+          "summary": "Local, Mac-native app for reviewing, deduplicating, and cleaning up media on a connected iPhone. No cloud, no account.",
+          "description": "Local, Mac-native app for reviewing, deduplicating, and cleaning up media on a connected iPhone. No cloud, no account."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/196414297?v=4",
+      "repository_url": "https://github.com/howtoexitvim/ImageDedupe",
+      "github_repo_id": "1342323030",
+      "source_updated_at": "2026-11-04T15:40:56Z",
+      "homepage_url": null,
+      "owner": "howtoexitvim",
+      "default_branch": "main",
+      "source_commit_sha": "ff08d6c023ad0302a5aeb1ccfa66ec4a5b0a0c06",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shuqi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "deduplication",
+        "duplicate-detection",
+        "imagecapturecore",
+        "iphone",
+        "local-first",
+        "macos",
+        "macos-app",
+        "photos",
+        "privacy",
+        "swift"
+      ],
+      "latest_version": "ImageDedupe-v1.0",
+      "release_url": "https://github.com/howtoexitvim/ImageDedupe/releases/tag/ImageDedupe-v1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-howtoexitvim-imagededupe-ImageDedupe-v1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-howtoexitvim-imagededupe-ImageDedupe-v1.0/THIRD-PARTY-NOTICE-howtoexitvim-imagededupe.txt",
+      "artifacts": [
+        {
+          "id": "1cb5ac57f11fce00727f936a106ef1994ce0944df2c70ff89a79e91875f04369",
+          "filename": "Image-Dedupe-1.0.0.dmg",
+          "original_filename": "Image-Dedupe-1.0.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "ImageDedupe-v1.0",
+          "size_bytes": 1577203,
+          "sha256": "1cb5ac57f11fce00727f936a106ef1994ce0944df2c70ff89a79e91875f04369",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-howtoexitvim-imagededupe-ImageDedupe-v1.0/Image-Dedupe-1.0.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-howtoexitvim-imagededupe-ImageDedupe-v1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "mihnea-radulescu-imagefanreloaded",
