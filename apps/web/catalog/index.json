@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:19:01.053262+00:00",
+  "generated_at": "2026-11-30T02:22:57.465835+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -44480,6 +44480,80 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "rssdev10-el15",
+      "slug": "rssdev10-el15",
+      "name": "el15",
+      "summary": "This project provides a simple, desktop GUI for the Alientek EL15 electronic load. Natively supports MacOS, Linux, and MS Windows.",
+      "description": "This project provides a simple, desktop GUI for the Alientek EL15 electronic load. Natively supports MacOS, Linux, and MS Windows.",
+      "translations": {
+        "en": {
+          "summary": "This project provides a simple, desktop GUI for the Alientek EL15 electronic load. Natively supports MacOS, Linux, and MS Windows.",
+          "description": "This project provides a simple, desktop GUI for the Alientek EL15 electronic load. Natively supports MacOS, Linux, and MS Windows."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/rssdev10/el15/main/img/icon_el15_256.png",
+      "repository_url": "https://github.com/rssdev10/el15",
+      "github_repo_id": "1228820045",
+      "source_updated_at": "2026-10-20T21:23:40Z",
+      "homepage_url": null,
+      "owner": "rssdev10",
+      "default_branch": "main",
+      "source_commit_sha": "b6342900cdb26f700ec9bc93a77af2bb5d6a451b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Roman Samarev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "alientek",
+        "bt",
+        "bt-bridge",
+        "el15",
+        "electronic-load-controller",
+        "gui",
+        "linux-app",
+        "macos-app",
+        "native-app",
+        "rust-lang",
+        "scpi",
+        "windows-app"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/rssdev10/el15/releases/tag/v0.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rssdev10-el15-v0.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rssdev10-el15-v0.1.4/THIRD-PARTY-NOTICE-rssdev10-el15.txt",
+      "artifacts": [
+        {
+          "id": "cd20b83b8a90f0b250a3d873dfbdef6fb558209f0f83756eb967c32ef8277178",
+          "filename": "EL15.dmg",
+          "original_filename": "EL15.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.4",
+          "size_bytes": 8479137,
+          "sha256": "cd20b83b8a90f0b250a3d873dfbdef6fb558209f0f83756eb967c32ef8277178",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rssdev10-el15-v0.1.4/EL15.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rssdev10-el15-v0.1.4"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
