@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:06:39.016638+00:00",
+  "generated_at": "2026-11-30T17:16:41.277717+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -148647,6 +148647,71 @@
       "release_url": "https://github.com/vikdevelop/SaveDesktop/releases/tag/4.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "samzong-saveeye",
+      "slug": "samzong-saveeye",
+      "name": "SaveEye",
+      "summary": "A minimalist macOS eye care reminder app.",
+      "description": "A minimalist macOS eye care reminder app.",
+      "translations": {
+        "en": {
+          "summary": "A minimalist macOS eye care reminder app.",
+          "description": "A minimalist macOS eye care reminder app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/samzong/SaveEye/main/SaveEye/Resources/Assets.xcassets/Logo.imageset/logo.png",
+      "repository_url": "https://github.com/samzong/SaveEye",
+      "github_repo_id": "1002853223",
+      "source_updated_at": "2026-09-18T08:52:43Z",
+      "homepage_url": null,
+      "owner": "samzong",
+      "default_branch": "main",
+      "source_commit_sha": "c85a380296e7f5893ef7faf1095e95fa43656f70",
+      "license_text": "MIT License\n\nCopyright (c) 2025 samzong\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "eyecare",
+        "healthcare",
+        "macos-app"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/samzong/SaveEye/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samzong-saveeye-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samzong-saveeye-v1.1.0/THIRD-PARTY-NOTICE-samzong-saveeye.txt",
+      "artifacts": [
+        {
+          "id": "82029ab8388b04100dcfd3c20b27e6ad6c08aa8b20f0121e9ec2e99dac1f1f7a",
+          "filename": "SaveEye-1.1.0-arm64.dmg",
+          "original_filename": "SaveEye-1.1.0-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.1.0",
+          "size_bytes": 1639296,
+          "sha256": "82029ab8388b04100dcfd3c20b27e6ad6c08aa8b20f0121e9ec2e99dac1f1f7a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-samzong-saveeye-v1.1.0/SaveEye-1.1.0-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-samzong-saveeye-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "mateusrodcosta-savelocally",
