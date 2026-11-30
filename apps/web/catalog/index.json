@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:36:14.096864+00:00",
+  "generated_at": "2026-11-30T18:42:59.281101+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110544,6 +110544,82 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "mugisk-nenring",
+      "slug": "mugisk-nenring",
+      "name": "NenRing",
+      "summary": "A macOS app that tracks wear on the internal SSD of an Apple Silicon Mac using SMART and Direct FTL statistics, and forecasts its lifespan.",
+      "description": "A macOS app that tracks wear on the internal SSD of an Apple Silicon Mac using SMART and Direct FTL statistics, and forecasts its lifespan.",
+      "translations": {
+        "en": {
+          "summary": "A macOS app that tracks wear on the internal SSD of an Apple Silicon Mac using SMART and Direct FTL statistics, and forecasts its lifespan.",
+          "description": "A macOS app that tracks wear on the internal SSD of an Apple Silicon Mac using SMART and Direct FTL statistics, and forecasts its lifespan."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mugisk/NenRing/main/Resources/NenRingIcons/nenring-icon-dark.svg",
+      "repository_url": "https://github.com/mugisk/NenRing",
+      "github_repo_id": "1468786770",
+      "source_updated_at": "2026-11-24T17:42:49Z",
+      "homepage_url": null,
+      "owner": "mugisk",
+      "default_branch": "main",
+      "source_commit_sha": "9d91ad713c3183392993cfac04c4acf6e3c74181",
+      "license_text": "MIT License\n\nCopyright (c) 2026 mugisk\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "apple-silicon",
+        "disk-health",
+        "hardware-monitoring",
+        "macos",
+        "macos-app",
+        "nand-flash",
+        "nvme",
+        "smart",
+        "smartmontools",
+        "ssd",
+        "ssd-health",
+        "storage-monitoring",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/mugisk/NenRing/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mugisk-nenring-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mugisk-nenring-v0.2.0/THIRD-PARTY-NOTICE-mugisk-nenring.txt",
+      "artifacts": [
+        {
+          "id": "2bb799ba34887c0d4c26f07a6212986ba3ba589a0b229f2881174f1e77efd242",
+          "filename": "NenRing-0.2.0-22267fd3a1bd.dmg",
+          "original_filename": "NenRing-0.2.0-22267fd3a1bd.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.0",
+          "size_bytes": 6356265,
+          "sha256": "2bb799ba34887c0d4c26f07a6212986ba3ba589a0b229f2881174f1e77efd242",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mugisk-nenring-v0.2.0/NenRing-0.2.0-22267fd3a1bd.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mugisk-nenring-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
