@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:03:54.571542+00:00",
+  "generated_at": "2026-11-30T01:04:27.337830+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -80864,6 +80864,74 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "ajimaru-lm-studio-bench",
+      "slug": "ajimaru-lm-studio-bench",
+      "name": "LM-Studio-Bench",
+      "summary": "Automatic benchmarking tool for all locally installed LM Studio models.",
+      "description": "Automatic benchmarking tool for all locally installed LM Studio models.",
+      "translations": {
+        "en": {
+          "summary": "Automatic benchmarking tool for all locally installed LM Studio models.",
+          "description": "Automatic benchmarking tool for all locally installed LM Studio models."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Ajimaru/LM-Studio-Bench/main/assets/logo.svg",
+      "repository_url": "https://github.com/Ajimaru/LM-Studio-Bench",
+      "github_repo_id": "1165003479",
+      "source_updated_at": "2026-11-07T22:54:00Z",
+      "homepage_url": "https://ajimaru.github.io/LM-Studio-Bench/",
+      "owner": "Ajimaru",
+      "default_branch": "main",
+      "source_commit_sha": "649dd8f17a4cd5b66f3ed74ee51c8a3add4b00bc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ajimaru\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "ai",
+        "appimage",
+        "benchmark",
+        "linux-app",
+        "lm-studio",
+        "python"
+      ],
+      "latest_version": "v0.3.1",
+      "release_url": "https://github.com/Ajimaru/LM-Studio-Bench/releases/tag/v0.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ajimaru-lm-studio-bench-v0.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ajimaru-lm-studio-bench-v0.3.1/THIRD-PARTY-NOTICE-ajimaru-lm-studio-bench.txt",
+      "artifacts": [
+        {
+          "id": "1cc75abfd65cb3d3b14afb27bd673533002c58218eb8719bfc6dade379f3ea9f",
+          "filename": "LM-Studio-Bench-v0.3.1-x86_64.AppImage",
+          "original_filename": "LM-Studio-Bench-v0.3.1-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.3.1",
+          "size_bytes": 100088312,
+          "sha256": "1cc75abfd65cb3d3b14afb27bd673533002c58218eb8719bfc6dade379f3ea9f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ajimaru-lm-studio-bench-v0.3.1/LM-Studio-Bench-v0.3.1-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ajimaru-lm-studio-bench-v0.3.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
