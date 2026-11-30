@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:24:36.268106+00:00",
+  "generated_at": "2026-11-30T00:24:59.438525+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66316,6 +66316,65 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "mstrtheplague-interlude",
+      "slug": "mstrtheplague-interlude",
+      "artifacts": [],
+      "name": "InterLude",
+      "summary": "InterLude is an unofficial macOS menu bar app and self-hosted Linux web app that plays BBC radio about a minute behind live and mutes news bulletins, with Chromecast and Sonos playback.",
+      "description": "InterLude is an unofficial macOS menu bar application and a self-hosted web app for Linux. It plays BBC radio roughly 60 seconds behind live, detects news bulletins, and replaces them with silence or ambient sounds; it can also skip news in earlier programmes from the last 30 days. Playback works on the Mac, Chromecast devices and groups, Sonos rooms and groups, and browsers. A phone remote is available via QR code. The Linux server version uses YAMNet and whisper.cpp instead of Apple's on-device classifiers. It relies on undocumented BBC stream addresses and sends no telemetry. Some stations start in shadow mode while detection is being validated.",
+      "translations": {
+        "en": "InterLude is an unofficial macOS menu bar app and self-hosted Linux web app that plays BBC radio about a minute behind live and mutes news bulletins, with Chromecast and Sonos playback.",
+        "ar": "InterLude تطبيق غير رسمي لشريط القوائم في macOS وتطبيق ويب مستضاف ذاتيًا على Linux يشغّل راديو BBC بفارق دقيقة تقريبًا عن البث المباشر ويكتم نشرات الأخبار، مع التشغيل عبر Chromecast وSonos."
+      },
+      "description_translations": {
+        "en": "InterLude is an unofficial macOS menu bar application and a self-hosted web app for Linux. It plays BBC radio roughly 60 seconds behind live, detects news bulletins, and replaces them with silence or ambient sounds; it can also skip news in earlier programmes from the last 30 days. Playback works on the Mac, Chromecast devices and groups, Sonos rooms and groups, and browsers. A phone remote is available via QR code. The Linux server version uses YAMNet and whisper.cpp instead of Apple's on-device classifiers. It relies on undocumented BBC stream addresses and sends no telemetry. Some stations start in shadow mode while detection is being validated.",
+        "ar": "InterLude تطبيق غير رسمي لشريط القوائم في macOS، وتطبيق ويب مستضاف ذاتيًا للينكس. يشغّل راديو BBC بفارق نحو 60 ثانية عن البث المباشر، ويكتشف نشرات الأخبار ويستبدلها بالصمت أو بأصوات محيطة، ويمكنه أيضًا تخطي الأخبار في برامج سابقة من آخر 30 يومًا. يعمل التشغيل على Mac وأجهزة ومجموعات Chromecast وغرف ومجموعات Sonos والمتصفحات. يتوفر جهاز تحكم عن بُعد للهاتف عبر رمز QR. تستخدم نسخة خادم Linux نموذجي YAMNet وwhisper.cpp بدلًا من مصنّفات Apple على الجهاز. يعتمد على عناوين بث BBC غير الموثقة ولا يرسل أي بيانات قياس عن بُعد. تبدأ بعض المحطات في وضع الظل أثناء التحقق من الاكتشاف."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/MstrThePlague/InterLude/main/Web/icon.png",
+      "repository_url": "https://github.com/MstrThePlague/InterLude",
+      "github_repo_id": "1475553893",
+      "source_updated_at": "2026-11-28T12:27:01Z",
+      "homepage_url": null,
+      "owner": "MstrThePlague",
+      "default_branch": "main",
+      "source_commit_sha": "bd141397c0c2950b0919254c8af274d91e785ad1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ben Bull\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user macOS menu bar app and self-hosted Linux web app for BBC radio playback and news muting; the supplied excerpt mentions a Docker image but does not provide explicit source-build instructions, so automatic source build is not recommended.",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "bbc-radio",
+        "chromecast",
+        "chromecast-audio",
+        "docker",
+        "linux",
+        "linux-app",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "radio",
+        "self-hosted",
+        "sonos",
+        "sonos-devices",
+        "sonos-speakers",
+        "swiftui",
+        "web-app",
+        "whisper"
+      ],
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/MstrThePlague/InterLude/releases/tag/v0.10.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "naklirajveerfr-interlude-music",
