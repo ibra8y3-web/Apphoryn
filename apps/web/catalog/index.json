@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:25:46.797458+00:00",
+  "generated_at": "2026-11-30T04:26:01.426002+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -108556,6 +108556,66 @@
         "android",
         "linux"
       ]
+    },
+    {
+      "id": "wmwgz-net-priority",
+      "slug": "wmwgz-net-priority",
+      "artifacts": [],
+      "name": "net-priority",
+      "summary": "macOS menu bar app to switch Wi-Fi & Ethernet priority (network service order), pick among multiple USB LAN adapters, and enable intranet-only mode.",
+      "description": "macOS menu bar app to switch Wi-Fi & Ethernet priority (network service order), pick among multiple USB LAN adapters, and enable intranet-only mode.",
+      "translations": {
+        "en": {
+          "summary": "macOS menu bar app to switch Wi-Fi & Ethernet priority (network service order), pick among multiple USB LAN adapters, and enable intranet-only mode.",
+          "description": "macOS menu bar app to switch Wi-Fi & Ethernet priority (network service order), pick among multiple USB LAN adapters, and enable intranet-only mode."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/41132118?v=4",
+      "repository_url": "https://github.com/wmwgz/net-priority",
+      "github_repo_id": "1471205203",
+      "source_updated_at": "2026-11-25T09:58:40Z",
+      "homepage_url": null,
+      "owner": "wmwgz",
+      "default_branch": "main",
+      "source_commit_sha": "829fa0b145252ad3a935f5ac790d954fd4871e9c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 wmwgz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "network",
+      "topics": [
+        "apple-silicon",
+        "ethernet",
+        "intranet",
+        "mac-utility",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "network-manager",
+        "network-priority",
+        "networking",
+        "networksetup",
+        "open-source",
+        "routing",
+        "service-order",
+        "swift",
+        "swiftui",
+        "universal-binary",
+        "usb-ethernet",
+        "wifi"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/wmwgz/net-priority/releases/tag/v1.0.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "kevinabouhanna-networkmonitor",
