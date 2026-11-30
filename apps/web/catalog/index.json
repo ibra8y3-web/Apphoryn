@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:15:09.381448+00:00",
+  "generated_at": "2026-11-30T02:16:18.168601+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -161571,6 +161571,146 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "dont-be-evil-company-timetrack",
+      "slug": "dont-be-evil-company-timetrack",
+      "name": "timetrack",
+      "summary": "Simple desktop 🖥️ application to track your time ⏰ spent on different projects 🎉.",
+      "description": "Simple desktop 🖥️ application to track your time ⏰ spent on different projects 🎉.",
+      "translations": {
+        "en": {
+          "summary": "Simple desktop 🖥️ application to track your time ⏰ spent on different projects 🎉.",
+          "description": "Simple desktop 🖥️ application to track your time ⏰ spent on different projects 🎉."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/dont-be-evil-company/timetrack/main/src/assets/icon/icon.png",
+      "repository_url": "https://github.com/dont-be-evil-company/timetrack",
+      "github_repo_id": "798501660",
+      "source_updated_at": "2026-09-08T17:06:52Z",
+      "homepage_url": "https://timetrack.gaia.ws",
+      "owner": "dont-be-evil-company",
+      "default_branch": "main",
+      "source_commit_sha": "5790048d8e081937b71d9f87131e0fe76d09b89e",
+      "license_text": "MIT License\n\nCopyright (c) 2026+ The Don't Be Evil Company\nCopyright (c) 2024-2025 mistweaverco.com\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux-app",
+        "linux-application",
+        "mac-app",
+        "time-tracker",
+        "time-tracking",
+        "time-tracking-app",
+        "windows-app",
+        "windows-application"
+      ],
+      "latest_version": "v5.18.1",
+      "release_url": "https://github.com/dont-be-evil-company/timetrack/releases/tag/v5.18.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dont-be-evil-company-timetrack-v5.18.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dont-be-evil-company-timetrack-v5.18.1/THIRD-PARTY-NOTICE-dont-be-evil-company-timetrack.txt",
+      "artifacts": [
+        {
+          "id": "7da73d747d6dd2936c7ad87df5d1991974f028c0f4118fd91ace134f43aae8c9",
+          "filename": "timetrack-setup_x64.exe",
+          "original_filename": "timetrack-setup_x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v5.18.1",
+          "size_bytes": 116630453,
+          "sha256": "7da73d747d6dd2936c7ad87df5d1991974f028c0f4118fd91ace134f43aae8c9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dont-be-evil-company-timetrack-v5.18.1/timetrack-setup_x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dont-be-evil-company-timetrack-v5.18.1"
+        },
+        {
+          "id": "ee26910f36246b60ef8517cbfc9cd5d1b979a8c11c0730ef61b6c90326392654",
+          "filename": "timetrack_amd64.deb",
+          "original_filename": "timetrack_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v5.18.1",
+          "size_bytes": 107723132,
+          "sha256": "ee26910f36246b60ef8517cbfc9cd5d1b979a8c11c0730ef61b6c90326392654",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dont-be-evil-company-timetrack-v5.18.1/timetrack_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dont-be-evil-company-timetrack-v5.18.1"
+        },
+        {
+          "id": "035bca8837ce9408b12806c79985235edb805c57d36b620ed979f2dd6a041446",
+          "filename": "timetrack_arm64.dmg",
+          "original_filename": "timetrack_arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v5.18.1",
+          "size_bytes": 134723486,
+          "sha256": "035bca8837ce9408b12806c79985235edb805c57d36b620ed979f2dd6a041446",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dont-be-evil-company-timetrack-v5.18.1/timetrack_arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dont-be-evil-company-timetrack-v5.18.1"
+        },
+        {
+          "id": "cdc6734b2612b32633311b5643c5828391523bf3b8ea3365e673708ce9291241",
+          "filename": "timetrack_x64.dmg",
+          "original_filename": "timetrack_x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v5.18.1",
+          "size_bytes": 138420985,
+          "sha256": "cdc6734b2612b32633311b5643c5828391523bf3b8ea3365e673708ce9291241",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dont-be-evil-company-timetrack-v5.18.1/timetrack_x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dont-be-evil-company-timetrack-v5.18.1"
+        },
+        {
+          "id": "c11f5879934a9e8ec2f8e38f72d04f715a57752d34ae2275e76b8edf876b15c5",
+          "filename": "timetrack_x86_64.AppImage",
+          "original_filename": "timetrack_x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v5.18.1",
+          "size_bytes": 137109586,
+          "sha256": "c11f5879934a9e8ec2f8e38f72d04f715a57752d34ae2275e76b8edf876b15c5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dont-be-evil-company-timetrack-v5.18.1/timetrack_x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dont-be-evil-company-timetrack-v5.18.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
