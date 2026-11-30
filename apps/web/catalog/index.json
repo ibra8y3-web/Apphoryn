@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T16:53:02.979493+00:00",
+  "generated_at": "2026-11-30T17:04:37.176450+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -151476,6 +151476,81 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "kageroumado-sevoflurane",
+      "slug": "kageroumado-sevoflurane",
+      "name": "sevoflurane",
+      "summary": "Steam for macOS, as a real Mac app: the Windows Steam client runs hidden in a Wine bottle; everything you see and touch is native",
+      "description": "Steam for macOS, as a real Mac app: the Windows Steam client runs hidden in a Wine bottle; everything you see and touch is native",
+      "translations": {
+        "en": {
+          "summary": "Steam for macOS, as a real Mac app: the Windows Steam client runs hidden in a Wine bottle; everything you see and touch is native",
+          "description": "Steam for macOS, as a real Mac app: the Windows Steam client runs hidden in a Wine bottle; everything you see and touch is native"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/kageroumado/sevoflurane/main/.github/sevoflurane-icon.png",
+      "repository_url": "https://github.com/kageroumado/sevoflurane",
+      "github_repo_id": "1398497396",
+      "source_updated_at": "2026-11-26T06:41:46Z",
+      "homepage_url": "https://kagerou.glass/sevoflurane/",
+      "owner": "kageroumado",
+      "default_branch": "main",
+      "source_commit_sha": "64de1b47c417702a245ad3acdc3fef3a675070cf",
+      "license_text": "MIT License\n\nCopyright (c) 2026 kageroumado\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "apple-silicon",
+        "crossover",
+        "d3dmetal",
+        "game-porting-toolkit",
+        "games",
+        "gaming",
+        "gaming-on-mac",
+        "macos",
+        "macos-app",
+        "steam",
+        "whisky",
+        "windows-games",
+        "wine"
+      ],
+      "latest_version": "v1.16.0",
+      "release_url": "https://github.com/kageroumado/sevoflurane/releases/tag/v1.16.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kageroumado-sevoflurane-v1.16.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kageroumado-sevoflurane-v1.16.0/THIRD-PARTY-NOTICE-kageroumado-sevoflurane.txt",
+      "artifacts": [
+        {
+          "id": "105181f270d62e94e789e2dfd62a1617b9d6b9a73ec2d2be81ecdbadb6972eef",
+          "filename": "Sevoflurane-1.16.0.dmg",
+          "original_filename": "Sevoflurane-1.16.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.16.0",
+          "size_bytes": 260562272,
+          "sha256": "105181f270d62e94e789e2dfd62a1617b9d6b9a73ec2d2be81ecdbadb6972eef",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kageroumado-sevoflurane-v1.16.0/Sevoflurane-1.16.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kageroumado-sevoflurane-v1.16.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "abrarabe-sheaf",
