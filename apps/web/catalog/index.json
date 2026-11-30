@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:08:08.438127+00:00",
+  "generated_at": "2026-11-30T02:08:43.068426+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -178600,6 +178600,85 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "gal1ce-yugen",
+      "slug": "gal1ce-yugen",
+      "name": "yugen",
+      "summary": "A desktop music player built with C++, Saucer, and React.",
+      "description": "A desktop music player built with C++, Saucer, and React.",
+      "translations": {
+        "en": {
+          "summary": "A desktop music player built with C++, Saucer, and React.",
+          "description": "A desktop music player built with C++, Saucer, and React."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/gal1ce/yugen/master/ui/public/icons.svg",
+      "repository_url": "https://github.com/gal1ce/yugen",
+      "github_repo_id": "1337533665",
+      "source_updated_at": "2026-09-17T18:07:09Z",
+      "homepage_url": null,
+      "owner": "gal1ce",
+      "default_branch": "master",
+      "source_commit_sha": "6271c817fb24a95d0e34db0b66ff73ad113a02fe",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Enes Selber\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cpp",
+        "cpp23",
+        "css",
+        "desktop",
+        "desktop-app",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "lyrics",
+        "music",
+        "music-player",
+        "react",
+        "soundcloud",
+        "typescript",
+        "youtube",
+        "yt-dlp",
+        "yt-downloader"
+      ],
+      "latest_version": "v1.1.4",
+      "release_url": "https://github.com/gal1ce/yugen/releases/tag/v1.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gal1ce-yugen-v1.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gal1ce-yugen-v1.1.4/THIRD-PARTY-NOTICE-gal1ce-yugen.txt",
+      "artifacts": [
+        {
+          "id": "ef30d0310088ed4f07ef9bcb17482bdfd5e2f13019bf885c2caa3e4bd7903179",
+          "filename": "yugen-x86_64.AppImage",
+          "original_filename": "yugen-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.1.4",
+          "size_bytes": 123734520,
+          "sha256": "ef30d0310088ed4f07ef9bcb17482bdfd5e2f13019bf885c2caa3e4bd7903179",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gal1ce-yugen-v1.1.4/yugen-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gal1ce-yugen-v1.1.4"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
