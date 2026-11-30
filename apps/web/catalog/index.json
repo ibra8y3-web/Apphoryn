@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:13:57.481556+00:00",
+  "generated_at": "2026-11-30T02:14:35.345120+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -79099,6 +79099,127 @@
         }
       ],
       "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "ruvindadev-ladder",
+      "slug": "ruvindadev-ladder",
+      "name": "ladder",
+      "summary": "Ladder is a fast, offline-first, minimalist productivity and project management application built with Flutter. It allows you to break down massive projects into infinitely nested, manageable steps, helping you climb to your goals one rung ",
+      "description": "Ladder is a fast, offline-first, minimalist productivity and project management application built with Flutter. It allows you to break down massive projects into infinitely nested, manageable steps, helping you climb to your goals one rung at a time.",
+      "translations": {
+        "en": {
+          "summary": "Ladder is a fast, offline-first, minimalist productivity and project management application built with Flutter. It allows you to break down massive projects into infinitely nested, manageable steps, helping you climb to your goals one rung ",
+          "description": "Ladder is a fast, offline-first, minimalist productivity and project management application built with Flutter. It allows you to break down massive projects into infinitely nested, manageable steps, helping you climb to your goals one rung at a time."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ruvindaDev/ladder/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/ruvindaDev/ladder",
+      "github_repo_id": "1346364639",
+      "source_updated_at": "2026-09-09T18:40:05Z",
+      "homepage_url": null,
+      "owner": "ruvindaDev",
+      "default_branch": "main",
+      "source_commit_sha": "2359f02413fb5fee85a3f34a8260dada1be0bdba",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ruvinda Bandaranayake\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "android-application",
+        "linux-app",
+        "management",
+        "productivity",
+        "project-management",
+        "windows-app"
+      ],
+      "latest_version": "v1.1.1",
+      "release_url": "https://github.com/ruvindaDev/ladder/releases/tag/v1.1.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ruvindadev-ladder-v1.1.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ruvindadev-ladder-v1.1.1/THIRD-PARTY-NOTICE-ruvindadev-ladder.txt",
+      "artifacts": [
+        {
+          "id": "f88e87f83dac8f49aeaffccaa53962eb2549f7f2e97be4a678419178dff651fa",
+          "filename": "ladder_1.0-1_amd64.deb",
+          "original_filename": "ladder_1.0-1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.1.1",
+          "size_bytes": 10687996,
+          "sha256": "f88e87f83dac8f49aeaffccaa53962eb2549f7f2e97be4a678419178dff651fa",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ruvindadev-ladder-v1.1.1/ladder_1.0-1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ruvindadev-ladder-v1.1.1"
+        },
+        {
+          "id": "2e41f2cc66e40092bebb25d05a073d0da0caf32a5aabaf6d6070225b86175715",
+          "filename": "Ladder_Android.apk",
+          "original_filename": "Ladder_Android.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.1.1",
+          "size_bytes": 60693217,
+          "sha256": "2e41f2cc66e40092bebb25d05a073d0da0caf32a5aabaf6d6070225b86175715",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "8bea20446c4df42f9a6b98b11b592f209d0fb2d2c18f7e7e6d948a3e9841f087",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ruvindadev-ladder-v1.1.1/Ladder_Android.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ruvindadev-ladder-v1.1.1"
+        },
+        {
+          "id": "187ec272ce37673d5a3b2aa9a010a19d80c30e8df9cb215ea686bdcde6c36e9b",
+          "filename": "Ladder_Linux.deb",
+          "original_filename": "Ladder_Linux.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v1.1.1",
+          "size_bytes": 10687930,
+          "sha256": "187ec272ce37673d5a3b2aa9a010a19d80c30e8df9cb215ea686bdcde6c36e9b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ruvindadev-ladder-v1.1.1/Ladder_Linux.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ruvindadev-ladder-v1.1.1"
+        },
+        {
+          "id": "fcf9bd7b6ff6c8396b60961131418550130cdf6ce369e3e4ab197d3a844d3d4f",
+          "filename": "Ladder_Windows_Setup.exe",
+          "original_filename": "Ladder_Windows_Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.1.1",
+          "size_bytes": 12376761,
+          "sha256": "fcf9bd7b6ff6c8396b60961131418550130cdf6ce369e3e4ab197d3a844d3d4f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ruvindadev-ladder-v1.1.1/Ladder_Windows_Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ruvindadev-ladder-v1.1.1"
+        }
+      ],
+      "platforms": [
+        "android",
         "linux",
         "windows"
       ]
