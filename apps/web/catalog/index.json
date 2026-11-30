@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:41:47.150935+00:00",
+  "generated_at": "2026-11-30T00:42:37.962216+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -162594,6 +162594,107 @@
           "requested_at": "2026-11-30T00:26:07.176857+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "im-knots-varda",
+      "slug": "im-knots-varda",
+      "name": "varda",
+      "summary": "Varda is an open-source VJ and visual performance tool for Linux, macOS, and Windows, with broadcast-style routing, live mixing, projection mapping, streaming, and recording.",
+      "description": "Varda is an open-source VJ and visual performance application for Linux, macOS, and Windows. It applies broadcast video workflows to live visuals: sources such as video, cameras, shaders, streams, images, and text flow through decks, channels, mixers, and surfaces to outputs including projectors, streams, and recordings. It provides performance and arrangement modes, a routing matrix, shader library, effects, transitions, modulation, audio analysis, MIDI/OSC/HTTP control, projection mapping, multi-output, network I/O, recording, presets, and persistence. Experimental features include dome projection and a 3D fractal explorer. Releases are available as Flatpak/AppImage, macOS DMG, and Windows portable ZIP, and source builds use Rust with platform-specific dependencies.",
+      "translations": {
+        "en": "Varda is an open-source VJ and visual performance tool for Linux, macOS, and Windows, with broadcast-style routing, live mixing, projection mapping, streaming, and recording.",
+        "ar": "Varda أداة مفتوحة المصدر لأداء الفيديو الحي (VJ) على Linux وmacOS وWindows، مع توجيه على طراز البث، ومزج حي، وخرائط إسقاط، وبث، وتسجيل."
+      },
+      "description_translations": {
+        "en": "Varda is an open-source VJ and visual performance application for Linux, macOS, and Windows. It applies broadcast video workflows to live visuals: sources such as video, cameras, shaders, streams, images, and text flow through decks, channels, mixers, and surfaces to outputs including projectors, streams, and recordings. It provides performance and arrangement modes, a routing matrix, shader library, effects, transitions, modulation, audio analysis, MIDI/OSC/HTTP control, projection mapping, multi-output, network I/O, recording, presets, and persistence. Experimental features include dome projection and a 3D fractal explorer. Releases are available as Flatpak/AppImage, macOS DMG, and Windows portable ZIP, and source builds use Rust with platform-specific dependencies.",
+        "ar": "Varda هو تطبيق مفتوح المصدر لأداء الفيديو الحي (VJ) يعمل على Linux وmacOS وWindows. يطبق مسارات عمل فيديو على طراز البث على العروض الحية: تمر مصادر مثل الفيديو والكاميرات والشيدرات والبث والصور والنصوص عبر Deck وChannel وMixer وSurface إلى مخرجات تشمل أجهزة العرض والبث والتسجيل. يوفر Varda وضعي الأداء والترتيب، ومصفوفة توجيه، ومكتبة شيدرات، ومؤثرات، وانتقالات، وتعديل، وتحليل صوتي، وتحكم MIDI وOSC وHTTP، وخرائط إسقاط، ومخرجات متعددة، وإدخال وإخراج شبكي، وتسجيل، وإعدادات مسبقة، وحفظ الحالة. تشمل الميزات التجريبية الإسقاط القبابي ومستكشف الفراكتلات ثلاثي الأبعاد. تتوفر إصدارات بصيغ Flatpak وAppImage وDMG وZIP محمول، وتُبنى المصادر باستخدام Rust مع تبعيات خاصة بكل نظام."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/im-knots/varda/main/assets/icon.png",
+      "repository_url": "https://github.com/im-knots/varda",
+      "github_repo_id": "1226718502",
+      "source_updated_at": "2026-11-27T08:54:12Z",
+      "homepage_url": null,
+      "owner": "im-knots",
+      "default_branch": "main",
+      "source_commit_sha": "0e8cdc4fcae7635d40f5579dc08fe1c6e6c98c31",
+      "license_text": "MIT License\n\nCopyright (c) 2026 im-knots\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user VJ application with documented releases and source build instructions using Rust/cargo for Linux, macOS, and Windows.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "creative-software",
+        "creative-tools",
+        "dome-projection",
+        "egui",
+        "hls-live-streaming",
+        "linux-app",
+        "linux-application",
+        "live-performance",
+        "macos-app",
+        "midi",
+        "ndi",
+        "projection-mapping",
+        "rust",
+        "srt",
+        "video-broadcasting",
+        "visual-performance",
+        "vj-software",
+        "vjing",
+        "wgpu",
+        "windows-app"
+      ],
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/im-knots/varda/releases/tag/v0.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-im-knots-varda-v0.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-im-knots-varda-v0.10.0/THIRD-PARTY-NOTICE-im-knots-varda.txt",
+      "artifacts": [
+        {
+          "id": "3a0ac13ab9304758f7e08b58cd2587f1698a97814da5b19e57840a72b649ccca",
+          "filename": "Varda-0.10.0-x86_64.AppImage",
+          "original_filename": "Varda-0.10.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.10.0",
+          "size_bytes": 171223544,
+          "sha256": "3a0ac13ab9304758f7e08b58cd2587f1698a97814da5b19e57840a72b649ccca",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-im-knots-varda-v0.10.0/Varda-0.10.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-im-knots-varda-v0.10.0"
+        },
+        {
+          "id": "9d66469404fd8399871c2c1da0ec650a7eeb9fbcfafe808cd70513177d000514",
+          "filename": "Varda-macOS-universal.dmg",
+          "original_filename": "Varda-macOS-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.10.0",
+          "size_bytes": 132600851,
+          "sha256": "9d66469404fd8399871c2c1da0ec650a7eeb9fbcfafe808cd70513177d000514",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-im-knots-varda-v0.10.0/Varda-macOS-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-im-knots-varda-v0.10.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos"
       ]
     },
     {
