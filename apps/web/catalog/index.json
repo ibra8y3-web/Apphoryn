@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:42:37.962216+00:00",
+  "generated_at": "2026-11-30T00:43:08.130470+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -173706,6 +173706,52 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "bugestudioteam-zynox",
+      "slug": "bugestudioteam-zynox",
+      "artifacts": [],
+      "name": "Zynox",
+      "summary": "ZynoxAI is a cross-platform CLI that creates files and executes commands via natural language using GPT, Gemini, Grok, or DeepSeek, with memory, auto-install, and Telegram control.",
+      "description": "ZynoxAI is a command-line tool that uses AI to create files and folders and execute system commands from plain-language requests. It supports OpenAI GPT, Google Gemini, Grok, and DeepSeek, with persistent configuration, conversation memory and sessions, retry logic, configurable timeouts, colored output, and smart installation of missing packages. It can run on Linux, macOS, Windows (WSL), Android via Termux, and includes a Telegram bot for remote control. Installation uses Python 3.7 or higher, pip, and the requests and colorama packages; users can run it as zynox.py or create a shell alias. An optional web mode serves a local page at http://127.0.0.1:5000/.",
+      "translations": {
+        "en": "ZynoxAI is a cross-platform CLI that creates files and executes commands via natural language using GPT, Gemini, Grok, or DeepSeek, with memory, auto-install, and Telegram control.",
+        "ar": "ZynoxAI أداة سطر أوامر متعددة المنصات تنشئ الملفات وتنفذ الأوامر بلغة طبيعية باستخدام GPT أو Gemini أو Grok أو DeepSeek، مع ذاكرة وتثبيت تلقائي وتحكم عبر تيليجرام."
+      },
+      "description_translations": {
+        "en": "ZynoxAI is a command-line tool that uses AI to create files and folders and execute system commands from plain-language requests. It supports OpenAI GPT, Google Gemini, Grok, and DeepSeek, with persistent configuration, conversation memory and sessions, retry logic, configurable timeouts, colored output, and smart installation of missing packages. It can run on Linux, macOS, Windows (WSL), Android via Termux, and includes a Telegram bot for remote control. Installation uses Python 3.7 or higher, pip, and the requests and colorama packages; users can run it as zynox.py or create a shell alias. An optional web mode serves a local page at http://127.0.0.1:5000/.",
+        "ar": "ZynoxAI أداة سطر أوامر تستخدم الذكاء الاصطناعي لإنشاء الملفات والمجلدات وتنفيذ أوامر النظام استنادًا إلى طلبات بلغة طبيعية. تدعم OpenAI GPT وGoogle Gemini وGrok وDeepSeek، مع إعدادات محفوظة وذاكرة وجلسات محادثة وإعادة محاولة تلقائية ومهلات قابلة للتعديل وإخراج ملون وتثبيت ذكي للحزم المفقودة. تعمل على Linux وmacOS وWindows (WSL) وAndroid عبر Termux، وتتضمن روبوت Telegram للتحكم عن بُعد. يعتمد التثبيت على Python 3.7 أو أحدث وpip وحزمتي requests وcolorama، ويمكن تشغيلها عبر zynox.py أو إنشاء اختصار طرفية. كما تتوفر وضع ويب اختياري يعرض صفحة محلية على http://127.0.0.1:5000/."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/BugeStudioTeam/Zynox/main/images/icon.png",
+      "repository_url": "https://github.com/BugeStudioTeam/Zynox",
+      "github_repo_id": "1231996000",
+      "source_updated_at": "2026-11-24T15:16:47Z",
+      "homepage_url": "https://bugestudio.website/zynox/",
+      "owner": "BugeStudioTeam",
+      "default_branch": "main",
+      "source_commit_sha": "8fad4bab25ed7ac0adbdf0faf46dd3eab0638a8b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 BugeStudioTeam\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Repository evidence describes an executable Python CLI with installation, configuration, and usage instructions; it is a developer tool rather than a library or service.",
+      "category": "other",
+      "topics": [
+        "ai",
+        "automatic-agent",
+        "buge",
+        "linux-app",
+        "material3"
+      ],
+      "latest_version": "5.9.27",
+      "release_url": "https://github.com/BugeStudioTeam/Zynox/releases/tag/5.9.27",
+      "platforms": [],
+      "project_status": "source_available"
     }
   ],
   "ai_status": {
