@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:56:27.833653+00:00",
+  "generated_at": "2026-11-30T00:57:21.033335+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -82545,6 +82545,146 @@
         }
       ],
       "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "puneetsl-lotion",
+      "slug": "puneetsl-lotion",
+      "name": "lotion",
+      "summary": "Unofficial Notion.so app for Linux",
+      "description": "Unofficial Notion.so app for Linux",
+      "translations": {
+        "en": {
+          "summary": "Unofficial Notion.so app for Linux",
+          "description": "Unofficial Notion.so app for Linux"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/puneetsl/lotion/master/assets/icon.png",
+      "repository_url": "https://github.com/puneetsl/lotion",
+      "github_repo_id": "165292266",
+      "source_updated_at": "2026-11-26T09:10:16Z",
+      "homepage_url": null,
+      "owner": "puneetsl",
+      "default_branch": "master",
+      "source_commit_sha": "aee524c23ee8b6da50413adb2c5a1afa49ba7768",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Puneet Singh Ludu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop",
+        "electron",
+        "electron-app",
+        "linux",
+        "linux-app",
+        "linux-notion",
+        "node",
+        "nodejs",
+        "notion"
+      ],
+      "latest_version": "v1.6.0",
+      "release_url": "https://github.com/puneetsl/lotion/releases/tag/v1.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-puneetsl-lotion-v1.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-puneetsl-lotion-v1.6.0/THIRD-PARTY-NOTICE-puneetsl-lotion.txt",
+      "artifacts": [
+        {
+          "id": "65025ee7b1a22847f9c936138a8909ed7ca38fd18c609bff2a10d8b438a54dc3",
+          "filename": "lotion-1.6.0-1.arm64.rpm",
+          "original_filename": "lotion-1.6.0-1.arm64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "arm64",
+          "version": "v1.6.0",
+          "size_bytes": 103824133,
+          "sha256": "65025ee7b1a22847f9c936138a8909ed7ca38fd18c609bff2a10d8b438a54dc3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-puneetsl-lotion-v1.6.0/lotion-1.6.0-1.arm64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-puneetsl-lotion-v1.6.0"
+        },
+        {
+          "id": "9a6b61237bbd9609607eed0ba49e47ebedde1d0dd0a8ba51c9f270a9f763471d",
+          "filename": "lotion-1.6.0-1.x86_64.rpm",
+          "original_filename": "lotion-1.6.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v1.6.0",
+          "size_bytes": 109195865,
+          "sha256": "9a6b61237bbd9609607eed0ba49e47ebedde1d0dd0a8ba51c9f270a9f763471d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-puneetsl-lotion-v1.6.0/lotion-1.6.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-puneetsl-lotion-v1.6.0"
+        },
+        {
+          "id": "c8184648503155ecaa43424070a9e2e1df8468823f059dc20f33744f18336ef5",
+          "filename": "Lotion-1.6.0.Setup.exe",
+          "original_filename": "Lotion-1.6.0.Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.6.0",
+          "size_bytes": 170722816,
+          "sha256": "c8184648503155ecaa43424070a9e2e1df8468823f059dc20f33744f18336ef5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-puneetsl-lotion-v1.6.0/Lotion-1.6.0.Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-puneetsl-lotion-v1.6.0"
+        },
+        {
+          "id": "4bbc9688d6c1c5125ade9dca77edb991949ec9834b466d278ede287501155c95",
+          "filename": "lotion_1.6.0_amd64.deb",
+          "original_filename": "lotion_1.6.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.6.0",
+          "size_bytes": 102687658,
+          "sha256": "4bbc9688d6c1c5125ade9dca77edb991949ec9834b466d278ede287501155c95",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-puneetsl-lotion-v1.6.0/lotion_1.6.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-puneetsl-lotion-v1.6.0"
+        },
+        {
+          "id": "160df9e90762f6564f2de0415078f419f6dafecd8252a6bb926ab95510f2a7fc",
+          "filename": "lotion_1.6.0_arm64.deb",
+          "original_filename": "lotion_1.6.0_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v1.6.0",
+          "size_bytes": 102213790,
+          "sha256": "160df9e90762f6564f2de0415078f419f6dafecd8252a6bb926ab95510f2a7fc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-puneetsl-lotion-v1.6.0/lotion_1.6.0_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-puneetsl-lotion-v1.6.0"
+        }
+      ],
+      "platforms": [
+        "linux",
         "windows"
       ]
     },
