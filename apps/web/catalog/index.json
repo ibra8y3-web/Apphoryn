@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:40:34.734455+00:00",
+  "generated_at": "2026-11-30T03:44:54.480459+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -33835,6 +33835,59 @@
       ],
       "latest_version": null,
       "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "catterhu1207-ux-codex-desktop-workflow",
+      "slug": "catterhu1207-ux-codex-desktop-workflow",
+      "artifacts": [],
+      "name": "codex-desktop-workflow",
+      "summary": "Unofficial Windows Codex Desktop workflow mod: verified local build, start-time ordering, plan/pinned/unread colors, readable remote names. 中文说明见 README.zh-CN.md。",
+      "description": "Unofficial Windows Codex Desktop workflow mod: verified local build, start-time ordering, plan/pinned/unread colors, readable remote names. 中文说明见 README.zh-CN.md。",
+      "translations": {
+        "en": {
+          "summary": "Unofficial Windows Codex Desktop workflow mod: verified local build, start-time ordering, plan/pinned/unread colors, readable remote names. 中文说明见 README.zh-CN.md。",
+          "description": "Unofficial Windows Codex Desktop workflow mod: verified local build, start-time ordering, plan/pinned/unread colors, readable remote names. 中文说明见 README.zh-CN.md。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/248804242?v=4",
+      "repository_url": "https://github.com/catterhu1207-ux/codex-desktop-workflow",
+      "github_repo_id": "1372555431",
+      "source_updated_at": "2026-11-12T06:23:46Z",
+      "homepage_url": "https://catterhu1207-ux.github.io/codex-desktop-workflow/",
+      "owner": "catterhu1207-ux",
+      "default_branch": "main",
+      "source_commit_sha": "671a84527ceb8b51cd1a9b47c602f7bebaf11f4b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 catte\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "ai-coding",
+        "codex",
+        "codex-desktop",
+        "codex-desktop-mod",
+        "developer-tools",
+        "electron",
+        "multi-task",
+        "openai-codex",
+        "productivity",
+        "task-management",
+        "windows",
+        "windows-app",
+        "workflow"
+      ],
+      "latest_version": "v0.3.15",
+      "release_url": "https://github.com/catterhu1207-ux/codex-desktop-workflow/releases/tag/v0.3.15",
       "platforms": [],
       "project_status": "source_available"
     },
