@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:11:45.576766+00:00",
+  "generated_at": "2026-11-30T00:12:26.706598+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -59307,6 +59307,139 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "gingerbreadfork-greenhouse",
+      "slug": "gingerbreadfork-greenhouse",
+      "name": "greenhouse",
+      "summary": "Open-source BitTorrent desktop client for Linux and Windows, built with Rust/librqbit and Svelte/Tauri, featuring tracker packs, feeds, queueing, and keyboard-first controls.",
+      "description": "Greenhouse is a native BitTorrent desktop application for Linux and Windows. Its Rust core uses librqbit for BitTorrent operations, while a Svelte 5 interface runs in a Tauri window. The app supports magnet links, .torrent files, torrent URLs, info hashes, watch folders, and RSS/Atom feeds. Tracker packs can be configured once and attached to new or existing torrents, with private torrents left on their original trackers. Other features include multi-select management, download/seed queues, seeding limits, file selection, disk-space pausing, playback before completion, activity history, per-torrent inspection, throughput statistics, network and blocklist settings, a Linux VPN kill switch, background/tray operation, desktop integration, keyboard navigation, and themes. Releases include Linux .deb/.rpm/.AppImage and a Windows installer; source builds use pnpm and a Rust/Tauri toolchain.",
+      "translations": {
+        "en": "Open-source BitTorrent desktop client for Linux and Windows, built with Rust/librqbit and Svelte/Tauri, featuring tracker packs, feeds, queueing, and keyboard-first controls.",
+        "ar": "عميل BitTorrent مكتبي مفتوح المصدر لنظامي لينكس وويندوز، مبني بلغة Rust ومكتبة librqbit وواجهة Svelte/Tauri، ويضم حزم متتبعات وخلاصات RSS وقوائم انتظار وتحكماً كاملاً بلوحة المفاتيح."
+      },
+      "description_translations": {
+        "en": "Greenhouse is a native BitTorrent desktop application for Linux and Windows. Its Rust core uses librqbit for BitTorrent operations, while a Svelte 5 interface runs in a Tauri window. The app supports magnet links, .torrent files, torrent URLs, info hashes, watch folders, and RSS/Atom feeds. Tracker packs can be configured once and attached to new or existing torrents, with private torrents left on their original trackers. Other features include multi-select management, download/seed queues, seeding limits, file selection, disk-space pausing, playback before completion, activity history, per-torrent inspection, throughput statistics, network and blocklist settings, a Linux VPN kill switch, background/tray operation, desktop integration, keyboard navigation, and themes. Releases include Linux .deb/.rpm/.AppImage and a Windows installer; source builds use pnpm and a Rust/Tauri toolchain.",
+        "ar": "Greenhouse تطبيق مكتبي أصلي لعميل BitTorrent لنظامي لينكس وويندوز. يستخدم نواته المكتوبة بلغة Rust مكتبة librqbit لعمليات BitTorrent، بينما تعمل واجهة Svelte 5 داخل نافذة Tauri. يدعم التطبيق روابط magnet وملفات .torrent وروابط التورنت وقيم info hash ومجلدات المراقبة وخلاصات RSS/Atom. يمكن إعداد حزم المتتبعات مرة واحدة وإرفاقها بالتورنتات الجديدة أو الموجودة، مع ترك التورنتات الخاصة على متتبعاتها الأصلية. تشمل الميزات الأخرى إدارة التحديد المتعدد، وقوائم انتظار التنزيل والبذر، وحدود البذر، واختيار الملفات، وإيقاف التنزيل عند انخفاض مساحة القرص، والتشغيل قبل اكتمال التنزيل، وسجل النشاط، وفحص كل تورنت، وإحصاءات معدل النقل، وإعدادات الشبكة وقائمة الحظر، ومفتاح إيقاف VPN على لينكس، والعمل في الخلفية/علبة النظام، والتكامل مع سطح المكتب، والتنقل بلوحة المفاتيح، والسمات. تتوفر إصدارات .deb و.rpm و.AppImage للينكس ومثبّت لويندوز؛ وتستخدم عمليات البناء من المصدر pnpm وسلسلة أدوات Rust/Tauri."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/Gingerbreadfork/greenhouse/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Gingerbreadfork/greenhouse",
+      "github_repo_id": "1372907955",
+      "source_updated_at": "2026-11-17T04:01:52Z",
+      "homepage_url": null,
+      "owner": "Gingerbreadfork",
+      "default_branch": "main",
+      "source_commit_sha": "b69cd22d53f372c850fad2813d78cd96a886d7e4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gingerbreadfork\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone desktop BitTorrent client for Linux and Windows with documented pnpm/Rust/Tauri build commands and packaged release formats.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "bittorrent",
+        "bittorrent-client",
+        "desktop-app",
+        "linux",
+        "linux-app",
+        "linux-torrent-client",
+        "magnet-links",
+        "qbittorrent-alternative",
+        "rqbit",
+        "rust",
+        "svelte",
+        "tauri",
+        "torrent",
+        "torrent-client",
+        "torrent-client-desktop",
+        "torrent-gui",
+        "transmission-alternative",
+        "windows"
+      ],
+      "latest_version": "v0.6.0",
+      "release_url": "https://github.com/Gingerbreadfork/greenhouse/releases/tag/v0.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gingerbreadfork-greenhouse-v0.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gingerbreadfork-greenhouse-v0.6.0/THIRD-PARTY-NOTICE-gingerbreadfork-greenhouse.txt",
+      "artifacts": [
+        {
+          "id": "926b82c49b43c3d5545242865ba363b8ea0cc7a39e5282f861debf1f42ceda67",
+          "filename": "Greenhouse-0.6.0-1.x86_64.rpm",
+          "original_filename": "Greenhouse-0.6.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 10953789,
+          "sha256": "926b82c49b43c3d5545242865ba363b8ea0cc7a39e5282f861debf1f42ceda67",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gingerbreadfork-greenhouse-v0.6.0/Greenhouse-0.6.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gingerbreadfork-greenhouse-v0.6.0"
+        },
+        {
+          "id": "48fec9832f0058861857541c4d95097ff5f9179cac17d8c7ab36895fdb4f6746",
+          "filename": "Greenhouse_0.6.0_amd64.AppImage",
+          "original_filename": "Greenhouse_0.6.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 89033208,
+          "sha256": "48fec9832f0058861857541c4d95097ff5f9179cac17d8c7ab36895fdb4f6746",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gingerbreadfork-greenhouse-v0.6.0/Greenhouse_0.6.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gingerbreadfork-greenhouse-v0.6.0"
+        },
+        {
+          "id": "f837555206d11afb635a551980c7a63df39fb4ebe06d0ae44c19561c8613edc0",
+          "filename": "Greenhouse_0.6.0_amd64.deb",
+          "original_filename": "Greenhouse_0.6.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 10952550,
+          "sha256": "f837555206d11afb635a551980c7a63df39fb4ebe06d0ae44c19561c8613edc0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gingerbreadfork-greenhouse-v0.6.0/Greenhouse_0.6.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gingerbreadfork-greenhouse-v0.6.0"
+        },
+        {
+          "id": "f9b512d4b1a8c980e50604b29acb42064acc6da9b0083655be62eaec189e5bf9",
+          "filename": "Greenhouse_0.6.0_x64-setup.exe",
+          "original_filename": "Greenhouse_0.6.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 6579893,
+          "sha256": "f9b512d4b1a8c980e50604b29acb42064acc6da9b0083655be62eaec189e5bf9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gingerbreadfork-greenhouse-v0.6.0/Greenhouse_0.6.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gingerbreadfork-greenhouse-v0.6.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
