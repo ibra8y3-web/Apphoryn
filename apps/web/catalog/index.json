@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:51:51.260695+00:00",
+  "generated_at": "2026-11-30T00:52:23.653569+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -136757,6 +136757,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "alyshmahell-servemedia",
+      "slug": "alyshmahell-servemedia",
+      "name": "ServeMedia",
+      "summary": "The Self-hosted Media-Server for Linux.",
+      "description": "The Self-hosted Media-Server for Linux.",
+      "translations": {
+        "en": {
+          "summary": "The Self-hosted Media-Server for Linux.",
+          "description": "The Self-hosted Media-Server for Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AlyShmahell/ServeMedia/main/src/web/static/logo.svg",
+      "repository_url": "https://github.com/AlyShmahell/ServeMedia",
+      "github_repo_id": "1319432917",
+      "source_updated_at": "2026-11-07T14:37:13Z",
+      "homepage_url": null,
+      "owner": "AlyShmahell",
+      "default_branch": "main",
+      "source_commit_sha": "267fc35df7629c7e05e8026b6b50b4487d37ab73",
+      "license_text": "BSD 3-Clause License\n\nCopyright (c) 2026, Aly Shmahell\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n",
+      "license_spdx": "BSD-3-Clause",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "linux-app",
+        "media-server",
+        "self-hosted"
+      ],
+      "latest_version": "v0.2.5",
+      "release_url": "https://github.com/AlyShmahell/ServeMedia/releases/tag/v0.2.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alyshmahell-servemedia-v0.2.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alyshmahell-servemedia-v0.2.5/THIRD-PARTY-NOTICE-alyshmahell-servemedia.txt",
+      "artifacts": [
+        {
+          "id": "e46e70da454a5a1a1ac10fd52cafd2171ed7b79d861e959992adc992207f9db0",
+          "filename": "servemedia-linux-amd64-glibc.AppImage",
+          "original_filename": "servemedia-linux-amd64-glibc.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.5",
+          "size_bytes": 47718199,
+          "sha256": "e46e70da454a5a1a1ac10fd52cafd2171ed7b79d861e959992adc992207f9db0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alyshmahell-servemedia-v0.2.5/servemedia-linux-amd64-glibc.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alyshmahell-servemedia-v0.2.5"
+        },
+        {
+          "id": "193dd9cb22507124197989c4ae93a3ec02409630992d9ede81ea97ac559a7597",
+          "filename": "servemedia-linux-amd64-musl.AppImage",
+          "original_filename": "servemedia-linux-amd64-musl.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.2.5",
+          "size_bytes": 42152470,
+          "sha256": "193dd9cb22507124197989c4ae93a3ec02409630992d9ede81ea97ac559a7597",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alyshmahell-servemedia-v0.2.5/servemedia-linux-amd64-musl.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alyshmahell-servemedia-v0.2.5"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
