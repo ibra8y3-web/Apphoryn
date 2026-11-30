@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:35:47.967508+00:00",
+  "generated_at": "2026-11-30T01:36:22.603915+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -171117,6 +171117,74 @@
       ],
       "platforms": [
         "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "yohanesokta-webservices-gajah",
+      "slug": "yohanesokta-webservices-gajah",
+      "name": "WebServices-Gajah",
+      "summary": "Web service open-source, cross-platform local development environment. Designed for speed and reliability, featuring Nginx, Multi-PHP, MariaDB, and Redis.",
+      "description": "Web service open-source, cross-platform local development environment. Designed for speed and reliability, featuring Nginx, Multi-PHP, MariaDB, and Redis.",
+      "translations": {
+        "en": {
+          "summary": "Web service open-source, cross-platform local development environment. Designed for speed and reliability, featuring Nginx, Multi-PHP, MariaDB, and Redis.",
+          "description": "Web service open-source, cross-platform local development environment. Designed for speed and reliability, featuring Nginx, Multi-PHP, MariaDB, and Redis."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/yohanesokta/WebServices-Gajah/main/assets/logo-mysql.png",
+      "repository_url": "https://github.com/yohanesokta/WebServices-Gajah",
+      "github_repo_id": "1035834209",
+      "source_updated_at": "2026-11-13T20:41:25Z",
+      "homepage_url": "https://gajahdev.web.app",
+      "owner": "yohanesokta",
+      "default_branch": "main",
+      "source_commit_sha": "df4de4ef45494037882f5399ea615d5017919aaa",
+      "license_text": "MIT License\n\nCopyright (c) 2025 yohanesokta\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "lamp-server",
+        "linux-app",
+        "setup-script",
+        "tools-development",
+        "webserver",
+        "windows"
+      ],
+      "latest_version": "v3.0",
+      "release_url": "https://github.com/yohanesokta/WebServices-Gajah/releases/tag/v3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yohanesokta-webservices-gajah-v3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yohanesokta-webservices-gajah-v3.0/THIRD-PARTY-NOTICE-yohanesokta-webservices-gajah.txt",
+      "artifacts": [
+        {
+          "id": "e7bfa10072e89db96dc87438d20f1917236883758e6a8689f9cdcb3993639eea",
+          "filename": "GajahwebSetup3.0-X64.exe",
+          "original_filename": "GajahwebSetup3.0-X64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v3.0",
+          "size_bytes": 293003307,
+          "sha256": "e7bfa10072e89db96dc87438d20f1917236883758e6a8689f9cdcb3993639eea",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yohanesokta-webservices-gajah-v3.0/GajahwebSetup3.0-X64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yohanesokta-webservices-gajah-v3.0"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
