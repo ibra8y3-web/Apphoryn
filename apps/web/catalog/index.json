@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:58:20.355726+00:00",
+  "generated_at": "2026-11-30T02:59:14.032830+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -83662,6 +83662,93 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "mfscpayload-690-lintd",
+      "slug": "mfscpayload-690-lintd",
+      "name": "lintd",
+      "summary": "Cross-distro Linux package auditor built with Tauri, React, and Rust.",
+      "description": "Cross-distro Linux package auditor built with Tauri, React, and Rust.",
+      "translations": {
+        "en": {
+          "summary": "Cross-distro Linux package auditor built with Tauri, React, and Rust.",
+          "description": "Cross-distro Linux package auditor built with Tauri, React, and Rust."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mfscpayload-690/lintd/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/mfscpayload-690/lintd",
+      "github_repo_id": "1187137503",
+      "source_updated_at": "2026-10-07T17:21:22Z",
+      "homepage_url": null,
+      "owner": "mfscpayload-690",
+      "default_branch": "main",
+      "source_commit_sha": "9cad89e68e05c03b017478285a582ef1b62e679c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Lintd Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux-app",
+        "npm-module",
+        "react",
+        "rust",
+        "sqlite",
+        "tailwind",
+        "tauri-app",
+        "typescript"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/mfscpayload-690/lintd/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mfscpayload-690-lintd-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mfscpayload-690-lintd-v1.1.0/THIRD-PARTY-NOTICE-mfscpayload-690-lintd.txt",
+      "artifacts": [
+        {
+          "id": "d28310f53779277b1ed404e229507791d63d6b0015f66911c13d4a0b09a69800",
+          "filename": "Lintd_v1.1.0_amd64.AppImage",
+          "original_filename": "Lintd_v1.1.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.1.0",
+          "size_bytes": 84924920,
+          "sha256": "d28310f53779277b1ed404e229507791d63d6b0015f66911c13d4a0b09a69800",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mfscpayload-690-lintd-v1.1.0/Lintd_v1.1.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mfscpayload-690-lintd-v1.1.0"
+        },
+        {
+          "id": "e85cf6efa52273848ebaa89c36b2a36766e8f668ecb2110cf9272fda24d56408",
+          "filename": "Lintd_v1.1.0_amd64.deb",
+          "original_filename": "Lintd_v1.1.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.1.0",
+          "size_bytes": 7883750,
+          "sha256": "e85cf6efa52273848ebaa89c36b2a36766e8f668ecb2110cf9272fda24d56408",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mfscpayload-690-lintd-v1.1.0/Lintd_v1.1.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mfscpayload-690-lintd-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "cybercrime-stoppers-linux-3d-printing-system",
