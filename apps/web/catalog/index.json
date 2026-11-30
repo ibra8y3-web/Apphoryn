@@ -174545,6 +174545,18 @@
       ],
       "platforms": [
         "linux"
+      ],
+      "build_attempts": [
+        {
+          "git_ref": "1a1f18bdcb7a911d30363e821bf9e0f235402067",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-11-30T01:35:03.251581+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
       ]
     },
     {
