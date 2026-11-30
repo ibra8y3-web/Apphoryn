@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:55:32.125693+00:00",
+  "generated_at": "2026-11-30T03:56:00.924463+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -40458,6 +40458,57 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masterain98-discord-quest-helper-0.12.1",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masterain98-discord-quest-helper-0.12.1/THIRD-PARTY-NOTICE-masterain98-discord-quest-helper.txt"
+    },
+    {
+      "id": "sasamura234-jpg-discord-quest-helper",
+      "slug": "sasamura234-jpg-discord-quest-helper",
+      "artifacts": [],
+      "name": "discord-quest-helper",
+      "summary": "Community-driven Discord Quest helper for video, stream, game and activity quests",
+      "description": "Community-driven Discord Quest helper for video, stream, game and activity quests",
+      "translations": {
+        "en": {
+          "summary": "Community-driven Discord Quest helper for video, stream, game and activity quests",
+          "description": "Community-driven Discord Quest helper for video, stream, game and activity quests"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/251244208?v=4",
+      "repository_url": "https://github.com/sasamura234-jpg/discord-quest-helper",
+      "github_repo_id": "1446264307",
+      "source_updated_at": "2026-11-28T11:38:42Z",
+      "homepage_url": null,
+      "owner": "sasamura234-jpg",
+      "default_branch": "main",
+      "source_commit_sha": "eb22dcbda38a139db66854fe1e4a2bf852b6af49",
+      "license_text": "MIT License\n\nCopyright (c) 2026 The Authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "chrome-developer-protocol",
+        "desktop-app",
+        "discord",
+        "discord-activities",
+        "discord-orbs",
+        "discord-quest",
+        "discord-quest-completer",
+        "discord-rpc",
+        "linux-desktop-app",
+        "macos-app",
+        "windows-app"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "raeddarweesh-diskviz",
