@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:14:49.669523+00:00",
+  "generated_at": "2026-11-30T00:15:17.115931+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -146310,6 +146310,56 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "dstushar7-sticky-notes",
+      "slug": "dstushar7-sticky-notes",
+      "artifacts": [],
+      "name": "sticky-notes",
+      "summary": "Minimalist Linux sticky notes desktop app built with Python and PyQt6, featuring rich text, checklists, 7 color themes, per-note opacity, and local auto-save.",
+      "description": "Sticky Notes is a minimalist desktop sticky notes app for Linux, built with Python and PyQt6. Each note is a frameless, rounded window with a drop shadow, offering rich text formatting (bold, italic, underline, strikethrough), bullet lists with nested sublists, and checklists with progress indicators. Notes come in 7 color themes (Yellow, Green, Pink, Purple, Blue, Gray, Charcoal) with per-note opacity from 50-100%. Content, title, position, size, theme, and last-edited time auto-save every 5 seconds and are restored between sessions. Features include keep-on-top pinning, collapse/expand, a system tray menu with recent notes, an All Notes view with search and color filter, undo-delete, and account-free Share/Receive via copied text. The app can launch on startup and hide from the dock. Tested on Ubuntu 24.04, KDE Plasma 6, GNOME 51, and XFCE 4.20. Requires Python 3.10+ and PyQt6 6.5+. Distributed as a Snap and runnable from source. MIT licensed.",
+      "translations": {
+        "en": "Minimalist Linux sticky notes desktop app built with Python and PyQt6, featuring rich text, checklists, 7 color themes, per-note opacity, and local auto-save.",
+        "ar": "تطبيق ملاحظات لاصقة بسيط لنظام لينكس مبني بلغة Python وباستخدام PyQt6، مع نصوص منسّقة وقوائم تحقق و7 سمات لونية وشفافية لكل ملاحظة وحفظ محلي تلقائي."
+      },
+      "description_translations": {
+        "en": "Sticky Notes is a minimalist desktop sticky notes app for Linux, built with Python and PyQt6. Each note is a frameless, rounded window with a drop shadow, offering rich text formatting (bold, italic, underline, strikethrough), bullet lists with nested sublists, and checklists with progress indicators. Notes come in 7 color themes (Yellow, Green, Pink, Purple, Blue, Gray, Charcoal) with per-note opacity from 50-100%. Content, title, position, size, theme, and last-edited time auto-save every 5 seconds and are restored between sessions. Features include keep-on-top pinning, collapse/expand, a system tray menu with recent notes, an All Notes view with search and color filter, undo-delete, and account-free Share/Receive via copied text. The app can launch on startup and hide from the dock. Tested on Ubuntu 24.04, KDE Plasma 6, GNOME 51, and XFCE 4.20. Requires Python 3.10+ and PyQt6 6.5+. Distributed as a Snap and runnable from source. MIT licensed.",
+        "ar": "الملاحظات اللاصقة (Sticky Notes) هو تطبيق سطح مكتب بسيط للملاحظات اللاصقة لنظام لينكس، مبني بلغة Python وباستخدام PyQt6. كل ملاحظة عبارة عن نافذة بلا إطار بزوايا دائرية وظل خفيف، وتوفّر تنسيقًا نصيًا غنيًا (عريض، مائل، تسطير، يتوسطه خط)، وقوائم نقطية متداخلة، وقوائم تحقق مع مؤشرات تقدّم. تتوفّر الملاحظات بـ7 سمات لونية (الأصفر، الأخضر، الوردي، البنفسجي، الأزرق، الرمادي، الفحمي) مع شفافية لكل ملاحظة تتراوح بين 50% و100%. يُحفظ المحتوى والعنوان والموضع والحجم والسمة ووقت آخر تعديل تلقائيًا كل 5 ثوانٍ، وتُستعاد بين الجلسات. تتضمن الميزات تثبيت الملاحظة فوق النوافذ الأخرى، والطي والتوسيع، وقائمة في صندوق النظام تعرض الملاحظات الأخيرة، وعرضًا لكل الملاحظات مع البحث والتصفية حسب اللون، والتراجع عن الحذف، ومشاركة واستقبال الملاحظات دون حساب عبر نسخ نص. يمكن للتطبيق أن يبدأ مع تشغيل النظام وأن يختفي من شريط المهام. تم اختباره على Ubuntu 24.04 وKDE Plasma 6 وGNOME 51 وXFCE 4.20. يتطلب Python 3.10+ وPyQt6 6.5+. يُوزَّع كحزمة Snap ويمكن تشغيله من المصدر. مرخّص بموجب MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/35169303?v=4",
+      "repository_url": "https://github.com/dstushar7/sticky-notes",
+      "github_repo_id": "1075225825",
+      "source_updated_at": "2026-11-28T17:48:45Z",
+      "homepage_url": "https://snapcraft.io/stickynotes-dabobroto",
+      "owner": "dstushar7",
+      "default_branch": "main",
+      "source_commit_sha": "b3eb0c3269b139abb87d924feef43aa74166647a",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Dabobroto Sarkar\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user desktop application for Linux: a sticky notes GUI built with Python and PyQt6. The README documents a supported build/run path (create a virtualenv, pip install -r requirements.txt, then launch with python3 run_stickynotes.py) and provides Snap packaging, satisfying the criteria for build_recommended=true.",
+      "category": "productivity",
+      "topics": [
+        "desktop-app",
+        "linux",
+        "linux-app",
+        "pyqt6",
+        "python",
+        "qt6",
+        "snap",
+        "sticky-notes",
+        "ubuntu-packages"
+      ],
+      "latest_version": "v4.0.0",
+      "release_url": "https://github.com/dstushar7/sticky-notes/releases/tag/v4.0.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "silverfeit-stiksound",
