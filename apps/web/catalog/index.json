@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:53:50.489485+00:00",
+  "generated_at": "2026-11-30T01:54:06.319171+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -34469,6 +34469,56 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "mr-hkr-corkscrew",
+      "slug": "mr-hkr-corkscrew",
+      "artifacts": [],
+      "name": "corkscrew",
+      "summary": "A simple Linux application for launching Windows \".exe\" programs using Wine. like double click simple",
+      "description": "A simple Linux application for launching Windows \".exe\" programs using Wine. like double click simple",
+      "translations": {
+        "en": {
+          "summary": "A simple Linux application for launching Windows \".exe\" programs using Wine. like double click simple",
+          "description": "A simple Linux application for launching Windows \".exe\" programs using Wine. like double click simple"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/278172693?v=4",
+      "repository_url": "https://github.com/MR-HKR/corkscrew",
+      "github_repo_id": "1408537556",
+      "source_updated_at": "2026-10-07T10:20:10Z",
+      "homepage_url": null,
+      "owner": "MR-HKR",
+      "default_branch": "main",
+      "source_commit_sha": "63db72a2c586050e0a08456a8cfda0a181e81fd9",
+      "license_text": "MIT License\r\n\r\nCopyright (c) 2026 Mr. Kingrain\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE.\r\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "games",
+      "topics": [
+        "desktop-entry",
+        "exe",
+        "linux",
+        "linux-app",
+        "linux-gaming",
+        "python",
+        "windows-apps",
+        "wine",
+        "wine-launcher",
+        "wine-linux"
+      ],
+      "latest_version": "v1.0",
+      "release_url": "https://github.com/MR-HKR/corkscrew/releases/tag/v1.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "frozenjava-cosmictail",
