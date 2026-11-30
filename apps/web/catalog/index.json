@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:08:43.068426+00:00",
+  "generated_at": "2026-11-30T02:13:21.299582+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -17705,6 +17705,105 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "valentinivanov-barnaby-app",
+      "slug": "valentinivanov-barnaby-app",
+      "name": "barnaby-app",
+      "summary": "Barnaby - a Git-native task tracker where tasks live right alongside your code.",
+      "description": "Barnaby - a Git-native task tracker where tasks live right alongside your code.",
+      "translations": {
+        "en": {
+          "summary": "Barnaby - a Git-native task tracker where tasks live right alongside your code.",
+          "description": "Barnaby - a Git-native task tracker where tasks live right alongside your code."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/valentinivanov/barnaby-app/main/packaging/icons/app_icon_128x128.png",
+      "repository_url": "https://github.com/valentinivanov/barnaby-app",
+      "github_repo_id": "1329986100",
+      "source_updated_at": "2026-09-15T16:52:47Z",
+      "homepage_url": null,
+      "owner": "valentinivanov",
+      "default_branch": "main",
+      "source_commit_sha": "054dfc9888d3c804382e5358400d4de2d3c46b15",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Valentyn Ivanov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "agile",
+        "agile-board",
+        "ai",
+        "ai-tools",
+        "cplusplus",
+        "cpp",
+        "cross-platform",
+        "linux-app",
+        "linux-desktop",
+        "macos",
+        "macos-app",
+        "markdown",
+        "tasks",
+        "tasks-app",
+        "tasks-list",
+        "tasks-management",
+        "tasks-manager",
+        "windows",
+        "windows-app"
+      ],
+      "latest_version": "v0.6.1",
+      "release_url": "https://github.com/valentinivanov/barnaby-app/releases/tag/v0.6.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valentinivanov-barnaby-app-v0.6.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valentinivanov-barnaby-app-v0.6.1/THIRD-PARTY-NOTICE-valentinivanov-barnaby-app.txt",
+      "artifacts": [
+        {
+          "id": "70e6617780740f387cf42f6dd8e85647ea23373b2f858d43dd161f8a47c98cd4",
+          "filename": "Barnaby-0.6.1-macos-universal.dmg",
+          "original_filename": "Barnaby-0.6.1-macos-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.6.1",
+          "size_bytes": 5322977,
+          "sha256": "70e6617780740f387cf42f6dd8e85647ea23373b2f858d43dd161f8a47c98cd4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valentinivanov-barnaby-app-v0.6.1/Barnaby-0.6.1-macos-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valentinivanov-barnaby-app-v0.6.1"
+        },
+        {
+          "id": "b83e56324a83728c99c58b7d2b16213c733cdc8e3606c9e3215909aa56e0804d",
+          "filename": "Barnaby-0.6.1-x86_64.AppImage",
+          "original_filename": "Barnaby-0.6.1-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.6.1",
+          "size_bytes": 319199736,
+          "sha256": "b83e56324a83728c99c58b7d2b16213c733cdc8e3606c9e3215909aa56e0804d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valentinivanov-barnaby-app-v0.6.1/Barnaby-0.6.1-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valentinivanov-barnaby-app-v0.6.1"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos"
       ]
     },
     {
