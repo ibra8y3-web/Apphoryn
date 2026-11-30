@@ -152198,6 +152198,18 @@
       ],
       "platforms": [
         "macos"
+      ],
+      "build_attempts": [
+        {
+          "git_ref": "5d7de765ff5b6eeec46c1cab10a5c06e77474c04",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-11-30T17:23:36.253340+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
       ]
     },
     {
