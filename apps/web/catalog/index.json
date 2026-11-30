@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:55:53.753534+00:00",
+  "generated_at": "2026-11-30T02:56:17.936982+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -28538,6 +28538,71 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "zagortenay333-chronomi",
+      "slug": "zagortenay333-chronomi",
+      "name": "chronomi",
+      "summary": "All-in-one timer, stopwatch, pomodoro, alarm, todo, time tracker and flashcards app",
+      "description": "All-in-one timer, stopwatch, pomodoro, alarm, todo, time tracker and flashcards app",
+      "translations": {
+        "en": {
+          "summary": "All-in-one timer, stopwatch, pomodoro, alarm, todo, time tracker and flashcards app",
+          "description": "All-in-one timer, stopwatch, pomodoro, alarm, todo, time tracker and flashcards app"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/11144630?v=4",
+      "repository_url": "https://github.com/zagortenay333/chronomi",
+      "github_repo_id": "1067859506",
+      "source_updated_at": "2026-07-12T08:11:02Z",
+      "homepage_url": null,
+      "owner": "zagortenay333",
+      "default_branch": "main",
+      "source_commit_sha": "5fb33b7de243ea5c6b5412ea179cc2fb943912ea",
+      "license_text": "MIT License Copyright (c) 2019 zagortenay333\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions: The above copyright\nnotice and this permission notice shall be included in all copies or\nsubstantial portions of the Software.  THE SOFTWARE IS PROVIDED \"AS IS\",\nWITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED\nTO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE\nFOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,\nT-ORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR\nTHE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux-app",
+        "time-tracking-app",
+        "todo-app"
+      ],
+      "latest_version": "v0.12.0",
+      "release_url": "https://github.com/zagortenay333/chronomi/releases/tag/v0.12.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zagortenay333-chronomi-v0.12.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zagortenay333-chronomi-v0.12.0/THIRD-PARTY-NOTICE-zagortenay333-chronomi.txt",
+      "artifacts": [
+        {
+          "id": "1e897901d69ba34bd7578d6ff886369573cf11aa8ba11f742a9e2d9973bcede9",
+          "filename": "Chronomi-x86_64.AppImage",
+          "original_filename": "Chronomi-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.12.0",
+          "size_bytes": 14817784,
+          "sha256": "1e897901d69ba34bd7578d6ff886369573cf11aa8ba11f742a9e2d9973bcede9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zagortenay333-chronomi-v0.12.0/Chronomi-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zagortenay333-chronomi-v0.12.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
