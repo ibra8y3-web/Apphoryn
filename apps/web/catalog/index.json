@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:09:03.098562+00:00",
+  "generated_at": "2026-11-30T04:09:57.050469+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98413,6 +98413,93 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "legjs-miaoright",
+      "slug": "legjs-miaoright",
+      "name": "MiaoRight",
+      "summary": "开源的 macOS Finder 与剪贴板增强工具，提供右键菜单、剪贴板历史、保险箱与压缩包预览。支持 Apple 芯片与 Intel，macOS 14+；MIT License。 | Open-source Finder and clipboard utility for macOS 14+.",
+      "description": "开源的 macOS Finder 与剪贴板增强工具，提供右键菜单、剪贴板历史、保险箱与压缩包预览。支持 Apple 芯片与 Intel，macOS 14+；MIT License。 | Open-source Finder and clipboard utility for macOS 14+.",
+      "translations": {
+        "en": {
+          "summary": "开源的 macOS Finder 与剪贴板增强工具，提供右键菜单、剪贴板历史、保险箱与压缩包预览。支持 Apple 芯片与 Intel，macOS 14+；MIT License。 | Open-source Finder and clipboard utility for macOS 14+.",
+          "description": "开源的 macOS Finder 与剪贴板增强工具，提供右键菜单、剪贴板历史、保险箱与压缩包预览。支持 Apple 芯片与 Intel，macOS 14+；MIT License。 | Open-source Finder and clipboard utility for macOS 14+."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/legjs/MiaoRight/main/Resources/Icons/AppIcon.png",
+      "repository_url": "https://github.com/legjs/MiaoRight",
+      "github_repo_id": "1385150878",
+      "source_updated_at": "2026-11-25T16:07:26Z",
+      "homepage_url": "https://legjs.github.io/MiaoRight/",
+      "owner": "legjs",
+      "default_branch": "main",
+      "source_commit_sha": "822888be547f25de56fa8d936a0951b869974723",
+      "license_text": "MIT License\n\nCopyright (c) 2026 legjs and MiaoRight contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "clipboard",
+        "finder",
+        "macos",
+        "macos-app",
+        "mit-license",
+        "productivity",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.1.9",
+      "release_url": "https://github.com/legjs/MiaoRight/releases/tag/v0.1.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-legjs-miaoright-v0.1.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-legjs-miaoright-v0.1.9/THIRD-PARTY-NOTICE-legjs-miaoright.txt",
+      "artifacts": [
+        {
+          "id": "db6416bcd44043c47f5a1c598a37db729a7dbb0c4d90c58cfb5df4f6b19c5c84",
+          "filename": "MiaoRight-v0.1.9-arm64.dmg",
+          "original_filename": "MiaoRight-v0.1.9-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.9",
+          "size_bytes": 8462025,
+          "sha256": "db6416bcd44043c47f5a1c598a37db729a7dbb0c4d90c58cfb5df4f6b19c5c84",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-legjs-miaoright-v0.1.9/MiaoRight-v0.1.9-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-legjs-miaoright-v0.1.9"
+        },
+        {
+          "id": "4fae787bfd862a0876e935fb4dfa1fc34c838efe6145b202275700caf12a14b0",
+          "filename": "MiaoRight-v0.1.9-x86_64.dmg",
+          "original_filename": "MiaoRight-v0.1.9-x86_64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.1.9",
+          "size_bytes": 8796160,
+          "sha256": "4fae787bfd862a0876e935fb4dfa1fc34c838efe6145b202275700caf12a14b0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-legjs-miaoright-v0.1.9/MiaoRight-v0.1.9-x86_64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-legjs-miaoright-v0.1.9"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
