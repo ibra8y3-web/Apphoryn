@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:03:28.365065+00:00",
+  "generated_at": "2026-11-30T02:03:43.626272+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66048,6 +66048,53 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-theogmiguel-houston-v0.22.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-theogmiguel-houston-v0.22.0/THIRD-PARTY-NOTICE-theogmiguel-houston.txt"
+    },
+    {
+      "id": "hth73-hth-python-playground",
+      "slug": "hth73-hth-python-playground",
+      "artifacts": [],
+      "name": "hth-python-playground",
+      "summary": "Python development environment for various projects",
+      "description": "Python development environment for various projects",
+      "translations": {
+        "en": {
+          "summary": "Python development environment for various projects",
+          "description": "Python development environment for various projects"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/49071289?v=4",
+      "repository_url": "https://github.com/hth73/hth-python-playground",
+      "github_repo_id": "1387332664",
+      "source_updated_at": "2026-09-26T12:39:15Z",
+      "homepage_url": null,
+      "owner": "hth73",
+      "default_branch": "main",
+      "source_commit_sha": "bbaa1f07abd10011381bb6dd56009e53c34d830a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Helmut Thurnhofer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "amd64",
+        "arm64",
+        "binary",
+        "gihub-copilot",
+        "linux-app",
+        "password-generator",
+        "python3"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/hth73/hth-python-playground/releases/tag/v1.0.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "shaostoul-humanity",
