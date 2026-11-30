@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:23:21.258895+00:00",
+  "generated_at": "2026-11-30T02:23:53.724969+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -133862,6 +133862,57 @@
         "linux",
         "windows"
       ]
+    },
+    {
+      "id": "spellskite-coding-ransomshield",
+      "slug": "spellskite-coding-ransomshield",
+      "artifacts": [],
+      "name": "RansomShield",
+      "summary": "RansomShield is a security solution that effectively protects Linux servers against ransomware-based attacks. The binary runs as a daemon, and has been thoroughly tested for security, stability, and false positives.",
+      "description": "RansomShield is a security solution that effectively protects Linux servers against ransomware-based attacks. The binary runs as a daemon, and has been thoroughly tested for security, stability, and false positives.",
+      "translations": {
+        "en": {
+          "summary": "RansomShield is a security solution that effectively protects Linux servers against ransomware-based attacks. The binary runs as a daemon, and has been thoroughly tested for security, stability, and false positives.",
+          "description": "RansomShield is a security solution that effectively protects Linux servers against ransomware-based attacks. The binary runs as a daemon, and has been thoroughly tested for security, stability, and false positives."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/247845438?v=4",
+      "repository_url": "https://github.com/Spellskite-coding/RansomShield",
+      "github_repo_id": "1335953599",
+      "source_updated_at": "2026-11-14T15:40:29Z",
+      "homepage_url": null,
+      "owner": "Spellskite-coding",
+      "default_branch": "main",
+      "source_commit_sha": "f55dbbb0dd09b88b692a70e4a5c57c1f0e0d383d",
+      "license_text": "Copyright (c) 2026 Enzo Demaretz (Spellskite-coding)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "adminsys",
+        "adminsystem",
+        "blueteam",
+        "cyber-security",
+        "cybersecurity",
+        "linux",
+        "linux-app",
+        "linux-distribution",
+        "linux-security",
+        "linux-server",
+        "systemengineering"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "musabx44-rapid-programming-language",
