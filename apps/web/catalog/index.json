@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:47:23.205675+00:00",
+  "generated_at": "2026-11-30T01:47:46.891688+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -139647,6 +139647,112 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "rswinkle-sdl-img",
+      "slug": "rswinkle-sdl-img",
+      "name": "sdl_img",
+      "summary": "A simple image viewer based on SDL2 and stb_image",
+      "description": "A simple image viewer based on SDL2 and stb_image",
+      "translations": {
+        "en": {
+          "summary": "A simple image viewer based on SDL2 and stb_image",
+          "description": "A simple image viewer based on SDL2 and stb_image"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/575603?v=4",
+      "repository_url": "https://github.com/rswinkle/sdl_img",
+      "github_repo_id": "114594884",
+      "source_updated_at": "2026-10-08T08:13:27Z",
+      "homepage_url": null,
+      "owner": "rswinkle",
+      "default_branch": "master",
+      "source_commit_sha": "2b62712b7edef188483daac92b7b2a0dc45fa895",
+      "license_text": "The MIT License (MIT)\n\nCopyright (c) 2017-2025 Robert Winkler\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated\ndocumentation files (the \"Software\"), to deal in the Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and\nto permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED\nTO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL\nTHE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF\nCONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS\nIN THE SOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "c",
+        "gif",
+        "image-viewer",
+        "linux-app",
+        "nuklear",
+        "sdl",
+        "stb-image",
+        "vim",
+        "windows-app"
+      ],
+      "latest_version": "0.101.0",
+      "release_url": "https://github.com/rswinkle/sdl_img/releases/tag/0.101.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rswinkle-sdl-img-0.101.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rswinkle-sdl-img-0.101.0/THIRD-PARTY-NOTICE-rswinkle-sdl-img.txt",
+      "artifacts": [
+        {
+          "id": "53820935a3fc43a112875bf2222a224ef753f4fca6d0361b7dc73eef0454488e",
+          "filename": "sdl-img_0.101.0_amd64.deb",
+          "original_filename": "sdl-img_0.101.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "0.101.0",
+          "size_bytes": 964048,
+          "sha256": "53820935a3fc43a112875bf2222a224ef753f4fca6d0361b7dc73eef0454488e",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rswinkle-sdl-img-0.101.0/sdl-img_0.101.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rswinkle-sdl-img-0.101.0"
+        },
+        {
+          "id": "4f2f5f8270ab868537526119fd14ab2b7f020e8b1ca3d6f018c90b247e0f8bb3",
+          "filename": "sdl_img-0.101.0-Setup.exe",
+          "original_filename": "sdl_img-0.101.0-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "0.101.0",
+          "size_bytes": 10203087,
+          "sha256": "4f2f5f8270ab868537526119fd14ab2b7f020e8b1ca3d6f018c90b247e0f8bb3",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rswinkle-sdl-img-0.101.0/sdl_img-0.101.0-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rswinkle-sdl-img-0.101.0"
+        },
+        {
+          "id": "027eb499018f74eb448d6811f7b023fe09595d0dad9e85ce605cd838ac085ff9",
+          "filename": "sdl_img-0.101.0-x86_64.AppImage",
+          "original_filename": "sdl_img-0.101.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "0.101.0",
+          "size_bytes": 10746360,
+          "sha256": "027eb499018f74eb448d6811f7b023fe09595d0dad9e85ce605cd838ac085ff9",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rswinkle-sdl-img-0.101.0/sdl_img-0.101.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rswinkle-sdl-img-0.101.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
