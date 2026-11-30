@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:17:22.505779+00:00",
+  "generated_at": "2026-11-30T01:17:52.819465+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -7115,6 +7115,95 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ai-workdeck-aiworkdeck-v0.91.2/AI.WorkDeck-0.91.2-arm64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ai-workdeck-aiworkdeck-v0.91.2"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "jinosh05-al-quran-multilingual-desktop",
+      "slug": "jinosh05-al-quran-multilingual-desktop",
+      "name": "Al-Quran-Multilingual-Desktop",
+      "summary": "Your Ultimate Quran Companion on Desktop",
+      "description": "Your Ultimate Quran Companion on Desktop",
+      "translations": {
+        "en": {
+          "summary": "Your Ultimate Quran Companion on Desktop",
+          "description": "Your Ultimate Quran Companion on Desktop"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/51468789?v=4",
+      "repository_url": "https://github.com/jinosh05/Al-Quran-Multilingual-Desktop",
+      "github_repo_id": "1016228917",
+      "source_updated_at": "2026-10-23T12:18:21Z",
+      "homepage_url": "https://alquranjino.online",
+      "owner": "jinosh05",
+      "default_branch": "main",
+      "source_commit_sha": "871d1fe1cabb0252a7135d1130f44a2f0bf13ddc",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Jinosh\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "android-app",
+        "desktop-application",
+        "flutter-apps",
+        "ios",
+        "ios-app",
+        "linux-app",
+        "mac-app",
+        "quran",
+        "quran-translation",
+        "windows-app"
+      ],
+      "latest_version": "v1.5.2+44",
+      "release_url": "https://github.com/jinosh05/Al-Quran-Multilingual-Desktop/releases/tag/v1.5.2%2B44",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jinosh05-al-quran-multilingual-desktop-v1.5.2-44",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jinosh05-al-quran-multilingual-desktop-v1.5.2-44/THIRD-PARTY-NOTICE-jinosh05-al-quran-multilingual-desktop.txt",
+      "artifacts": [
+        {
+          "id": "0ecd99d8370b802617545932c017b80b297da25c250b21547cf35f31ac4380a7",
+          "filename": "Al-Quran-Multilingual-macos-arm64.dmg",
+          "original_filename": "Al-Quran-Multilingual-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.5.2+44",
+          "size_bytes": 33914169,
+          "sha256": "0ecd99d8370b802617545932c017b80b297da25c250b21547cf35f31ac4380a7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jinosh05-al-quran-multilingual-desktop-v1.5.2-44/Al-Quran-Multilingual-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jinosh05-al-quran-multilingual-desktop-v1.5.2-44"
+        },
+        {
+          "id": "5bc8a93c35664f54c479d6c937adca913dd8fc058894e086ceda497c7c6645cc",
+          "filename": "Al-Quran-Multilingual-macos-x64.dmg",
+          "original_filename": "Al-Quran-Multilingual-macos-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.5.2+44",
+          "size_bytes": 33881914,
+          "sha256": "5bc8a93c35664f54c479d6c937adca913dd8fc058894e086ceda497c7c6645cc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jinosh05-al-quran-multilingual-desktop-v1.5.2-44/Al-Quran-Multilingual-macos-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jinosh05-al-quran-multilingual-desktop-v1.5.2-44"
         }
       ],
       "platforms": [
