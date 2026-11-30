@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:28:15.781353+00:00",
+  "generated_at": "2026-11-30T03:30:21.306877+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -30781,6 +30781,117 @@
         }
       ],
       "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "13shivam-classic-q-interface",
+      "slug": "13shivam-classic-q-interface",
+      "name": "classic-q-interface",
+      "summary": "A retro 90s-style electron interface for Amazon Q CLI with classic aesthetics and modern functionality",
+      "description": "A retro 90s-style electron interface for Amazon Q CLI with classic aesthetics and modern functionality",
+      "translations": {
+        "en": {
+          "summary": "A retro 90s-style electron interface for Amazon Q CLI with classic aesthetics and modern functionality",
+          "description": "A retro 90s-style electron interface for Amazon Q CLI with classic aesthetics and modern functionality"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/13shivam/classic-q-interface/main/assets/icon.png",
+      "repository_url": "https://github.com/13shivam/classic-q-interface",
+      "github_repo_id": "1067439579",
+      "source_updated_at": "2025-11-27T17:51:01Z",
+      "homepage_url": null,
+      "owner": "13shivam",
+      "default_branch": "main",
+      "source_commit_sha": "566267c3da930d10b8c2af6bdc8a613518f616d5",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Classic Q Interface\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "amazon",
+        "amazonq",
+        "amazonqcli",
+        "brew-tap",
+        "chat-ui-ai-frontend",
+        "electron-app",
+        "js",
+        "linux-app",
+        "macos-application",
+        "mcp-server",
+        "mcp-servers",
+        "whisperer-ui",
+        "windows-app"
+      ],
+      "latest_version": "v0.0.2",
+      "release_url": "https://github.com/13shivam/classic-q-interface/releases/tag/v0.0.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-13shivam-classic-q-interface-v0.0.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-13shivam-classic-q-interface-v0.0.2/THIRD-PARTY-NOTICE-13shivam-classic-q-interface.txt",
+      "artifacts": [
+        {
+          "id": "2590db9e63d9cd36adec3dc2e8b67f36f47113a9ae1d208289371b89cfec8e4c",
+          "filename": "Classic-Q-Interface-0.0.2.AppImage",
+          "original_filename": "Classic-Q-Interface-0.0.2.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.0.2",
+          "size_bytes": 101650657,
+          "sha256": "2590db9e63d9cd36adec3dc2e8b67f36f47113a9ae1d208289371b89cfec8e4c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-13shivam-classic-q-interface-v0.0.2/Classic-Q-Interface-0.0.2.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-13shivam-classic-q-interface-v0.0.2"
+        },
+        {
+          "id": "613c55598fec2bfead82564d228fd76c5260fb238fa2e2163ccf0bfcb3939a3d",
+          "filename": "Classic-Q-Interface-0.0.2.dmg",
+          "original_filename": "Classic-Q-Interface-0.0.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.0.2",
+          "size_bytes": 97552268,
+          "sha256": "613c55598fec2bfead82564d228fd76c5260fb238fa2e2163ccf0bfcb3939a3d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-13shivam-classic-q-interface-v0.0.2/Classic-Q-Interface-0.0.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-13shivam-classic-q-interface-v0.0.2"
+        },
+        {
+          "id": "50741fa7c1ab2580b273fd154590a41339fd629f5f49330211caf58c0a05ce2b",
+          "filename": "Classic-Q-Interface-Setup-0.0.2.exe",
+          "original_filename": "Classic-Q-Interface-Setup-0.0.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.0.2",
+          "size_bytes": 77246708,
+          "sha256": "50741fa7c1ab2580b273fd154590a41339fd629f5f49330211caf58c0a05ce2b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-13shivam-classic-q-interface-v0.0.2/Classic-Q-Interface-Setup-0.0.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-13shivam-classic-q-interface-v0.0.2"
+        }
+      ],
+      "platforms": [
+        "linux",
         "macos",
         "windows"
       ]
