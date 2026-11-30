@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:47:54.046079+00:00",
+  "generated_at": "2026-11-30T19:55:15.349732+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -130257,6 +130257,71 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "vipic-pastry",
+      "slug": "vipic-pastry",
+      "name": "pastry",
+      "summary": "Mac 原生剪贴板管理应用",
+      "description": "Mac 原生剪贴板管理应用",
+      "translations": {
+        "en": {
+          "summary": "Mac 原生剪贴板管理应用",
+          "description": "Mac 原生剪贴板管理应用"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/vipic/pastry/main/Sources/Pastry/Resources/placeholder-icon.png",
+      "repository_url": "https://github.com/vipic/pastry",
+      "github_repo_id": "1229599051",
+      "source_updated_at": "2026-10-30T09:34:53Z",
+      "homepage_url": null,
+      "owner": "vipic",
+      "default_branch": "main",
+      "source_commit_sha": "6d101e42add1baa055599471c385ee5dc45a02bc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 vipic\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "clipboard-manager",
+        "macos",
+        "macos-app"
+      ],
+      "latest_version": "v1.23.3",
+      "release_url": "https://github.com/vipic/pastry/releases/tag/v1.23.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vipic-pastry-v1.23.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vipic-pastry-v1.23.3/THIRD-PARTY-NOTICE-vipic-pastry.txt",
+      "artifacts": [
+        {
+          "id": "f3130dfb96e6d3f2352648d036ecb68fac3d9597a7a3b36771ae7523ae62a8c4",
+          "filename": "Pastry-1.23.3.dmg",
+          "original_filename": "Pastry-1.23.3.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.23.3",
+          "size_bytes": 6368606,
+          "sha256": "f3130dfb96e6d3f2352648d036ecb68fac3d9597a7a3b36771ae7523ae62a8c4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vipic-pastry-v1.23.3/Pastry-1.23.3.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vipic-pastry-v1.23.3"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
