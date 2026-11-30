@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:57:04.183631+00:00",
+  "generated_at": "2026-11-30T01:57:55.522575+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98519,6 +98519,132 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "forthell-musicbox-ytmusic",
+      "slug": "forthell-musicbox-ytmusic",
+      "name": "MusicBox-YTMusic",
+      "summary": "A desktop app for Youtube Music with QoL improvements. Available for Windows and Linux.",
+      "description": "A desktop app for Youtube Music with QoL improvements. Available for Windows and Linux.",
+      "translations": {
+        "en": {
+          "summary": "A desktop app for Youtube Music with QoL improvements. Available for Windows and Linux.",
+          "description": "A desktop app for Youtube Music with QoL improvements. Available for Windows and Linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/FortHell/MusicBox-YTMusic/main/icon.png",
+      "repository_url": "https://github.com/FortHell/MusicBox-YTMusic",
+      "github_repo_id": "977680979",
+      "source_updated_at": "2026-10-01T11:51:27Z",
+      "homepage_url": null,
+      "owner": "FortHell",
+      "default_branch": "main",
+      "source_commit_sha": "15ae7efa8760f52b066f7cc570c3acb2e3c582b9",
+      "license_text": "MIT License\n\nCopyright (c) 2025 FortHell\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "discord-rich-presence",
+        "discord-rpc",
+        "electron-app",
+        "lightweight",
+        "linux-app",
+        "logarithmic-volume",
+        "youtube-music",
+        "youtubemusicalternative",
+        "yt-music",
+        "yt-music-revanced",
+        "ytmusic",
+        "ytmusicdiscordrpc"
+      ],
+      "latest_version": "PUBLISH1.4.2",
+      "release_url": "https://github.com/FortHell/MusicBox-YTMusic/releases/tag/PUBLISH1.4.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2/THIRD-PARTY-NOTICE-forthell-musicbox-ytmusic.txt",
+      "artifacts": [
+        {
+          "id": "10a40b2518b21a22b39bd65c747c38fac4789e64b7d61841c714a26fc988bca0",
+          "filename": "musicbox-1.4.2.AppImage",
+          "original_filename": "musicbox-1.4.2.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "PUBLISH1.4.2",
+          "size_bytes": 125269935,
+          "sha256": "10a40b2518b21a22b39bd65c747c38fac4789e64b7d61841c714a26fc988bca0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2/musicbox-1.4.2.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2"
+        },
+        {
+          "id": "375114aad577402dd3029f57392b24f73ab7cb424f8221aa4ea2e01eafc8ab1c",
+          "filename": "musicbox-1.4.2.deb",
+          "original_filename": "musicbox-1.4.2.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "PUBLISH1.4.2",
+          "size_bytes": 99849236,
+          "sha256": "375114aad577402dd3029f57392b24f73ab7cb424f8221aa4ea2e01eafc8ab1c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2/musicbox-1.4.2.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2"
+        },
+        {
+          "id": "b3587811f9ec034bd2c4b679cae1fb50bc581eef7cfbb51a2aa4b29762786d2d",
+          "filename": "musicbox-1.4.2.exe",
+          "original_filename": "musicbox-1.4.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "PUBLISH1.4.2",
+          "size_bytes": 111350529,
+          "sha256": "b3587811f9ec034bd2c4b679cae1fb50bc581eef7cfbb51a2aa4b29762786d2d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2/musicbox-1.4.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2"
+        },
+        {
+          "id": "d128a56c92652fa393ccb09fb1f86a5d6e3d015996ba9beaffb098eed7ae09bb",
+          "filename": "musicbox-1.4.2.rpm",
+          "original_filename": "musicbox-1.4.2.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": null,
+          "version": "PUBLISH1.4.2",
+          "size_bytes": 88721993,
+          "sha256": "d128a56c92652fa393ccb09fb1f86a5d6e3d015996ba9beaffb098eed7ae09bb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2/musicbox-1.4.2.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-forthell-musicbox-ytmusic-PUBLISH1.4.2"
+        }
+      ],
+      "platforms": [
+        "linux",
         "windows"
       ]
     },
