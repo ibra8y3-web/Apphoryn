@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:53:59.426570+00:00",
+  "generated_at": "2026-11-30T17:54:30.445736+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56379,6 +56379,77 @@
           "requested_at": "2026-11-25T20:53:18.459045+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "enum-dot-dev-focusrite-volume-control",
+      "slug": "enum-dot-dev-focusrite-volume-control",
+      "name": "focusrite-volume-control",
+      "summary": "A macOS menu bar app that lets you control your Focusrite Scarlett Solo volume with your keyboard's media keys and custom shortcuts.",
+      "description": "A macOS menu bar app that lets you control your Focusrite Scarlett Solo volume with your keyboard's media keys and custom shortcuts.",
+      "translations": {
+        "en": {
+          "summary": "A macOS menu bar app that lets you control your Focusrite Scarlett Solo volume with your keyboard's media keys and custom shortcuts.",
+          "description": "A macOS menu bar app that lets you control your Focusrite Scarlett Solo volume with your keyboard's media keys and custom shortcuts."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/enum-dot-dev/focusrite-volume-control/main/Focusrite%20Volume%20Control/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/enum-dot-dev/focusrite-volume-control",
+      "github_repo_id": "1154975473",
+      "source_updated_at": "2026-11-25T02:45:39Z",
+      "homepage_url": "https://enum.dev/focusrite-volume-control/",
+      "owner": "enum-dot-dev",
+      "default_branch": "main",
+      "source_commit_sha": "b5924fc3622e16d1150fe85b38c921eef63a85d0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Enum Solutions Inc.\nCopyright (c) 2026 William Chan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "focusrite",
+        "focusrite-control",
+        "focusrite-scarlett",
+        "homebrew",
+        "homebrew-tap",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "swift"
+      ],
+      "latest_version": "v1.5.1",
+      "release_url": "https://github.com/enum-dot-dev/focusrite-volume-control/releases/tag/v1.5.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-enum-dot-dev-focusrite-volume-control-v1.5.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-enum-dot-dev-focusrite-volume-control-v1.5.1/THIRD-PARTY-NOTICE-enum-dot-dev-focusrite-volume-control.txt",
+      "artifacts": [
+        {
+          "id": "a99c801e69327d307b66ddb41939b4b6c5676bb41fa7b5b871c374df7028cc5c",
+          "filename": "FocusriteVolumeControl.dmg",
+          "original_filename": "FocusriteVolumeControl.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5.1",
+          "size_bytes": 820252,
+          "sha256": "a99c801e69327d307b66ddb41939b4b6c5676bb41fa7b5b871c374df7028cc5c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-enum-dot-dev-focusrite-volume-control-v1.5.1/FocusriteVolumeControl.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-enum-dot-dev-focusrite-volume-control-v1.5.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
