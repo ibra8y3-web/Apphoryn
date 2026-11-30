@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:43:53.648841+00:00",
+  "generated_at": "2026-11-30T01:44:40.130252+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -167216,6 +167216,62 @@
       "platforms": [
         "linux"
       ]
+    },
+    {
+      "id": "c0rychu-uvlink",
+      "slug": "c0rychu-uvlink",
+      "artifacts": [],
+      "name": "uvlink",
+      "summary": "CLI helper for keeping .venv, node_modules, and other heavy folders outside synced project folders",
+      "description": "CLI helper for keeping .venv, node_modules, and other heavy folders outside synced project folders",
+      "translations": {
+        "en": {
+          "summary": "CLI helper for keeping .venv, node_modules, and other heavy folders outside synced project folders",
+          "description": "CLI helper for keeping .venv, node_modules, and other heavy folders outside synced project folders"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/55235141?v=4",
+      "repository_url": "https://github.com/c0rychu/uvlink",
+      "github_repo_id": "1096689668",
+      "source_updated_at": "2026-11-17T10:12:42Z",
+      "homepage_url": "https://c0rychu.github.io/uvlink/",
+      "owner": "c0rychu",
+      "default_branch": "main",
+      "source_commit_sha": "64111e16a962c3b6a57ffe492f136976b9d199de",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Cory Chu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "cli",
+        "cli-app",
+        "command-line",
+        "command-line-tool",
+        "linux",
+        "linux-app",
+        "macos",
+        "macos-app",
+        "python",
+        "python-environment",
+        "python3",
+        "uv",
+        "venv",
+        "venv-python",
+        "virtual-environment",
+        "virtualenv"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "udayasri0-v2link-client",
