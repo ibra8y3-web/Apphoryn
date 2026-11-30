@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:27:57.273883+00:00",
+  "generated_at": "2026-11-30T04:28:18.873730+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -21499,6 +21499,83 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "assemblyai-blurt",
+      "slug": "assemblyai-blurt",
+      "name": "blurt",
+      "summary": "Open-source macOS dictation that turns speech into polished text in the app you're already using. Powered by AssemblyAI.",
+      "description": "Open-source macOS dictation that turns speech into polished text in the app you're already using. Powered by AssemblyAI.",
+      "translations": {
+        "en": {
+          "summary": "Open-source macOS dictation that turns speech into polished text in the app you're already using. Powered by AssemblyAI.",
+          "description": "Open-source macOS dictation that turns speech into polished text in the app you're already using. Powered by AssemblyAI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AssemblyAI/blurt/main/.github/images/icon.png",
+      "repository_url": "https://github.com/AssemblyAI/blurt",
+      "github_repo_id": "1285500036",
+      "source_updated_at": "2026-11-27T17:22:29Z",
+      "homepage_url": "https://assemblyai.com/blurt",
+      "owner": "AssemblyAI",
+      "default_branch": "main",
+      "source_commit_sha": "98c5be057c691f85097e650cdf26238fef77c06b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Alex Kroman\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "accessibility",
+        "assemblyai",
+        "dictation",
+        "dictation-app",
+        "macos",
+        "macos-app",
+        "speech-recognition",
+        "speech-to-text",
+        "stt",
+        "swift",
+        "swiftui",
+        "transcription",
+        "voice-dictation",
+        "voice-to-text",
+        "voice-typing"
+      ],
+      "latest_version": "v0.1.71",
+      "release_url": "https://github.com/AssemblyAI/blurt/releases/tag/v0.1.71",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-assemblyai-blurt-v0.1.71",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-assemblyai-blurt-v0.1.71/THIRD-PARTY-NOTICE-assemblyai-blurt.txt",
+      "artifacts": [
+        {
+          "id": "676262ad5226869e1001f187d1178de17e1c63efca7117d0dea2bda1efa73499",
+          "filename": "Blurt-0.1.71.dmg",
+          "original_filename": "Blurt-0.1.71.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.71",
+          "size_bytes": 11879353,
+          "sha256": "676262ad5226869e1001f187d1178de17e1c63efca7117d0dea2bda1efa73499",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-assemblyai-blurt-v0.1.71/Blurt-0.1.71.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-assemblyai-blurt-v0.1.71"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
