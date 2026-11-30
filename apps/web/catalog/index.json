@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:34:30.982652+00:00",
+  "generated_at": "2026-11-30T00:35:03.610009+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -10225,6 +10225,84 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "dubtissm-aodix-linux",
+      "slug": "dubtissm-aodix-linux",
+      "name": "aodix-linux",
+      "summary": "A native 64-bit Linux port of Aodix, the tracker/sequencer hybrid by Arguru Software, with JACK/PipeWire audio and VST3, CLAP, LV2 and LADSPA plugin support.",
+      "description": "Aodix for Linux is a native 64-bit port and modernization of Aodix, the tracker/sequencer hybrid originally created by Arguru Software. It combines a pattern-based event editor with modular routing of plugin instances, keeping the same interface, workflow and project format as the original.\n\nAudio and MIDI run through JACK or PipeWire (PipeWire works out of the box). It hosts VST3, CLAP and LV2 instruments and effects with embedded editors, plus LADSPA effects. Independent plugin chains are processed in parallel across multiple cores with bit-identical results.\n\nFeatures include UI scaling at 100/150/200%, QWERTY/QWERTZ/AZERTY keyboard layouts, color themes and an Impulse Tracker 2 skin. It opens original .adx projects and saves compressed .adxl or .adx files.\n\nAvailable as a Debian package or built from source with CMake (C++17). Licensed under MIT.",
+      "translations": {
+        "en": "A native 64-bit Linux port of Aodix, the tracker/sequencer hybrid by Arguru Software, with JACK/PipeWire audio and VST3, CLAP, LV2 and LADSPA plugin support.",
+        "ar": "نقل أصلي بنسخة 64 بت إلى نظام لينكس لبرنامج Aodix، وهو مزيج من متتبّع ومسلسِل موسيقي من Arguru Software، مع دعم صوت JACK/PipeWire وإضافات VST3 وCLAP وLV2 وLADSPA."
+      },
+      "description_translations": {
+        "en": "Aodix for Linux is a native 64-bit port and modernization of Aodix, the tracker/sequencer hybrid originally created by Arguru Software. It combines a pattern-based event editor with modular routing of plugin instances, keeping the same interface, workflow and project format as the original.\n\nAudio and MIDI run through JACK or PipeWire (PipeWire works out of the box). It hosts VST3, CLAP and LV2 instruments and effects with embedded editors, plus LADSPA effects. Independent plugin chains are processed in parallel across multiple cores with bit-identical results.\n\nFeatures include UI scaling at 100/150/200%, QWERTY/QWERTZ/AZERTY keyboard layouts, color themes and an Impulse Tracker 2 skin. It opens original .adx projects and saves compressed .adxl or .adx files.\n\nAvailable as a Debian package or built from source with CMake (C++17). Licensed under MIT.",
+        "ar": "Aodix for Linux هو نقل أصلي بنسخة 64 بت وتحديث لبرنامج Aodix، وهو مزيج من متتبّع ومسلسِل موسيقي أنشأه في الأصل Arguru Software. يجمع بين محرّر أحداث قائم على الأنماط وتوجيه معياري لنسخ الإضافات، مع الحفاظ على الواجهة وسير العمل وصيغة المشروع نفسها كما في الأصل.\n\nيعمل الصوت والميدي عبر JACK أو PipeWire (حيث يعمل PipeWire مباشرة دون إعداد إضافي). يستضيف آلات ومؤثّرات VST3 وCLAP وLV2 مع محرّرات مدمجة، إضافة إلى مؤثّرات LADSPA. تُعالَج سلاسل الإضافات المستقلّة بالتوازي عبر عدّة أنوية مع نتائج متطابقة تمامًا.\n\nتتضمّن الميزات تحجيم الواجهة بنسبة 100/150/200%، وتخطيطات لوحة المفاتيح QWERTY/QWERTZ/AZERTY، وثيمات ألوان ومظهر Impulse Tracker 2. يفتح مشاريع .adx الأصلية ويحفظ ملفات .adxl المضغوطة أو ملفات .adx.\n\nمتوفّر كحزمة Debian أو يُبنى من المصدر باستخدام CMake (C++17). مرخّص بموجب رخصة MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/dubtissm/aodix-linux/main/resources/HTMLHelp/images/adxicon.jpg",
+      "repository_url": "https://github.com/dubtissm/aodix-linux",
+      "github_repo_id": "1433167061",
+      "source_updated_at": "2026-11-09T11:28:19Z",
+      "homepage_url": "https://web.archive.org/web/20070819041559/http://www.aodix.com/pageaodixv4.html",
+      "owner": "dubtissm",
+      "default_branch": "main",
+      "source_commit_sha": "88abaec7423b0eaa8832f405788d679e203340e8",
+      "license_text": "MIT License\n\nCopyright (c) 2007 Arguru Software\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user application: a native 64-bit Linux DAW/tracker-sequencer with an X11 GUI (runs on Wayland via XWayland). Evidence of a supported build path includes a Debian .deb release, a GitHub Actions build workflow badge, and documented CMake build steps (cmake -B build -DCMAKE_BUILD_TYPE=Release; cmake --build build -j; ./build/aodix) with listed dependencies (C++17 compiler, CMake >= 3.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "clap",
+        "daw",
+        "jack",
+        "ladspa",
+        "linux-app",
+        "lv2",
+        "music",
+        "music-production",
+        "sequencer",
+        "tracker",
+        "tracker-music",
+        "vst-host",
+        "vst3",
+        "x11"
+      ],
+      "latest_version": "v4.2.1.8",
+      "release_url": "https://github.com/dubtissm/aodix-linux/releases/tag/v4.2.1.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dubtissm-aodix-linux-v4.2.1.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dubtissm-aodix-linux-v4.2.1.8/THIRD-PARTY-NOTICE-dubtissm-aodix-linux.txt",
+      "artifacts": [
+        {
+          "id": "30f6baf317287a0a2d43c44d183f7ce6d7a875479db2d04456636177376b6ed8",
+          "filename": "aodix_4.2.1.8_amd64.deb",
+          "original_filename": "aodix_4.2.1.8_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v4.2.1.8",
+          "size_bytes": 1790422,
+          "sha256": "30f6baf317287a0a2d43c44d183f7ce6d7a875479db2d04456636177376b6ed8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dubtissm-aodix-linux-v4.2.1.8/aodix_4.2.1.8_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dubtissm-aodix-linux-v4.2.1.8"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
