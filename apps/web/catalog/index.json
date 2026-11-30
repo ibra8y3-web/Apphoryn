@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:06:25.395454+00:00",
+  "generated_at": "2026-11-30T19:13:25.423244+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -37667,6 +37667,74 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "whynbnb-custocub",
+      "slug": "whynbnb-custocub",
+      "name": "Custocub",
+      "summary": "a native macOS app inventory and snapshot manager",
+      "description": "a native macOS app inventory and snapshot manager",
+      "translations": {
+        "en": {
+          "summary": "a native macOS app inventory and snapshot manager",
+          "description": "a native macOS app inventory and snapshot manager"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/whynbnb/Custocub/main/Custocub/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/whynbnb/Custocub",
+      "github_repo_id": "1455367492",
+      "source_updated_at": "2026-11-12T15:27:10Z",
+      "homepage_url": null,
+      "owner": "whynbnb",
+      "default_branch": "main",
+      "source_commit_sha": "8fd1b63f61abf1d2df337e039450c38b236e4c96",
+      "license_text": "MIT License\n\nCopyright (c) 2026 0x574859\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "appmanager",
+        "homebrew",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.5",
+      "release_url": "https://github.com/whynbnb/Custocub/releases/tag/v1.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-custocub-v1.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-custocub-v1.5/THIRD-PARTY-NOTICE-whynbnb-custocub.txt",
+      "artifacts": [
+        {
+          "id": "85dfe2d7b50b50f95451ccc150b0e94ed5b4813e103b57ab10bce0a133709a0f",
+          "filename": "Custocub.v1.5.20261129.dmg",
+          "original_filename": "Custocub.v1.5.20261129.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5",
+          "size_bytes": 5584287,
+          "sha256": "85dfe2d7b50b50f95451ccc150b0e94ed5b4813e103b57ab10bce0a133709a0f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-custocub-v1.5/Custocub.v1.5.20261129.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-custocub-v1.5"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
