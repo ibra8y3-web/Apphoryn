@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:35:08.945482+00:00",
+  "generated_at": "2026-11-30T17:43:36.791606+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -48319,6 +48319,79 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "narnia-ai-mason-emote",
+      "slug": "narnia-ai-mason-emote",
+      "name": "emote",
+      "summary": "Press a hotkey, pick an emoji beside the caret, keep typing. Mac menu bar app.",
+      "description": "Press a hotkey, pick an emoji beside the caret, keep typing. Mac menu bar app.",
+      "translations": {
+        "en": {
+          "summary": "Press a hotkey, pick an emoji beside the caret, keep typing. Mac menu bar app.",
+          "description": "Press a hotkey, pick an emoji beside the caret, keep typing. Mac menu bar app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/144668347?v=4",
+      "repository_url": "https://github.com/narnia-ai-mason/emote",
+      "github_repo_id": "1367480775",
+      "source_updated_at": "2026-10-05T16:09:02Z",
+      "homepage_url": null,
+      "owner": "narnia-ai-mason",
+      "default_branch": "main",
+      "source_commit_sha": "d9e817e9582b9961688c1c3e9970e987fc0dee3f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mason Seo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai",
+        "emoji",
+        "emojis",
+        "hotkeys",
+        "llm",
+        "macos",
+        "macos-app",
+        "menubar",
+        "openrouter",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.4.11",
+      "release_url": "https://github.com/narnia-ai-mason/emote/releases/tag/v1.4.11",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-narnia-ai-mason-emote-v1.4.11",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-narnia-ai-mason-emote-v1.4.11/THIRD-PARTY-NOTICE-narnia-ai-mason-emote.txt",
+      "artifacts": [
+        {
+          "id": "5de5ab2a7539bf81612587d2cb4040f4a388a0fe86898f9c1773d03737828c22",
+          "filename": "Emote-1.4.11.dmg",
+          "original_filename": "Emote-1.4.11.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.11",
+          "size_bytes": 62833550,
+          "sha256": "5de5ab2a7539bf81612587d2cb4040f4a388a0fe86898f9c1773d03737828c22",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-narnia-ai-mason-emote-v1.4.11/Emote-1.4.11.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-narnia-ai-mason-emote-v1.4.11"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
