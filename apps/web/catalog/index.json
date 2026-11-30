@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T20:05:37.142272+00:00",
+  "generated_at": "2026-11-30T20:07:19.896120+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -67077,6 +67077,86 @@
       "release_url": "https://github.com/getting-things-gnome/gtg/releases/tag/v0.6",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "badugisoft-gtv-remote",
+      "slug": "badugisoft-gtv-remote",
+      "name": "gtv-remote",
+      "summary": "Native macOS remote control & quick app launcher for Google TV and Android TV — zero-config mDNS discovery, TLS v2 protocol, keyboard hotkeys, and 7-language UI",
+      "description": "Native macOS remote control & quick app launcher for Google TV and Android TV — zero-config mDNS discovery, TLS v2 protocol, keyboard hotkeys, and 7-language UI",
+      "translations": {
+        "en": {
+          "summary": "Native macOS remote control & quick app launcher for Google TV and Android TV — zero-config mDNS discovery, TLS v2 protocol, keyboard hotkeys, and 7-language UI",
+          "description": "Native macOS remote control & quick app launcher for Google TV and Android TV — zero-config mDNS discovery, TLS v2 protocol, keyboard hotkeys, and 7-language UI"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/badugisoft/gtv-remote/main/assets/app_icon.png",
+      "repository_url": "https://github.com/badugisoft/gtv-remote",
+      "github_repo_id": "1370925098",
+      "source_updated_at": "2026-11-21T02:50:38Z",
+      "homepage_url": "https://badugisoft.github.io/gtv-remote/",
+      "owner": "badugisoft",
+      "default_branch": "main",
+      "source_commit_sha": "2a8c99ca689f1dbfe634a5a6c150397c7a534a4d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 BadugiSoft\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "android-tv",
+        "appkit",
+        "apple-silicon",
+        "bonjour",
+        "chromecast",
+        "deep-linking",
+        "google-tv",
+        "macos",
+        "macos-app",
+        "mdns",
+        "menu-bar-app",
+        "protobuf",
+        "remote-control",
+        "smart-tv",
+        "swift",
+        "swiftnio",
+        "swiftui",
+        "tv-remote"
+      ],
+      "latest_version": "v1.0.6",
+      "release_url": "https://github.com/badugisoft/gtv-remote/releases/tag/v1.0.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-badugisoft-gtv-remote-v1.0.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-badugisoft-gtv-remote-v1.0.6/THIRD-PARTY-NOTICE-badugisoft-gtv-remote.txt",
+      "artifacts": [
+        {
+          "id": "393da8768c1999224c3332fd26d6c6fc9a1826741c132b88d307807dcc5f2db8",
+          "filename": "GTV-Remote-v1.0.6.dmg",
+          "original_filename": "GTV-Remote-v1.0.6.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.6",
+          "size_bytes": 8053387,
+          "sha256": "393da8768c1999224c3332fd26d6c6fc9a1826741c132b88d307807dcc5f2db8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-badugisoft-gtv-remote-v1.0.6/GTV-Remote-v1.0.6.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-badugisoft-gtv-remote-v1.0.6"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "vera2077-guazzo",
