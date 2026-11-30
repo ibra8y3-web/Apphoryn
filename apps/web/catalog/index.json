@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:45:06.810836+00:00",
+  "generated_at": "2026-11-30T17:45:32.255630+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -139633,6 +139633,87 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "momenbasel-puremac",
+      "slug": "momenbasel-puremac",
+      "name": "PureMac",
+      "summary": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+          "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/momenbasel/PureMac/main/docs/assets/icon.png",
+      "repository_url": "https://github.com/momenbasel/PureMac",
+      "github_repo_id": "1204908370",
+      "source_updated_at": "2026-11-30T13:21:56Z",
+      "homepage_url": "https://www.moamenbasel.com/PureMac/",
+      "owner": "momenbasel",
+      "default_branch": "main",
+      "source_commit_sha": "fe585b317a23c06212e28a435ad1d4650ffcfc4f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 PureMac Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "cache-cleaner",
+        "cleanmymac",
+        "cleanup",
+        "disk-cleaner",
+        "disk-space",
+        "homebrew",
+        "mac-utility",
+        "macos",
+        "macos-app",
+        "macos-cleaner",
+        "macosx",
+        "native",
+        "oss",
+        "osx",
+        "privacy",
+        "swift",
+        "swiftui",
+        "system-cleaner",
+        "xcode-cleaner"
+      ],
+      "latest_version": "v3.4.0",
+      "release_url": "https://github.com/momenbasel/PureMac/releases/tag/v3.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-momenbasel-puremac-v3.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-momenbasel-puremac-v3.4.0/THIRD-PARTY-NOTICE-momenbasel-puremac.txt",
+      "artifacts": [
+        {
+          "id": "84552698207493a702939c60179c76559f6b49453a078d23547cfca303feff14",
+          "filename": "PureMac-3.4.0.dmg",
+          "original_filename": "PureMac-3.4.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v3.4.0",
+          "size_bytes": 5483631,
+          "sha256": "84552698207493a702939c60179c76559f6b49453a078d23547cfca303feff14",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-momenbasel-puremac-v3.4.0/PureMac-3.4.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-momenbasel-puremac-v3.4.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
