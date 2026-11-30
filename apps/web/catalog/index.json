@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:54:06.319171+00:00",
+  "generated_at": "2026-11-30T01:54:23.299688+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -155861,6 +155861,62 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "regardedmra-dev-swipepen",
+      "slug": "regardedmra-dev-swipepen",
+      "artifacts": [],
+      "name": "Swipepen",
+      "summary": "Write whole words with one stroke of a pen, instead of pressing keys one at a time.",
+      "description": "Write whole words with one stroke of a pen, instead of pressing keys one at a time.",
+      "translations": {
+        "en": {
+          "summary": "Write whole words with one stroke of a pen, instead of pressing keys one at a time.",
+          "description": "Write whole words with one stroke of a pen, instead of pressing keys one at a time."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/337546957?v=4",
+      "repository_url": "https://github.com/regardedmra-dev/Swipepen",
+      "github_repo_id": "1406429371",
+      "source_updated_at": "2026-10-06T22:16:19Z",
+      "homepage_url": null,
+      "owner": "regardedmra-dev",
+      "default_branch": "main",
+      "source_commit_sha": "0aaa1431a9fe3d29644ab7195c95f4318508855b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 regardedmra-dev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "accessibility",
+        "fedora",
+        "gboard",
+        "gboard-alternative",
+        "gboard-desktop",
+        "gboard-dictionary",
+        "gboard-windows",
+        "kde",
+        "keyboard",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "onscreen-keyboard",
+        "pentablet",
+        "swipe-typing",
+        "wacom-tablet"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "jol333-swyplauncher",
