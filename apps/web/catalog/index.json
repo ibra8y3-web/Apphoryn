@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:45:20.235278+00:00",
+  "generated_at": "2026-11-30T00:46:56.923248+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -156326,6 +156326,58 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "amgpulse-torsystem",
+      "slug": "amgpulse-torsystem",
+      "artifacts": [],
+      "name": "torsystem",
+      "summary": "Route your entire Linux system through Tor transparently, like a VPN — with leak protection built in.",
+      "description": "Route your entire Linux system through Tor transparently, like a VPN — with leak protection built in.",
+      "translations": {
+        "en": {
+          "summary": "Route your entire Linux system through Tor transparently, like a VPN — with leak protection built in.",
+          "description": "Route your entire Linux system through Tor transparently, like a VPN — with leak protection built in."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/222804594?v=4",
+      "repository_url": "https://github.com/amgpulse/torsystem",
+      "github_repo_id": "1347047313",
+      "source_updated_at": "2026-11-13T21:17:08Z",
+      "homepage_url": null,
+      "owner": "amgpulse",
+      "default_branch": "main",
+      "source_commit_sha": "dc06028e77e330a1d0035d5eb7e5e2c572aa0a84",
+      "license_text": "MIT License\n\nCopyright (c) 2026 amgpulse\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "linux",
+        "linux-app",
+        "linux-network",
+        "linux-networking",
+        "linux-security",
+        "network",
+        "network-security",
+        "security",
+        "security-tools",
+        "tor",
+        "tor-hidden-services",
+        "tor-network"
+      ],
+      "latest_version": "v.1.8.1",
+      "release_url": "https://github.com/amgpulse/torsystem/releases/tag/v.1.8.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "openbga-toxicology-lims",
