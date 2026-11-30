@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:46:36.970516+00:00",
+  "generated_at": "2026-11-30T02:47:23.103612+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -92548,6 +92548,96 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "krzysiekslimak-mazak",
+      "slug": "krzysiekslimak-mazak",
+      "name": "mazak",
+      "summary": "Lightweight screenshot annotation editor for Linux - arrows, speech bubbles, text, frames, stickers, blur/pixelate, and crop (PySide6/Qt6)",
+      "description": "Lightweight screenshot annotation editor for Linux - arrows, speech bubbles, text, frames, stickers, blur/pixelate, and crop (PySide6/Qt6)",
+      "translations": {
+        "en": {
+          "summary": "Lightweight screenshot annotation editor for Linux - arrows, speech bubbles, text, frames, stickers, blur/pixelate, and crop (PySide6/Qt6)",
+          "description": "Lightweight screenshot annotation editor for Linux - arrows, speech bubbles, text, frames, stickers, blur/pixelate, and crop (PySide6/Qt6)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/krzysiekslimak/mazak/main/mazak_icon.png",
+      "repository_url": "https://github.com/krzysiekslimak/mazak",
+      "github_repo_id": "1287188797",
+      "source_updated_at": "2026-07-02T16:43:14Z",
+      "homepage_url": null,
+      "owner": "krzysiekslimak",
+      "default_branch": "main",
+      "source_commit_sha": "4a719210c60977613586058be83e0111b09aa122",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Krzysztof Ślimak\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "annotation",
+        "desktop-app",
+        "linux",
+        "linux-app",
+        "markup",
+        "pyside6",
+        "python",
+        "qt6",
+        "screenshot",
+        "screenshot-tool",
+        "ubuntu"
+      ],
+      "latest_version": "v0.1.0",
+      "release_url": "https://github.com/krzysiekslimak/mazak/releases/tag/v0.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-krzysiekslimak-mazak-v0.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-krzysiekslimak-mazak-v0.1.0/THIRD-PARTY-NOTICE-krzysiekslimak-mazak.txt",
+      "artifacts": [
+        {
+          "id": "dbd2d15615c6f8795365e3c303cee03aacea19ef5f8197660629265a149806b1",
+          "filename": "mazak-0.1.0-x86_64.AppImage",
+          "original_filename": "mazak-0.1.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.0",
+          "size_bytes": 72980984,
+          "sha256": "dbd2d15615c6f8795365e3c303cee03aacea19ef5f8197660629265a149806b1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-krzysiekslimak-mazak-v0.1.0/mazak-0.1.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-krzysiekslimak-mazak-v0.1.0"
+        },
+        {
+          "id": "03304e51a68c763913d4bf4e460092bcb6e387842fca4da912b75c4d0665c921",
+          "filename": "mazak_0.1.0_amd64.deb",
+          "original_filename": "mazak_0.1.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.0",
+          "size_bytes": 57278308,
+          "sha256": "03304e51a68c763913d4bf4e460092bcb6e387842fca4da912b75c4d0665c921",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-krzysiekslimak-mazak-v0.1.0/mazak_0.1.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-krzysiekslimak-mazak-v0.1.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
