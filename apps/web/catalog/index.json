@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:07:06.969362+00:00",
+  "generated_at": "2026-11-30T18:24:59.034242+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -126304,6 +126304,71 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "loftistudios-oxbow",
+      "slug": "loftistudios-oxbow",
+      "name": "oxbow",
+      "summary": "VOD downloader and chat renderer for macOS",
+      "description": "VOD downloader and chat renderer for macOS",
+      "translations": {
+        "en": {
+          "summary": "VOD downloader and chat renderer for macOS",
+          "description": "VOD downloader and chat renderer for macOS"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/LoftiStudios/oxbow/main/Oxbow/Oxbow.icon/Assets/icon.png",
+      "repository_url": "https://github.com/LoftiStudios/oxbow",
+      "github_repo_id": "1344191174",
+      "source_updated_at": "2026-10-24T12:50:57Z",
+      "homepage_url": "https://getoxbow.app",
+      "owner": "LoftiStudios",
+      "default_branch": "main",
+      "source_commit_sha": "7e12ef6efcd0036b748a954c255cb755ffc4c26e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Lofti Studios LLC and Oxbow contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "macos-app",
+        "twitch",
+        "twitchtv"
+      ],
+      "latest_version": "v0.6.0",
+      "release_url": "https://github.com/LoftiStudios/oxbow/releases/tag/v0.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loftistudios-oxbow-v0.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loftistudios-oxbow-v0.6.0/THIRD-PARTY-NOTICE-loftistudios-oxbow.txt",
+      "artifacts": [
+        {
+          "id": "f79080cd6cdcc384e1318ac80d1d206fcbfccc9e55319cd32ec63f860b2d4452",
+          "filename": "Oxbow-0.6.0-arm64.dmg",
+          "original_filename": "Oxbow-0.6.0-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.6.0",
+          "size_bytes": 80091987,
+          "sha256": "f79080cd6cdcc384e1318ac80d1d206fcbfccc9e55319cd32ec63f860b2d4452",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-loftistudios-oxbow-v0.6.0/Oxbow-0.6.0-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-loftistudios-oxbow-v0.6.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
