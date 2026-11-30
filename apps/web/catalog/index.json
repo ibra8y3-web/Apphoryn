@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:10:43.858956+00:00",
+  "generated_at": "2026-11-30T04:11:09.774847+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -68762,6 +68762,105 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "antonyshakirov-hop",
+      "slug": "antonyshakirov-hop",
+      "name": "hop",
+      "summary": "Free, open-source menu bar toolkit for macOS. Eighteen tools in one panel: Pomodoro timer, time tracker, keep-awake, system monitor, clipboard history, file converter, window manager, torrents, archives, OCR, screenshots, draw on screen, co",
+      "description": "Free, open-source menu bar toolkit for macOS. Eighteen tools in one panel: Pomodoro timer, time tracker, keep-awake, system monitor, clipboard history, file converter, window manager, torrents, archives, OCR, screenshots, draw on screen, color picker, VPN switcher, app launcher, uninstaller, keyboard lock, speed test. SwiftUI, no telemetry, MIT.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source menu bar toolkit for macOS. Eighteen tools in one panel: Pomodoro timer, time tracker, keep-awake, system monitor, clipboard history, file converter, window manager, torrents, archives, OCR, screenshots, draw on screen, co",
+          "description": "Free, open-source menu bar toolkit for macOS. Eighteen tools in one panel: Pomodoro timer, time tracker, keep-awake, system monitor, clipboard history, file converter, window manager, torrents, archives, OCR, screenshots, draw on screen, color picker, VPN switcher, app launcher, uninstaller, keyboard lock, speed test. SwiftUI, no telemetry, MIT."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/antonyshakirov/hop/main/assets/icon/hop-icon-app.svg",
+      "repository_url": "https://github.com/antonyshakirov/hop",
+      "github_repo_id": "1299653419",
+      "source_updated_at": "2026-11-29T19:42:54Z",
+      "homepage_url": "https://hop.tools",
+      "owner": "antonyshakirov",
+      "default_branch": "main",
+      "source_commit_sha": "d110445fe91f289246f710d495f4c27fecc09dd7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Anton Shakirov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "appkit",
+        "clipboard-manager",
+        "color-picker",
+        "file-converter",
+        "keep-awake",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "ocr",
+        "open-source",
+        "pomodoro",
+        "productivity",
+        "swift",
+        "swift-package",
+        "swiftui",
+        "system-monitor",
+        "text-recognition",
+        "timer",
+        "window-manager"
+      ],
+      "latest_version": "v2.5.9",
+      "release_url": "https://github.com/antonyshakirov/hop/releases/tag/v2.5.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-antonyshakirov-hop-v2.5.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-antonyshakirov-hop-v2.5.9/THIRD-PARTY-NOTICE-antonyshakirov-hop.txt",
+      "artifacts": [
+        {
+          "id": "4558dee9b449b97d6e91b5c1bf80a981bad08b7ae825aff435c94b418116f199",
+          "filename": "Hop-intel.dmg",
+          "original_filename": "Hop-intel.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.5.9",
+          "size_bytes": 13922458,
+          "sha256": "4558dee9b449b97d6e91b5c1bf80a981bad08b7ae825aff435c94b418116f199",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-antonyshakirov-hop-v2.5.9/Hop-intel.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-antonyshakirov-hop-v2.5.9"
+        },
+        {
+          "id": "3fc3f1a95c4f7f9e05e2c23cd8e954f66b7d6010c665fe81e923eebbc1b81e90",
+          "filename": "Hop.dmg",
+          "original_filename": "Hop.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.5.9",
+          "size_bytes": 13564746,
+          "sha256": "3fc3f1a95c4f7f9e05e2c23cd8e954f66b7d6010c665fe81e923eebbc1b81e90",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-antonyshakirov-hop-v2.5.9/Hop.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-antonyshakirov-hop-v2.5.9"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "hfanes-hops",
