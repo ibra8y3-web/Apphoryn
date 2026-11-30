@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T16:32:38.546525+00:00",
+  "generated_at": "2026-11-30T16:34:12.397565+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -6632,6 +6632,85 @@
       "release_url": "https://github.com/taka-avantgarde/ai-usage-barometer/releases/tag/v0.10.3",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "olehdemishev-aihubbar",
+      "slug": "olehdemishev-aihubbar",
+      "name": "AIHubBar",
+      "summary": "AI Hub Bar — Mac menu bar app for all your AI services: limits, agent sessions and AI commands for your projects. Claude, Codex, Gemini, Copilot, Cursor and more. Native SwiftUI, 13 languages, MIT.",
+      "description": "AI Hub Bar — Mac menu bar app for all your AI services: limits, agent sessions and AI commands for your projects. Claude, Codex, Gemini, Copilot, Cursor and more. Native SwiftUI, 13 languages, MIT.",
+      "translations": {
+        "en": {
+          "summary": "AI Hub Bar — Mac menu bar app for all your AI services: limits, agent sessions and AI commands for your projects. Claude, Codex, Gemini, Copilot, Cursor and more. Native SwiftUI, 13 languages, MIT.",
+          "description": "AI Hub Bar — Mac menu bar app for all your AI services: limits, agent sessions and AI commands for your projects. Claude, Codex, Gemini, Copilot, Cursor and more. Native SwiftUI, 13 languages, MIT."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/OlehDemishev/AIHubBar/main/desktop/app/icons/icon.png",
+      "repository_url": "https://github.com/OlehDemishev/AIHubBar",
+      "github_repo_id": "1438821110",
+      "source_updated_at": "2026-11-27T15:08:26Z",
+      "homepage_url": "https://olehdemishev.github.io/AIHubBar/",
+      "owner": "OlehDemishev",
+      "default_branch": "main",
+      "source_commit_sha": "b0f39688de64fc83afd5ecb79dffcaa79d10db06",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Oleh Demishev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "gemini-cli",
+        "llm",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "productivity",
+        "swift",
+        "swiftui",
+        "usage-limits"
+      ],
+      "latest_version": "v0.15.1",
+      "release_url": "https://github.com/OlehDemishev/AIHubBar/releases/tag/v0.15.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-olehdemishev-aihubbar-v0.15.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-olehdemishev-aihubbar-v0.15.1/THIRD-PARTY-NOTICE-olehdemishev-aihubbar.txt",
+      "artifacts": [
+        {
+          "id": "ee7a0f8ce5051de836b656a40be255b6ffea2a0a3d8f986a742dd4ced09d4508",
+          "filename": "AIHubBar-0.15.1.dmg",
+          "original_filename": "AIHubBar-0.15.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.15.1",
+          "size_bytes": 23375173,
+          "sha256": "ee7a0f8ce5051de836b656a40be255b6ffea2a0a3d8f986a742dd4ced09d4508",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-olehdemishev-aihubbar-v0.15.1/AIHubBar-0.15.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-olehdemishev-aihubbar-v0.15.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "aweebtaku-aim-trainer",
