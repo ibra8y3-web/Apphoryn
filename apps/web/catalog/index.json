@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:54:52.374276+00:00",
+  "generated_at": "2026-11-30T00:55:19.568524+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -78977,6 +78977,119 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "jensuuu-lininstall",
+      "slug": "jensuuu-lininstall",
+      "name": "lininstall",
+      "summary": "LinInstall is rebased linux utility for linux users including tweaks,system configurations, applications installations and many others.",
+      "description": "LinInstall is rebased linux utility for linux users including tweaks,system configurations, applications installations and many others.",
+      "translations": {
+        "en": {
+          "summary": "LinInstall is rebased linux utility for linux users including tweaks,system configurations, applications installations and many others.",
+          "description": "LinInstall is rebased linux utility for linux users including tweaks,system configurations, applications installations and many others."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/jensuuu/lininstall/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/jensuuu/lininstall",
+      "github_repo_id": "1446323976",
+      "source_updated_at": "2026-11-06T02:32:16Z",
+      "homepage_url": null,
+      "owner": "jensuuu",
+      "default_branch": "main",
+      "source_commit_sha": "c68212e91451397ea00ff9611994e679f92cd8f3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 NoCapScripts\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "distributed-systems",
+        "distributions",
+        "easy-use",
+        "gui",
+        "lininstall",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "linux-distributions",
+        "linux-distros",
+        "linux-util",
+        "linux-utilities",
+        "linux-utils",
+        "smooth",
+        "unix",
+        "user-interface",
+        "utility"
+      ],
+      "latest_version": "3.0.0",
+      "release_url": "https://github.com/jensuuu/lininstall/releases/tag/3.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jensuuu-lininstall-3.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jensuuu-lininstall-3.0.0/THIRD-PARTY-NOTICE-jensuuu-lininstall.txt",
+      "artifacts": [
+        {
+          "id": "777989fc004c2d38dd40623e0128701a527a43654d438da9e4d299fd9cafd20a",
+          "filename": "LinInstall-3.0.0-1.x86_64.rpm",
+          "original_filename": "LinInstall-3.0.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "3.0.0",
+          "size_bytes": 2366212,
+          "sha256": "777989fc004c2d38dd40623e0128701a527a43654d438da9e4d299fd9cafd20a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jensuuu-lininstall-3.0.0/LinInstall-3.0.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jensuuu-lininstall-3.0.0"
+        },
+        {
+          "id": "9df6eb56e3bf2372880cade78f49517321f8ad8600ef8e6fb5a756ad88f24300",
+          "filename": "LinInstall_3.0.0_amd64.AppImage",
+          "original_filename": "LinInstall_3.0.0_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "3.0.0",
+          "size_bytes": 115378680,
+          "sha256": "9df6eb56e3bf2372880cade78f49517321f8ad8600ef8e6fb5a756ad88f24300",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jensuuu-lininstall-3.0.0/LinInstall_3.0.0_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jensuuu-lininstall-3.0.0"
+        },
+        {
+          "id": "4ce5027a591e65d68c03b1ed56540b4851d9e8e9ec7fe51a74e19fff7fde3c18",
+          "filename": "LinInstall_3.0.0_amd64.deb",
+          "original_filename": "LinInstall_3.0.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "3.0.0",
+          "size_bytes": 2361238,
+          "sha256": "4ce5027a591e65d68c03b1ed56540b4851d9e8e9ec7fe51a74e19fff7fde3c18",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jensuuu-lininstall-3.0.0/LinInstall_3.0.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jensuuu-lininstall-3.0.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
