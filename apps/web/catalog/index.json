@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:24:03.939366+00:00",
+  "generated_at": "2026-11-30T15:42:22.969662+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -53187,6 +53187,78 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "architanant-ffind",
+      "slug": "architanant-ffind",
+      "name": "ffind",
+      "summary": "ffind is a fast Linux command-line tool for finding files, built on io_uring for maximum efficiency.",
+      "description": "ffind is a fast Linux command-line tool for finding files, built on io_uring for maximum efficiency.",
+      "translations": {
+        "en": {
+          "summary": "ffind is a fast Linux command-line tool for finding files, built on io_uring for maximum efficiency.",
+          "description": "ffind is a fast Linux command-line tool for finding files, built on io_uring for maximum efficiency."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/73230291?v=4",
+      "repository_url": "https://github.com/ArchitAnant/ffind",
+      "github_repo_id": "1042088511",
+      "source_updated_at": "2025-09-16T21:08:56Z",
+      "homepage_url": null,
+      "owner": "ArchitAnant",
+      "default_branch": "main",
+      "source_commit_sha": "bff09a983ab8d24b2bb8b0f33f8b09c3bc35c244",
+      "license_text": "\nMIT License\n\nCopyright (c) 2025 Archit Anant\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "asynchronous-io",
+        "c",
+        "cli",
+        "find",
+        "io-uring",
+        "liburing",
+        "linux",
+        "linux-app",
+        "pthreads",
+        "thread-pool"
+      ],
+      "latest_version": "v1.2",
+      "release_url": "https://github.com/ArchitAnant/ffind/releases/tag/v1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-architanant-ffind-v1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-architanant-ffind-v1.2/THIRD-PARTY-NOTICE-architanant-ffind.txt",
+      "artifacts": [
+        {
+          "id": "4d0617505ac0a0c1f00da792c05b7bc6a38688d486d575f2c8077f1611bd3df9",
+          "filename": "ffind_1.2_arm64.deb",
+          "original_filename": "ffind_1.2_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v1.2",
+          "size_bytes": 6412,
+          "sha256": "4d0617505ac0a0c1f00da792c05b7bc6a38688d486d575f2c8077f1611bd3df9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-architanant-ffind-v1.2/ffind_1.2_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-architanant-ffind-v1.2"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
