@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:17:52.819465+00:00",
+  "generated_at": "2026-11-30T01:21:47.199249+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -113386,6 +113386,117 @@
         }
       ],
       "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "laith343-openx11se",
+      "slug": "laith343-openx11se",
+      "name": "OpenX11SE",
+      "summary": "Unofficial open-source configurator for the Attack Shark X11SE mouse",
+      "description": "Unofficial open-source configurator for the Attack Shark X11SE mouse",
+      "translations": {
+        "en": {
+          "summary": "Unofficial open-source configurator for the Attack Shark X11SE mouse",
+          "description": "Unofficial open-source configurator for the Attack Shark X11SE mouse"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/LAITH343/OpenX11SE/master/web/icons/Icon-192.png",
+      "repository_url": "https://github.com/LAITH343/OpenX11SE",
+      "github_repo_id": "1411600930",
+      "source_updated_at": "2026-10-23T08:58:15Z",
+      "homepage_url": null,
+      "owner": "LAITH343",
+      "default_branch": "master",
+      "source_commit_sha": "d2d778c98dd15b3ecf9f0424f15afc6bdeb4d417",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Laith Amer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "attack-shark",
+        "attack-shark-x11",
+        "configurator",
+        "flutter",
+        "hid",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "macos",
+        "macos-app",
+        "mouse",
+        "windows",
+        "x11se"
+      ],
+      "latest_version": "v1.5.0",
+      "release_url": "https://github.com/LAITH343/OpenX11SE/releases/tag/v1.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laith343-openx11se-v1.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laith343-openx11se-v1.5.0/THIRD-PARTY-NOTICE-laith343-openx11se.txt",
+      "artifacts": [
+        {
+          "id": "458a4a5db56abb0b5471651e20606b9961fd7a1d093bc2fb0f8561fc69cf0f5b",
+          "filename": "OpenX11SE-Linux-1.5.0-x86_64.AppImage",
+          "original_filename": "OpenX11SE-Linux-1.5.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.5.0",
+          "size_bytes": 12245496,
+          "sha256": "458a4a5db56abb0b5471651e20606b9961fd7a1d093bc2fb0f8561fc69cf0f5b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laith343-openx11se-v1.5.0/OpenX11SE-Linux-1.5.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laith343-openx11se-v1.5.0"
+        },
+        {
+          "id": "fc6021f55581e5fa81587a0629bdb88ae3ed79d1d4f9e62f64c6538f0014e7b7",
+          "filename": "OpenX11SE-macOS-1.5.0.dmg",
+          "original_filename": "OpenX11SE-macOS-1.5.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5.0",
+          "size_bytes": 25240155,
+          "sha256": "fc6021f55581e5fa81587a0629bdb88ae3ed79d1d4f9e62f64c6538f0014e7b7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laith343-openx11se-v1.5.0/OpenX11SE-macOS-1.5.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laith343-openx11se-v1.5.0"
+        },
+        {
+          "id": "68501c2d1ae9feb34d5cfa40965898f253918740aadeba022c8d01496c92857e",
+          "filename": "OpenX11SE-Setup-1.5.0.exe",
+          "original_filename": "OpenX11SE-Setup-1.5.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.5.0",
+          "size_bytes": 12396651,
+          "sha256": "68501c2d1ae9feb34d5cfa40965898f253918740aadeba022c8d01496c92857e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laith343-openx11se-v1.5.0/OpenX11SE-Setup-1.5.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laith343-openx11se-v1.5.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
         "windows"
       ]
     },
