@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:13:21.299582+00:00",
+  "generated_at": "2026-11-30T02:13:57.481556+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -153676,6 +153676,73 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "zany130-steam-desktop-importer",
+      "slug": "zany130-steam-desktop-importer",
+      "name": "steam-desktop-importer",
+      "summary": "A native Linux desktop application that discovers installed applications from FreeDesktop .desktop entries and imports selected ones into Steam as non-Steam shortcuts, with optional SteamGridDB artwork.",
+      "description": "A native Linux desktop application that discovers installed applications from FreeDesktop .desktop entries and imports selected ones into Steam as non-Steam shortcuts, with optional SteamGridDB artwork.",
+      "translations": {
+        "en": {
+          "summary": "A native Linux desktop application that discovers installed applications from FreeDesktop .desktop entries and imports selected ones into Steam as non-Steam shortcuts, with optional SteamGridDB artwork.",
+          "description": "A native Linux desktop application that discovers installed applications from FreeDesktop .desktop entries and imports selected ones into Steam as non-Steam shortcuts, with optional SteamGridDB artwork."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/25832539?v=4",
+      "repository_url": "https://github.com/zany130/steam-desktop-importer",
+      "github_repo_id": "1363297955",
+      "source_updated_at": "2026-09-12T03:31:40Z",
+      "homepage_url": null,
+      "owner": "zany130",
+      "default_branch": "main",
+      "source_commit_sha": "0b10dd6166af5b969439644acdf855ef2f99620f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Andres Ortiz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "deck",
+        "linux",
+        "linux-app",
+        "steam",
+        "steam-os"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/zany130/steam-desktop-importer/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zany130-steam-desktop-importer-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zany130-steam-desktop-importer-v1.0.0/THIRD-PARTY-NOTICE-zany130-steam-desktop-importer.txt",
+      "artifacts": [
+        {
+          "id": "4207717e5a6a4c6e58fd579a980a4ee2130369b4a9e6924c16efe492f15ad0f7",
+          "filename": "Steam_Desktop_Importer-1.0.0-x86_64.AppImage",
+          "original_filename": "Steam_Desktop_Importer-1.0.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 77429240,
+          "sha256": "4207717e5a6a4c6e58fd579a980a4ee2130369b4a9e6924c16efe492f15ad0f7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zany130-steam-desktop-importer-v1.0.0/Steam_Desktop_Importer-1.0.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zany130-steam-desktop-importer-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "beyonddimension-steamtools",
