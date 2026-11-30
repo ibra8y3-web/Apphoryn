@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T20:16:51.156414+00:00",
+  "generated_at": "2026-11-30T20:26:20.897782+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110564,6 +110564,80 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "ok9xnirab-myself",
+      "slug": "ok9xnirab-myself",
+      "name": "myself",
+      "summary": "A personal productivity app for macOS: todos, notes, university classes, office tasks, interview prep and Kanban boards in one native SwiftUI app, synced over iCloud Drive.",
+      "description": "A personal productivity app for macOS: todos, notes, university classes, office tasks, interview prep and Kanban boards in one native SwiftUI app, synced over iCloud Drive.",
+      "translations": {
+        "en": {
+          "summary": "A personal productivity app for macOS: todos, notes, university classes, office tasks, interview prep and Kanban boards in one native SwiftUI app, synced over iCloud Drive.",
+          "description": "A personal productivity app for macOS: todos, notes, university classes, office tasks, interview prep and Kanban boards in one native SwiftUI app, synced over iCloud Drive."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Ok9xNirab/myself/main/Myself/Assets.xcassets/MenuBarIcon.imageset/MenuBarIcon.svg",
+      "repository_url": "https://github.com/Ok9xNirab/myself",
+      "github_repo_id": "1424861692",
+      "source_updated_at": "2026-11-24T02:09:57Z",
+      "homepage_url": "https://quorrelapps.com/myself",
+      "owner": "Ok9xNirab",
+      "default_branch": "main",
+      "source_commit_sha": "f1f71181939fbdede0517c5a3eaa45bc66827bb0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Istiaq Nirab\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "icloud",
+        "kanban",
+        "macos",
+        "macos-app",
+        "notes-app",
+        "open-source",
+        "personal-dashboard",
+        "productivity",
+        "study-planner",
+        "swift",
+        "swiftui",
+        "todo-app"
+      ],
+      "latest_version": "v2.0",
+      "release_url": "https://github.com/Ok9xNirab/myself/releases/tag/v2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ok9xnirab-myself-v2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ok9xnirab-myself-v2.0/THIRD-PARTY-NOTICE-ok9xnirab-myself.txt",
+      "artifacts": [
+        {
+          "id": "4949e38b08b165a83f0c58ab83b4b13c4ea4ee0c41972ca98e208caead4ad867",
+          "filename": "MySelf-2.0.dmg",
+          "original_filename": "MySelf-2.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.0",
+          "size_bytes": 12693846,
+          "sha256": "4949e38b08b165a83f0c58ab83b4b13c4ea4ee0c41972ca98e208caead4ad867",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ok9xnirab-myself-v2.0/MySelf-2.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ok9xnirab-myself-v2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
