@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:47:18.224500+00:00",
+  "generated_at": "2026-11-30T18:53:00.875087+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -100440,6 +100440,78 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-srobinson-menubar-reveal-v1.0.1/MenuBarReveal-1.0.1.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-srobinson-menubar-reveal-v1.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "dsidxavekko-menufold",
+      "slug": "dsidxavekko-menufold",
+      "name": "MenuFold",
+      "summary": "A Dock app launcher for macOS 26+: every app in one Liquid Glass grid, with folders, categories, a Running tab and search. Replaces the Dock's Applications stack.",
+      "description": "A Dock app launcher for macOS 26+: every app in one Liquid Glass grid, with folders, categories, a Running tab and search. Replaces the Dock's Applications stack.",
+      "translations": {
+        "en": {
+          "summary": "A Dock app launcher for macOS 26+: every app in one Liquid Glass grid, with folders, categories, a Running tab and search. Replaces the Dock's Applications stack.",
+          "description": "A Dock app launcher for macOS 26+: every app in one Liquid Glass grid, with folders, categories, a Running tab and search. Replaces the Dock's Applications stack."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/dsidxavekko/MenuFold/master/Design/AppIcon.svg",
+      "repository_url": "https://github.com/dsidxavekko/MenuFold",
+      "github_repo_id": "1446135968",
+      "source_updated_at": "2026-11-17T14:11:36Z",
+      "homepage_url": "https://github.com/dsidxavekko/MenuFold/releases/latest",
+      "owner": "dsidxavekko",
+      "default_branch": "master",
+      "source_commit_sha": "5469a58312d2f98db0f17897285bd84329bc9b6c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MenuFold Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "app-launcher",
+        "appkit",
+        "dock",
+        "launcher",
+        "launchpad-alternative",
+        "liquid-glass",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.9.3",
+      "release_url": "https://github.com/dsidxavekko/MenuFold/releases/tag/v0.9.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dsidxavekko-menufold-v0.9.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dsidxavekko-menufold-v0.9.3/THIRD-PARTY-NOTICE-dsidxavekko-menufold.txt",
+      "artifacts": [
+        {
+          "id": "26fd4ac6945dc85a41035329fd23103bbecf0e5a18195f7ada17ee2d2da5cdfc",
+          "filename": "MenuFold-0.9.3.dmg",
+          "original_filename": "MenuFold-0.9.3.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.9.3",
+          "size_bytes": 4553422,
+          "sha256": "26fd4ac6945dc85a41035329fd23103bbecf0e5a18195f7ada17ee2d2da5cdfc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dsidxavekko-menufold-v0.9.3/MenuFold-0.9.3.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dsidxavekko-menufold-v0.9.3"
         }
       ],
       "platforms": [
