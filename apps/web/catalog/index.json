@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T04:29:01.765922+00:00",
+  "generated_at": "2026-11-30T04:29:56.799230+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -122574,6 +122574,82 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "scandolo-ortus",
+      "slug": "scandolo-ortus",
+      "name": "Ortus",
+      "summary": "No end button. The focus app that doesn't trust you. Ortus locks you out of the Mac apps and websites you choose until the session ends, and your agent gets you what you need from Slack, email and the rest, so nothing has to open. Free and ",
+      "description": "No end button. The focus app that doesn't trust you. Ortus locks you out of the Mac apps and websites you choose until the session ends, and your agent gets you what you need from Slack, email and the rest, so nothing has to open. Free and open source.",
+      "translations": {
+        "en": {
+          "summary": "No end button. The focus app that doesn't trust you. Ortus locks you out of the Mac apps and websites you choose until the session ends, and your agent gets you what you need from Slack, email and the rest, so nothing has to open. Free and ",
+          "description": "No end button. The focus app that doesn't trust you. Ortus locks you out of the Mac apps and websites you choose until the session ends, and your agent gets you what you need from Slack, email and the rest, so nothing has to open. Free and open source."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/scandolo/Ortus/main/landing/assets/app-icon.png",
+      "repository_url": "https://github.com/scandolo/Ortus",
+      "github_repo_id": "1168578489",
+      "source_updated_at": "2026-11-24T17:12:59Z",
+      "homepage_url": "https://ortusmode.com",
+      "owner": "scandolo",
+      "default_branch": "main",
+      "source_commit_sha": "1dcb99ab173f9a62889a11c21795bb0edcc532fa",
+      "license_text": "MIT License\n\nCopyright (c) 2026 scandolo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "deep-work",
+        "distraction-blocker",
+        "focus",
+        "focus-app",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar",
+        "open-source",
+        "pomodoro",
+        "productivity",
+        "slack",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.2.10",
+      "release_url": "https://github.com/scandolo/Ortus/releases/tag/v1.2.10",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-scandolo-ortus-v1.2.10",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-scandolo-ortus-v1.2.10/THIRD-PARTY-NOTICE-scandolo-ortus.txt",
+      "artifacts": [
+        {
+          "id": "c4e0c5afd8b50632e9217002c72312c7af6de061ef309f93cc6a46cda25a6e29",
+          "filename": "Ortus.dmg",
+          "original_filename": "Ortus.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.2.10",
+          "size_bytes": 4966452,
+          "sha256": "c4e0c5afd8b50632e9217002c72312c7af6de061ef309f93cc6a46cda25a6e29",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-scandolo-ortus-v1.2.10/Ortus.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-scandolo-ortus-v1.2.10"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
