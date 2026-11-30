@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:42:59.281101+00:00",
+  "generated_at": "2026-11-30T18:44:14.397618+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -94575,6 +94575,88 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-punshnut-macos-launchy-v2026.9.0/Launchy.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-punshnut-macos-launchy-v2026.9.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "mohitkap12-a11y-macpeek",
+      "slug": "mohitkap12-a11y-macpeek",
+      "name": "MACPeek",
+      "summary": "MacPeek: tiny native macOS menu-bar utilities to see what's using a port, file, disk, network or sleep, and end processes safely. Free, open source, no telemetry. https://www.macpeekapp.com",
+      "description": "MacPeek: tiny native macOS menu-bar utilities to see what's using a port, file, disk, network or sleep, and end processes safely. Free, open source, no telemetry. https://www.macpeekapp.com",
+      "translations": {
+        "en": {
+          "summary": "MacPeek: tiny native macOS menu-bar utilities to see what's using a port, file, disk, network or sleep, and end processes safely. Free, open source, no telemetry. https://www.macpeekapp.com",
+          "description": "MacPeek: tiny native macOS menu-bar utilities to see what's using a port, file, disk, network or sleep, and end processes safely. Free, open source, no telemetry. https://www.macpeekapp.com"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mohitkap12-a11y/MACPeek/main/Resources/AppIcon.png",
+      "repository_url": "https://github.com/mohitkap12-a11y/MACPeek",
+      "github_repo_id": "1407017180",
+      "source_updated_at": "2026-11-23T16:58:57Z",
+      "homepage_url": "https://www.macpeekapp.com",
+      "owner": "mohitkap12-a11y",
+      "default_branch": "main",
+      "source_commit_sha": "6ef2086bc74de6967d4794ff9c2cd264422e0aa1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MacPeek contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "developer-tool",
+        "developer-tools",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "macos-menubar",
+        "macos-swift",
+        "menu-bar",
+        "menu-bar-apps",
+        "menubar",
+        "menubar-app",
+        "menubar-apps",
+        "menubarapp",
+        "port-scan",
+        "port-scanner",
+        "port-scanning",
+        "process-manager",
+        "swift",
+        "system-utility",
+        "system-utils"
+      ],
+      "latest_version": "v0.5.0",
+      "release_url": "https://github.com/mohitkap12-a11y/MACPeek/releases/tag/v0.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mohitkap12-a11y-macpeek-v0.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mohitkap12-a11y-macpeek-v0.5.0/THIRD-PARTY-NOTICE-mohitkap12-a11y-macpeek.txt",
+      "artifacts": [
+        {
+          "id": "9ed10603fcfa3b67fb4f18db32703c13468729b75a5d21aea477a6004b32a8de",
+          "filename": "MacPeek-0.5.0.dmg",
+          "original_filename": "MacPeek-0.5.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.5.0",
+          "size_bytes": 11317526,
+          "sha256": "9ed10603fcfa3b67fb4f18db32703c13468729b75a5d21aea477a6004b32a8de",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mohitkap12-a11y-macpeek-v0.5.0/MacPeek-0.5.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mohitkap12-a11y-macpeek-v0.5.0"
         }
       ],
       "platforms": [
