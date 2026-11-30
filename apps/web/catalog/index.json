@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:53:51.619076+00:00",
+  "generated_at": "2026-11-30T16:21:00.156743+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -112128,6 +112128,87 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "gaurabh-pei-nogrammerly",
+      "slug": "gaurabh-pei-nogrammerly",
+      "name": "nogrammerly",
+      "summary": "The free, open-source, on-device Grammarly alternative for Mac and Windows. Spelling, grammar, tone checks and rewrites in Slack, Teams, Outlook, Mail & Zoom — powered by Apple Intelligence and Windows Phi Silica; your text never leaves you",
+      "description": "The free, open-source, on-device Grammarly alternative for Mac and Windows. Spelling, grammar, tone checks and rewrites in Slack, Teams, Outlook, Mail & Zoom — powered by Apple Intelligence and Windows Phi Silica; your text never leaves your device.",
+      "translations": {
+        "en": {
+          "summary": "The free, open-source, on-device Grammarly alternative for Mac and Windows. Spelling, grammar, tone checks and rewrites in Slack, Teams, Outlook, Mail & Zoom — powered by Apple Intelligence and Windows Phi Silica; your text never leaves you",
+          "description": "The free, open-source, on-device Grammarly alternative for Mac and Windows. Spelling, grammar, tone checks and rewrites in Slack, Teams, Outlook, Mail & Zoom — powered by Apple Intelligence and Windows Phi Silica; your text never leaves your device."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/gaurabh-pei/nogrammerly/main/Assets/Nogrammerly-logo.png",
+      "repository_url": "https://github.com/gaurabh-pei/nogrammerly",
+      "github_repo_id": "1418449092",
+      "source_updated_at": "2026-11-30T14:49:00Z",
+      "homepage_url": null,
+      "owner": "gaurabh-pei",
+      "default_branch": "main",
+      "source_commit_sha": "ec5215522fa48fea109a4401ac4429813b971bd7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gaurabh Chakraborty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "accessibility",
+        "apple-intelligence",
+        "copilot-plus-pc",
+        "csharp",
+        "foundation-models",
+        "grammar-checker",
+        "grammarly-alternative",
+        "macos",
+        "macos-app",
+        "on-device-ai",
+        "open-source",
+        "phi-silica",
+        "privacy",
+        "spell-checker",
+        "swift",
+        "windows",
+        "windows-app",
+        "writing-assistant",
+        "writing-tool"
+      ],
+      "latest_version": "v1.4.0",
+      "release_url": "https://github.com/gaurabh-pei/nogrammerly/releases/tag/v1.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gaurabh-pei-nogrammerly-v1.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gaurabh-pei-nogrammerly-v1.4.0/THIRD-PARTY-NOTICE-gaurabh-pei-nogrammerly.txt",
+      "artifacts": [
+        {
+          "id": "7a2e81355fe79846d7d6a1a76a9b10b078ed36022370f4c5bebaf419d6c1a9e9",
+          "filename": "Nogrammerly-Installer.dmg",
+          "original_filename": "Nogrammerly-Installer.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.0",
+          "size_bytes": 3997583,
+          "sha256": "7a2e81355fe79846d7d6a1a76a9b10b078ed36022370f4c5bebaf419d6c1a9e9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gaurabh-pei-nogrammerly-v1.4.0/Nogrammerly-Installer.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gaurabh-pei-nogrammerly-v1.4.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
