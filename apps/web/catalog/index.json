@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:14:26.643221+00:00",
+  "generated_at": "2026-11-30T03:15:40.210336+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -57387,6 +57387,129 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "astralvixen-geforce-infinity",
+      "slug": "astralvixen-geforce-infinity",
+      "name": "GeForce-Infinity",
+      "summary": "GeForce Infinity is a next-gen application designed to enhance the GeForce NOW experience. Originally created to address the lack of native GeForce NOW support on Linux, this app also provides functionality for macOS and Windows users. Our ",
+      "description": "GeForce Infinity is a next-gen application designed to enhance the GeForce NOW experience. Originally created to address the lack of native GeForce NOW support on Linux, this app also provides functionality for macOS and Windows users. Our goal is to refine the user interface and offer custom features for an improved experience.",
+      "translations": {
+        "en": {
+          "summary": "GeForce Infinity is a next-gen application designed to enhance the GeForce NOW experience. Originally created to address the lack of native GeForce NOW support on Linux, this app also provides functionality for macOS and Windows users. Our ",
+          "description": "GeForce Infinity is a next-gen application designed to enhance the GeForce NOW experience. Originally created to address the lack of native GeForce NOW support on Linux, this app also provides functionality for macOS and Windows users. Our goal is to refine the user interface and offer custom features for an improved experience."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AstralVixen/GeForce-Infinity/master/src/assets/resources/infinitylogo.png",
+      "repository_url": "https://github.com/AstralVixen/GeForce-Infinity",
+      "github_repo_id": "838990108",
+      "source_updated_at": "2026-11-25T09:34:31Z",
+      "homepage_url": "https://geforce-infinity.xyz",
+      "owner": "AstralVixen",
+      "default_branch": "master",
+      "source_commit_sha": "83df6427302593957af5cb0368cd644db4898bc7",
+      "license_text": "MIT License\n\nCopyright (c) 2024 AstralVixen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "game",
+        "games",
+        "geforce",
+        "geforce-now",
+        "geforcenow",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "nvidia"
+      ],
+      "latest_version": "1.2.2",
+      "release_url": "https://github.com/AstralVixen/GeForce-Infinity/releases/tag/1.2.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-astralvixen-geforce-infinity-1.2.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-astralvixen-geforce-infinity-1.2.2/THIRD-PARTY-NOTICE-astralvixen-geforce-infinity.txt",
+      "artifacts": [
+        {
+          "id": "7be48916825b660ad06292fe4459a0004a857e6df968c23bb56a73694ad8dade",
+          "filename": "GeForceInfinity-linux-1.2.2-amd64.deb",
+          "original_filename": "GeForceInfinity-linux-1.2.2-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "1.2.2",
+          "size_bytes": 112177964,
+          "sha256": "7be48916825b660ad06292fe4459a0004a857e6df968c23bb56a73694ad8dade",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-astralvixen-geforce-infinity-1.2.2/GeForceInfinity-linux-1.2.2-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-astralvixen-geforce-infinity-1.2.2"
+        },
+        {
+          "id": "d01ff9c5e8773f4bde2c07870269093e083aefe7240e5009e78b1e5a0d55d828",
+          "filename": "GeForceInfinity-linux-1.2.2-x86_64.AppImage",
+          "original_filename": "GeForceInfinity-linux-1.2.2-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "1.2.2",
+          "size_bytes": 181316599,
+          "sha256": "d01ff9c5e8773f4bde2c07870269093e083aefe7240e5009e78b1e5a0d55d828",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-astralvixen-geforce-infinity-1.2.2/GeForceInfinity-linux-1.2.2-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-astralvixen-geforce-infinity-1.2.2"
+        },
+        {
+          "id": "a3d9d5ccfd1d56553eefd7f5b61f0582e1c92e6b47a2dda22b2be52fca937683",
+          "filename": "GeForceInfinity-linux-1.2.2-x86_64.rpm",
+          "original_filename": "GeForceInfinity-linux-1.2.2-x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "1.2.2",
+          "size_bytes": 103712769,
+          "sha256": "a3d9d5ccfd1d56553eefd7f5b61f0582e1c92e6b47a2dda22b2be52fca937683",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-astralvixen-geforce-infinity-1.2.2/GeForceInfinity-linux-1.2.2-x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-astralvixen-geforce-infinity-1.2.2"
+        },
+        {
+          "id": "364153a9dea3f926608e26ea1bc68b892bca463d2b64f66112cdee01a9575a87",
+          "filename": "GeForceInfinity-windows-1.2.2-x64.exe",
+          "original_filename": "GeForceInfinity-windows-1.2.2-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "1.2.2",
+          "size_bytes": 143465713,
+          "sha256": "364153a9dea3f926608e26ea1bc68b892bca463d2b64f66112cdee01a9575a87",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-astralvixen-geforce-infinity-1.2.2/GeForceInfinity-windows-1.2.2-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-astralvixen-geforce-infinity-1.2.2"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
