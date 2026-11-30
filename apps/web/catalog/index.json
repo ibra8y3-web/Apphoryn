@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T00:12:26.706598+00:00",
+  "generated_at": "2026-11-30T00:12:52.193622+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -170528,6 +170528,55 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "duoslow-zerotierindicator",
+      "slug": "duoslow-zerotierindicator",
+      "artifacts": [],
+      "name": "zerotierIndicator",
+      "summary": "KDE Plasma widget that displays ZeroTier network members, online counts, and lets users copy ZeroTier IP addresses.",
+      "description": "zerotierIndicator is a KDE Plasma widget (plasmoid) for monitoring ZeroTier networks. It shows online member count on the icon, updates member status at intervals, supports selecting multiple networks, can display only online members, and allows clicking to copy a ZeroTier IP address. Installation is through KDE Plasma's Add Widgets installer, a downloaded zerotier.plasmoid package, or kpackagetool5.",
+      "translations": {
+        "en": "KDE Plasma widget that displays ZeroTier network members, online counts, and lets users copy ZeroTier IP addresses.",
+        "ar": "أداة KDE Plasma تعرض أعضاء شبكات ZeroTier وعدد المتصلين، وتتيح نسخ عناوين ZeroTier IP."
+      },
+      "description_translations": {
+        "en": "zerotierIndicator is a KDE Plasma widget (plasmoid) for monitoring ZeroTier networks. It shows online member count on the icon, updates member status at intervals, supports selecting multiple networks, can display only online members, and allows clicking to copy a ZeroTier IP address. Installation is through KDE Plasma's Add Widgets installer, a downloaded zerotier.plasmoid package, or kpackagetool5.",
+        "ar": "zerotierIndicator هي أداة KDE Plasma (plasmoid) لمراقبة شبكات ZeroTier. تعرض عدد الأعضاء المتصلين على الأيقونة، وتحدث حالة الأعضاء على فترات زمنية، وتدعم اختيار عدة شبكات، وخيار إظهار المتصلين فقط، وتتيح النقر لنسخ عنوان ZeroTier IP. يمكن تثبيتها عبر مثبت Add Widgets في KDE Plasma، أو تنزيل حزمة zerotier.plasmoid، أو استخدام kpackagetool5."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/Duoslow/zerotierIndicator/master/logo.png",
+      "repository_url": "https://github.com/Duoslow/zerotierIndicator",
+      "github_repo_id": "436323650",
+      "source_updated_at": "2026-11-21T12:11:50Z",
+      "homepage_url": "https://store.kde.org/p/1666827",
+      "owner": "Duoslow",
+      "default_branch": "master",
+      "source_commit_sha": "c175eeef4b1e5ea42f5128d5952c4c5cfe519233",
+      "license_text": "MIT License\n\nCopyright (c) 2021 Uğur Yavaş\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "Repository describes a KDE Plasma plasmoid for ZeroTier network monitoring, with installation via Plasma Add-On installer or plasmoid package; no source build path is provided.",
+      "category": "network",
+      "topics": [
+        "kde-applications",
+        "kde-plasma",
+        "kde-widget",
+        "linux-app",
+        "widgets",
+        "zerotier",
+        "zerotier-api",
+        "zerotier-networking"
+      ],
+      "latest_version": "v1.2",
+      "release_url": "https://github.com/Duoslow/zerotierIndicator/releases/tag/v1.2",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "liang-zhenxiang-zerowork",
