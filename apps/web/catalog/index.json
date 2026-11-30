@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:35:13.314910+00:00",
+  "generated_at": "2026-11-30T03:35:38.723143+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -137036,6 +137036,74 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "hemthead-quiz-app",
+      "slug": "hemthead-quiz-app",
+      "name": "quiz-app",
+      "summary": "A simple quiz application that I'm developing for my own purposes (toki pona + I want to get better at parsing)",
+      "description": "A simple quiz application that I'm developing for my own purposes (toki pona + I want to get better at parsing)",
+      "translations": {
+        "en": {
+          "summary": "A simple quiz application that I'm developing for my own purposes (toki pona + I want to get better at parsing)",
+          "description": "A simple quiz application that I'm developing for my own purposes (toki pona + I want to get better at parsing)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/101846294?v=4",
+      "repository_url": "https://github.com/hemthead/quiz-app",
+      "github_repo_id": "975833080",
+      "source_updated_at": "2025-09-26T15:03:01Z",
+      "homepage_url": null,
+      "owner": "hemthead",
+      "default_branch": "main",
+      "source_commit_sha": "78d2b83932f9c84607a076ba5375199a565b9929",
+      "license_text": "MIT License\n\nCopyright (c) 2025 John D. Reed (hemthead)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux-app",
+        "nix-flake",
+        "quiz-application",
+        "rust-lang",
+        "terminal-based",
+        "windows-app"
+      ],
+      "latest_version": "v0.2.1",
+      "release_url": "https://github.com/hemthead/quiz-app/releases/tag/v0.2.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hemthead-quiz-app-v0.2.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hemthead-quiz-app-v0.2.1/THIRD-PARTY-NOTICE-hemthead-quiz-app.txt",
+      "artifacts": [
+        {
+          "id": "77914a22dcbd4f2de4979f9d0be953f8e45962e88fcc7e13a98815c8567a5d88",
+          "filename": "quiz-app-x86_64-windows.exe",
+          "original_filename": "quiz-app-x86_64-windows.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.1",
+          "size_bytes": 1272487,
+          "sha256": "77914a22dcbd4f2de4979f9d0be953f8e45962e88fcc7e13a98815c8567a5d88",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hemthead-quiz-app-v0.2.1/quiz-app-x86_64-windows.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hemthead-quiz-app-v0.2.1"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "dennisrom001-quotapulse",
