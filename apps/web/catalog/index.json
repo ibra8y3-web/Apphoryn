@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:26:12.802325+00:00",
+  "generated_at": "2026-11-30T03:26:45.220577+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -17915,6 +17915,108 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-subtitulos-castellano-bajar-subtitulos-esp-app-v3.0.0/THIRD-PARTY-NOTICE-subtitulos-castellano-bajar-subtitulos-esp-app.txt"
+    },
+    {
+      "id": "mirko-linux-ball-drop",
+      "slug": "mirko-linux-ball-drop",
+      "name": "Ball-Drop",
+      "summary": "Open-source developer project maintained by Mirko-linux.",
+      "description": "Open-source developer project maintained by Mirko-linux.",
+      "translations": {
+        "en": {
+          "summary": "Open-source developer project maintained by Mirko-linux.",
+          "description": "Open-source developer project maintained by Mirko-linux."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/206365723?v=4",
+      "repository_url": "https://github.com/Mirko-linux/Ball-Drop",
+      "github_repo_id": "1037571282",
+      "source_updated_at": "2025-11-23T06:46:57Z",
+      "homepage_url": null,
+      "owner": "Mirko-linux",
+      "default_branch": "main",
+      "source_commit_sha": "fdec85851f08c8003acd672d65251b78b8273b7b",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Mirko Donato\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "linux-app",
+        "mobile-app",
+        "open-source",
+        "video-game",
+        "web-app"
+      ],
+      "latest_version": "Ball-Drop_2.0",
+      "release_url": "https://github.com/Mirko-linux/Ball-Drop/releases/tag/Ball-Drop_2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0/THIRD-PARTY-NOTICE-mirko-linux-ball-drop.txt",
+      "artifacts": [
+        {
+          "id": "8ea9e0431322d0519d96cf122747d56ed037867e950b76f7ca75f8a7d340245c",
+          "filename": "ball-drop-2.0.0.x86_64.rpm",
+          "original_filename": "ball-drop-2.0.0.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "Ball-Drop_2.0",
+          "size_bytes": 76027969,
+          "sha256": "8ea9e0431322d0519d96cf122747d56ed037867e950b76f7ca75f8a7d340245c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0/ball-drop-2.0.0.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0"
+        },
+        {
+          "id": "edda22b27f4d88970903010fe2182f44f5201228b8cb9d4d539094ae0da798ce",
+          "filename": "ball-drop_2.0.0_amd64.deb",
+          "original_filename": "ball-drop_2.0.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "Ball-Drop_2.0",
+          "size_bytes": 76146098,
+          "sha256": "edda22b27f4d88970903010fe2182f44f5201228b8cb9d4d539094ae0da798ce",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0/ball-drop_2.0.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0"
+        },
+        {
+          "id": "2a9e8b2dd13eba5bd0003d5b8e93addbebe9a4a31e04119d3350a063028554dc",
+          "filename": "com.mirkoyuridonato.balldrop_200.apk",
+          "original_filename": "com.mirkoyuridonato.balldrop_200.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "Ball-Drop_2.0",
+          "size_bytes": 5705957,
+          "sha256": "2a9e8b2dd13eba5bd0003d5b8e93addbebe9a4a31e04119d3350a063028554dc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "d5d75c3e0b1aeab54a232c5ef6ff06548b0756c0355fb0fc974abc3afa17b616",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0/com.mirkoyuridonato.balldrop_200.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mirko-linux-ball-drop-Ball-Drop_2.0"
+        }
+      ],
+      "platforms": [
+        "android",
+        "linux"
+      ]
     },
     {
       "id": "bananaflow-media-bananaflow",
