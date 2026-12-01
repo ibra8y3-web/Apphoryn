@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:33:57.909422+00:00",
+  "generated_at": "2026-12-01T06:35:14.863457+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -152613,6 +152613,78 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "rashn-ruswitcher",
+      "slug": "rashn-ruswitcher",
+      "name": "RuSwitcher",
+      "summary": "Fix a wrong keyboard layout on macOS — Latin, Cyrillic and Hebrew (RTL) — by a tap or automatically, locally and over Screen Sharing. Menu-bar app, clipboard-free, free & open-source.",
+      "description": "Fix a wrong keyboard layout on macOS — Latin, Cyrillic and Hebrew (RTL) — by a tap or automatically, locally and over Screen Sharing. Menu-bar app, clipboard-free, free & open-source.",
+      "translations": {
+        "en": {
+          "summary": "Fix a wrong keyboard layout on macOS — Latin, Cyrillic and Hebrew (RTL) — by a tap or automatically, locally and over Screen Sharing. Menu-bar app, clipboard-free, free & open-source.",
+          "description": "Fix a wrong keyboard layout on macOS — Latin, Cyrillic and Hebrew (RTL) — by a tap or automatically, locally and over Screen Sharing. Menu-bar app, clipboard-free, free & open-source."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/rashn/RuSwitcher/main/macos/icon.png",
+      "repository_url": "https://github.com/rashn/RuSwitcher",
+      "github_repo_id": "1203051612",
+      "source_updated_at": "2026-11-30T06:44:53Z",
+      "homepage_url": "https://ruswitcher.app",
+      "owner": "rashn",
+      "default_branch": "main",
+      "source_commit_sha": "3c8c2cddbd3335e376edd97775c04633ddbb5aa2",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Rashns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "keyboard",
+        "keyboard-layout",
+        "layout-switcher",
+        "macos",
+        "macos-app",
+        "open-source",
+        "punto-switcher",
+        "russian",
+        "swift",
+        "ukrainian"
+      ],
+      "latest_version": "v3.5.0",
+      "release_url": "https://github.com/rashn/RuSwitcher/releases/tag/v3.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashn-ruswitcher-v3.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-v3.5.0/THIRD-PARTY-NOTICE-rashn-ruswitcher.txt",
+      "artifacts": [
+        {
+          "id": "913d57153e396854904063b8bd964d5eb38fcc56f8b6518772754002a6273124",
+          "filename": "RuSwitcher-3.5.0.dmg",
+          "original_filename": "RuSwitcher-3.5.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v3.5.0",
+          "size_bytes": 4927089,
+          "sha256": "913d57153e396854904063b8bd964d5eb38fcc56f8b6518772754002a6273124",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-v3.5.0/RuSwitcher-3.5.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashn-ruswitcher-v3.5.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
