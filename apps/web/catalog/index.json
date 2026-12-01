@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:50:21.368277+00:00",
+  "generated_at": "2026-12-01T08:57:25.359072+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -152396,6 +152396,66 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "btahir-reelbird",
+      "slug": "btahir-reelbird",
+      "artifacts": [],
+      "name": "reelbird",
+      "summary": "Free, open-source screen recorder for macOS. A share link the moment you stop, then auto-zoom, smooth cursor and captions under the same link. Native Swift, your own S3/R2 bucket, CLI and MCP server. A Loom and Screen Studio alternative.",
+      "description": "Free, open-source screen recorder for macOS. A share link the moment you stop, then auto-zoom, smooth cursor and captions under the same link. Native Swift, your own S3/R2 bucket, CLI and MCP server. A Loom and Screen Studio alternative.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source screen recorder for macOS. A share link the moment you stop, then auto-zoom, smooth cursor and captions under the same link. Native Swift, your own S3/R2 bucket, CLI and MCP server. A Loom and Screen Studio alternative.",
+          "description": "Free, open-source screen recorder for macOS. A share link the moment you stop, then auto-zoom, smooth cursor and captions under the same link. Native Swift, your own S3/R2 bucket, CLI and MCP server. A Loom and Screen Studio alternative."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/btahir/reelbird/main/brand/icon.svg",
+      "repository_url": "https://github.com/btahir/reelbird",
+      "github_repo_id": "1416448538",
+      "source_updated_at": "2026-12-01T04:01:42Z",
+      "homepage_url": "https://reelbird.app",
+      "owner": "btahir",
+      "default_branch": "main",
+      "source_commit_sha": "704d771106a0279617eac64bc20a0255ab8c15f6",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Bilal Tahir\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "auto-zoom",
+        "captions",
+        "cloudflare-r2",
+        "loom-alternative",
+        "macos",
+        "macos-app",
+        "mcp",
+        "mcp-server",
+        "metal",
+        "product-demo",
+        "s3",
+        "screen-capture",
+        "screen-recorder",
+        "screen-recording",
+        "screen-studio-alternative",
+        "screencapturekit",
+        "screencast",
+        "swift",
+        "swiftui",
+        "video-recording"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/btahir/reelbird/releases/tag/v0.4.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "alexeylovchikov-refbraid",
