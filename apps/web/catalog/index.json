@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:31:07.211843+00:00",
+  "generated_at": "2026-12-01T06:32:33.059817+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -57725,6 +57725,59 @@
       ],
       "latest_version": null,
       "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "vodu4u-fninstaswitcher",
+      "slug": "vodu4u-fninstaswitcher",
+      "artifacts": [],
+      "name": "FnInstaSwitcher",
+      "summary": "InstantFn is a tiny native macOS menu-bar app that switches keyboard languages instantly using the Fn/Globe key with zero lag, no popup, and no lost first character. Works on macOS 13+, Apple Silicon and Intel, free and open source (MIT).",
+      "description": "InstantFn eliminates the noticeable delay and first-character loss when switching input sources via macOS's built-in Fn/Globe key. It calls the system input-source API directly, achieving ~2–3 ms switch time on Apple Silicon. The app cycles through all enabled input sources (toggle with two), preserves Fn shortcuts (Fn+arrows, F-keys, etc.), and never reads typed characters. It requires Input Monitoring permission to observe Fn press/release and detect intervening keys, but uses a listen-only event tap that cannot block or modify input. Optional features: Custom Language Indicator (draws correct language bubble at cursor, needs Accessibility) or Hide macOS Language Indicator. Not notarized; first launch requires \"Open Anyway\" in Privacy & Security. Under 1 MB download, ~0% CPU idle, no Dock icon. Build from source with Xcode Command Line Tools (`./build.sh release`) or open `InstantFn.xcodeproj` in Xcode. License: MIT.",
+      "translations": {
+        "en": "InstantFn is a tiny native macOS menu-bar app that switches keyboard languages instantly using the Fn/Globe key with zero lag, no popup, and no lost first character. Works on macOS 13+, Apple Silicon and Intel, free and open source (MIT).",
+        "ar": "InstantFn تطبيق أصلي صغير في شريط القوائم لـ macOS يبدّل لغات لوحة المفاتيح فورًا باستخدام مفتاح Fn/🌐 دون تأخير، أو نافذة منبثقة، أو فقدان الحرف الأول. يعمل على macOS 13 فما فوق، معالجات Apple Silicon و Intel، مجاني ومفتوح المصدر (MIT)."
+      },
+      "description_translations": {
+        "en": "InstantFn eliminates the noticeable delay and first-character loss when switching input sources via macOS's built-in Fn/Globe key. It calls the system input-source API directly, achieving ~2–3 ms switch time on Apple Silicon. The app cycles through all enabled input sources (toggle with two), preserves Fn shortcuts (Fn+arrows, F-keys, etc.), and never reads typed characters. It requires Input Monitoring permission to observe Fn press/release and detect intervening keys, but uses a listen-only event tap that cannot block or modify input. Optional features: Custom Language Indicator (draws correct language bubble at cursor, needs Accessibility) or Hide macOS Language Indicator. Not notarized; first launch requires \"Open Anyway\" in Privacy & Security. Under 1 MB download, ~0% CPU idle, no Dock icon. Build from source with Xcode Command Line Tools (`./build.sh release`) or open `InstantFn.xcodeproj` in Xcode. License: MIT.",
+        "ar": "يزيل InstantFn التأخير الملحوظ وفقدان الحرف الأول عند تبديل مصادر الإدخال عبر مفتاح Fn/🌐 المدمج في macOS. يستدعي واجهة برمجة تطبيقات مصدر الإدخال مباشرة، محققًا زمن تبديل ~2–3 ميلي ثانية على معالجات Apple Silicon. يدور التطبيق عبر جميع مصادر الإدخال المفعّلة (تبديل بسيط مع مصدرين)، ويحافظ على اختصارات Fn (Fn+الأسهم، مفاتيح F، إلخ)، ولا يقرأ أبدًا الأحرف المكتوبة. يتطلب إذن \"مراقبة الإدخال\" لمراقبة ضغط/إفلات Fn واكتشاف المفاتيح الوسيطة، لكنه يستخدم صنبور أحداث للقراءة فقط لا يمكنه حجب أو تعديل الإدخال. ميزات اختيارية: مؤشر لغة مخصص (يرسم فقاعة لغة صحيحة عند المؤشر، يحتاج إمكانية الوصول) أو إخفاء مؤشر لغة macOS. غير موثق من Apple؛ التشغيل الأول يتطلب \"فتح على أي حال\" في الخصوصية والأمان. حجم التنزيل أقل من 1 ميغابايت، استهلاك ~0% وحدة معالجة مركزية في الخمول، بلا أيقونة في Dock. البناء من المصدر بأدوات سطر أوامر Xcode (`./build.sh release`) أو فتح `InstantFn.xcodeproj` في Xcode. الترخيص: MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/vodu4u/FnInstaSwitcher/main/docs/icon.png",
+      "repository_url": "https://github.com/vodu4u/FnInstaSwitcher",
+      "github_repo_id": "1470625936",
+      "source_updated_at": "2026-11-24T19:00:12Z",
+      "homepage_url": null,
+      "owner": "vodu4u",
+      "default_branch": "main",
+      "source_commit_sha": "6acfdc98c4423c7c2a38f46c9c77cf53e3fc401b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 vodu4u\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user macOS menu-bar application written in Swift with a documented build process (build.sh script and Xcode project) and a downloadable release binary. It is a productivity utility that runs as a native app, not a library, framework, or service.",
+      "category": "productivity",
+      "topics": [
+        "fn-key",
+        "globe-key",
+        "input-source",
+        "keyboard",
+        "keyboard-layout",
+        "language-switcher",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "productivity",
+        "swift",
+        "utility"
+      ],
+      "latest_version": "v1.1",
+      "release_url": "https://github.com/vodu4u/FnInstaSwitcher/releases/tag/v1.1",
       "platforms": [],
       "project_status": "source_available"
     },
