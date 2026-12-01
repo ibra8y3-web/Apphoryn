@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:01:27.264618+00:00",
+  "generated_at": "2026-12-01T09:08:44.296277+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -103453,6 +103453,105 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "tahoeliu-mdpreview",
+      "slug": "tahoeliu-mdpreview",
+      "name": "mdPreview",
+      "summary": "Minimal and local Markdown viewer and editor for Mac: read AI answers, edit, and export to PDF, Word or HTML.",
+      "description": "Minimal and local Markdown viewer and editor for Mac: read AI answers, edit, and export to PDF, Word or HTML.",
+      "translations": {
+        "en": {
+          "summary": "Minimal and local Markdown viewer and editor for Mac: read AI answers, edit, and export to PDF, Word or HTML.",
+          "description": "Minimal and local Markdown viewer and editor for Mac: read AI answers, edit, and export to PDF, Word or HTML."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/tahoeliu/mdPreview/main/docs/images/icon-64.png",
+      "repository_url": "https://github.com/tahoeliu/mdPreview",
+      "github_repo_id": "1315609039",
+      "source_updated_at": "2026-11-16T02:19:55Z",
+      "homepage_url": "https://tahoeliu.github.io/mdPreview/",
+      "owner": "tahoeliu",
+      "default_branch": "main",
+      "source_commit_sha": "082d2e98f21bdf884898a388b875716d9290488a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 tahoeliu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-tools",
+        "chatgpt",
+        "claude-ai",
+        "mac-app",
+        "macdown-alternative",
+        "macos",
+        "macos-app",
+        "markdown",
+        "markdown-converter",
+        "markdown-editor",
+        "markdown-preview",
+        "markdown-reader",
+        "markdown-viewer",
+        "mermaid",
+        "minimal-ui",
+        "offline-first",
+        "open-source",
+        "productivity",
+        "typora-alternative",
+        "wkwebview"
+      ],
+      "latest_version": "v2.0.16",
+      "release_url": "https://github.com/tahoeliu/mdPreview/releases/tag/v2.0.16",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tahoeliu-mdpreview-v2.0.16",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tahoeliu-mdpreview-v2.0.16/THIRD-PARTY-NOTICE-tahoeliu-mdpreview.txt",
+      "artifacts": [
+        {
+          "id": "b7a75c2012d754d633b3cf6a6232db8415838c08503f7dd14f745c61d2832b5f",
+          "filename": "mdPreview-2.0.16-arm64.dmg",
+          "original_filename": "mdPreview-2.0.16-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v2.0.16",
+          "size_bytes": 17787728,
+          "sha256": "b7a75c2012d754d633b3cf6a6232db8415838c08503f7dd14f745c61d2832b5f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tahoeliu-mdpreview-v2.0.16/mdPreview-2.0.16-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tahoeliu-mdpreview-v2.0.16"
+        },
+        {
+          "id": "1b615379ef5a47380e08d9053a99726fa9ef15953c2cca2400bcf4a435196056",
+          "filename": "mdPreview-2.0.16-x86_64.dmg",
+          "original_filename": "mdPreview-2.0.16-x86_64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v2.0.16",
+          "size_bytes": 17418358,
+          "sha256": "1b615379ef5a47380e08d9053a99726fa9ef15953c2cca2400bcf4a435196056",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tahoeliu-mdpreview-v2.0.16/mdPreview-2.0.16-x86_64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tahoeliu-mdpreview-v2.0.16"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
