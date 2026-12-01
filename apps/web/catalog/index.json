@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:04:57.315896+00:00",
+  "generated_at": "2026-12-01T07:05:43.759045+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -112311,6 +112311,83 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "javacava-myopencleaner",
+      "slug": "javacava-myopencleaner",
+      "name": "myopencleaner",
+      "summary": "Free, open-source CleanMyMac alternative for macOS: clean junk, Xcode & developer caches, uninstall apps with leftovers, find duplicates. Undo, no telemetry.",
+      "description": "Free, open-source CleanMyMac alternative for macOS: clean junk, Xcode & developer caches, uninstall apps with leftovers, find duplicates. Undo, no telemetry.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source CleanMyMac alternative for macOS: clean junk, Xcode & developer caches, uninstall apps with leftovers, find duplicates. Undo, no telemetry.",
+          "description": "Free, open-source CleanMyMac alternative for macOS: clean junk, Xcode & developer caches, uninstall apps with leftovers, find duplicates. Undo, no telemetry."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/javacava/myopencleaner/main/docs/assets/icon.png",
+      "repository_url": "https://github.com/javacava/myopencleaner",
+      "github_repo_id": "1466822392",
+      "source_updated_at": "2026-11-21T20:48:33Z",
+      "homepage_url": "https://javacava.github.io/myopencleaner/",
+      "owner": "javacava",
+      "default_branch": "main",
+      "source_commit_sha": "96aefe3381ed9d6888a64c1aa66dc1b7f776106d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 javacava\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "cleanmymac",
+        "cleanmymac-alternative",
+        "developer-tools",
+        "disk-cleanup",
+        "disk-space",
+        "mac-cleaner",
+        "macos",
+        "macos-app",
+        "open-source",
+        "privacy",
+        "swift",
+        "swiftui",
+        "system-cleaner",
+        "uninstaller",
+        "xcode"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/javacava/myopencleaner/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-javacava-myopencleaner-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-javacava-myopencleaner-v1.2.0/THIRD-PARTY-NOTICE-javacava-myopencleaner.txt",
+      "artifacts": [
+        {
+          "id": "a62a1da61c525ff9b0ee32e16700f1c5cd07c17a944883ccf9067d62b54deb19",
+          "filename": "MyOpenCleaner-1.2.0.dmg",
+          "original_filename": "MyOpenCleaner-1.2.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.2.0",
+          "size_bytes": 6490994,
+          "sha256": "a62a1da61c525ff9b0ee32e16700f1c5cd07c17a944883ccf9067d62b54deb19",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-javacava-myopencleaner-v1.2.0/MyOpenCleaner-1.2.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-javacava-myopencleaner-v1.2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
