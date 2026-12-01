@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:29:02.602792+00:00",
+  "generated_at": "2026-12-01T08:31:02.874272+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -53609,6 +53609,77 @@
       ],
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kylebolton-exiter-v0.4.4",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kylebolton-exiter-v0.4.4/THIRD-PARTY-NOTICE-kylebolton-exiter.txt"
+    },
+    {
+      "id": "inkcitrus-expert-pdf-reader",
+      "slug": "inkcitrus-expert-pdf-reader",
+      "name": "Expert-PDF-Reader",
+      "summary": "A native macOS PDF reader built for reading: tabs, Split View and Day / Sepia / Night page themes rendered on the GPU, in 12 languages. No editing, annotation or subscriptions.",
+      "description": "A native macOS PDF reader built for reading: tabs, Split View and Day / Sepia / Night page themes rendered on the GPU, in 12 languages. No editing, annotation or subscriptions.",
+      "translations": {
+        "en": {
+          "summary": "A native macOS PDF reader built for reading: tabs, Split View and Day / Sepia / Night page themes rendered on the GPU, in 12 languages. No editing, annotation or subscriptions.",
+          "description": "A native macOS PDF reader built for reading: tabs, Split View and Day / Sepia / Night page themes rendered on the GPU, in 12 languages. No editing, annotation or subscriptions."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/InkCitrus/Expert-PDF-Reader/main/Assets/AppIcon.png",
+      "repository_url": "https://github.com/InkCitrus/Expert-PDF-Reader",
+      "github_repo_id": "1430455120",
+      "source_updated_at": "2026-11-28T14:12:48Z",
+      "homepage_url": null,
+      "owner": "InkCitrus",
+      "default_branch": "main",
+      "source_commit_sha": "44b8099508096c979742dd1264d6ff2c92eeb262",
+      "license_text": "MIT License\n\nCopyright (c) 2026 InkCitrus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "dark-mode",
+        "macos",
+        "macos-app",
+        "metal",
+        "pdf-reader",
+        "pdf-viewer",
+        "pdfkit",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/InkCitrus/Expert-PDF-Reader/releases/tag/v0.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-inkcitrus-expert-pdf-reader-v0.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-inkcitrus-expert-pdf-reader-v0.10.0/THIRD-PARTY-NOTICE-inkcitrus-expert-pdf-reader.txt",
+      "artifacts": [
+        {
+          "id": "a621741be17c73e73cd738464bc36a264bd9df549d766810f79360db51bffccc",
+          "filename": "Expert-PDF-Reader-0.10.0.dmg",
+          "original_filename": "Expert-PDF-Reader-0.10.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.10.0",
+          "size_bytes": 38511600,
+          "sha256": "a621741be17c73e73cd738464bc36a264bd9df549d766810f79360db51bffccc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-inkcitrus-expert-pdf-reader-v0.10.0/Expert-PDF-Reader-0.10.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-inkcitrus-expert-pdf-reader-v0.10.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "linguio-exts",
