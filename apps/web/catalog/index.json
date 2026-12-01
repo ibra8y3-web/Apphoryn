@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:26:35.127149+00:00",
+  "generated_at": "2026-12-01T05:27:10.391198+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -131263,6 +131263,97 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "coldhighsun-paybeat",
+      "slug": "coldhighsun-paybeat",
+      "name": "PayBeat",
+      "summary": "PayBeat is a lightweight always-on-top desktop widget for Windows and macOS that displays real-time daily earnings based on salary and work hours.",
+      "description": "PayBeat is a borderless, always-on-top desktop widget for Windows and macOS that shows real-time daily earnings down to the second. It calculates earnings linearly from daily salary and work hours, supports overnight shifts, lunch-break deduction, weekend earnings, and four display modes (None, Normal, Mini, Flex). The app includes a tray icon, a Windows global hotkey, multi-monitor position memory, light/dark themes, configurable opacity and refresh interval, update checks, and an English/Simplified Chinese UI. It is built with Avalonia and .NET 10; releases include Windows portable and installer packages plus an experimental Apple Silicon macOS build. Source builds use dotnet build/publish.",
+      "translations": {
+        "en": "PayBeat is a lightweight always-on-top desktop widget for Windows and macOS that displays real-time daily earnings based on salary and work hours.",
+        "ar": "PayBeat أداة مصغّرة سطح مكتب خفيفة تبقى دائمًا في المقدمة على Windows وmacOS وتعرض الأرباح اليومية في الوقت الفعلي استنادًا إلى الراتب وساعات العمل."
+      },
+      "description_translations": {
+        "en": "PayBeat is a borderless, always-on-top desktop widget for Windows and macOS that shows real-time daily earnings down to the second. It calculates earnings linearly from daily salary and work hours, supports overnight shifts, lunch-break deduction, weekend earnings, and four display modes (None, Normal, Mini, Flex). The app includes a tray icon, a Windows global hotkey, multi-monitor position memory, light/dark themes, configurable opacity and refresh interval, update checks, and an English/Simplified Chinese UI. It is built with Avalonia and .NET 10; releases include Windows portable and installer packages plus an experimental Apple Silicon macOS build. Source builds use dotnet build/publish.",
+        "ar": "PayBeat أداة مصغّرة سطح مكتب بلا إطار تبقى دائمًا في المقدمة على Windows وmacOS، وتعرض الأرباح اليومية في الوقت الفعلي حتى الثانية. يحسب الأرباح خطيًا من الراتب اليومي وساعات العمل، ويدعم الورديات الليلية التي تمتد بعد منتصف الليل، وخصم استراحة الغداء، وأرباح عطلة نهاية الأسبوع، وأربعة أوضاع عرض: None وNormal وMini وFlex. يتضمن أيقونة في شريط النظام، واختصارًا عامًا على Windows، وحفظ موضع النافذة لكل وضع مع دعم شاشات متعددة، وسمات فاتحة/داكنة، وشفافية وفاصل تحديث قابلين للضبط، وفحص التحديثات، وواجهة بالإنجليزية والصينية المبسطة. بُني باستخدام Avalonia و.NET 10، وتشمل الإصدارات حزم Windows المحمولة والمثبّت، ونسخة macOS تجريبية لمعالجات Apple Silicon. ويستخدم البناء من المصدر أوامر dotnet build/publish."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/3390038?v=4",
+      "repository_url": "https://github.com/coldhighsun/PayBeat",
+      "github_repo_id": "1284811641",
+      "source_updated_at": "2026-11-11T15:09:15Z",
+      "homepage_url": null,
+      "owner": "coldhighsun",
+      "default_branch": "main",
+      "source_commit_sha": "d9d7f68948bd0ab490472ce94c4cf99bedd2966b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 coldhighsun\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository describes a standalone end-user desktop application with a documented .NET build and publish path, so source-build attempts are appropriate.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "csharp",
+        "desktop-app",
+        "dotnet",
+        "dotnet10",
+        "floating-widget",
+        "mvvm",
+        "productivity",
+        "salary-tracker",
+        "windows",
+        "wpf"
+      ],
+      "latest_version": "v2.0.0",
+      "release_url": "https://github.com/coldhighsun/PayBeat/releases/tag/v2.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-coldhighsun-paybeat-v2.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-coldhighsun-paybeat-v2.0.0/THIRD-PARTY-NOTICE-coldhighsun-paybeat.txt",
+      "artifacts": [
+        {
+          "id": "43e5fa87e865aa2f8bfa71b571cbfd634c4a3bef771a80169b4c3244527dc03c",
+          "filename": "PayBeat-v2.0.0-macos-osx-arm64.dmg",
+          "original_filename": "PayBeat-v2.0.0-macos-osx-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v2.0.0",
+          "size_bytes": 50851975,
+          "sha256": "43e5fa87e865aa2f8bfa71b571cbfd634c4a3bef771a80169b4c3244527dc03c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-coldhighsun-paybeat-v2.0.0/PayBeat-v2.0.0-macos-osx-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-coldhighsun-paybeat-v2.0.0"
+        },
+        {
+          "id": "009151b3af76f4fe97ace7875c1c55961a23fefcbc5bd66fa451d3b0f859654c",
+          "filename": "PayBeat-v2.0.0-setup-win-x64.exe",
+          "original_filename": "PayBeat-v2.0.0-setup-win-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.0.0",
+          "size_bytes": 36823861,
+          "sha256": "009151b3af76f4fe97ace7875c1c55961a23fefcbc5bd66fa451d3b0f859654c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-coldhighsun-paybeat-v2.0.0/PayBeat-v2.0.0-setup-win-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-coldhighsun-paybeat-v2.0.0"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
