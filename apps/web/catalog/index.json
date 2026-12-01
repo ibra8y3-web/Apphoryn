@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:02:35.239726+00:00",
+  "generated_at": "2026-12-01T10:03:19.775623+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -145605,6 +145605,81 @@
       "release_url": "https://github.com/robbyczgw-cla/pocket-ui/releases/tag/v0.7.2",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "digitaliq-pocketwerk",
+      "slug": "digitaliq-pocketwerk",
+      "name": "pocketwerk",
+      "summary": "Pocketwerk: themed app groups that pop out of their own Dock icons, plus switchable Dock layouts for macOS.",
+      "description": "Pocketwerk: themed app groups that pop out of their own Dock icons, plus switchable Dock layouts for macOS.",
+      "translations": {
+        "en": {
+          "summary": "Pocketwerk: themed app groups that pop out of their own Dock icons, plus switchable Dock layouts for macOS.",
+          "description": "Pocketwerk: themed app groups that pop out of their own Dock icons, plus switchable Dock layouts for macOS."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/DigitalIQ/pocketwerk/main/site/assets/brand/logo.svg",
+      "repository_url": "https://github.com/DigitalIQ/pocketwerk",
+      "github_repo_id": "1417841551",
+      "source_updated_at": "2026-11-07T22:35:46Z",
+      "homepage_url": "https://digitaliq.github.io/pocketwerk/",
+      "owner": "DigitalIQ",
+      "default_branch": "main",
+      "source_commit_sha": "8669a051f17efffa9a43743f576381b7042a268e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 DigitalIQ\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "app-launcher",
+        "appkit",
+        "dock",
+        "dock-folders",
+        "launcher",
+        "liquid-glass",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "open-source",
+        "productivity",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.3.1",
+      "release_url": "https://github.com/DigitalIQ/pocketwerk/releases/tag/v1.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-digitaliq-pocketwerk-v1.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-digitaliq-pocketwerk-v1.3.1/THIRD-PARTY-NOTICE-digitaliq-pocketwerk.txt",
+      "artifacts": [
+        {
+          "id": "b73ef39df64221ffccdd12f429c0ad2a755a67a155a7191f4b43d3a0b2b8581b",
+          "filename": "Pocketwerk-1.3.1.dmg",
+          "original_filename": "Pocketwerk-1.3.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.3.1",
+          "size_bytes": 9284812,
+          "sha256": "b73ef39df64221ffccdd12f429c0ad2a755a67a155a7191f4b43d3a0b2b8581b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-digitaliq-pocketwerk-v1.3.1/Pocketwerk-1.3.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-digitaliq-pocketwerk-v1.3.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "ismailsevik-podcastler",
