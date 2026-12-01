@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:53:16.890414+00:00",
+  "generated_at": "2026-12-01T06:54:06.558708+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -43006,6 +43006,84 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "ai-babai-disk-atlas",
+      "slug": "ai-babai-disk-atlas",
+      "name": "disk-atlas",
+      "summary": "Free, open-source disk space analyzer for macOS. WinDirStat alternative for Mac: storage treemap, folder tree, large files, duplicate finder and agent-friendly CLI.",
+      "description": "Free, open-source disk space analyzer for macOS. WinDirStat alternative for Mac: storage treemap, folder tree, large files, duplicate finder and agent-friendly CLI.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source disk space analyzer for macOS. WinDirStat alternative for Mac: storage treemap, folder tree, large files, duplicate finder and agent-friendly CLI.",
+          "description": "Free, open-source disk space analyzer for macOS. WinDirStat alternative for Mac: storage treemap, folder tree, large files, duplicate finder and agent-friendly CLI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/185545832?v=4",
+      "repository_url": "https://github.com/ai-babai/disk-atlas",
+      "github_repo_id": "1448877213",
+      "source_updated_at": "2026-11-13T19:31:11Z",
+      "homepage_url": "https://mipopkov.com/apps/disk-atlas/",
+      "owner": "ai-babai",
+      "default_branch": "main",
+      "source_commit_sha": "e73f4e2ba400086615b5df350b03e70a62da1c3e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Maksim Popkov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "apple-silicon",
+        "cli",
+        "disk-cleanup",
+        "disk-space-analyzer",
+        "disk-usage",
+        "duplicate-finder",
+        "local-first",
+        "macos",
+        "macos-app",
+        "mcp",
+        "storage-analyzer",
+        "swift",
+        "swiftui",
+        "treemap",
+        "windirstat",
+        "windirstat-alternative"
+      ],
+      "latest_version": "v0.15.8",
+      "release_url": "https://github.com/ai-babai/disk-atlas/releases/tag/v0.15.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ai-babai-disk-atlas-v0.15.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ai-babai-disk-atlas-v0.15.8/THIRD-PARTY-NOTICE-ai-babai-disk-atlas.txt",
+      "artifacts": [
+        {
+          "id": "32a60af52584a525583d68f7428a9e937bd7eb754774f2a8a38aac74cfda6a5a",
+          "filename": "Disk-Atlas-0.15.8-universal.dmg",
+          "original_filename": "Disk-Atlas-0.15.8-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.15.8",
+          "size_bytes": 7108452,
+          "sha256": "32a60af52584a525583d68f7428a9e937bd7eb754774f2a8a38aac74cfda6a5a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ai-babai-disk-atlas-v0.15.8/Disk-Atlas-0.15.8-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ai-babai-disk-atlas-v0.15.8"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "raeddarweesh-diskviz",
