@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:54:24.189128+00:00",
+  "generated_at": "2026-12-01T10:55:05.489832+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -102132,6 +102132,71 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "flynn-nrg-margolaria",
+      "slug": "flynn-nrg-margolaria",
+      "name": "margolaria",
+      "summary": "A MaterialX authoring tool",
+      "description": "A MaterialX authoring tool",
+      "translations": {
+        "en": {
+          "summary": "A MaterialX authoring tool",
+          "description": "A MaterialX authoring tool"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/29173291?v=4",
+      "repository_url": "https://github.com/flynn-nrg/margolaria",
+      "github_repo_id": "1466765797",
+      "source_updated_at": "2026-11-21T17:18:18Z",
+      "homepage_url": null,
+      "owner": "flynn-nrg",
+      "default_branch": "main",
+      "source_commit_sha": "ee40790551ce606c0e7e53406385011b6b548822",
+      "license_text": "MIT License\n\nCopyright (c) 2026 miguel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "macos-app",
+        "materialx",
+        "swift6"
+      ],
+      "latest_version": "v1.0",
+      "release_url": "https://github.com/flynn-nrg/margolaria/releases/tag/v1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-flynn-nrg-margolaria-v1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-flynn-nrg-margolaria-v1.0/THIRD-PARTY-NOTICE-flynn-nrg-margolaria.txt",
+      "artifacts": [
+        {
+          "id": "4a8c5fc3fabc642bdc6881bc55dd1db022943e95cd421a2f4b535bf00062fb75",
+          "filename": "Margolaria-1.0.dmg",
+          "original_filename": "Margolaria-1.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0",
+          "size_bytes": 95486571,
+          "sha256": "4a8c5fc3fabc642bdc6881bc55dd1db022943e95cd421a2f4b535bf00062fb75",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-flynn-nrg-margolaria-v1.0/Margolaria-1.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-flynn-nrg-margolaria-v1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
