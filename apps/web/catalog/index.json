@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:06:10.477641+00:00",
+  "generated_at": "2026-12-01T08:06:57.024548+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -109945,6 +109945,99 @@
           "requested_at": "2026-11-26T00:08:48.194390+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "ramos1053-mpp-viewer-mac",
+      "slug": "ramos1053-mpp-viewer-mac",
+      "name": "MPP-Viewer-Mac",
+      "summary": "Open and edit .mpp Microsoft Project files on macOS. Gantt, timeline, network and calendar views, with a live critical path. Also reads Primavera P6.",
+      "description": "Open and edit .mpp Microsoft Project files on macOS. Gantt, timeline, network and calendar views, with a live critical path. Also reads Primavera P6.",
+      "translations": {
+        "en": {
+          "summary": "Open and edit .mpp Microsoft Project files on macOS. Gantt, timeline, network and calendar views, with a live critical path. Also reads Primavera P6.",
+          "description": "Open and edit .mpp Microsoft Project files on macOS. Gantt, timeline, network and calendar views, with a live critical path. Also reads Primavera P6."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ramos1053/MPP-Viewer-Mac/main/docs/icon.png",
+      "repository_url": "https://github.com/ramos1053/MPP-Viewer-Mac",
+      "github_repo_id": "1438808899",
+      "source_updated_at": "2026-11-18T14:04:23Z",
+      "homepage_url": "https://ramos1053.github.io/MPP-Viewer-Mac/",
+      "owner": "ramos1053",
+      "default_branch": "main",
+      "source_commit_sha": "79d5707f41c17f38c30f7c9ad12ad4237dd74ba8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 RamosTech\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "appkit",
+        "critical-path",
+        "gantt",
+        "macos",
+        "macos-app",
+        "microsoft-project",
+        "mpxj",
+        "ms-project",
+        "msproject",
+        "open-source",
+        "project-management",
+        "project-management-tool",
+        "project-planning",
+        "swift"
+      ],
+      "latest_version": "v0.1.3",
+      "release_url": "https://github.com/ramos1053/MPP-Viewer-Mac/releases/tag/v0.1.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ramos1053-mpp-viewer-mac-v0.1.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ramos1053-mpp-viewer-mac-v0.1.3/THIRD-PARTY-NOTICE-ramos1053-mpp-viewer-mac.txt",
+      "artifacts": [
+        {
+          "id": "aaa906fc7de294eac6add4264a1839b4042f829a51f357cba7f47214650f253a",
+          "filename": "MPPViewer-0.1.3-macOS-arm64.pkg",
+          "original_filename": "MPPViewer-0.1.3-macOS-arm64.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": "arm64",
+          "version": "v0.1.3",
+          "size_bytes": 85522821,
+          "sha256": "aaa906fc7de294eac6add4264a1839b4042f829a51f357cba7f47214650f253a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ramos1053-mpp-viewer-mac-v0.1.3/MPPViewer-0.1.3-macOS-arm64.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ramos1053-mpp-viewer-mac-v0.1.3"
+        },
+        {
+          "id": "d946d19269f019a631ea8ae1ed72167d1b12fb92e46344fde410bce0b9f795c6",
+          "filename": "MPPViewer-0.1.3-macOS-x64.pkg",
+          "original_filename": "MPPViewer-0.1.3-macOS-x64.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": "x86_64",
+          "version": "v0.1.3",
+          "size_bytes": 87948210,
+          "sha256": "d946d19269f019a631ea8ae1ed72167d1b12fb92e46344fde410bce0b9f795c6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ramos1053-mpp-viewer-mac-v0.1.3/MPPViewer-0.1.3-macOS-x64.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ramos1053-mpp-viewer-mac-v0.1.3"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
