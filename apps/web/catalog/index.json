@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:37:26.647893+00:00",
+  "generated_at": "2026-12-01T07:42:17.991884+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -33173,6 +33173,87 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "n9896027-cleannest",
+      "slug": "n9896027-cleannest",
+      "name": "CleanNest",
+      "summary": "CleanNest is a privacy-first Mac manager with a built-in native engine for safe cleanup, storage analysis, Agent workspaces, local model control, and system alerts. No Mole, Homebrew, or external cleanup engine. Review first; files go to Tr",
+      "description": "CleanNest is a privacy-first Mac manager with a built-in native engine for safe cleanup, storage analysis, Agent workspaces, local model control, and system alerts. No Mole, Homebrew, or external cleanup engine. Review first; files go to Trash by default.",
+      "translations": {
+        "en": {
+          "summary": "CleanNest is a privacy-first Mac manager with a built-in native engine for safe cleanup, storage analysis, Agent workspaces, local model control, and system alerts. No Mole, Homebrew, or external cleanup engine. Review first; files go to Tr",
+          "description": "CleanNest is a privacy-first Mac manager with a built-in native engine for safe cleanup, storage analysis, Agent workspaces, local model control, and system alerts. No Mole, Homebrew, or external cleanup engine. Review first; files go to Trash by default."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/279150030?v=4",
+      "repository_url": "https://github.com/n9896027/CleanNest",
+      "github_repo_id": "1322144886",
+      "source_updated_at": "2026-11-23T11:13:53Z",
+      "homepage_url": null,
+      "owner": "n9896027",
+      "default_branch": "main",
+      "source_commit_sha": "c7265fb2cc9198fc9ac3c3864b99da8d2d467ba1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 CleanNest contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "agent-workspace",
+        "disk-analyzer",
+        "disk-cleaner",
+        "file-management",
+        "local-ai",
+        "local-llm",
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "menu-bar",
+        "mlx",
+        "ollama",
+        "omlx",
+        "on-device-ai",
+        "privacy-first",
+        "storage-analyzer",
+        "swift",
+        "swiftui",
+        "system-monitor"
+      ],
+      "latest_version": "v0.12.9",
+      "release_url": "https://github.com/n9896027/CleanNest/releases/tag/v0.12.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-n9896027-cleannest-v0.12.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-n9896027-cleannest-v0.12.9/THIRD-PARTY-NOTICE-n9896027-cleannest.txt",
+      "artifacts": [
+        {
+          "id": "6b9a0204fc5191f5bc3bfd851903daaa1019620e695b456754318e8148d659e0",
+          "filename": "CleanNest-0.12.9-59.pkg",
+          "original_filename": "CleanNest-0.12.9-59.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "v0.12.9",
+          "size_bytes": 27257445,
+          "sha256": "6b9a0204fc5191f5bc3bfd851903daaa1019620e695b456754318e8148d659e0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-n9896027-cleannest-v0.12.9/CleanNest-0.12.9-59.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-n9896027-cleannest-v0.12.9"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
