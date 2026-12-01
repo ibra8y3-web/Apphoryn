@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:50:33.746026+00:00",
+  "generated_at": "2026-12-01T05:51:44.244516+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -3784,18 +3784,19 @@
       "id": "nu-idea-agent-bar",
       "slug": "nu-idea-agent-bar",
       "name": "agent-bar",
-      "summary": "macOS widget: which Claude Code, Codex and Hermes sessions are working and which are waiting for you",
-      "description": "macOS widget: which Claude Code, Codex and Hermes sessions are working and which are waiting for you",
+      "summary": "macOS menu bar widget that monitors Claude Code, Codex, and Hermes AI coding sessions, showing which are working or waiting for input with sound notifications. Reads local session files without modifying agents. Built with Electron, support",
+      "description": "agent-bar is a small floating macOS menu bar application that aggregates the status of AI coding agent sessions from Claude Code, OpenAI Codex, and Hermes into a single pill-shaped widget. It displays how many sessions are actively working, how many are waiting for user input (such as permission prompts or questions), and plays a sound when a session finishes or needs attention. The app reads the session files each agent already writes to disk — ~/.claude/projects, ~/.claude/sessions, ~/.codex/sessions, and ~/.hermes/state.db — without hooks, plugins, or configuration changes. Clicking a session card jumps to its running context: the VS Code window, the Claude app, or the terminal. Features include per-session sound muting, context load display, sub-agent and background task visibility, and a 30-minute retention for finished sessions. The interface follows the macOS system language (English or Russian) and can be overridden in settings. Distribution is via Homebrew (nu-idea/tap/agent-bar) or direct DMG downloads for Apple Silicon and Intel. Because the app is not signed with a paid Apple Developer certificate, first launch requires a manual \"Open Anyway\" step or quarantine attribut",
       "translations": {
-        "en": {
-          "summary": "macOS widget: which Claude Code, Codex and Hermes sessions are working and which are waiting for you",
-          "description": "macOS widget: which Claude Code, Codex and Hermes sessions are working and which are waiting for you"
-        }
+        "en": "macOS menu bar widget that monitors Claude Code, Codex, and Hermes AI coding sessions, showing which are working or waiting for input with sound notifications. Reads local session files without modifying agents. Built with Electron, support",
+        "ar": "أداة macOS في شريط القوائم تراقب جلسات وكلاء البرمجة بالذكاء الاصطناعي (Claude Code و Codex و Hermes)، وتوضح أي منها يعمل وأيها ينتظر إدخال المستخدم مع إشعارات صوتية. تقرأ ملفات الجلسات المحلية دون تعديل الوكلاء. مبنية بـ Electron، وتدعم ال"
       },
-      "description_translations": {},
-      "translation_status": "english_only",
-      "ai_provider": null,
-      "ai_model": null,
+      "description_translations": {
+        "en": "agent-bar is a small floating macOS menu bar application that aggregates the status of AI coding agent sessions from Claude Code, OpenAI Codex, and Hermes into a single pill-shaped widget. It displays how many sessions are actively working, how many are waiting for user input (such as permission prompts or questions), and plays a sound when a session finishes or needs attention. The app reads the session files each agent already writes to disk — ~/.claude/projects, ~/.claude/sessions, ~/.codex/sessions, and ~/.hermes/state.db — without hooks, plugins, or configuration changes. Clicking a session card jumps to its running context: the VS Code window, the Claude app, or the terminal. Features include per-session sound muting, context load display, sub-agent and background task visibility, and a 30-minute retention for finished sessions. The interface follows the macOS system language (English or Russian) and can be overridden in settings. Distribution is via Homebrew (nu-idea/tap/agent-bar) or direct DMG downloads for Apple Silicon and Intel. Because the app is not signed with a paid Apple Developer certificate, first launch requires a manual \"Open Anyway\" step or quarantine attribut",
+        "ar": "agent-bar تطبيق macOS صغير عائم في شريط القوائم يجمع حالة جلسات وكلاء البرمجة بالذكاء الاصطناعي من Claude Code و OpenAI Codex و Hermes في أداة واحدة على شكل حبة دواء. يعرض عدد الجلسات التي تعمل بنشاط، وتلك التي تنتظر إدخال المستخدم (مثل مطالبات الأذونات أو الأسئلة)، ويصدر صوتاً عند انتهاء جلسة أو احتياجها للانتباه. يقرأ التطبيق ملفات الجلسات التي يكتبها كل وكيل بالفعل على القرص — ~/.claude/projects و ~/.claude/sessions و ~/.codex/sessions و ~/.hermes/state.db — دون خطافات أو إضافات أو تغييرات في التكوين. النقر على بطاقة جلسة ينقل إلى سياق تشغيلها: نافذة VS Code، أو تطبيق Claude، أو الطرفية. تتضمن الميزات كتم الصوت لكل جلسة، وعرض حمل السياق، ورؤية الوكلاء الفرعيين والمهام الخلفية، والاحتفاظ بالجلسات المنتهية لمدة 30 دقيقة. تتبع الواجهة لغة نظام macOS (الإنجليزية أو الروسية) ويمكن تجاوزها في الإعدادات. التوزيع عبر Homebrew (nu-idea/tap/agent-bar) أو تحميل DMG مباشر لـ Apple Silicon و Intel. نظراً لأن التطبيق غير موقع بشهادة مطور Apple مدفوعة، يتطلب التشغيل الأول خطوة \"Open Anyway\" يدوية أو إزالة سمة الحجر. مبني بـ Electron (تحميل ≈120 ميغابايت، تثبيت ≈260 ميغابايت)، يستعلم كل ثانيتين ولا يجري أي طلبات شبكة. البناء من المصدر يستخدم npm install و npm start و npm run dist. يتطلب macOS 1"
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "icon_url": "https://raw.githubusercontent.com/nu-idea/agent-bar/main/assets/icon.png",
       "repository_url": "https://github.com/nu-idea/agent-bar",
       "github_repo_id": "1471287379",
@@ -3803,14 +3804,14 @@
       "homepage_url": "https://t.me/nu_idea",
       "owner": "nu-idea",
       "default_branch": "main",
-      "source_commit_sha": "1a61f3fae263380caaaabe7417c7d9458d3cf3de",
+      "source_commit_sha": "f981430d8d9f9a9eea6b85d46008c6deae752306",
       "license_text": "MIT License\n\nCopyright (c) 2026 Nu Idea\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "library",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone macOS menu bar application built with Electron, distributed as a signed DMG and via Homebrew, with documented build steps (npm install, npm run dist) producing installable artifacts. It is an end-user productivity tool for developers, not a library or framework.",
       "project_status": "installable",
       "category": "developer",
       "topics": [
