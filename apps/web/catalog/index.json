@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:49:29.774758+00:00",
+  "generated_at": "2026-12-01T09:50:03.312777+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -111178,6 +111178,77 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "vastunghia-mosaic-screensaver-revived",
+      "slug": "vastunghia-mosaic-screensaver-revived",
+      "name": "mosaic-screensaver-revived",
+      "summary": "The Mosaic screen saver from Mac OS X Leopard, rebuilt from scratch for macOS 15 and later",
+      "description": "The Mosaic screen saver from Mac OS X Leopard, rebuilt from scratch for macOS 15 and later",
+      "translations": {
+        "en": {
+          "summary": "The Mosaic screen saver from Mac OS X Leopard, rebuilt from scratch for macOS 15 and later",
+          "description": "The Mosaic screen saver from Mac OS X Leopard, rebuilt from scratch for macOS 15 and later"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/vastunghia/mosaic-screensaver-revived/main/docs/media/icon.png",
+      "repository_url": "https://github.com/vastunghia/mosaic-screensaver-revived",
+      "github_repo_id": "1424725458",
+      "source_updated_at": "2026-11-17T06:27:54Z",
+      "homepage_url": "https://vastunghia.github.io/mosaic-screensaver-revived/",
+      "owner": "vastunghia",
+      "default_branch": "main",
+      "source_commit_sha": "5de4d36bf1ec3cf11f894d5be5bee68164785505",
+      "license_text": "MIT License\n\nCopyright (c) 2026 vastunghia\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "apple",
+        "mac",
+        "macos",
+        "macos-app",
+        "mit-license",
+        "mosaic",
+        "mosaic-images",
+        "screensaver",
+        "vibe-coded"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/vastunghia/mosaic-screensaver-revived/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vastunghia-mosaic-screensaver-revived-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vastunghia-mosaic-screensaver-revived-v1.0.1/THIRD-PARTY-NOTICE-vastunghia-mosaic-screensaver-revived.txt",
+      "artifacts": [
+        {
+          "id": "f19088c956bc85e5995e33bcb6db5c7f634a39a4bc7e693ff2bdcc3e3784cca4",
+          "filename": "Mosaic-1.0.1.dmg",
+          "original_filename": "Mosaic-1.0.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.1",
+          "size_bytes": 4079099,
+          "sha256": "f19088c956bc85e5995e33bcb6db5c7f634a39a4bc7e693ff2bdcc3e3784cca4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vastunghia-mosaic-screensaver-revived-v1.0.1/Mosaic-1.0.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vastunghia-mosaic-screensaver-revived-v1.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
