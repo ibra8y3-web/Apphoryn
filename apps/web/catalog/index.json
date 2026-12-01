@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:41:48.525579+00:00",
+  "generated_at": "2026-12-01T06:42:30.496249+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -67729,6 +67729,88 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "dotcomjack-grux",
+      "slug": "dotcomjack-grux",
+      "name": "grux",
+      "summary": "Grux AI: free, open source AI agent that can run entirely on your Mac, on a local model trained for it, with an undo for its shell and a plain text log. No account, no Grux server. MIT. Download Grux.dmg at gruxai.com, or brew install --cas",
+      "description": "Grux AI: free, open source AI agent that can run entirely on your Mac, on a local model trained for it, with an undo for its shell and a plain text log. No account, no Grux server. MIT. Download Grux.dmg at gruxai.com, or brew install --cask dotcomjack/tap/grux",
+      "translations": {
+        "en": {
+          "summary": "Grux AI: free, open source AI agent that can run entirely on your Mac, on a local model trained for it, with an undo for its shell and a plain text log. No account, no Grux server. MIT. Download Grux.dmg at gruxai.com, or brew install --cas",
+          "description": "Grux AI: free, open source AI agent that can run entirely on your Mac, on a local model trained for it, with an undo for its shell and a plain text log. No account, no Grux server. MIT. Download Grux.dmg at gruxai.com, or brew install --cask dotcomjack/tap/grux"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/dotcomjack/grux/main/GruxPhone/GruxPhone/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "repository_url": "https://github.com/dotcomjack/grux",
+      "github_repo_id": "1337876779",
+      "source_updated_at": "2026-11-28T16:46:28Z",
+      "homepage_url": "https://gruxai.com",
+      "owner": "dotcomjack",
+      "default_branch": "main",
+      "source_commit_sha": "c627b62d443ceeb3f6c466a3695cd81358156540",
+      "license_text": "MIT License\n\nCopyright (c) 2026 DotcomJack\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "claude-code",
+        "llm",
+        "llm-agent",
+        "local-ai",
+        "local-first",
+        "local-llm",
+        "macos",
+        "macos-app",
+        "menubar",
+        "offline",
+        "ollama",
+        "ollama-app",
+        "privacy",
+        "swift",
+        "swiftui",
+        "voice-assistant"
+      ],
+      "latest_version": "v3.3.1",
+      "release_url": "https://github.com/dotcomjack/grux/releases/tag/v3.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dotcomjack-grux-v3.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dotcomjack-grux-v3.3.1/THIRD-PARTY-NOTICE-dotcomjack-grux.txt",
+      "artifacts": [
+        {
+          "id": "bb1420e5adfb2a7ffc6972bf4402853852380d9c67da726f95d253cec67f4dec",
+          "filename": "Grux.dmg",
+          "original_filename": "Grux.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v3.3.1",
+          "size_bytes": 29071412,
+          "sha256": "bb1420e5adfb2a7ffc6972bf4402853852380d9c67da726f95d253cec67f4dec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dotcomjack-grux-v3.3.1/Grux.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dotcomjack-grux-v3.3.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
