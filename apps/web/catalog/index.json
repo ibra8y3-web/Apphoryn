@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:28:54.655889+00:00",
+  "generated_at": "2026-12-01T09:30:46.081283+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -99412,6 +99412,83 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "chloevpin-mackit",
+      "slug": "chloevpin-mackit",
+      "name": "MacKit",
+      "summary": "A native macOS app for tuning your Mac: 412 settings with plain names, review and exact undo, plus an app store built on Homebrew Cask.",
+      "description": "A native macOS app for tuning your Mac: 412 settings with plain names, review and exact undo, plus an app store built on Homebrew Cask.",
+      "translations": {
+        "en": {
+          "summary": "A native macOS app for tuning your Mac: 412 settings with plain names, review and exact undo, plus an app store built on Homebrew Cask.",
+          "description": "A native macOS app for tuning your Mac: 412 settings with plain names, review and exact undo, plus an app store built on Homebrew Cask."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ChloeVPin/MacKit/main/MacKit/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/ChloeVPin/MacKit",
+      "github_repo_id": "1461972877",
+      "source_updated_at": "2026-11-18T01:42:10Z",
+      "homepage_url": null,
+      "owner": "ChloeVPin",
+      "default_branch": "main",
+      "source_commit_sha": "30f44f4a932af755528b5e67e84cbcb58afb7e5c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ChloeVPin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "app-store",
+        "appkit",
+        "customization",
+        "defaults",
+        "homebrew-cask",
+        "liquid-glass",
+        "mac",
+        "macos",
+        "macos-app",
+        "open-source",
+        "swift",
+        "swiftui",
+        "system-settings",
+        "tweaks",
+        "utility"
+      ],
+      "latest_version": "v0.1.1",
+      "release_url": "https://github.com/ChloeVPin/MacKit/releases/tag/v0.1.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chloevpin-mackit-v0.1.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chloevpin-mackit-v0.1.1/THIRD-PARTY-NOTICE-chloevpin-mackit.txt",
+      "artifacts": [
+        {
+          "id": "cb46d17b140e716e919a050bbb46621058da04ea5b6d5f00dfbf6c151c21bb14",
+          "filename": "MacKit-0.1.1.dmg",
+          "original_filename": "MacKit-0.1.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.1",
+          "size_bytes": 3581920,
+          "sha256": "cb46d17b140e716e919a050bbb46621058da04ea5b6d5f00dfbf6c151c21bb14",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chloevpin-mackit-v0.1.1/MacKit-0.1.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chloevpin-mackit-v0.1.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "punshnut-macos-launchy",
