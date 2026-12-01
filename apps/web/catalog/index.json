@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:21:31.705680+00:00",
+  "generated_at": "2026-12-01T07:21:54.351900+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -173785,6 +173785,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ryckakas-swarmed-v0.4.14/Swarmed-0.4.14-macos-universal.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ryckakas-swarmed-v0.4.14"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "whynbnb-swiftinsight",
+      "slug": "whynbnb-swiftinsight",
+      "name": "SwiftInsight",
+      "summary": "A lightweight Activity Monitor alternative for macOS",
+      "description": "A lightweight Activity Monitor alternative for macOS",
+      "translations": {
+        "en": {
+          "summary": "A lightweight Activity Monitor alternative for macOS",
+          "description": "A lightweight Activity Monitor alternative for macOS"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/whynbnb/SwiftInsight/main/Resources/Assets.xcassets/AppIcon.appiconset/appicon-mac-16%401x.png",
+      "repository_url": "https://github.com/whynbnb/SwiftInsight",
+      "github_repo_id": "1297469242",
+      "source_updated_at": "2026-07-20T13:56:04Z",
+      "homepage_url": null,
+      "owner": "whynbnb",
+      "default_branch": "main",
+      "source_commit_sha": "6b89abd7a32f7cc8041ac1503e6d9f74b0585d10",
+      "license_text": "MIT License\n\nCopyright (c) 2026 0x574859\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "macos-app",
+        "menubar",
+        "monitoring",
+        "performance-monitoring",
+        "sensors",
+        "swiftui"
+      ],
+      "latest_version": "v1.4",
+      "release_url": "https://github.com/whynbnb/SwiftInsight/releases/tag/v1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftinsight-v1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftinsight-v1.4/THIRD-PARTY-NOTICE-whynbnb-swiftinsight.txt",
+      "artifacts": [
+        {
+          "id": "4411d5401b8cd9962240954070daed49d0bec310ca3d2c2a8d80ad2f0a7d73ee",
+          "filename": "SwiftInsight.v1.4.20261124.dmg",
+          "original_filename": "SwiftInsight.v1.4.20261124.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4",
+          "size_bytes": 2731277,
+          "sha256": "4411d5401b8cd9962240954070daed49d0bec310ca3d2c2a8d80ad2f0a7d73ee",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftinsight-v1.4/SwiftInsight.v1.4.20261124.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftinsight-v1.4"
         }
       ],
       "platforms": [
