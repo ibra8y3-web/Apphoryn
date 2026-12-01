@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:32:15.059869+00:00",
+  "generated_at": "2026-12-01T09:40:04.536326+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -8201,6 +8201,83 @@
       ],
       "platforms": [
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "gsamat-amanu",
+      "slug": "gsamat-amanu",
+      "name": "amanu",
+      "summary": "Records and transcribes online meetings. Automatically",
+      "description": "Records and transcribes online meetings. Automatically",
+      "translations": {
+        "en": {
+          "summary": "Records and transcribes online meetings. Automatically",
+          "description": "Records and transcribes online meetings. Automatically"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/gsamat/amanu/master/landing/assets/icon.png",
+      "repository_url": "https://github.com/gsamat/amanu",
+      "github_repo_id": "1338189078",
+      "source_updated_at": "2026-11-30T09:14:34Z",
+      "homepage_url": "amanu.me",
+      "owner": "gsamat",
+      "default_branch": "master",
+      "source_commit_sha": "c5950c5aeaaa2ebac6e744a9021fc1b100a39f1b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Andrew Jones\nCopyright (c) 2026 Samat Galimov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "automatic-recording",
+        "local-first",
+        "macos",
+        "macos-app",
+        "meeting-assistant",
+        "meeting-notes",
+        "meeting-recorder",
+        "meeting-transcription",
+        "on-device-ai",
+        "privacy-first",
+        "recording-software",
+        "speaker-diarization",
+        "speech-to-text",
+        "swift",
+        "transcription"
+      ],
+      "latest_version": "windows-v0.6.6",
+      "release_url": "https://github.com/gsamat/amanu/releases/tag/windows-v0.6.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gsamat-amanu-windows-v0.6.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gsamat-amanu-windows-v0.6.6/THIRD-PARTY-NOTICE-gsamat-amanu.txt",
+      "artifacts": [
+        {
+          "id": "2394bd291be3d8696432fc0514a041a194d7f502ac075f404fe81dc5da785f91",
+          "filename": "Amanu-0.6.6-Setup.exe",
+          "original_filename": "Amanu-0.6.6-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "windows-v0.6.6",
+          "size_bytes": 101970944,
+          "sha256": "2394bd291be3d8696432fc0514a041a194d7f502ac075f404fe81dc5da785f91",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gsamat-amanu-windows-v0.6.6/Amanu-0.6.6-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gsamat-amanu-windows-v0.6.6"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
