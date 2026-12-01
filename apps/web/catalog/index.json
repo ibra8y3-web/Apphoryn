@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T11:03:22.543566+00:00",
+  "generated_at": "2026-12-01T11:06:19.264870+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -159110,7 +159110,7 @@
       "latest_version": "v3.5.0",
       "release_url": "https://github.com/rashn/RuSwitcher/releases/tag/v3.5.0",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashn-ruswitcher-v3.5.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-v3.5.0/THIRD-PARTY-NOTICE-rashn-ruswitcher.txt",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-build-3c8c2cddbd3335e376edd97775c04633ddbb5aa2/THIRD-PARTY-NOTICE-rashn-ruswitcher.txt",
       "artifacts": [
         {
           "id": "913d57153e396854904063b8bd964d5eb38fcc56f8b6518772754002a6273124",
@@ -159128,10 +159128,47 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-v3.5.0/RuSwitcher-3.5.0.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashn-ruswitcher-v3.5.0"
+        },
+        {
+          "id": "bea1ee74ec1fb03f79e7f7718759f5339a52cc8385ff51a60306553dca6c10bc",
+          "filename": "windows-RuSwitcher.exe",
+          "original_filename": "RuSwitcher.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "3c8c2cddbd3335e376edd97775c04633ddbb5aa2",
+          "size_bytes": 151552,
+          "sha256": "bea1ee74ec1fb03f79e7f7718759f5339a52cc8385ff51a60306553dca6c10bc",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-build-3c8c2cddbd3335e376edd97775c04633ddbb5aa2/windows-RuSwitcher.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashn-ruswitcher-build-3c8c2cddbd3335e376edd97775c04633ddbb5aa2",
+          "build_ref": "3c8c2cddbd3335e376edd97775c04633ddbb5aa2"
+        },
+        {
+          "id": "6f8b3dd4fd2dedd60868f948297f20318480331590a673986ca116bbfafe9c06",
+          "filename": "windows-createdump.exe",
+          "original_filename": "createdump.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "3c8c2cddbd3335e376edd97775c04633ddbb5aa2",
+          "size_bytes": 71512,
+          "sha256": "6f8b3dd4fd2dedd60868f948297f20318480331590a673986ca116bbfafe9c06",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashn-ruswitcher-build-3c8c2cddbd3335e376edd97775c04633ddbb5aa2/windows-createdump.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashn-ruswitcher-build-3c8c2cddbd3335e376edd97775c04633ddbb5aa2",
+          "build_ref": "3c8c2cddbd3335e376edd97775c04633ddbb5aa2"
         }
       ],
       "platforms": [
-        "macos"
+        "macos",
+        "windows"
       ],
       "build_attempts": [
         {
@@ -159142,6 +159179,9 @@
           "requested_at": "2026-12-01T06:35:31.377116+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ],
+      "build_refs": [
+        "3c8c2cddbd3335e376edd97775c04633ddbb5aa2"
       ]
     },
     {
