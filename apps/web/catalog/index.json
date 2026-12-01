@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:26:45.618911+00:00",
+  "generated_at": "2026-12-01T08:29:02.602792+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -41405,6 +41405,72 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "desert-ant-labs-demo-flow",
+      "slug": "desert-ant-labs-demo-flow",
+      "name": "demo-flow",
+      "summary": "Build flows and shortcuts on macOS with Desert Ant local models",
+      "description": "Build flows and shortcuts on macOS with Desert Ant local models",
+      "translations": {
+        "en": {
+          "summary": "Build flows and shortcuts on macOS with Desert Ant local models",
+          "description": "Build flows and shortcuts on macOS with Desert Ant local models"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/293584415?v=4",
+      "repository_url": "https://github.com/Desert-Ant-Labs/demo-flow",
+      "github_repo_id": "1416902642",
+      "source_updated_at": "2026-11-16T18:10:27Z",
+      "homepage_url": "https://desertant.com",
+      "owner": "Desert-Ant-Labs",
+      "default_branch": "main",
+      "source_commit_sha": "f12180aed4ef46f4321e8b11fcc6d3e40ee74b42",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Desert Ant Labs B.V.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai",
+        "local-ai",
+        "macos-app",
+        "ml"
+      ],
+      "latest_version": "v0.0.5",
+      "release_url": "https://github.com/Desert-Ant-Labs/demo-flow/releases/tag/v0.0.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-desert-ant-labs-demo-flow-v0.0.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-desert-ant-labs-demo-flow-v0.0.5/THIRD-PARTY-NOTICE-desert-ant-labs-demo-flow.txt",
+      "artifacts": [
+        {
+          "id": "88da55a9a49e987e0176267f671b2ef1ddce21bef2d7849847402db9488d2492",
+          "filename": "Desert-Ant-Flow-0.0.5.dmg",
+          "original_filename": "Desert-Ant-Flow-0.0.5.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.0.5",
+          "size_bytes": 44052938,
+          "sha256": "88da55a9a49e987e0176267f671b2ef1ddce21bef2d7849847402db9488d2492",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-desert-ant-labs-demo-flow-v0.0.5/Desert-Ant-Flow-0.0.5.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-desert-ant-labs-demo-flow-v0.0.5"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
