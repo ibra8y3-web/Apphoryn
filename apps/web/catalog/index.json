@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:21:54.351900+00:00",
+  "generated_at": "2026-12-01T07:22:38.332860+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -144824,6 +144824,57 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "fragkakis-prty-time",
+      "slug": "fragkakis-prty-time",
+      "artifacts": [],
+      "name": "prty-time",
+      "summary": "A macOS menu-bar app that lists the GitHub pull requests waiting on you, and notifies you when something happens on them.",
+      "description": "A macOS menu-bar app that lists the GitHub pull requests waiting on you, and notifies you when something happens on them.",
+      "translations": {
+        "en": {
+          "summary": "A macOS menu-bar app that lists the GitHub pull requests waiting on you, and notifies you when something happens on them.",
+          "description": "A macOS menu-bar app that lists the GitHub pull requests waiting on you, and notifies you when something happens on them."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/fragkakis/prty-time/main/docs/icon.png",
+      "repository_url": "https://github.com/fragkakis/prty-time",
+      "github_repo_id": "1460144520",
+      "source_updated_at": "2026-11-21T09:27:05Z",
+      "homepage_url": null,
+      "owner": "fragkakis",
+      "default_branch": "main",
+      "source_commit_sha": "df2441444e6734dde34c8dbd600ac2afe38290bd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Markos Fragkakis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "code-review",
+        "github",
+        "github-api",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "productivity",
+        "pull-requests",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.12.1",
+      "release_url": "https://github.com/fragkakis/prty-time/releases/tag/v0.12.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "seruhere-pubify",
