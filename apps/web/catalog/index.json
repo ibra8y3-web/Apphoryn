@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:09:57.671223+00:00",
+  "generated_at": "2026-12-01T09:11:07.483601+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -191390,6 +191390,87 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "darrickbm-utm-watch",
+      "slug": "darrickbm-utm-watch",
+      "name": "utm-watch",
+      "summary": "Menu bar monitor for UTM virtual machines on Mac: per-VM CPU, memory, disk, network, history and an MCP server",
+      "description": "Menu bar monitor for UTM virtual machines on Mac: per-VM CPU, memory, disk, network, history and an MCP server",
+      "translations": {
+        "en": {
+          "summary": "Menu bar monitor for UTM virtual machines on Mac: per-VM CPU, memory, disk, network, history and an MCP server",
+          "description": "Menu bar monitor for UTM virtual machines on Mac: per-VM CPU, memory, disk, network, history and an MCP server"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/16187163?v=4",
+      "repository_url": "https://github.com/DarrickBM/utm-watch",
+      "github_repo_id": "1453449087",
+      "source_updated_at": "2026-11-22T19:59:14Z",
+      "homepage_url": null,
+      "owner": "DarrickBM",
+      "default_branch": "main",
+      "source_commit_sha": "e3cc7ee8feedc167622a914bd2e835084b708946",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Darrick Xue\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "apple-silicon",
+        "homelab",
+        "macos",
+        "macos-app",
+        "mcp",
+        "mcp-server",
+        "menu-bar-app",
+        "menubar-app",
+        "model-context-protocol",
+        "network-monitoring",
+        "qemu",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "utm",
+        "utm-vm",
+        "virtual-machine",
+        "virtualization",
+        "vm-monitoring"
+      ],
+      "latest_version": "v0.9.7",
+      "release_url": "https://github.com/DarrickBM/utm-watch/releases/tag/v0.9.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-darrickbm-utm-watch-v0.9.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-darrickbm-utm-watch-v0.9.7/THIRD-PARTY-NOTICE-darrickbm-utm-watch.txt",
+      "artifacts": [
+        {
+          "id": "fbd07ac828c390a0ee2c8dd66c13bfa13f924619d5e4383760440e12e627d134",
+          "filename": "UTMWatch-0.9.7-macos-arm64.dmg",
+          "original_filename": "UTMWatch-0.9.7-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.9.7",
+          "size_bytes": 19164743,
+          "sha256": "fbd07ac828c390a0ee2c8dd66c13bfa13f924619d5e4383760440e12e627d134",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-darrickbm-utm-watch-v0.9.7/UTMWatch-0.9.7-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-darrickbm-utm-watch-v0.9.7"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
