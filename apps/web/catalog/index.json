@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:24:20.043724+00:00",
+  "generated_at": "2026-12-01T05:26:35.127149+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -115904,6 +115904,96 @@
       "release_url": "https://github.com/hammad20120/noducking/releases/tag/v0.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "germanricco-nodus",
+      "slug": "germanricco-nodus",
+      "name": "Nodus",
+      "summary": "Nodus is a local-first personal finance desktop app for Windows and Linux, tracking multi-currency accounts, budgets, recurring charges and investment returns in a single local file.",
+      "description": "Nodus is a standalone desktop personal finance application for Windows and Linux. It is designed for local-first use: financial data is kept in a single file on the user's computer, with no cloud, accounts or subscriptions. The app supports accounts in pesos and US dollars, budgets, recurring charges, investment returns, transactions, categories, payees and tags. It includes English and Spanish interfaces and is built with Python, PySide6 and SQLite. The repository identifies it as a desktop app and provides release download links for Windows 10/11 and Linux x86_64. The supplied README excerpt does not include explicit source-build instructions.",
+      "translations": {
+        "en": "Nodus is a local-first personal finance desktop app for Windows and Linux, tracking multi-currency accounts, budgets, recurring charges and investment returns in a single local file.",
+        "ar": "Nodus تطبيق سطح مكتب محلي أولاً لإدارة المالية الشخصية على Windows وLinux، يتتبع حسابات متعددة العملات والميزانيات والرسوم المتكررة وعوائد الاستثمار في ملف محلي واحد."
+      },
+      "description_translations": {
+        "en": "Nodus is a standalone desktop personal finance application for Windows and Linux. It is designed for local-first use: financial data is kept in a single file on the user's computer, with no cloud, accounts or subscriptions. The app supports accounts in pesos and US dollars, budgets, recurring charges, investment returns, transactions, categories, payees and tags. It includes English and Spanish interfaces and is built with Python, PySide6 and SQLite. The repository identifies it as a desktop app and provides release download links for Windows 10/11 and Linux x86_64. The supplied README excerpt does not include explicit source-build instructions.",
+        "ar": "Nodus تطبيق مستقل لسطح المكتب لإدارة المالية الشخصية على Windows وLinux. صُمم ليعمل محلياً أولاً، إذ تُحفظ البيانات المالية في ملف واحد على حاسوب المستخدم، دون سحابة أو حسابات أو اشتراكات. يدعم التطبيق حسابات بالبيزو والدولار الأمريكي، والميزانيات، والرسوم المتكررة، وعوائد الاستثمار، والمعاملات، والفئات، والجهات المستفيدة، والوسوم. تتوفر واجهة بالإنجليزية والإسبانية، وهو مبني باستخدام Python وPySide6 وSQLite. يصنّف المستودع التطبيق كتطبيق سطح مكتب، ويتضمن روابط تنزيل الإصدارات لـ Windows 10/11 وLinux x86_64. لا يتضمن مقتطف README المرفق تعليمات صريحة للبناء من المصدر."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/germanricco/Nodus/main/src/nodus/ui/icons/logo.svg",
+      "repository_url": "https://github.com/germanricco/Nodus",
+      "github_repo_id": "1446272690",
+      "source_updated_at": "2026-11-25T21:52:51Z",
+      "homepage_url": null,
+      "owner": "germanricco",
+      "default_branch": "main",
+      "source_commit_sha": "e4bc4e7dd4552e2695330d653dc19ec0c348c88a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 German Ricco — https://github.com/germanricco/Nodus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user desktop personal finance application for Windows/Linux using Python/PySide6/SQLite; no explicit build instructions in supplied evidence, so build_recommended is false.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "expense-tracker",
+        "local-first",
+        "money-manager",
+        "personal-finance",
+        "pyside6",
+        "python",
+        "sqlite",
+        "windows"
+      ],
+      "latest_version": "v1.12.2",
+      "release_url": "https://github.com/germanricco/Nodus/releases/tag/v1.12.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-germanricco-nodus-v1.12.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-germanricco-nodus-v1.12.2/THIRD-PARTY-NOTICE-germanricco-nodus.txt",
+      "artifacts": [
+        {
+          "id": "b11fbcb793e055dbe104b14ac3caa68971aba83ffb1a3ad1a36bd59da542b74f",
+          "filename": "Nodus-1.12.2-x86_64.AppImage",
+          "original_filename": "Nodus-1.12.2-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.12.2",
+          "size_bytes": 60545528,
+          "sha256": "b11fbcb793e055dbe104b14ac3caa68971aba83ffb1a3ad1a36bd59da542b74f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-germanricco-nodus-v1.12.2/Nodus-1.12.2-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-germanricco-nodus-v1.12.2"
+        },
+        {
+          "id": "22ba4b3fb461338307851529d564a0b60f54eb6cbc7c47156b71b11cc55e2766",
+          "filename": "Nodus-Setup-1.12.2.exe",
+          "original_filename": "Nodus-Setup-1.12.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.12.2",
+          "size_bytes": 25530675,
+          "sha256": "22ba4b3fb461338307851529d564a0b60f54eb6cbc7c47156b71b11cc55e2766",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-germanricco-nodus-v1.12.2/Nodus-Setup-1.12.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-germanricco-nodus-v1.12.2"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
+      ]
     },
     {
       "id": "thirza258-noelleapp",
