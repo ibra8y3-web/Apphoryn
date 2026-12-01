@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:23:59.893970+00:00",
+  "generated_at": "2026-12-01T10:24:26.593391+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -78848,6 +78848,79 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-itoolio-ishare-v5.8.0/ishare.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-itoolio-ishare-v5.8.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "danchetin-isle",
+      "slug": "danchetin-isle",
+      "name": "Isle",
+      "summary": "Dynamic Island for the MacBook notch + Spotify lock screen: player, widgets, clipboard history, file tray and Claude Code status.",
+      "description": "Dynamic Island for the MacBook notch + Spotify lock screen: player, widgets, clipboard history, file tray and Claude Code status.",
+      "translations": {
+        "en": {
+          "summary": "Dynamic Island for the MacBook notch + Spotify lock screen: player, widgets, clipboard history, file tray and Claude Code status.",
+          "description": "Dynamic Island for the MacBook notch + Spotify lock screen: player, widgets, clipboard history, file tray and Claude Code status."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/danchetin/Isle/main/Isle/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/danchetin/Isle",
+      "github_repo_id": "1467122414",
+      "source_updated_at": "2026-11-22T06:37:47Z",
+      "homepage_url": "https://github.com/danchetin/Isle/releases/latest",
+      "owner": "danchetin",
+      "default_branch": "main",
+      "source_commit_sha": "da8bc352ea34ce37bfc2917e37379add58e4d9c9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Danil\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "dynamic-island",
+        "lock-screen",
+        "macos",
+        "macos-app",
+        "macos-menubar",
+        "macos-swift",
+        "menu-bar",
+        "notch",
+        "spotify",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/danchetin/Isle/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danchetin-isle-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danchetin-isle-v1.0.0/THIRD-PARTY-NOTICE-danchetin-isle.txt",
+      "artifacts": [
+        {
+          "id": "108026342309790766e1e4eb789bc5dbd1b19a0ffeccfed21411f965b5117797",
+          "filename": "Isle-1.0.0.dmg",
+          "original_filename": "Isle-1.0.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 3604642,
+          "sha256": "108026342309790766e1e4eb789bc5dbd1b19a0ffeccfed21411f965b5117797",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danchetin-isle-v1.0.0/Isle-1.0.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danchetin-isle-v1.0.0"
         }
       ],
       "platforms": [
