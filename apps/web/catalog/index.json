@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:03:20.391667+00:00",
+  "generated_at": "2026-12-01T07:03:46.956369+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -159136,6 +159136,78 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "keshav-exe-shotput",
+      "slug": "keshav-exe-shotput",
+      "name": "shotput",
+      "summary": "A native macOS screenshot tool built for one loop: press a mouse button, drag an area, paste it into your agent.",
+      "description": "A native macOS screenshot tool built for one loop: press a mouse button, drag an area, paste it into your agent.",
+      "translations": {
+        "en": {
+          "summary": "A native macOS screenshot tool built for one loop: press a mouse button, drag an area, paste it into your agent.",
+          "description": "A native macOS screenshot tool built for one loop: press a mouse button, drag an area, paste it into your agent."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/66216666?v=4",
+      "repository_url": "https://github.com/keshav-exe/shotput",
+      "github_repo_id": "1453700800",
+      "source_updated_at": "2026-11-30T08:42:40Z",
+      "homepage_url": "https://shotput.kshv.me/",
+      "owner": "keshav-exe",
+      "default_branch": "main",
+      "source_commit_sha": "55e8ce93a4f9ab52f31ad09c78e285df3858ae75",
+      "license_text": "MIT License\n\nCopyright (c) 2026 keshav-exe\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "free",
+        "macos",
+        "macos-app",
+        "macos-tools",
+        "macos-utilities",
+        "screenshot",
+        "screenshot-tool",
+        "screenshot-utility",
+        "tools",
+        "utility"
+      ],
+      "latest_version": "v0.7.0",
+      "release_url": "https://github.com/keshav-exe/shotput/releases/tag/v0.7.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-keshav-exe-shotput-v0.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-keshav-exe-shotput-v0.7.0/THIRD-PARTY-NOTICE-keshav-exe-shotput.txt",
+      "artifacts": [
+        {
+          "id": "aa62743ddee003a2ebc9f9daaf08d7b15269a07209dbb0780bb6c8735bd9ddb6",
+          "filename": "Shotput-0.7.0.dmg",
+          "original_filename": "Shotput-0.7.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 3878912,
+          "sha256": "aa62743ddee003a2ebc9f9daaf08d7b15269a07209dbb0780bb6c8735bd9ddb6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-keshav-exe-shotput-v0.7.0/Shotput-0.7.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-keshav-exe-shotput-v0.7.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
