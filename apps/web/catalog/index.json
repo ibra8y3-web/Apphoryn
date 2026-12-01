@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:49:45.542296+00:00",
+  "generated_at": "2026-12-01T05:50:33.746026+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -177620,6 +177620,57 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "lovers0-tool-sidebar",
+      "slug": "lovers0-tool-sidebar",
+      "artifacts": [],
+      "name": "tool-sidebar",
+      "summary": "A macOS floating sidebar for searching, installing, and managing GitHub-hosted tools with hotkey access, self-checking installer, and Sparkle updates.",
+      "description": "ToolSidebar is a macOS utility that provides a floating sidebar (invoked via ⌥⌘T) to search, launch, and manage a curated set of tools. It includes 22 built-in entries across writing, AI/development, and system categories, and can fetch additional tools from GitHub repositories. The installer verifies SHA-256 digests, code signatures, and Gatekeeper approval before placing apps in ~/Applications. It supports Homebrew installation, Sparkle-based self-updates, configuration backup/restore, and a draggable floating ball when collapsed. A command-line agent enables scripted search, install, update, and removal. The app is built with Swift and AppKit, requires macOS 13+, runs on Apple Silicon and Intel, and is distributed under the MIT license.",
+      "translations": {
+        "en": "A macOS floating sidebar for searching, installing, and managing GitHub-hosted tools with hotkey access, self-checking installer, and Sparkle updates.",
+        "ar": "شريط جانبي عائم لنظام macOS للبحث عن أدوات GitHub وتثبيتها وإدارتها مع وصول بمفتاح اختصار، ومثبت يتحقق ذاتيًا، وتحديثات عبر Sparkle."
+      },
+      "description_translations": {
+        "en": "ToolSidebar is a macOS utility that provides a floating sidebar (invoked via ⌥⌘T) to search, launch, and manage a curated set of tools. It includes 22 built-in entries across writing, AI/development, and system categories, and can fetch additional tools from GitHub repositories. The installer verifies SHA-256 digests, code signatures, and Gatekeeper approval before placing apps in ~/Applications. It supports Homebrew installation, Sparkle-based self-updates, configuration backup/restore, and a draggable floating ball when collapsed. A command-line agent enables scripted search, install, update, and removal. The app is built with Swift and AppKit, requires macOS 13+, runs on Apple Silicon and Intel, and is distributed under the MIT license.",
+        "ar": "ToolSidebar أداة macOS توفر شريطًا جانبيًا عائمًا (يُستدعى عبر ⌥⌘T) للبحث عن مجموعة مختارة من الأدوات وتشغيلها وإدارتها. يتضمن 22 أداة مدمجة ضمن فئات الكتابة، الذكاء الاصطناعي/التطوير، وأدوات النظام، ويمكن جلب أدوات إضافية من مستودعات GitHub. يتحقق المثبت من تجزئات SHA-256، وتواقيع الكود، وموافقة Gatekeeper قبل وضع التطبيقات في ~/Applications. يدعم التثبيت عبر Homebrew، والتحديث الذاتي عبر Sparkle، ونسخ الإعدادات احتياطيًا واستعادتها، وكرة عائمة قابلة للسحب عند الطي. يتيح وكيل سطر الأوامر البحث والتثبيت والتحديث والإزالة برمجيًا. التطبيق مبني بـ Swift و AppKit، يتطلب macOS 13 أو أحدث، يعمل على Apple Silicon و Intel، وموزع تحت رخصة MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/251397605?v=4",
+      "repository_url": "https://github.com/LOVERS0/tool-sidebar",
+      "github_repo_id": "1442466982",
+      "source_updated_at": "2026-11-03T13:02:27Z",
+      "homepage_url": "https://lovers0.github.io/tool-sidebar/",
+      "owner": "LOVERS0",
+      "default_branch": "main",
+      "source_commit_sha": "64e4e580b0106d8339a8d3f059918ae15342c23f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 LOVERS0\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone macOS end-user application (AppKit/Swift) with documented build script (build.sh), Xcode CLI requirements, and CI producing a universal .app bundle. It is not a library, framework, or service.",
+      "category": "developer",
+      "topics": [
+        "appkit",
+        "github",
+        "homebrew",
+        "macos",
+        "macos-app",
+        "menubar",
+        "package-manager",
+        "productivity",
+        "swift",
+        "toolbox"
+      ],
+      "latest_version": "v1.11.0",
+      "release_url": "https://github.com/LOVERS0/tool-sidebar/releases/tag/v1.11.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "armonia-topics-app",
