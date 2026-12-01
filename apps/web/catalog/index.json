@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:13:25.205335+00:00",
+  "generated_at": "2026-12-01T08:13:59.091664+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -85002,6 +85002,80 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "kkguai666-kkguai",
+      "slug": "kkguai666-kkguai",
+      "name": "kkguai",
+      "summary": "Run Windows apps as native Mac windows — free, open-source RemoteApp (RDP) client for macOS. 让 Windows 程序变成 Mac 原生窗口：不用虚拟机，也不用 Parallels。",
+      "description": "Run Windows apps as native Mac windows — free, open-source RemoteApp (RDP) client for macOS. 让 Windows 程序变成 Mac 原生窗口：不用虚拟机，也不用 Parallels。",
+      "translations": {
+        "en": {
+          "summary": "Run Windows apps as native Mac windows — free, open-source RemoteApp (RDP) client for macOS. 让 Windows 程序变成 Mac 原生窗口：不用虚拟机，也不用 Parallels。",
+          "description": "Run Windows apps as native Mac windows — free, open-source RemoteApp (RDP) client for macOS. 让 Windows 程序变成 Mac 原生窗口：不用虚拟机，也不用 Parallels。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/207968027?v=4",
+      "repository_url": "https://github.com/kkguai666/kkguai",
+      "github_repo_id": "1467858900",
+      "source_updated_at": "2026-11-25T02:34:33Z",
+      "homepage_url": "https://kkguai666.github.io/kkguai/",
+      "owner": "kkguai666",
+      "default_branch": "main",
+      "source_commit_sha": "c9e6d6009eef760b26f544c196bf247d7c985fe7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Pstsc contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "coherence",
+        "freerdp",
+        "macos",
+        "macos-app",
+        "open-source",
+        "parallels",
+        "rdp",
+        "remote-desktop",
+        "remoteapp",
+        "swift",
+        "tailscale",
+        "windows"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/kkguai666/kkguai/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kkguai666-kkguai-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kkguai666-kkguai-v0.4.0/THIRD-PARTY-NOTICE-kkguai666-kkguai.txt",
+      "artifacts": [
+        {
+          "id": "468721d346c8812fcc383b4b7018679409ba9877deac6901684a0109ae3f686a",
+          "filename": "kkguai-0.4.0-macos-arm64.dmg",
+          "original_filename": "kkguai-0.4.0-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.4.0",
+          "size_bytes": 6144858,
+          "sha256": "468721d346c8812fcc383b4b7018679409ba9877deac6901684a0109ae3f686a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kkguai666-kkguai-v0.4.0/kkguai-0.4.0-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kkguai666-kkguai-v0.4.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
