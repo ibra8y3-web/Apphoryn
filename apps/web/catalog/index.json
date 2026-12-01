@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:21:21.435570+00:00",
+  "generated_at": "2026-12-01T10:22:23.106250+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -126370,6 +126370,88 @@
       ],
       "platforms": [
         "android",
+        "macos"
+      ]
+    },
+    {
+      "id": "onurozcan-omux",
+      "slug": "onurozcan-omux",
+      "name": "omux",
+      "summary": "A terminal multiplexer for AI coding agents on the Mac: run many Claude Code and Codex sessions side by side in one native window, each on its own branch. Built with SwiftUI, no Electron, no telemetry.",
+      "description": "A terminal multiplexer for AI coding agents on the Mac: run many Claude Code and Codex sessions side by side in one native window, each on its own branch. Built with SwiftUI, no Electron, no telemetry.",
+      "translations": {
+        "en": {
+          "summary": "A terminal multiplexer for AI coding agents on the Mac: run many Claude Code and Codex sessions side by side in one native window, each on its own branch. Built with SwiftUI, no Electron, no telemetry.",
+          "description": "A terminal multiplexer for AI coding agents on the Mac: run many Claude Code and Codex sessions side by side in one native window, each on its own branch. Built with SwiftUI, no Electron, no telemetry."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/onurozcan/omux/main/site/favicon.svg",
+      "repository_url": "https://github.com/onurozcan/omux",
+      "github_repo_id": "1436131253",
+      "source_updated_at": "2026-11-30T18:07:56Z",
+      "homepage_url": "https://omux.app/",
+      "owner": "onurozcan",
+      "default_branch": "main",
+      "source_commit_sha": "80d24c9a8f572f4ce9a2a39b235467d643d841ec",
+      "license_text": "MIT License\n\nCopyright (c) 2026 onurozcan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "agentic-development-platform",
+        "agentic-ide",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "macos",
+        "macos-app",
+        "multiplexer",
+        "openai",
+        "openai-codex",
+        "swift",
+        "swiftui",
+        "terminal",
+        "terminal-emulator",
+        "terminal-multiplexer"
+      ],
+      "latest_version": "v0.12.7",
+      "release_url": "https://github.com/onurozcan/omux/releases/tag/v0.12.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-onurozcan-omux-v0.12.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-onurozcan-omux-v0.12.7/THIRD-PARTY-NOTICE-onurozcan-omux.txt",
+      "artifacts": [
+        {
+          "id": "038d8c8d18d792a8ae0cc79dba073af1e84a8b36d6ea0ed0ff65579e6215d660",
+          "filename": "omux-0.12.7.dmg",
+          "original_filename": "omux-0.12.7.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.12.7",
+          "size_bytes": 36953505,
+          "sha256": "038d8c8d18d792a8ae0cc79dba073af1e84a8b36d6ea0ed0ff65579e6215d660",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-onurozcan-omux-v0.12.7/omux-0.12.7.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-onurozcan-omux-v0.12.7"
+        }
+      ],
+      "platforms": [
         "macos"
       ]
     },
