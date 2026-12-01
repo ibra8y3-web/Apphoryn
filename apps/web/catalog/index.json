@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:46:08.556301+00:00",
+  "generated_at": "2026-12-01T07:52:49.901898+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -108049,6 +108049,95 @@
       "release_url": "https://github.com/tw93/Mole/releases/tag/V1.75.0",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "niyongsheng-moler",
+      "slug": "niyongsheng-moler",
+      "name": "moler",
+      "summary": "🪐NASA-Punk Style Mac Cleaner 赛博星球主题的 Mac 清理软件",
+      "description": "🪐NASA-Punk Style Mac Cleaner 赛博星球主题的 Mac 清理软件",
+      "translations": {
+        "en": {
+          "summary": "🪐NASA-Punk Style Mac Cleaner 赛博星球主题的 Mac 清理软件",
+          "description": "🪐NASA-Punk Style Mac Cleaner 赛博星球主题的 Mac 清理软件"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/niyongsheng/moler/main/Resources/Assets.xcassets/Logo.imageset/logo.png",
+      "repository_url": "https://github.com/niyongsheng/moler",
+      "github_repo_id": "1270021661",
+      "source_updated_at": "2026-11-27T03:38:21Z",
+      "homepage_url": "https://moler.looplooptech.com/",
+      "owner": "niyongsheng",
+      "default_branch": "main",
+      "source_commit_sha": "91fe5a0e45e36ad88b761e38d389916d38064b16",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Nico\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "desktop-app",
+        "disk-cleanup",
+        "mac-cleaner",
+        "macos",
+        "macos-app",
+        "nasa-punk",
+        "scenekit",
+        "swift",
+        "swiftui",
+        "system-optimization"
+      ],
+      "latest_version": "v0.3.0",
+      "release_url": "https://github.com/niyongsheng/moler/releases/tag/v0.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-niyongsheng-moler-v0.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-niyongsheng-moler-v0.3.0/THIRD-PARTY-NOTICE-niyongsheng-moler.txt",
+      "artifacts": [
+        {
+          "id": "5697a27528c9a0563d3be535ae397e93358ccefee4147b32626b00758d44a26b",
+          "filename": "Moler-0.3.0-mac-universal.pkg",
+          "original_filename": "Moler-0.3.0-mac-universal.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": "universal",
+          "version": "v0.3.0",
+          "size_bytes": 3721746,
+          "sha256": "5697a27528c9a0563d3be535ae397e93358ccefee4147b32626b00758d44a26b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-niyongsheng-moler-v0.3.0/Moler-0.3.0-mac-universal.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-niyongsheng-moler-v0.3.0"
+        },
+        {
+          "id": "d959919f4ae048c7ba3e732620d3cf42526caaa2cc034d2c86bc37e24f53cef8",
+          "filename": "Moler-0.3.0.dmg",
+          "original_filename": "Moler-0.3.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.3.0",
+          "size_bytes": 4407857,
+          "sha256": "d959919f4ae048c7ba3e732620d3cf42526caaa2cc034d2c86bc37e24f53cef8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-niyongsheng-moler-v0.3.0/Moler-0.3.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-niyongsheng-moler-v0.3.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "nirajkhetre-mondegreen",
