@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:57:14.896422+00:00",
+  "generated_at": "2026-12-01T07:58:08.267558+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -193409,6 +193409,76 @@
       "release_url": "https://github.com/vkohaupt/vokoscreenNG/releases/tag/4.11.0",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "hashedalgorithm-volume-control",
+      "slug": "hashedalgorithm-volume-control",
+      "name": "volume-control",
+      "summary": "A macOS menu-bar volume mixer: per-app volume/output routing, real per-device volume levels, and a mic-mixer for calls.",
+      "description": "A macOS menu-bar volume mixer: per-app volume/output routing, real per-device volume levels, and a mic-mixer for calls.",
+      "translations": {
+        "en": {
+          "summary": "A macOS menu-bar volume mixer: per-app volume/output routing, real per-device volume levels, and a mic-mixer for calls.",
+          "description": "A macOS menu-bar volume mixer: per-app volume/output routing, real per-device volume levels, and a mic-mixer for calls."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/53309069?v=4",
+      "repository_url": "https://github.com/hashedalgorithm/volume-control",
+      "github_repo_id": "1431653074",
+      "source_updated_at": "2026-10-28T15:18:27Z",
+      "homepage_url": null,
+      "owner": "hashedalgorithm",
+      "default_branch": "main",
+      "source_commit_sha": "8df69ba32308be0c4b2378af4d257d5563eabee5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 hashedalgorithm\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "coreaudio",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "swift",
+        "swiftui",
+        "volume-mixer"
+      ],
+      "latest_version": "v0.1.13",
+      "release_url": "https://github.com/hashedalgorithm/volume-control/releases/tag/v0.1.13",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hashedalgorithm-volume-control-v0.1.13",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hashedalgorithm-volume-control-v0.1.13/THIRD-PARTY-NOTICE-hashedalgorithm-volume-control.txt",
+      "artifacts": [
+        {
+          "id": "2546e73aee93414f40dfaee010389eed480f6065f0fe12e8e26bc5bb47100fc9",
+          "filename": "VolumeControl-0.1.13.dmg",
+          "original_filename": "VolumeControl-0.1.13.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.13",
+          "size_bytes": 2649511,
+          "sha256": "2546e73aee93414f40dfaee010389eed480f6065f0fe12e8e26bc5bb47100fc9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hashedalgorithm-volume-control-v0.1.13/VolumeControl-0.1.13.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hashedalgorithm-volume-control-v0.1.13"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "anmols99-voyage",
