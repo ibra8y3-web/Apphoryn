@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T11:01:49.792760+00:00",
+  "generated_at": "2026-12-01T11:02:22.988584+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -101019,6 +101019,93 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mustafaabobakr-macos-pointer-colors-v0.10.0/Pointer-Colors.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mustafaabobakr-macos-pointer-colors-v0.10.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "paradox07127-macos-wallpaperengine",
+      "slug": "paradox07127-macos-wallpaperengine",
+      "name": "macos-wallpaperengine",
+      "summary": "Native Metal renderer for Wallpaper Engine scenes on macOS: particle systems, puppet warp, audio-reactive shaders, and per-display render threads.",
+      "description": "Native Metal renderer for Wallpaper Engine scenes on macOS: particle systems, puppet warp, audio-reactive shaders, and per-display render threads.",
+      "translations": {
+        "en": {
+          "summary": "Native Metal renderer for Wallpaper Engine scenes on macOS: particle systems, puppet warp, audio-reactive shaders, and per-display render threads.",
+          "description": "Native Metal renderer for Wallpaper Engine scenes on macOS: particle systems, puppet warp, audio-reactive shaders, and per-display render threads."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Paradox07127/macos-wallpaperengine/main/docs/images/loomscreen-logo.png",
+      "repository_url": "https://github.com/Paradox07127/macos-wallpaperengine",
+      "github_repo_id": "937320763",
+      "source_updated_at": "2026-11-26T11:23:19Z",
+      "homepage_url": null,
+      "owner": "Paradox07127",
+      "default_branch": "main",
+      "source_commit_sha": "c779b0f62741fdc4f8f4c60280b7fe5bb943e618",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Loomscreen contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "apple-silicon",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "metal",
+        "shader",
+        "swift",
+        "wallpaper-engine-community"
+      ],
+      "latest_version": "loomscreen-v1.0.3",
+      "release_url": "https://github.com/Paradox07127/macos-wallpaperengine/releases/tag/loomscreen-v1.0.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-paradox07127-macos-wallpaperengine-loomscreen-v1.0.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-paradox07127-macos-wallpaperengine-loomscreen-v1.0.3/THIRD-PARTY-NOTICE-paradox07127-macos-wallpaperengine.txt",
+      "artifacts": [
+        {
+          "id": "dd1ce417108ff74e8d7fde80d0dc408d486aeeb7dde59ed2517ed5f87094d615",
+          "filename": "Loomscreen-1.0.3.dmg",
+          "original_filename": "Loomscreen-1.0.3.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "loomscreen-v1.0.3",
+          "size_bytes": 17238169,
+          "sha256": "dd1ce417108ff74e8d7fde80d0dc408d486aeeb7dde59ed2517ed5f87094d615",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-paradox07127-macos-wallpaperengine-loomscreen-v1.0.3/Loomscreen-1.0.3.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-paradox07127-macos-wallpaperengine-loomscreen-v1.0.3"
+        },
+        {
+          "id": "6d6ee916a9a444a7ca99cf36359911993dd4ee49b19fba8563be6053abb60270",
+          "filename": "Loomscreen-Pro-1.0.3.dmg",
+          "original_filename": "Loomscreen-Pro-1.0.3.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "loomscreen-v1.0.3",
+          "size_bytes": 35462191,
+          "sha256": "6d6ee916a9a444a7ca99cf36359911993dd4ee49b19fba8563be6053abb60270",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-paradox07127-macos-wallpaperengine-loomscreen-v1.0.3/Loomscreen-Pro-1.0.3.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-paradox07127-macos-wallpaperengine-loomscreen-v1.0.3"
         }
       ],
       "platforms": [
