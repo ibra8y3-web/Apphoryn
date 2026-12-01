@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:42:11.672171+00:00",
+  "generated_at": "2026-12-01T05:49:09.402710+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -147887,6 +147887,76 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "qyangcv-rede",
+      "slug": "qyangcv-rede",
+      "name": "Rede",
+      "summary": "Rede is an open-source, lightweight ebook reader for macOS and iOS, designed for Chinese reading with iCloud sync and EPUB, AZW3, MOBI, and TXT support.",
+      "description": "Rede is an open-source ebook reader for macOS and iOS, designed for Chinese-language reading. It supports importing and exporting EPUB, AZW3, MOBI, and TXT files, with book management, metadata viewing, reading style controls (fonts, spacing, margins, single/double column, light/dark mode), search, bookmarks, highlights, and notes. iCloud sync is available; the project states no accounts, analytics, or telemetry. Known limitations include no PDF, DRM-protected, fixed-layout, comics, or vertical/traditional Chinese support, and iCloud is the only sync option. macOS and iOS versions require 26.0 or later. Distributed via Homebrew cask and TestFlight; MIT licensed.",
+      "translations": {
+        "en": "Rede is an open-source, lightweight ebook reader for macOS and iOS, designed for Chinese reading with iCloud sync and EPUB, AZW3, MOBI, and TXT support.",
+        "ar": "Rede قارئ كتب إلكترونية مفتوح المصدر وخفيف لنظامي macOS وiOS، مصمم للقراءة باللغة الصينية مع مزامنة iCloud ودعم EPUB وAZW3 وMOBI وTXT."
+      },
+      "description_translations": {
+        "en": "Rede is an open-source ebook reader for macOS and iOS, designed for Chinese-language reading. It supports importing and exporting EPUB, AZW3, MOBI, and TXT files, with book management, metadata viewing, reading style controls (fonts, spacing, margins, single/double column, light/dark mode), search, bookmarks, highlights, and notes. iCloud sync is available; the project states no accounts, analytics, or telemetry. Known limitations include no PDF, DRM-protected, fixed-layout, comics, or vertical/traditional Chinese support, and iCloud is the only sync option. macOS and iOS versions require 26.0 or later. Distributed via Homebrew cask and TestFlight; MIT licensed.",
+        "ar": "Rede قارئ كتب إلكترونية مفتوح المصدر لنظامي macOS وiOS، مصمم للقراءة باللغة الصينية. يدعم استيراد وتصدير ملفات EPUB وAZW3 وMOBI وTXT، مع إدارة الكتب وعرض البيانات الوصفية والتحكم في أنماط القراءة (الخطوط والتباعد والهوامش وعمود واحد أو عمودان والوضع الفاتح/الداكن)، والبحث والإشارات المرجعية والتظليل والملاحظات. تتوفر مزامنة iCloud؛ ويذكر المشروع عدم وجود حسابات أو تحليلات أو قياسات عن بُعد. تشمل القيود المعروفة عدم دعم PDF أو الكتب المحمية بـ DRM أو التنسيق الثابت أو القصص المصورة، وعدم دعم القراءة العمودية أو الصينية التقليدية، كما أن iCloud هو خيار المزامنة الوحيد. تتطلب إصدارات macOS وiOS الإصدار 26.0 أو أحدث. يُوزَّع عبر Homebrew cask وTestFlight، ومرخّص بموجب MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/qyangcv/Rede/main/.asserts/icon.png",
+      "repository_url": "https://github.com/qyangcv/Rede",
+      "github_repo_id": "1385872370",
+      "source_updated_at": "2026-12-01T05:05:22Z",
+      "homepage_url": null,
+      "owner": "qyangcv",
+      "default_branch": "main",
+      "source_commit_sha": "af78ea1b47ab5dbaf17f798e407bf78fe2ce83d0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 杨权\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "README identifies Rede as a standalone macOS/iOS ebook reader application with end-user installation via Homebrew and TestFlight, but provides no source build instructions, so build_recommended is false.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "epub",
+        "epub-reader",
+        "ios",
+        "ios-app",
+        "macos",
+        "macos-app",
+        "reader"
+      ],
+      "latest_version": "v2.7.2",
+      "release_url": "https://github.com/qyangcv/Rede/releases/tag/v2.7.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-qyangcv-rede-v2.7.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-qyangcv-rede-v2.7.2/THIRD-PARTY-NOTICE-qyangcv-rede.txt",
+      "artifacts": [
+        {
+          "id": "f39a340b78c5330d435a82764f375e2a45b5cc3791d3f1ec9a3e82ae3cfba02f",
+          "filename": "Rede-2.7.2.dmg",
+          "original_filename": "Rede-2.7.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.7.2",
+          "size_bytes": 5087609,
+          "sha256": "f39a340b78c5330d435a82764f375e2a45b5cc3791d3f1ec9a3e82ae3cfba02f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-qyangcv-rede-v2.7.2/Rede-2.7.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-qyangcv-rede-v2.7.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
