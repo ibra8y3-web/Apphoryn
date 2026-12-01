@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:22:23.106250+00:00",
+  "generated_at": "2026-12-01T10:23:24.822138+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -200215,6 +200215,84 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "boatngin-wirelight",
+      "slug": "boatngin-wirelight",
+      "name": "wirelight",
+      "summary": "A friendly menu bar client for WireGuard tunnels on macOS",
+      "description": "A friendly menu bar client for WireGuard tunnels on macOS",
+      "translations": {
+        "en": {
+          "summary": "A friendly menu bar client for WireGuard tunnels on macOS",
+          "description": "A friendly menu bar client for WireGuard tunnels on macOS"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/boatngin/wirelight/main/docs/assets/icon.png",
+      "repository_url": "https://github.com/boatngin/wirelight",
+      "github_repo_id": "1454200711",
+      "source_updated_at": "2026-11-17T13:31:30Z",
+      "homepage_url": "https://boatngin.github.io/wirelight/",
+      "owner": "boatngin",
+      "default_branch": "main",
+      "source_commit_sha": "441016ae44d5f74c356a80e48e1dbd537faea69e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 boatngin and Wirelight contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "networking",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "split-dns",
+        "split-tunneling",
+        "swift",
+        "swiftui",
+        "vpn",
+        "vpn-client",
+        "wireguard",
+        "wireguard-client"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/boatngin/wirelight/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boatngin-wirelight-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boatngin-wirelight-v0.4.0/THIRD-PARTY-NOTICE-boatngin-wirelight.txt",
+      "artifacts": [
+        {
+          "id": "2b298a1e72c7bcd85f12b25b154e9123a5e30912f70b46372f50cfdf8d6f2fd7",
+          "filename": "Wirelight-0.4.0.pkg",
+          "original_filename": "Wirelight-0.4.0.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "v0.4.0",
+          "size_bytes": 11508577,
+          "sha256": "2b298a1e72c7bcd85f12b25b154e9123a5e30912f70b46372f50cfdf8d6f2fd7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-boatngin-wirelight-v0.4.0/Wirelight-0.4.0.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-boatngin-wirelight-v0.4.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
