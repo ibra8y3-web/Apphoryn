@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:41:59.327240+00:00",
+  "generated_at": "2026-12-01T08:47:50.779192+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -176346,6 +176346,88 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "jutsuhq-swapjutsu-seedance-character-swap",
+      "slug": "jutsuhq-swapjutsu-seedance-character-swap",
+      "name": "swapjutsu-seedance-character-swap",
+      "summary": "Free, open-source Mac app to swap a character in a video, with no watermark. macOS 15+ on Apple Silicon. Prep runs on the Mac (Vision, Core ML, MLX); render with Seedance 2.5 ($1.19 per 7 s draft in Comfy credits) or Wan 2.2 Animate on your",
+      "description": "Free, open-source Mac app to swap a character in a video, with no watermark. macOS 15+ on Apple Silicon. Prep runs on the Mac (Vision, Core ML, MLX); render with Seedance 2.5 ($1.19 per 7 s draft in Comfy credits) or Wan 2.2 Animate on your own GPU ($0). A Viggle and Higgsfield Recast alternative. Unofficial.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source Mac app to swap a character in a video, with no watermark. macOS 15+ on Apple Silicon. Prep runs on the Mac (Vision, Core ML, MLX); render with Seedance 2.5 ($1.19 per 7 s draft in Comfy credits) or Wan 2.2 Animate on your",
+          "description": "Free, open-source Mac app to swap a character in a video, with no watermark. macOS 15+ on Apple Silicon. Prep runs on the Mac (Vision, Core ML, MLX); render with Seedance 2.5 ($1.19 per 7 s draft in Comfy credits) or Wan 2.2 Animate on your own GPU ($0). A Viggle and Higgsfield Recast alternative. Unofficial."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/jutsuhq/swapjutsu-seedance-character-swap/main/docs/assets/icon.png",
+      "repository_url": "https://github.com/jutsuhq/swapjutsu-seedance-character-swap",
+      "github_repo_id": "1425512006",
+      "source_updated_at": "2026-11-30T16:37:41Z",
+      "homepage_url": "https://jutsustudio.com/swapjutsu/",
+      "owner": "jutsuhq",
+      "default_branch": "main",
+      "source_commit_sha": "1aec8b6c0457c62e9cd17593c86febd2593c012a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Swapjutsu contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-video",
+        "apple-silicon",
+        "character-swap",
+        "comfyui",
+        "coreml",
+        "generative-ai",
+        "higgsfield",
+        "higgsfield-alternative",
+        "macos",
+        "macos-app",
+        "mcp",
+        "mlx",
+        "on-device-ai",
+        "open-source",
+        "seedance",
+        "swiftui",
+        "video-generation",
+        "video-to-video",
+        "viggle-alternative",
+        "wan-animate"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/jutsuhq/swapjutsu-seedance-character-swap/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jutsuhq-swapjutsu-seedance-character-swap-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jutsuhq-swapjutsu-seedance-character-swap-v0.2.0/THIRD-PARTY-NOTICE-jutsuhq-swapjutsu-seedance-character-swap.txt",
+      "artifacts": [
+        {
+          "id": "3a15ec7b5dca35ab0fc67017fe34c83282820aa5c738fd3e94c6bd2345e95a36",
+          "filename": "Swapjutsu-0.2.0.dmg",
+          "original_filename": "Swapjutsu-0.2.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.0",
+          "size_bytes": 10921688,
+          "sha256": "3a15ec7b5dca35ab0fc67017fe34c83282820aa5c738fd3e94c6bd2345e95a36",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jutsuhq-swapjutsu-seedance-character-swap-v0.2.0/Swapjutsu-0.2.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jutsuhq-swapjutsu-seedance-character-swap-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
