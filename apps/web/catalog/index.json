@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:35:33.358591+00:00",
+  "generated_at": "2026-12-01T07:35:57.729197+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98200,6 +98200,78 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zlichtman-macspaces-v4.35/MacSpaces.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zlichtman-macspaces-v4.35"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "pawelorzech-mactorn",
+      "slug": "pawelorzech-mactorn",
+      "name": "MacTorn",
+      "summary": "Native macOS menu bar app for monitoring your Torn game status - energy, nerve, travel, attacks, faction, and market watchlist",
+      "description": "Native macOS menu bar app for monitoring your Torn game status - energy, nerve, travel, attacks, faction, and market watchlist",
+      "translations": {
+        "en": {
+          "summary": "Native macOS menu bar app for monitoring your Torn game status - energy, nerve, travel, attacks, faction, and market watchlist",
+          "description": "Native macOS menu bar app for monitoring your Torn game status - energy, nerve, travel, attacks, faction, and market watchlist"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/pawelorzech/MacTorn/main/MacTorn/MacTorn/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/pawelorzech/MacTorn",
+      "github_repo_id": "1136449679",
+      "source_updated_at": "2026-11-11T11:26:08Z",
+      "homepage_url": "https://www.torn.com",
+      "owner": "pawelorzech",
+      "default_branch": "main",
+      "source_commit_sha": "d72f2c40c699a66a610ea1168bcc72931e9c5fdc",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Paweł Orzech\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "api-client",
+        "game-companion",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "swift",
+        "swiftui",
+        "torn",
+        "torn-city"
+      ],
+      "latest_version": "v2.0.1",
+      "release_url": "https://github.com/pawelorzech/MacTorn/releases/tag/v2.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pawelorzech-mactorn-v2.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pawelorzech-mactorn-v2.0.1/THIRD-PARTY-NOTICE-pawelorzech-mactorn.txt",
+      "artifacts": [
+        {
+          "id": "4795f238b766eae5296ce72f91d23404b47cc2a02100626a9d5c495e0e43ef87",
+          "filename": "MacTorn-v2.0.1.dmg",
+          "original_filename": "MacTorn-v2.0.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.0.1",
+          "size_bytes": 6513380,
+          "sha256": "4795f238b766eae5296ce72f91d23404b47cc2a02100626a9d5c495e0e43ef87",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pawelorzech-mactorn-v2.0.1/MacTorn-v2.0.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pawelorzech-mactorn-v2.0.1"
         }
       ],
       "platforms": [
