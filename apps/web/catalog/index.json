@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:55:05.489832+00:00",
+  "generated_at": "2026-12-01T11:00:30.779335+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -59272,6 +59272,81 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "minchenlee-flockbook",
+      "slug": "minchenlee-flockbook",
+      "name": "flockbook",
+      "summary": "Unofficial reading view for Herdr: read, follow and reply to your coding agents (Claude Code, Codex, Grok, pi, omp and more) in one place. A Herdr app mod for macOS and Linux, and a native macOS app.",
+      "description": "Unofficial reading view for Herdr: read, follow and reply to your coding agents (Claude Code, Codex, Grok, pi, omp and more) in one place. A Herdr app mod for macOS and Linux, and a native macOS app.",
+      "translations": {
+        "en": {
+          "summary": "Unofficial reading view for Herdr: read, follow and reply to your coding agents (Claude Code, Codex, Grok, pi, omp and more) in one place. A Herdr app mod for macOS and Linux, and a native macOS app.",
+          "description": "Unofficial reading view for Herdr: read, follow and reply to your coding agents (Claude Code, Codex, Grok, pi, omp and more) in one place. A Herdr app mod for macOS and Linux, and a native macOS app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/minchenlee/flockbook/main/web/icon-192.png",
+      "repository_url": "https://github.com/minchenlee/flockbook",
+      "github_repo_id": "1412902393",
+      "source_updated_at": "2026-12-01T07:38:58Z",
+      "homepage_url": "https://flockbook.mclee.dev",
+      "owner": "minchenlee",
+      "default_branch": "main",
+      "source_commit_sha": "06de854c29795f133d2fa5d8f46a9ccd691a5682",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Minchen Lee\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "herdr",
+        "herdr-layout",
+        "liquid-glass",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui",
+        "terminal"
+      ],
+      "latest_version": "v0.15.1",
+      "release_url": "https://github.com/minchenlee/flockbook/releases/tag/v0.15.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-minchenlee-flockbook-v0.15.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-minchenlee-flockbook-v0.15.1/THIRD-PARTY-NOTICE-minchenlee-flockbook.txt",
+      "artifacts": [
+        {
+          "id": "924ab5a9bbc232e382beabf6dfe061e1feb7814e03c19b880f559649e24c5813",
+          "filename": "Flockbook-0.15.1.dmg",
+          "original_filename": "Flockbook-0.15.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.15.1",
+          "size_bytes": 32337403,
+          "sha256": "924ab5a9bbc232e382beabf6dfe061e1feb7814e03c19b880f559649e24c5813",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-minchenlee-flockbook-v0.15.1/Flockbook-0.15.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-minchenlee-flockbook-v0.15.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
