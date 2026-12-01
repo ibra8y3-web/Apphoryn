@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:13:59.091664+00:00",
+  "generated_at": "2026-12-01T08:14:26.239909+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -89400,6 +89400,78 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "rafabittt-legroom",
+      "slug": "rafabittt-legroom",
+      "name": "legroom",
+      "summary": "A free, open-source storage manager for macOS. See where your space went, clean up safely, uninstall apps completely. Everything goes to the Trash.",
+      "description": "A free, open-source storage manager for macOS. See where your space went, clean up safely, uninstall apps completely. Everything goes to the Trash.",
+      "translations": {
+        "en": {
+          "summary": "A free, open-source storage manager for macOS. See where your space went, clean up safely, uninstall apps completely. Everything goes to the Trash.",
+          "description": "A free, open-source storage manager for macOS. See where your space went, clean up safely, uninstall apps completely. Everything goes to the Trash."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/rafabittt/legroom/main/docs/icon.png",
+      "repository_url": "https://github.com/rafabittt/legroom",
+      "github_repo_id": "1455726331",
+      "source_updated_at": "2026-11-21T04:18:17Z",
+      "homepage_url": "https://rafabittt.github.io/legroom/",
+      "owner": "rafabittt",
+      "default_branch": "main",
+      "source_commit_sha": "7573710d3bfc3ec134083fe26345c13f23dfa0a0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Rafael Bittencourt\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "cleaner",
+        "disk-space",
+        "macos",
+        "macos-app",
+        "open-source",
+        "storage",
+        "swift",
+        "swiftui",
+        "treemap",
+        "uninstaller"
+      ],
+      "latest_version": "v1.0.5",
+      "release_url": "https://github.com/rafabittt/legroom/releases/tag/v1.0.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rafabittt-legroom-v1.0.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rafabittt-legroom-v1.0.5/THIRD-PARTY-NOTICE-rafabittt-legroom.txt",
+      "artifacts": [
+        {
+          "id": "c8a0cd1edf26163913060710b9bcfe1973a1061feaa9c4e9120a22368e1ff812",
+          "filename": "Legroom-1.0.5.dmg",
+          "original_filename": "Legroom-1.0.5.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.5",
+          "size_bytes": 5407280,
+          "sha256": "c8a0cd1edf26163913060710b9bcfe1973a1061feaa9c4e9120a22368e1ff812",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rafabittt-legroom-v1.0.5/Legroom-1.0.5.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rafabittt-legroom-v1.0.5"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
