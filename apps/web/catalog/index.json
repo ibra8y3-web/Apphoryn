@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:54:30.749203+00:00",
+  "generated_at": "2026-12-01T06:55:28.749318+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -174134,6 +174134,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "marvtub-takes-public",
+      "slug": "marvtub-takes-public",
+      "name": "takes-public",
+      "summary": "Takes for Mac records talking-head videos that Claude Code, Codex, or pi can edit through the built-in Takes MCP server. Free and open source, with a voice-following teleprompter, camera and screen recording, and agent-drafted scripts and s",
+      "description": "Takes for Mac records talking-head videos that Claude Code, Codex, or pi can edit through the built-in Takes MCP server. Free and open source, with a voice-following teleprompter, camera and screen recording, and agent-drafted scripts and social posts. Apple silicon, macOS 15+. Shared as is.",
+      "translations": {
+        "en": {
+          "summary": "Takes for Mac records talking-head videos that Claude Code, Codex, or pi can edit through the built-in Takes MCP server. Free and open source, with a voice-following teleprompter, camera and screen recording, and agent-drafted scripts and s",
+          "description": "Takes for Mac records talking-head videos that Claude Code, Codex, or pi can edit through the built-in Takes MCP server. Free and open source, with a voice-following teleprompter, camera and screen recording, and agent-drafted scripts and social posts. Apple silicon, macOS 15+. Shared as is."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/marvtub/takes-public/main/extension/icons/icon-16.png",
+      "repository_url": "https://github.com/marvtub/takes-public",
+      "github_repo_id": "1404750612",
+      "source_updated_at": "2026-11-30T12:29:16Z",
+      "homepage_url": "https://gettakes.app",
+      "owner": "marvtub",
+      "default_branch": "main",
+      "source_commit_sha": "a39afd4674083f94fd586fbdce0880b395516b87",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Marvin Aziz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "ai-video-editor",
+        "claude-code",
+        "codex",
+        "content-creation",
+        "ffmpeg",
+        "linkedin",
+        "macos",
+        "macos-app",
+        "mcp",
+        "mcp-server",
+        "screen-recording",
+        "swiftui",
+        "talking-head",
+        "teleprompter",
+        "vertical-video",
+        "video",
+        "video-editing",
+        "video-recording",
+        "whisper"
+      ],
+      "latest_version": "v2026.11.11",
+      "release_url": "https://github.com/marvtub/takes-public/releases/tag/v2026.11.11",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-marvtub-takes-public-v2026.11.11",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-marvtub-takes-public-v2026.11.11/THIRD-PARTY-NOTICE-marvtub-takes-public.txt",
+      "artifacts": [
+        {
+          "id": "c4f2ce82b9c6845501db29501e61a7db1a139f75c484276f4938f0643ee429ad",
+          "filename": "Takes.dmg",
+          "original_filename": "Takes.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2026.11.11",
+          "size_bytes": 100008821,
+          "sha256": "c4f2ce82b9c6845501db29501e61a7db1a139f75c484276f4938f0643ee429ad",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-marvtub-takes-public-v2026.11.11/Takes.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-marvtub-takes-public-v2026.11.11"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
