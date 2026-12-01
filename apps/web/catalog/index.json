@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:54:51.328017+00:00",
+  "generated_at": "2026-12-01T07:55:39.024777+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110121,6 +110121,53 @@
       ],
       "latest_version": "v1.0.6",
       "release_url": "https://github.com/Amix29/Multi-Converter/releases/tag/v1.0.6",
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "fgomsan-multiscreendock",
+      "slug": "fgomsan-multiscreendock",
+      "artifacts": [],
+      "name": "MultiScreenDock",
+      "summary": "Lightweight native Swift/AppKit utility that keeps a live synchronized macOS Dock visible across all connected monitors simultaneously (including stacked upper displays).",
+      "description": "Lightweight native Swift/AppKit utility that keeps a live synchronized macOS Dock visible across all connected monitors simultaneously (including stacked upper displays).",
+      "translations": {
+        "en": {
+          "summary": "Lightweight native Swift/AppKit utility that keeps a live synchronized macOS Dock visible across all connected monitors simultaneously (including stacked upper displays).",
+          "description": "Lightweight native Swift/AppKit utility that keeps a live synchronized macOS Dock visible across all connected monitors simultaneously (including stacked upper displays)."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/fgomsan/MultiScreenDock/main/docs/icon.png",
+      "repository_url": "https://github.com/fgomsan/MultiScreenDock",
+      "github_repo_id": "1441636143",
+      "source_updated_at": "2026-11-30T07:23:58Z",
+      "homepage_url": "https://multiscreendock.fgomsan.here.now/",
+      "owner": "fgomsan",
+      "default_branch": "main",
+      "source_commit_sha": "c9dd1330fd594fcfed29b3374e0212cb71df5ad4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Fernando Gómez Sancha\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "system",
+      "topics": [
+        "appkit",
+        "dock",
+        "macos",
+        "macos-app",
+        "multimonitor",
+        "multiple-displays",
+        "swift"
+      ],
+      "latest_version": "v1.5.0",
+      "release_url": "https://github.com/fgomsan/MultiScreenDock/releases/tag/v1.5.0",
       "platforms": [],
       "project_status": "source_available"
     },
