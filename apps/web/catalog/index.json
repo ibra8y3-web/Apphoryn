@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:34:20.405589+00:00",
+  "generated_at": "2026-12-01T07:34:43.434377+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98817,6 +98817,88 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-qlan-ro-mainframe-v2.16.0/Mainframe-tauri-2.16.0-macos-arm64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-qlan-ro-mainframe-v2.16.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "dutkiewiczmaciej-maklock",
+      "slug": "dutkiewiczmaciej-maklock",
+      "name": "MakLock",
+      "summary": "Free, open-source macOS app that locks applications with Touch ID, Apple Watch, and trusted Wi-Fi. The only open-source app locker for macOS.",
+      "description": "Free, open-source macOS app that locks applications with Touch ID, Apple Watch, and trusted Wi-Fi. The only open-source app locker for macOS.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source macOS app that locks applications with Touch ID, Apple Watch, and trusted Wi-Fi. The only open-source app locker for macOS.",
+          "description": "Free, open-source macOS app that locks applications with Touch ID, Apple Watch, and trusted Wi-Fi. The only open-source app locker for macOS."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/dutkiewiczmaciej/MakLock/main/Resources/icon.png",
+      "repository_url": "https://github.com/dutkiewiczmaciej/MakLock",
+      "github_repo_id": "1162068938",
+      "source_updated_at": "2026-11-28T21:14:42Z",
+      "homepage_url": "https://dutkiewiczmaciej.github.io/MakLock/",
+      "owner": "dutkiewiczmaciej",
+      "default_branch": "main",
+      "source_commit_sha": "f1dd483b775cc3445e674153f9dc4cf0afb7e621",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Maciej Dutkiewicz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "app-lock",
+        "app-locker",
+        "apple-silicon",
+        "apple-watch",
+        "biometric-authentication",
+        "bluetooth",
+        "core-bluetooth",
+        "macos",
+        "macos-app",
+        "macos-security",
+        "menu-bar-app",
+        "open-source",
+        "password-protection",
+        "privacy",
+        "security",
+        "sequoia",
+        "swift",
+        "swiftui",
+        "touch-id",
+        "ventura"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/dutkiewiczmaciej/MakLock/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dutkiewiczmaciej-maklock-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dutkiewiczmaciej-maklock-v1.0.1/THIRD-PARTY-NOTICE-dutkiewiczmaciej-maklock.txt",
+      "artifacts": [
+        {
+          "id": "cd22f48441e64b0ad16d96351bd8ca5635ded393c8fa66d4f2f959497ea0f531",
+          "filename": "MakLock-1.0.1.dmg",
+          "original_filename": "MakLock-1.0.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.1",
+          "size_bytes": 2472865,
+          "sha256": "cd22f48441e64b0ad16d96351bd8ca5635ded393c8fa66d4f2f959497ea0f531",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dutkiewiczmaciej-maklock-v1.0.1/MakLock-1.0.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dutkiewiczmaciej-maklock-v1.0.1"
         }
       ],
       "platforms": [
