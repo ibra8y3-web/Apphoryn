@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:17:38.835756+00:00",
+  "generated_at": "2026-12-01T08:26:45.618911+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -10647,6 +10647,86 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "badugisoft-antigravity-quota",
+      "slug": "badugisoft-antigravity-quota",
+      "name": "antigravity-quota",
+      "summary": "Real-time macOS menu bar quota monitor & WidgetKit widgets for Google Antigravity — track Gemini, Claude & GPT usage limits and reset timers.",
+      "description": "Real-time macOS menu bar quota monitor & WidgetKit widgets for Google Antigravity — track Gemini, Claude & GPT usage limits and reset timers.",
+      "translations": {
+        "en": {
+          "summary": "Real-time macOS menu bar quota monitor & WidgetKit widgets for Google Antigravity — track Gemini, Claude & GPT usage limits and reset timers.",
+          "description": "Real-time macOS menu bar quota monitor & WidgetKit widgets for Google Antigravity — track Gemini, Claude & GPT usage limits and reset timers."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/badugisoft/antigravity-quota/main/assets/app_icon.png",
+      "repository_url": "https://github.com/badugisoft/antigravity-quota",
+      "github_repo_id": "1367779612",
+      "source_updated_at": "2026-11-22T16:50:05Z",
+      "homepage_url": "https://badugisoft.github.io/antigravity-quota/",
+      "owner": "badugisoft",
+      "default_branch": "main",
+      "source_commit_sha": "e71a177af1d15fb78531758895288b4d78e5aac0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 BadugiSoft\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "gpt",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "open-source",
+        "quota-monitor",
+        "rate-limit",
+        "swift",
+        "swiftui",
+        "usage-tracker",
+        "widgetkit"
+      ],
+      "latest_version": "v1.4.1",
+      "release_url": "https://github.com/badugisoft/antigravity-quota/releases/tag/v1.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-badugisoft-antigravity-quota-v1.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-badugisoft-antigravity-quota-v1.4.1/THIRD-PARTY-NOTICE-badugisoft-antigravity-quota.txt",
+      "artifacts": [
+        {
+          "id": "cc9e51503a285f278dc9f622bc4db1bb0c759c0309c4b2f3b2295c03de70e817",
+          "filename": "Antigravity-Quota-1.4.1.dmg",
+          "original_filename": "Antigravity-Quota-1.4.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.1",
+          "size_bytes": 1376017,
+          "sha256": "cc9e51503a285f278dc9f622bc4db1bb0c759c0309c4b2f3b2295c03de70e817",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-badugisoft-antigravity-quota-v1.4.1/Antigravity-Quota-1.4.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-badugisoft-antigravity-quota-v1.4.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
