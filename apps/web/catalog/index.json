@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:09:17.320764+00:00",
+  "generated_at": "2026-12-01T09:09:57.671223+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -116145,6 +116145,80 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "neatmacapps-neateditor",
+      "slug": "neatmacapps-neateditor",
+      "name": "NeatEditor",
+      "summary": "Minimal, fast-launching native macOS plain-text editor built with SwiftUI and AppKit — distraction-free writing, multi-tab editing, autosave, and external-edit conflict safety.",
+      "description": "Minimal, fast-launching native macOS plain-text editor built with SwiftUI and AppKit — distraction-free writing, multi-tab editing, autosave, and external-edit conflict safety.",
+      "translations": {
+        "en": {
+          "summary": "Minimal, fast-launching native macOS plain-text editor built with SwiftUI and AppKit — distraction-free writing, multi-tab editing, autosave, and external-edit conflict safety.",
+          "description": "Minimal, fast-launching native macOS plain-text editor built with SwiftUI and AppKit — distraction-free writing, multi-tab editing, autosave, and external-edit conflict safety."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/NeatMacApps/NeatEditor/main/Sources/NeatEditor/Assets.xcassets/AppIcon.appiconset/AppIcon-mac-app-16x16%401x.png",
+      "repository_url": "https://github.com/NeatMacApps/NeatEditor",
+      "github_repo_id": "1200469639",
+      "source_updated_at": "2026-11-30T04:31:52Z",
+      "homepage_url": null,
+      "owner": "NeatMacApps",
+      "default_branch": "main",
+      "source_commit_sha": "0346599305cdf6742bf9d2b5e80e01323acdb300",
+      "license_text": "MIT License\n\nCopyright (c) 2026 x0c\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "appkit",
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "native-app",
+        "notes",
+        "plain-text",
+        "plain-text-editor",
+        "swift",
+        "swiftui",
+        "text-editor",
+        "writing"
+      ],
+      "latest_version": "v1.0.38",
+      "release_url": "https://github.com/NeatMacApps/NeatEditor/releases/tag/v1.0.38",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neatmacapps-neateditor-v1.0.38",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neatmacapps-neateditor-v1.0.38/THIRD-PARTY-NOTICE-neatmacapps-neateditor.txt",
+      "artifacts": [
+        {
+          "id": "643eae3513a252fa9107155965b58c189e506cd02785f6f29cc7d29dbf9e8968",
+          "filename": "NeatEditor-1.0.38.dmg",
+          "original_filename": "NeatEditor-1.0.38.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.38",
+          "size_bytes": 5954957,
+          "sha256": "643eae3513a252fa9107155965b58c189e506cd02785f6f29cc7d29dbf9e8968",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-neatmacapps-neateditor-v1.0.38/NeatEditor-1.0.38.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-neatmacapps-neateditor-v1.0.38"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
