@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:33:43.154928+00:00",
+  "generated_at": "2026-12-01T10:40:39.360056+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -176970,6 +176970,88 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "cristipufu-strata-files",
+      "slug": "cristipufu-strata-files",
+      "name": "strata-files",
+      "summary": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
+      "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
+      "translations": {
+        "en": {
+          "summary": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
+          "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/cristipufu/strata-files/main/site/assets/icon-64.png",
+      "repository_url": "https://github.com/cristipufu/strata-files",
+      "github_repo_id": "1414714898",
+      "source_updated_at": "2026-12-01T09:36:42Z",
+      "homepage_url": "https://stratafiles.app/",
+      "owner": "cristipufu",
+      "default_branch": "main",
+      "source_commit_sha": "2ae1b3efbc4fd6343f0dcd85e53e35df52404b04",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Cristian Pufu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "command-palette",
+        "developer-tools",
+        "disk-space-analyzer",
+        "disk-usage",
+        "dual-pane",
+        "duplicate-finder",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "file-search",
+        "finder",
+        "finder-alternative",
+        "finder-replacement",
+        "macos",
+        "macos-app",
+        "productivity",
+        "swift",
+        "treemap"
+      ],
+      "latest_version": "v0.8.9",
+      "release_url": "https://github.com/cristipufu/strata-files/releases/tag/v0.8.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cristipufu-strata-files-v0.8.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cristipufu-strata-files-v0.8.9/THIRD-PARTY-NOTICE-cristipufu-strata-files.txt",
+      "artifacts": [
+        {
+          "id": "db4874890b7bf262704890a4ad1103c6d564f06e88c5af49560ecb0801e181e5",
+          "filename": "Strata.dmg",
+          "original_filename": "Strata.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.8.9",
+          "size_bytes": 16156278,
+          "sha256": "db4874890b7bf262704890a4ad1103c6d564f06e88c5af49560ecb0801e181e5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cristipufu-strata-files-v0.8.9/Strata.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cristipufu-strata-files-v0.8.9"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
