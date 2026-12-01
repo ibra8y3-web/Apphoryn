@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:10:22.788014+00:00",
+  "generated_at": "2026-12-01T10:12:25.645726+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -99779,6 +99779,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-chloevpin-mackit-v0.1.1/MacKit-0.1.1.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-chloevpin-mackit-v0.1.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "piro0919-macopy",
+      "slug": "piro0919-macopy",
+      "name": "macopy",
+      "summary": "A minimal clipboard history tool for macOS — inspired by Clipy, optimized for speed and simplicity",
+      "description": "A minimal clipboard history tool for macOS — inspired by Clipy, optimized for speed and simplicity",
+      "translations": {
+        "en": {
+          "summary": "A minimal clipboard history tool for macOS — inspired by Clipy, optimized for speed and simplicity",
+          "description": "A minimal clipboard history tool for macOS — inspired by Clipy, optimized for speed and simplicity"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/macopy/main/src/icons/icon.png",
+      "repository_url": "https://github.com/piro0919/macopy",
+      "github_repo_id": "965966177",
+      "source_updated_at": "2026-11-12T07:32:21Z",
+      "homepage_url": "https://macopy.kkweb.io/",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "aa7c866d135f990a7ed3118eefbb8526c9b17504",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "clipboard",
+        "macos-app",
+        "menu-bar",
+        "rust",
+        "tauri",
+        "typescript"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/piro0919/macopy/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-macopy-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-macopy-v0.4.0/THIRD-PARTY-NOTICE-piro0919-macopy.txt",
+      "artifacts": [
+        {
+          "id": "1fbfffe43aeaea8ce7e16bc5134242e30c57793332d0cc73471017818711e839",
+          "filename": "Macopy_0.4.0_aarch64.dmg",
+          "original_filename": "Macopy_0.4.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.4.0",
+          "size_bytes": 4760743,
+          "sha256": "1fbfffe43aeaea8ce7e16bc5134242e30c57793332d0cc73471017818711e839",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-macopy-v0.4.0/Macopy_0.4.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-macopy-v0.4.0"
         }
       ],
       "platforms": [
