@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:03:28.808485+00:00",
+  "generated_at": "2026-12-01T06:11:23.376832+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -189970,6 +189970,79 @@
           "requested_at": "2026-11-25T19:32:17.805940+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "ben-ranford-watt",
+      "slug": "ben-ranford-watt",
+      "name": "watt",
+      "summary": "Watt? is a free, open-source native macOS menu-bar app that shows live charger, system, and battery power in watts, with optional battery alerts and an optional helper for CPU/GPU readings.",
+      "description": "Watt? is a native macOS menu-bar app by Benjamin Ranford that shows where a Mac's power is going: charger input, system draw, and battery power in watts. It is free, open source under the MIT licence, and requires macOS 13 or later.\n\nIn the menu bar it can show system draw, or you can switch it to battery, charger, CPU/GPU power, or just the icon. Optional extras include battery percentage, a battery icon that follows the charge, the plugged-in charger and its rated wattage, time to full or time left on battery, and alerts when the charger cannot keep up, the battery is full, or it is running low. Settings offer light and dark mode, launch at login, and an adjustable refresh rate.\n\nWatt never changes charging; it only shows the numbers. CPU and GPU readings need an optional helper, set up once by the user with their password and macOS Login Items approval; everything else works without it. Readings stay on the Mac with no analytics, and the only network request is an update check you can turn off (as stated by the author).",
+      "translations": {
+        "en": "Watt? is a free, open-source native macOS menu-bar app that shows live charger, system, and battery power in watts, with optional battery alerts and an optional helper for CPU/GPU readings.",
+        "ar": "«وات؟» تطبيق أصلي لشريط القوائم في macOS يعرض قدرة الشاحن واستهلاك النظام والبطارية بالواط مباشرةً، مجاني ومفتوح المصدر بترخيص MIT، مع تنبيهات اختيارية للبطارية."
+      },
+      "description_translations": {
+        "en": "Watt? is a native macOS menu-bar app by Benjamin Ranford that shows where a Mac's power is going: charger input, system draw, and battery power in watts. It is free, open source under the MIT licence, and requires macOS 13 or later.\n\nIn the menu bar it can show system draw, or you can switch it to battery, charger, CPU/GPU power, or just the icon. Optional extras include battery percentage, a battery icon that follows the charge, the plugged-in charger and its rated wattage, time to full or time left on battery, and alerts when the charger cannot keep up, the battery is full, or it is running low. Settings offer light and dark mode, launch at login, and an adjustable refresh rate.\n\nWatt never changes charging; it only shows the numbers. CPU and GPU readings need an optional helper, set up once by the user with their password and macOS Login Items approval; everything else works without it. Readings stay on the Mac with no analytics, and the only network request is an update check you can turn off (as stated by the author).",
+        "ar": "«وات؟» تطبيق أصلي لنظام macOS يعمل في شريط القوائم، من إعداد Benjamin Ranford، يعرض مباشرةً قدرة الشاحن واستهلاك النظام والبطارية بالواط. وهو مجاني ومفتوح المصدر بترخيص MIT، ويتطلب macOS 13 أو أحدث.\n\nيمكن للشريط عرض استهلاك النظام مباشرةً، ويمكن تبديله إلى البطارية أو الشاحن أو قدرة المعالج ووحدة معالجة الرسوميات، أو إلى الأيقونة وحدها. وتشمل الخيارات الاختيارية نسبة شحن البطارية، وأيقونة بطارية تتبع مستوى الشحن، ومعرفة الشاحن المتصل وقدرته المقدَّرة، والوقت المتبقي حتى الامتلاء أو على البطارية، وتنبيهات عند عجز الشاحن عن المواكبة أو امتلاء البطارية أو انخفاضها. وتتيح الإعدادات الوضع الفاتح والداكن والتشغيل عند تسجيل الدخول ومعدل تحديث قابل للضبط.\n\nلا يغيّر «وات؟» عملية الشحن، بل يعرض الأرقام فقط. وتحتاج قراءات المعالج ووحدة معالجة الرسوميات إلى برنامج مساعد اختياري يُثبَّت مرة واحدة بإدخال المستخدم كلمة مروره وبموافقة macOS على «عناصر تسجيل الدخول»؛ وكل ما عدا ذلك يعمل بدونه. وتبقى القراءات على جهاز ماك دون تحليلات، ولا يوجد طلب شبكة سوى فحص التحديثات الذي يمكن تعطيله (وفقاً لما يذكره المؤلف)."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/ben-ranford/watt/main/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/ben-ranford/watt",
+      "github_repo_id": "1390300890",
+      "source_updated_at": "2026-11-11T14:01:03Z",
+      "homepage_url": "https://ben-ranford.github.io/watt/",
+      "owner": "ben-ranford",
+      "default_branch": "main",
+      "source_commit_sha": "4265dc3b60108abede57a912cf5bc2894b116e48",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Benjamin Ranford\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository description, topics (macOS, macos-app, menu-bar, swift, swiftui) and README all describe Watt? as a standalone end-user macOS menu-bar app. No server, API or reusable library interface is evidenced, so project_kind is application. build_recommended is true because it is a standalone end-user application written in Swift/SwiftUI with a documented source-build path (the README points ",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "battery",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar",
+        "menubar-app",
+        "power-monitor",
+        "swift",
+        "swiftui",
+        "wattage"
+      ],
+      "latest_version": "v1.4.1",
+      "release_url": "https://github.com/ben-ranford/watt/releases/tag/v1.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ben-ranford-watt-v1.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ben-ranford-watt-v1.4.1/THIRD-PARTY-NOTICE-ben-ranford-watt.txt",
+      "artifacts": [
+        {
+          "id": "52e0db0980c4fa20a27c66a4833886726e42b784c53503b2223c8ec5fbdcbfdd",
+          "filename": "Watt-1.4.1.dmg",
+          "original_filename": "Watt-1.4.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.1",
+          "size_bytes": 4210565,
+          "sha256": "52e0db0980c4fa20a27c66a4833886726e42b784c53503b2223c8ec5fbdcbfdd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ben-ranford-watt-v1.4.1/Watt-1.4.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ben-ranford-watt-v1.4.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
