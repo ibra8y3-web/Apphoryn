@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:19:37.137140+00:00",
+  "generated_at": "2026-12-01T10:21:21.435570+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -180465,6 +180465,82 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "vedsoni-dev-teachy",
+      "slug": "vedsoni-dev-teachy",
+      "name": "teachy",
+      "summary": "Clicky, but free and open source: an AI buddy next to your Mac cursor that sees your screen, talks, points, draws and does the job.",
+      "description": "Clicky, but free and open source: an AI buddy next to your Mac cursor that sees your screen, talks, points, draws and does the job.",
+      "translations": {
+        "en": {
+          "summary": "Clicky, but free and open source: an AI buddy next to your Mac cursor that sees your screen, talks, points, draws and does the job.",
+          "description": "Clicky, but free and open source: an AI buddy next to your Mac cursor that sees your screen, talks, points, draws and does the job."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/VedSoni-dev/teachy/main/chrome-extension/icons/icon16.png",
+      "repository_url": "https://github.com/VedSoni-dev/teachy",
+      "github_repo_id": "1299902338",
+      "source_updated_at": "2026-11-29T01:55:20Z",
+      "homepage_url": "https://www.tryteachy.com",
+      "owner": "VedSoni-dev",
+      "default_branch": "main",
+      "source_commit_sha": "4605840e2b0177d8b17ac6cf06146be857286439",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ved Soni and Teachy contributors\nCopyright (c) 2026 Farza (portions from Clicky)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai",
+        "ai-assistant",
+        "clicky",
+        "clicky-alternative",
+        "heyclicky-alternative",
+        "macos",
+        "macos-app",
+        "mit-license",
+        "open-source",
+        "open-source-clicky",
+        "oss",
+        "screen-assistant",
+        "swift",
+        "voice-assistant"
+      ],
+      "latest_version": "v2.5",
+      "release_url": "https://github.com/VedSoni-dev/teachy/releases/tag/v2.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vedsoni-dev-teachy-v2.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vedsoni-dev-teachy-v2.5/THIRD-PARTY-NOTICE-vedsoni-dev-teachy.txt",
+      "artifacts": [
+        {
+          "id": "09a25b737dccacef6466f804146db3591d56f145a465ae1ca54c51eaaefa50ce",
+          "filename": "Teachy.dmg",
+          "original_filename": "Teachy.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.5",
+          "size_bytes": 16733773,
+          "sha256": "09a25b737dccacef6466f804146db3591d56f145a465ae1ca54c51eaaefa50ce",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vedsoni-dev-teachy-v2.5/Teachy.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vedsoni-dev-teachy-v2.5"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
