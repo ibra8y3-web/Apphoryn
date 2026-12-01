@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:49:01.534720+00:00",
+  "generated_at": "2026-12-01T08:49:31.954191+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -139722,6 +139722,88 @@
           "requested_at": "2026-11-25T20:35:22.469473+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "oliverames-ping-warden",
+      "slug": "oliverames-ping-warden",
+      "name": "ping-warden",
+      "summary": "macOS menu bar app (formerly AWDL Control) that stops AWDL lag spikes during cloud gaming like GeForce NOW, with live network metrics, Protected Sessions, signed updates, and a Control Center toggle.",
+      "description": "macOS menu bar app (formerly AWDL Control) that stops AWDL lag spikes during cloud gaming like GeForce NOW, with live network metrics, Protected Sessions, signed updates, and a Control Center toggle.",
+      "translations": {
+        "en": {
+          "summary": "macOS menu bar app (formerly AWDL Control) that stops AWDL lag spikes during cloud gaming like GeForce NOW, with live network metrics, Protected Sessions, signed updates, and a Control Center toggle.",
+          "description": "macOS menu bar app (formerly AWDL Control) that stops AWDL lag spikes during cloud gaming like GeForce NOW, with live network metrics, Protected Sessions, signed updates, and a Control Center toggle."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/oliverames/ping-warden/main/Site/public/app-icon.png",
+      "repository_url": "https://github.com/oliverames/ping-warden",
+      "github_repo_id": "1083734297",
+      "source_updated_at": "2026-11-25T07:06:12Z",
+      "homepage_url": "https://pingwarden.app",
+      "owner": "oliverames",
+      "default_branch": "main",
+      "source_commit_sha": "91c691db65c847e941afade2ccd4b596e15338c0",
+      "license_text": "MIT License\n\nCopyright (c) 2025-2026 Oliver Ames\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "airdrop",
+        "awdl",
+        "awdl-control",
+        "awdl0",
+        "cloud-gaming",
+        "control-center",
+        "game-streaming",
+        "gaming",
+        "geforce-now",
+        "latency",
+        "macos",
+        "macos-app",
+        "menubar",
+        "network-monitoring",
+        "networking",
+        "ping",
+        "sparkle",
+        "swift",
+        "swiftui",
+        "xbox-cloud-gaming"
+      ],
+      "latest_version": "v4.4.3",
+      "release_url": "https://github.com/oliverames/ping-warden/releases/tag/v4.4.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-oliverames-ping-warden-v4.4.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-oliverames-ping-warden-v4.4.3/THIRD-PARTY-NOTICE-oliverames-ping-warden.txt",
+      "artifacts": [
+        {
+          "id": "d02e2bef05a9c878054c442b13994fc8894fdb9f84f0ff41e619fc7952574678",
+          "filename": "PingWarden-4.4.3.dmg",
+          "original_filename": "PingWarden-4.4.3.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v4.4.3",
+          "size_bytes": 6357898,
+          "sha256": "d02e2bef05a9c878054c442b13994fc8894fdb9f84f0ff41e619fc7952574678",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-oliverames-ping-warden-v4.4.3/PingWarden-4.4.3.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-oliverames-ping-warden-v4.4.3"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
