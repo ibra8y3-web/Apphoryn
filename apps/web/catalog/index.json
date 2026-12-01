@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:03:19.775623+00:00",
+  "generated_at": "2026-12-01T10:10:22.788014+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -178173,6 +178173,73 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftinsight-v1.4/SwiftInsight.v1.4.20261124.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftinsight-v1.4"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "whynbnb-swiftpress",
+      "slug": "whynbnb-swiftpress",
+      "name": "SwiftPress",
+      "summary": "A simple macOS DMG installer maker built with SwiftUI",
+      "description": "A simple macOS DMG installer maker built with SwiftUI",
+      "translations": {
+        "en": {
+          "summary": "A simple macOS DMG installer maker built with SwiftUI",
+          "description": "A simple macOS DMG installer maker built with SwiftUI"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/whynbnb/SwiftPress/main/Sources/SwiftPress/Resources/Assets.xcassets/AppIcon.appiconset/appicon-mac-16%401x.png",
+      "repository_url": "https://github.com/whynbnb/SwiftPress",
+      "github_repo_id": "1270259513",
+      "source_updated_at": "2026-10-02T13:06:56Z",
+      "homepage_url": null,
+      "owner": "whynbnb",
+      "default_branch": "main",
+      "source_commit_sha": "e69903270fe42f107465bc869a3776651ae617e7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 0x574859\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "dmg",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.2",
+      "release_url": "https://github.com/whynbnb/SwiftPress/releases/tag/v1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftpress-v1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftpress-v1.2/THIRD-PARTY-NOTICE-whynbnb-swiftpress.txt",
+      "artifacts": [
+        {
+          "id": "a7a5827a394b6f43608ad769b62f4341d75dbcb50cb19bc903cd451a695c8137",
+          "filename": "SwiftPress.v1.2.20261122.dmg",
+          "original_filename": "SwiftPress.v1.2.20261122.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.2",
+          "size_bytes": 1111131,
+          "sha256": "a7a5827a394b6f43608ad769b62f4341d75dbcb50cb19bc903cd451a695c8137",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftpress-v1.2/SwiftPress.v1.2.20261122.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftpress-v1.2"
         }
       ],
       "platforms": [
