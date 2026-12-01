@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:43:39.290907+00:00",
+  "generated_at": "2026-12-01T10:50:04.918242+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -79277,6 +79277,76 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-danchetin-isle-v1.0.0/Isle-1.0.0.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-danchetin-isle-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "powerrdev-isle",
+      "slug": "powerrdev-isle",
+      "name": "Isle",
+      "summary": "🌊 A free Alcove/Canopy replacement built for macOS.",
+      "description": "🌊 A free Alcove/Canopy replacement built for macOS.",
+      "translations": {
+        "en": {
+          "summary": "🌊 A free Alcove/Canopy replacement built for macOS.",
+          "description": "🌊 A free Alcove/Canopy replacement built for macOS."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/PowerrDev/Isle/main/Resources/AppIcon-1024.png",
+      "repository_url": "https://github.com/PowerrDev/Isle",
+      "github_repo_id": "1466916285",
+      "source_updated_at": "2026-11-21T20:17:07Z",
+      "homepage_url": null,
+      "owner": "PowerrDev",
+      "default_branch": "main",
+      "source_commit_sha": "5a41408ca72c7d9c7ec84e5e587fdc6ecc683c08",
+      "license_text": "MIT License\n\nCopyright (c) 2026 p0wer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "alcove-alternative",
+        "blazingly-fast",
+        "dynamic-island",
+        "macos",
+        "macos-app",
+        "productivity",
+        "spotlight-alternative",
+        "swift"
+      ],
+      "latest_version": "BETA",
+      "release_url": "https://github.com/PowerrDev/Isle/releases/tag/BETA",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-powerrdev-isle-BETA",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-powerrdev-isle-BETA/THIRD-PARTY-NOTICE-powerrdev-isle.txt",
+      "artifacts": [
+        {
+          "id": "2b3a5c6b3ba660c6d47d1e59e7aa338f18aa027f7cee8a2f196307bbcaf461dd",
+          "filename": "Isle-1.0.0.dmg",
+          "original_filename": "Isle-1.0.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "BETA",
+          "size_bytes": 1681515,
+          "sha256": "2b3a5c6b3ba660c6d47d1e59e7aa338f18aa027f7cee8a2f196307bbcaf461dd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-powerrdev-isle-BETA/Isle-1.0.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-powerrdev-isle-BETA"
         }
       ],
       "platforms": [
