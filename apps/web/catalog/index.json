@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:15:02.717008+00:00",
+  "generated_at": "2026-12-01T06:15:44.281802+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -96601,6 +96601,89 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-punshnut-macos-launchy-v2026.9.0/Launchy.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-punshnut-macos-launchy-v2026.9.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "mustafaabobakr-macos-pointer-colors",
+      "slug": "mustafaabobakr-macos-pointer-colors",
+      "name": "macos-pointer-colors",
+      "summary": "Free macOS menu-bar app to customize pointer color and size, highlight clicks, draw laser trails, and add smart zoom, mouse acceleration, and accessibility features.",
+      "description": "Pointer Colors is a free macOS menu-bar app for macOS 14 and later, including Sonoma, Sequoia, and Tahoe. It offers 48 outline and fill pointer color pairs with live preview, custom pairs, contrast warnings, cursor sizing, and per-display or per-app behavior. It also provides click highlight effects, a laser pointer with screenshots, beta Magic Mouse smart zoom in any app, mouse acceleration and speed controls, side-button back/forward navigation, accidental double-click prevention, focus window under pointer, mouse battery indicators and health history, keyboard shortcuts, and customizable menu/Dock settings. The app is intended for accessibility, low vision, presentations, large screens, and screen recordings. A companion website supports live previews and shareable color pairs; macOS releases include a downloadable DMG.",
+      "translations": {
+        "en": "Free macOS menu-bar app to customize pointer color and size, highlight clicks, draw laser trails, and add smart zoom, mouse acceleration, and accessibility features.",
+        "ar": "تطبيق macOS مجاني من شريط القوائم لتخصيص لون المؤشر وحجمه، وإبراز النقرات، ورسم آثار الليزر، مع تكبير ذكي وميزات إتاحة."
+      },
+      "description_translations": {
+        "en": "Pointer Colors is a free macOS menu-bar app for macOS 14 and later, including Sonoma, Sequoia, and Tahoe. It offers 48 outline and fill pointer color pairs with live preview, custom pairs, contrast warnings, cursor sizing, and per-display or per-app behavior. It also provides click highlight effects, a laser pointer with screenshots, beta Magic Mouse smart zoom in any app, mouse acceleration and speed controls, side-button back/forward navigation, accidental double-click prevention, focus window under pointer, mouse battery indicators and health history, keyboard shortcuts, and customizable menu/Dock settings. The app is intended for accessibility, low vision, presentations, large screens, and screen recordings. A companion website supports live previews and shareable color pairs; macOS releases include a downloadable DMG.",
+        "ar": "Pointer Colors تطبيق مجاني من شريط القوائم لنظام macOS 14 والإصدارات الأحدث، بما في ذلك Sonoma وSequoia وTahoe. يوفر 48 زوجًا من ألوان المؤشر للمخطط والتعبئة مع معاينة مباشرة، وأزواجًا مخصصة، وتحذيرات التباين، وتغيير حجم المؤشر، وسلوكًا لكل شاشة أو لكل تطبيق. كما يوفر تأثيرات إبراز النقرات، ومؤشر ليزر مع لقطات الشاشة، وتكبيرًا ذكيًا تجريبيًا باستخدام Magic Mouse في أي تطبيق، والتحكم في تسارع الماوس وسرعته، والتنقل للأمام والخلف بأزرار الماوس الجانبية، ومنع النقر المزدوج العرضي، وتركيز النافذة تحت المؤشر، ومؤشرات بطارية الماوس وسجل صحتها، واختصارات لوحة المفاتيح، وإعدادات قابلة للتخصيص للقائمة وDock. يهدف التطبيق إلى الإتاحة وضعف البصر والعروض التقديمية والشاشات الكبيرة وتسجيلات الشاشة. ويدعم موقع مرافق المعاينات المباشرة وأزواج الألوان القابلة للمشاركة، وتتضمن إصدارات macOS ملف DMG قابلًا للتنزيل."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/mustafaabobakr/macos-pointer-colors/main/promo/assets/icon.png",
+      "repository_url": "https://github.com/mustafaabobakr/macos-pointer-colors",
+      "github_repo_id": "1430157393",
+      "source_updated_at": "2026-11-18T05:35:57Z",
+      "homepage_url": "https://macos-pointer-colors.pages.dev/",
+      "owner": "mustafaabobakr",
+      "default_branch": "main",
+      "source_commit_sha": "f2ee986cdeaecf22f5f6fc7f14fd3a9b5daa8bd2",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mostafa Abobakr\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone macOS menu-bar application with release downloads, Swift/SwiftUI topics, and a README link to build-it-yourself instructions.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "accessibility",
+        "cursor",
+        "cursor-color",
+        "laser-pointer",
+        "low-vision",
+        "macos",
+        "macos-app",
+        "macos-sequoia",
+        "macos-sonoma",
+        "macos-tahoe",
+        "magic-mouse",
+        "menu-bar-app",
+        "mouse",
+        "mouse-cursor",
+        "mouse-pointer",
+        "pointer",
+        "screen-magnifier",
+        "smart-zoom",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/mustafaabobakr/macos-pointer-colors/releases/tag/v0.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mustafaabobakr-macos-pointer-colors-v0.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mustafaabobakr-macos-pointer-colors-v0.10.0/THIRD-PARTY-NOTICE-mustafaabobakr-macos-pointer-colors.txt",
+      "artifacts": [
+        {
+          "id": "d27f3c6c05398c939257f680f5e3dcf28d8d7e69a364e898bdb69403c5211972",
+          "filename": "Pointer-Colors.dmg",
+          "original_filename": "Pointer-Colors.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.10.0",
+          "size_bytes": 7154186,
+          "sha256": "d27f3c6c05398c939257f680f5e3dcf28d8d7e69a364e898bdb69403c5211972",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mustafaabobakr-macos-pointer-colors-v0.10.0/Pointer-Colors.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mustafaabobakr-macos-pointer-colors-v0.10.0"
         }
       ],
       "platforms": [
