@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:02:50.324635+00:00",
+  "generated_at": "2026-12-01T06:03:28.808485+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -68027,6 +68027,78 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "leevigong-gzuk",
+      "slug": "leevigong-gzuk",
+      "name": "gzuk",
+      "summary": "macOS menubar app for drawing and writing directly over any screen, aimed at meetings, lectures, demos, and code reviews.",
+      "description": "GZUK (그려적어) is a macOS menubar application that lets users draw and write directly on top of any screen. It is intended for meetings, lectures, demos, and code reviews, and runs without a Dock icon or its own window. The README provides Homebrew cask installation and source build instructions using Xcode 16+ on macOS 14+, opening GZUK.xcodeproj and running with ⌘R. The app is described as using LSUIElement only and being unsandboxed. It is MIT licensed, and the bundled Gowun Dodum font is OFL 1.1.",
+      "translations": {
+        "en": "macOS menubar app for drawing and writing directly over any screen, aimed at meetings, lectures, demos, and code reviews.",
+        "ar": "تطبيق شريط قوائم لنظام macOS للرسم والكتابة مباشرةً فوق أي شاشة، موجه للاجتماعات والمحاضرات والعروض ومراجعات الشيفرة."
+      },
+      "description_translations": {
+        "en": "GZUK (그려적어) is a macOS menubar application that lets users draw and write directly on top of any screen. It is intended for meetings, lectures, demos, and code reviews, and runs without a Dock icon or its own window. The README provides Homebrew cask installation and source build instructions using Xcode 16+ on macOS 14+, opening GZUK.xcodeproj and running with ⌘R. The app is described as using LSUIElement only and being unsandboxed. It is MIT licensed, and the bundled Gowun Dodum font is OFL 1.1.",
+        "ar": "‏GZUK (그려적어) تطبيق شريط قوائم لنظام macOS يتيح للمستخدمين الرسم والكتابة مباشرةً فوق أي شاشة. وهو موجه للاجتماعات والمحاضرات والعروض التوضيحية ومراجعات الشيفرة، ويعمل من دون أيقونة في Dock أو نافذة خاصة به. يقدّم ملف README تعليمات التثبيت عبر Homebrew cask والبناء من المصدر باستخدام Xcode 16+ على macOS 14+، بفتح GZUK.xcodeproj والتشغيل عبر ⌘R. ويوصف التطبيق بأنه يستخدم LSUIElement فقط ويعمل غير معزول (unsandboxed). الترخيص MIT، وخط Gowun Dodum المضمّن بترخيص OFL 1.1."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/leevigong/gzuk/main/scripts/web-template/app/icon.png",
+      "repository_url": "https://github.com/leevigong/gzuk",
+      "github_repo_id": "1228377203",
+      "source_updated_at": "2026-10-07T00:07:07Z",
+      "homepage_url": "https://gzuk-app.vercel.app",
+      "owner": "leevigong",
+      "default_branch": "main",
+      "source_commit_sha": "0bf28e9f3bc4093f0230e3b62a489ef05b20c611",
+      "license_text": "MIT License\n\nCopyright (c) 2026 leevigong\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository describes a standalone macOS menubar end-user application and documents a supported Xcode build path requiring Xcode 16+ and macOS 14+.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "annotation",
+        "drawing-app",
+        "korean",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "productivity",
+        "screen-annotation",
+        "swift"
+      ],
+      "latest_version": "v1.0.8",
+      "release_url": "https://github.com/leevigong/gzuk/releases/tag/v1.0.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-leevigong-gzuk-v1.0.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-leevigong-gzuk-v1.0.8/THIRD-PARTY-NOTICE-leevigong-gzuk.txt",
+      "artifacts": [
+        {
+          "id": "598fa26b72ae552953c874a2436ac38c25648ee4ae1000e48a6f73ca376b9611",
+          "filename": "gzuk-1.0.8.dmg",
+          "original_filename": "gzuk-1.0.8.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.8",
+          "size_bytes": 2809239,
+          "sha256": "598fa26b72ae552953c874a2436ac38c25648ee4ae1000e48a6f73ca376b9611",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-leevigong-gzuk-v1.0.8/gzuk-1.0.8.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-leevigong-gzuk-v1.0.8"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
