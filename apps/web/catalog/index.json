@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:08:13.384933+00:00",
+  "generated_at": "2026-12-01T08:13:25.205335+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -44439,6 +44439,88 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "ezzy1630-downright",
+      "slug": "ezzy1630-downright",
+      "name": "Downright",
+      "summary": "Free native Markdown editor and reader for macOS. Beautiful typography, Quick Look, Finder previews, themes, exact source preservation, offline, MIT.",
+      "description": "Free native Markdown editor and reader for macOS. Beautiful typography, Quick Look, Finder previews, themes, exact source preservation, offline, MIT.",
+      "translations": {
+        "en": {
+          "summary": "Free native Markdown editor and reader for macOS. Beautiful typography, Quick Look, Finder previews, themes, exact source preservation, offline, MIT.",
+          "description": "Free native Markdown editor and reader for macOS. Beautiful typography, Quick Look, Finder previews, themes, exact source preservation, offline, MIT."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/156015482?v=4",
+      "repository_url": "https://github.com/ezzy1630/Downright",
+      "github_repo_id": "1319642942",
+      "source_updated_at": "2026-11-30T14:43:38Z",
+      "homepage_url": "https://downright.cc",
+      "owner": "ezzy1630",
+      "default_branch": "main",
+      "source_commit_sha": "3152145a5920dfbc5ddbff421b97b09c190a230b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Downright contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "appkit",
+        "commonmark",
+        "developer-tools",
+        "finder",
+        "macos",
+        "macos-app",
+        "markdown",
+        "markdown-editor",
+        "markdown-preview",
+        "markdown-reader",
+        "markdown-viewer",
+        "mermaid",
+        "native-macos",
+        "offline-first",
+        "open-source",
+        "quick-look",
+        "quicklook",
+        "swift",
+        "text-editor",
+        "textkit"
+      ],
+      "latest_version": "auto-23e954d16beccd35041eb6c7357520456d1f10fa",
+      "release_url": "https://github.com/ezzy1630/Downright/releases/tag/auto-23e954d16beccd35041eb6c7357520456d1f10fa",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ezzy1630-downright-auto-23e954d16beccd35041eb6c7357520456d1f10fa",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ezzy1630-downright-auto-23e954d16beccd35041eb6c7357520456d1f10fa/THIRD-PARTY-NOTICE-ezzy1630-downright.txt",
+      "artifacts": [
+        {
+          "id": "b32f872ad7b2d17fa9d2ed8573326740866bcc56f3513022955f8596d5a2e171",
+          "filename": "Downright-1.0.28-511-23e954d16bec.dmg",
+          "original_filename": "Downright-1.0.28-511-23e954d16bec.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "auto-23e954d16beccd35041eb6c7357520456d1f10fa",
+          "size_bytes": 55060482,
+          "sha256": "b32f872ad7b2d17fa9d2ed8573326740866bcc56f3513022955f8596d5a2e171",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ezzy1630-downright-auto-23e954d16beccd35041eb6c7357520456d1f10fa/Downright-1.0.28-511-23e954d16bec.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ezzy1630-downright-auto-23e954d16beccd35041eb6c7357520456d1f10fa"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
