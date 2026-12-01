@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:19:18.191966+00:00",
+  "generated_at": "2026-12-01T09:21:44.385953+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -34034,6 +34034,66 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "sgnoogle-clip-importer",
+      "slug": "sgnoogle-clip-importer",
+      "artifacts": [],
+      "name": "clip-importer",
+      "summary": "📷 Import videos & photos from Sony camera SD cards on Mac and Windows. Free, open-source PlayMemories Home alternative: XAVC S/HS, AVCHD, RAW+JPEG, flags, verified move, 10 languages.",
+      "description": "📷 Import videos & photos from Sony camera SD cards on Mac and Windows. Free, open-source PlayMemories Home alternative: XAVC S/HS, AVCHD, RAW+JPEG, flags, verified move, 10 languages.",
+      "translations": {
+        "en": {
+          "summary": "📷 Import videos & photos from Sony camera SD cards on Mac and Windows. Free, open-source PlayMemories Home alternative: XAVC S/HS, AVCHD, RAW+JPEG, flags, verified move, 10 languages.",
+          "description": "📷 Import videos & photos from Sony camera SD cards on Mac and Windows. Free, open-source PlayMemories Home alternative: XAVC S/HS, AVCHD, RAW+JPEG, flags, verified move, 10 languages."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Sgnoogle/clip-importer/main/docs/icon.png",
+      "repository_url": "https://github.com/Sgnoogle/clip-importer",
+      "github_repo_id": "1447089192",
+      "source_updated_at": "2026-11-12T16:23:49Z",
+      "homepage_url": "https://github.com/Sgnoogle/clip-importer/releases/latest",
+      "owner": "Sgnoogle",
+      "default_branch": "main",
+      "source_commit_sha": "1937abbddae1ad173047b9386b439aa76c42c625",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Sgnoogle\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "avchd",
+        "camera",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "photo-import",
+        "photo-importer",
+        "playmemories",
+        "playmemories-home",
+        "raw-photos",
+        "sd-card",
+        "sony",
+        "sony-alpha",
+        "sony-camera",
+        "swiftui",
+        "video",
+        "video-import",
+        "windows",
+        "xavc",
+        "xavc-s"
+      ],
+      "latest_version": "v1.7.1",
+      "release_url": "https://github.com/Sgnoogle/clip-importer/releases/tag/v1.7.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "tahmidsikder-clipboard-manager-linux",
