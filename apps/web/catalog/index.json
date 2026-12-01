@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:11:42.583254+00:00",
+  "generated_at": "2026-12-01T09:19:18.191966+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -179175,6 +179175,83 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "k-692-task-manager4macos",
+      "slug": "k-692-task-manager4macos",
+      "name": "Task-Manager4MacOS",
+      "summary": "Native macOS task manager for real-time CPU, GPU, memory, disk, network, and process monitoring. Built with Swift and SwiftUI for Apple Silicon and Intel Macs.",
+      "description": "Native macOS task manager for real-time CPU, GPU, memory, disk, network, and process monitoring. Built with Swift and SwiftUI for Apple Silicon and Intel Macs.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS task manager for real-time CPU, GPU, memory, disk, network, and process monitoring. Built with Swift and SwiftUI for Apple Silicon and Intel Macs.",
+          "description": "Native macOS task manager for real-time CPU, GPU, memory, disk, network, and process monitoring. Built with Swift and SwiftUI for Apple Silicon and Intel Macs."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/K-692/Task-Manager4MacOS/main/icon/icon.png",
+      "repository_url": "https://github.com/K-692/Task-Manager4MacOS",
+      "github_repo_id": "1429240159",
+      "source_updated_at": "2026-11-11T05:37:16Z",
+      "homepage_url": null,
+      "owner": "K-692",
+      "default_branch": "main",
+      "source_commit_sha": "b81199a672a58b2088c246d5dfa336d8394cf933",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Krishnendu Pal\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "apple-silicon",
+        "cpu-monitoring",
+        "developer-tools",
+        "gpu-monitoring",
+        "hardware-monitoring",
+        "intel-mac",
+        "macos",
+        "macos-app",
+        "macos-apps",
+        "open-source",
+        "performance-monitoring",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "task-manager"
+      ],
+      "latest_version": "v1.6.1",
+      "release_url": "https://github.com/K-692/Task-Manager4MacOS/releases/tag/v1.6.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-k-692-task-manager4macos-v1.6.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-k-692-task-manager4macos-v1.6.1/THIRD-PARTY-NOTICE-k-692-task-manager4macos.txt",
+      "artifacts": [
+        {
+          "id": "1b95edcadb7a5e4804096291c388599ed287532dbc4b855668a225f6b27ba9b7",
+          "filename": "TaskManager-1.6.1-Universal.dmg",
+          "original_filename": "TaskManager-1.6.1-Universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v1.6.1",
+          "size_bytes": 6599095,
+          "sha256": "1b95edcadb7a5e4804096291c388599ed287532dbc4b855668a225f6b27ba9b7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-k-692-task-manager4macos-v1.6.1/TaskManager-1.6.1-Universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-k-692-task-manager4macos-v1.6.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
