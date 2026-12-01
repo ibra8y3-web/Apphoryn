@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:31:02.874272+00:00",
+  "generated_at": "2026-12-01T08:36:52.721860+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -158345,6 +158345,57 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "anubhavdxt-scrap",
+      "slug": "anubhavdxt-scrap",
+      "artifacts": [],
+      "name": "scrap",
+      "summary": "Free, open-source, keyboard-first scratchpad for macOS",
+      "description": "Free, open-source, keyboard-first scratchpad for macOS",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source, keyboard-first scratchpad for macOS",
+          "description": "Free, open-source, keyboard-first scratchpad for macOS"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Anubhavdxt/scrap/main/Resources/MenuBarIcon.png",
+      "repository_url": "https://github.com/Anubhavdxt/scrap",
+      "github_repo_id": "1423272446",
+      "source_updated_at": "2026-11-26T13:33:51Z",
+      "homepage_url": null,
+      "owner": "Anubhavdxt",
+      "default_branch": "main",
+      "source_commit_sha": "daa143b3d2e9f3cd5479796b1a19def402b913e5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Anubhav\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "homebrew",
+        "macos",
+        "macos-app",
+        "markdown",
+        "menu-bar",
+        "notes",
+        "open-source",
+        "productivity",
+        "scratchpad",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/Anubhavdxt/scrap/releases/tag/v0.4.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "taufiqof-scratchclip",
