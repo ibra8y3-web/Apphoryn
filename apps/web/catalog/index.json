@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T11:00:30.779335+00:00",
+  "generated_at": "2026-12-01T11:01:49.792760+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -45448,6 +45448,80 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "t0dida00-dotfolio",
+      "slug": "t0dida00-dotfolio",
+      "name": "DotFolio",
+      "summary": "Native macOS app that keeps every project's .env variables in one place, with the values locked in your Keychain behind Touch ID.",
+      "description": "Native macOS app that keeps every project's .env variables in one place, with the values locked in your Keychain behind Touch ID.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS app that keeps every project's .env variables in one place, with the values locked in your Keychain behind Touch ID.",
+          "description": "Native macOS app that keeps every project's .env variables in one place, with the values locked in your Keychain behind Touch ID."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/t0dida00/DotFolio/main/DotFolio/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/t0dida00/DotFolio",
+      "github_repo_id": "1464639794",
+      "source_updated_at": "2026-11-21T14:44:40Z",
+      "homepage_url": null,
+      "owner": "t0dida00",
+      "default_branch": "main",
+      "source_commit_sha": "f25eedd8a9bbe57fe00d899cd8cd6c86687d0806",
+      "license_text": "MIT License\n\nCopyright (c) 2026 khoadinh\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "developer-tools",
+        "dotenv",
+        "env",
+        "environment-variables",
+        "keychain",
+        "macos",
+        "macos-app",
+        "secrets-management",
+        "swift",
+        "swiftdata",
+        "swiftui",
+        "touch-id"
+      ],
+      "latest_version": "v2.4.2",
+      "release_url": "https://github.com/t0dida00/DotFolio/releases/tag/v2.4.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-t0dida00-dotfolio-v2.4.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-t0dida00-dotfolio-v2.4.2/THIRD-PARTY-NOTICE-t0dida00-dotfolio.txt",
+      "artifacts": [
+        {
+          "id": "cc9de783712bfd8b5ae122fcb080abf6fb9b48aac82342d62256680938f5c35b",
+          "filename": "Dotfolio-2.4.2.dmg",
+          "original_filename": "Dotfolio-2.4.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.4.2",
+          "size_bytes": 3423053,
+          "sha256": "cc9de783712bfd8b5ae122fcb080abf6fb9b48aac82342d62256680938f5c35b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-t0dida00-dotfolio-v2.4.2/Dotfolio-2.4.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-t0dida00-dotfolio-v2.4.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
