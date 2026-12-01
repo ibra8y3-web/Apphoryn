@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:36:22.797196+00:00",
+  "generated_at": "2026-12-01T07:36:47.318120+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98364,6 +98364,78 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pawelorzech-mactorn-v2.0.1/MacTorn-v2.0.1.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pawelorzech-mactorn-v2.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "orloffas-macyad",
+      "slug": "orloffas-macyad",
+      "name": "macyad",
+      "summary": "A native macOS menu bar app for safe, one-way Yandex Disk sync — powered by rclone. Baseline-aware safety checks, conflict review, no silent overwrites.",
+      "description": "A native macOS menu bar app for safe, one-way Yandex Disk sync — powered by rclone. Baseline-aware safety checks, conflict review, no silent overwrites.",
+      "translations": {
+        "en": {
+          "summary": "A native macOS menu bar app for safe, one-way Yandex Disk sync — powered by rclone. Baseline-aware safety checks, conflict review, no silent overwrites.",
+          "description": "A native macOS menu bar app for safe, one-way Yandex Disk sync — powered by rclone. Baseline-aware safety checks, conflict review, no silent overwrites."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/orloffas/macyad/main/Macyad/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/orloffas/macyad",
+      "github_repo_id": "1258668782",
+      "source_updated_at": "2026-09-03T08:05:00Z",
+      "homepage_url": null,
+      "owner": "orloffas",
+      "default_branch": "main",
+      "source_commit_sha": "eafe57470553ccd9418a43d997b7a68ef5b7ce9a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Andrei Orlov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "appkit",
+        "file-sync",
+        "macos",
+        "macos-app",
+        "menubar",
+        "rclone",
+        "swift",
+        "swiftui",
+        "sync",
+        "yandex-disk"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/orloffas/macyad/releases/tag/v0.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orloffas-macyad-v0.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orloffas-macyad-v0.1.4/THIRD-PARTY-NOTICE-orloffas-macyad.txt",
+      "artifacts": [
+        {
+          "id": "fd70f942c34a13b0b6064fa848fd1fcc413424ee8c3b0a3d0a50bc642bb0c4b3",
+          "filename": "MacYaD-v0.1.4.dmg",
+          "original_filename": "MacYaD-v0.1.4.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.4",
+          "size_bytes": 1609690,
+          "sha256": "fd70f942c34a13b0b6064fa848fd1fcc413424ee8c3b0a3d0a50bc642bb0c4b3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-orloffas-macyad-v0.1.4/MacYaD-v0.1.4.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-orloffas-macyad-v0.1.4"
         }
       ],
       "platforms": [
