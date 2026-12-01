@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:15:44.281802+00:00",
+  "generated_at": "2026-12-01T06:21:37.496350+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -49825,6 +49825,63 @@
         "linux",
         "windows"
       ]
+    },
+    {
+      "id": "abdeen-labs-encore",
+      "slug": "abdeen-labs-encore",
+      "artifacts": [],
+      "name": "encore",
+      "summary": "Local voice AI macOS app for text-to-speech, voice cloning, voice design, voice changing, multi-speaker scripts, and transcription—all running on Apple Silicon. Free, open source, and fully offline.",
+      "description": "Encore is a native macOS application that brings a complete local voice AI studio to Apple Silicon Macs. It offers text-to-speech with multiple models, voice cloning from short recordings, voice design from natural-language descriptions, voice conversion (re-voicing existing audio while preserving timing and delivery), multi-speaker script performance with simple tag-based scripting, and transcription with word-level timestamps. All processing happens on-device; no data leaves the machine except optional model downloads from Hugging Face and update checks. The app includes a library for managing cloned, designed, and imported voices, a history of all generations with full settings, and a model catalog with 16 models covering speech synthesis, transcription, and voice changing. A local HTTP API (OpenAI-compatible and custom endpoints) and an MCP server allow other apps and AI agents on the same Mac to use Encore's capabilities. Built with Swift, SwiftUI, and MLX, it requires macOS 27+ and Xcode 27.2 to build. Distributed under the MIT license, installable via Homebrew or direct download.",
+      "translations": {
+        "en": "Local voice AI macOS app for text-to-speech, voice cloning, voice design, voice changing, multi-speaker scripts, and transcription—all running on Apple Silicon. Free, open source, and fully offline.",
+        "ar": "تطبيق macOS محلي للذكاء الصوتي: تحويل النص إلى كلام، استنساخ الأصوات، تصميم الأصوات، تغيير الصوت، نصوص متعددة المتحدثين، والتفريغ الصوتي—كلها تعمل على معالجات Apple Silicon. مجاني، مفتوح المصدر، ويعمل بالكامل دون اتصال."
+      },
+      "description_translations": {
+        "en": "Encore is a native macOS application that brings a complete local voice AI studio to Apple Silicon Macs. It offers text-to-speech with multiple models, voice cloning from short recordings, voice design from natural-language descriptions, voice conversion (re-voicing existing audio while preserving timing and delivery), multi-speaker script performance with simple tag-based scripting, and transcription with word-level timestamps. All processing happens on-device; no data leaves the machine except optional model downloads from Hugging Face and update checks. The app includes a library for managing cloned, designed, and imported voices, a history of all generations with full settings, and a model catalog with 16 models covering speech synthesis, transcription, and voice changing. A local HTTP API (OpenAI-compatible and custom endpoints) and an MCP server allow other apps and AI agents on the same Mac to use Encore's capabilities. Built with Swift, SwiftUI, and MLX, it requires macOS 27+ and Xcode 27.2 to build. Distributed under the MIT license, installable via Homebrew or direct download.",
+        "ar": "Encore هو تطبيق macOS أصلي يجلب استوديو ذكاء صوتي محليًا كاملًا إلى أجهزة Mac بمعالجات Apple Silicon. يوفر تحويل النص إلى كلام مع نماذج متعددة، استنساخ الصوت من تسجيلات قصيرة، تصميم الصوت من أوصاف بلغة طبيعية، تحويل الصوت (إعادة صياغة صوت موجود مع الحفاظ على التوقيت والأداء)، أداء نصوص متعددة المتحدثين باستخدام وسوم بسيطة، وتفريغ صوتي مع طوابع زمنية على مستوى الكلمات. تتم كل المعالجة على الجهاز؛ لا تغادر أي بيانات الجهاز إلا تنزيلات النماذج الاختيارية من Hugging Face وفحوصات التحديث. يتضمن التطبيق مكتبة لإدارة الأصوات المستنسخة والمصممة والمستوردة، وسجلًا لجميع المخرجات مع إعداداتها الكاملة، وكتالوج نماذج يضم 16 نموذجًا يغطي توليد الكلام، التفريغ، وتغيير الصوت. واجهة HTTP محلية (متوافقة مع OpenAI ونقاط نهاية مخصصة) وخادم MCP تسمح للتطبيقات ووكلاء الذكاء الاصطناعي الآخرين على نفس Mac باستخدام قدرات Encore. مبني بـ Swift و SwiftUI و MLX، يتطلب macOS 27+ و Xcode 27.2 للبناء. موزع تحت رخصة MIT، قابل للتثبيت عبر Homebrew أو التحميل المباشر."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/abdeen-labs/encore/main/Encore/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/abdeen-labs/encore",
+      "github_repo_id": "1466045410",
+      "source_updated_at": "2026-11-21T22:31:47Z",
+      "homepage_url": null,
+      "owner": "abdeen-labs",
+      "default_branch": "main",
+      "source_commit_sha": "263274c481da7108bfced5677756403997c177a2",
+      "license_text": "MIT License\n\nCopyright (c) 2026 The Encore authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone macOS end-user application with a graphical interface (SwiftUI), distributed as a .app bundle and Homebrew cask. Repository provides explicit build instructions using Xcode (Encore.xcodeproj) and documents a supported build path for Apple Silicon Macs running macOS 27+ with Xcode 27.2, including optional Python helper and ffmpeg setup. All criteria for build_recommended=true are met.",
+      "category": "other",
+      "topics": [
+        "apple-silicon",
+        "local-ai",
+        "macos",
+        "macos-app",
+        "mlx",
+        "on-device-ai",
+        "speech-synthesis",
+        "speech-to-text",
+        "swift",
+        "swiftui",
+        "text-to-speech",
+        "transcription",
+        "tts",
+        "voice-cloning",
+        "voice-conversion",
+        "whisper"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "jardol-enigma2-epgscan",
