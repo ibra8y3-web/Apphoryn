@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:49:31.954191+00:00",
+  "generated_at": "2026-12-01T08:50:21.368277+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98989,6 +98989,66 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "naufaldi-mac-fan-ctrl",
+      "slug": "naufaldi-mac-fan-ctrl",
+      "artifacts": [],
+      "name": "mac-fan-ctrl",
+      "summary": "Native macOS fan control and temperature monitoring app. Read sensors, set custom fan speeds, and create thermal profiles via Apple SMC. Built with Tauri v2, Rust, and Svelte 5. Supports Intel and Apple Silicon Macs.",
+      "description": "Native macOS fan control and temperature monitoring app. Read sensors, set custom fan speeds, and create thermal profiles via Apple SMC. Built with Tauri v2, Rust, and Svelte 5. Supports Intel and Apple Silicon Macs.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS fan control and temperature monitoring app. Read sensors, set custom fan speeds, and create thermal profiles via Apple SMC. Built with Tauri v2, Rust, and Svelte 5. Supports Intel and Apple Silicon Macs.",
+          "description": "Native macOS fan control and temperature monitoring app. Read sensors, set custom fan speeds, and create thermal profiles via Apple SMC. Built with Tauri v2, Rust, and Svelte 5. Supports Intel and Apple Silicon Macs."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/naufaldi/mac-fan-ctrl/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/naufaldi/mac-fan-ctrl",
+      "github_repo_id": "1172549894",
+      "source_updated_at": "2026-09-11T00:45:10Z",
+      "homepage_url": "https://github.com/naufaldi/mac-fan-ctrl/releases",
+      "owner": "naufaldi",
+      "default_branch": "main",
+      "source_commit_sha": "31163ebb9d87e6184420617eb75760a97fd3975d",
+      "license_text": "MIT License\n\nCopyright (c) 2025 mac-fan-ctrl contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "system",
+      "topics": [
+        "apple",
+        "apple-silicon",
+        "fan-control",
+        "fans",
+        "intel-mac",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "monitoring",
+        "rust",
+        "sensors",
+        "smc",
+        "svelte",
+        "tauri",
+        "temperature",
+        "thermal",
+        "tray",
+        "typescript",
+        "utility",
+        "vite"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "punshnut-macos-launchy",
