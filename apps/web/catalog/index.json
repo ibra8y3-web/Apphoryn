@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:03:06.410543+00:00",
+  "generated_at": "2026-12-01T08:06:10.477641+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -56004,6 +56004,81 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "stijnus-fettle",
+      "slug": "stijnus-fettle",
+      "name": "fettle",
+      "summary": "Care for your Mac, calmly. Native macOS cleanup, uninstaller, app updates, privacy and live Mac Health — local-first, Swift/SwiftUI.",
+      "description": "Care for your Mac, calmly. Native macOS cleanup, uninstaller, app updates, privacy and live Mac Health — local-first, Swift/SwiftUI.",
+      "translations": {
+        "en": {
+          "summary": "Care for your Mac, calmly. Native macOS cleanup, uninstaller, app updates, privacy and live Mac Health — local-first, Swift/SwiftUI.",
+          "description": "Care for your Mac, calmly. Native macOS cleanup, uninstaller, app updates, privacy and live Mac Health — local-first, Swift/SwiftUI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Stijnus/fettle/main/Fettle/Resources/Assets.xcassets/AppIcon.appiconset/icon_16.png",
+      "repository_url": "https://github.com/Stijnus/fettle",
+      "github_repo_id": "1466776330",
+      "source_updated_at": "2026-11-30T10:31:12Z",
+      "homepage_url": null,
+      "owner": "Stijnus",
+      "default_branch": "main",
+      "source_commit_sha": "5e7fc6d78ee823cd2ffa4eb79a3d748901fa2cba",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Stijnus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "app-updater",
+        "cleanup",
+        "disk-cleanup",
+        "local-first",
+        "mac-health",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "privacy",
+        "swift",
+        "swiftui",
+        "system-monitoring",
+        "uninstaller"
+      ],
+      "latest_version": "v1.4.0",
+      "release_url": "https://github.com/Stijnus/fettle/releases/tag/v1.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stijnus-fettle-v1.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stijnus-fettle-v1.4.0/THIRD-PARTY-NOTICE-stijnus-fettle.txt",
+      "artifacts": [
+        {
+          "id": "54ff5700953ae16ed578327893c2081f5b1aff55ca606bc605e491e51b513fe0",
+          "filename": "Fettle-1.4.0.dmg",
+          "original_filename": "Fettle-1.4.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.0",
+          "size_bytes": 4015934,
+          "sha256": "54ff5700953ae16ed578327893c2081f5b1aff55ca606bc605e491e51b513fe0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-stijnus-fettle-v1.4.0/Fettle-1.4.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-stijnus-fettle-v1.4.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
