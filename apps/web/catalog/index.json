@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:31:38.733503+00:00",
+  "generated_at": "2026-12-01T10:32:09.325158+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -62007,6 +62007,81 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexsergey-fresher-v0.1.0/Fresher_0.1.0_universal.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexsergey-fresher-v0.1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "fratayaydn-fullscreenkeeper",
+      "slug": "fratayaydn-fullscreenkeeper",
+      "name": "fullscreenkeeper",
+      "summary": "Reopens apps in full screen when you quit them in full screen. A tiny background agent for macOS that doesn't poll.",
+      "description": "Reopens apps in full screen when you quit them in full screen. A tiny background agent for macOS that doesn't poll.",
+      "translations": {
+        "en": {
+          "summary": "Reopens apps in full screen when you quit them in full screen. A tiny background agent for macOS that doesn't poll.",
+          "description": "Reopens apps in full screen when you quit them in full screen. A tiny background agent for macOS that doesn't poll."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/fratayaydn/fullscreenkeeper/main/docs/icon.png",
+      "repository_url": "https://github.com/fratayaydn/fullscreenkeeper",
+      "github_repo_id": "1425193349",
+      "source_updated_at": "2026-11-10T21:03:44Z",
+      "homepage_url": "https://fratayaydn.github.io/fullscreenkeeper/",
+      "owner": "fratayaydn",
+      "default_branch": "main",
+      "source_commit_sha": "6f58aef3826e9f2c391e7f3f4baa874185b16dc7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 fratayaydn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "accessibility",
+        "apple-silicon",
+        "full-screen",
+        "fullscreen",
+        "homebrew",
+        "lightweight",
+        "macos",
+        "macos-app",
+        "objective-c",
+        "spaces",
+        "swift",
+        "utility",
+        "window-management"
+      ],
+      "latest_version": "v1.0.5",
+      "release_url": "https://github.com/fratayaydn/fullscreenkeeper/releases/tag/v1.0.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fratayaydn-fullscreenkeeper-v1.0.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fratayaydn-fullscreenkeeper-v1.0.5/THIRD-PARTY-NOTICE-fratayaydn-fullscreenkeeper.txt",
+      "artifacts": [
+        {
+          "id": "6211cbe755c8dbce23dc1ba446bbb41878d5809d9b2a29a89e1952b11c7967a1",
+          "filename": "FullscreenKeeper-1.0.5.dmg",
+          "original_filename": "FullscreenKeeper-1.0.5.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.5",
+          "size_bytes": 2266576,
+          "sha256": "6211cbe755c8dbce23dc1ba446bbb41878d5809d9b2a29a89e1952b11c7967a1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fratayaydn-fullscreenkeeper-v1.0.5/FullscreenKeeper-1.0.5.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fratayaydn-fullscreenkeeper-v1.0.5"
         }
       ],
       "platforms": [
