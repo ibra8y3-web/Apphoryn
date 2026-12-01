@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:35:57.729197+00:00",
+  "generated_at": "2026-12-01T07:36:22.797196+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -84423,6 +84423,98 @@
       "release_url": "https://github.com/tiwut/Kiprim-DC310S-Power-Studio/releases/tag/v1.0.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "moltenship-kiri",
+      "slug": "moltenship-kiri",
+      "name": "kiri",
+      "summary": "Lightweight open-source screenshot tool for macOS and Windows. An alternative to Shottr.",
+      "description": "Lightweight open-source screenshot tool for macOS and Windows. An alternative to Shottr.",
+      "translations": {
+        "en": {
+          "summary": "Lightweight open-source screenshot tool for macOS and Windows. An alternative to Shottr.",
+          "description": "Lightweight open-source screenshot tool for macOS and Windows. An alternative to Shottr."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Moltenship/kiri/main/src/icon.png",
+      "repository_url": "https://github.com/Moltenship/kiri",
+      "github_repo_id": "1445426895",
+      "source_updated_at": "2026-11-28T11:26:16Z",
+      "homepage_url": "https://kiri.molten.sh",
+      "owner": "Moltenship",
+      "default_branch": "main",
+      "source_commit_sha": "05adbf82277b78ff565d65425ffab09b35785625",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Timofey Maximov and Kiri contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "annotation",
+        "macos",
+        "macos-app",
+        "ocr",
+        "open-source",
+        "rust",
+        "screenshot",
+        "screenshot-tool",
+        "scrolling-screenshot",
+        "shottr-alternative",
+        "windows",
+        "windows-app"
+      ],
+      "latest_version": "v0.3.1",
+      "release_url": "https://github.com/Moltenship/kiri/releases/tag/v0.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-moltenship-kiri-v0.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-moltenship-kiri-v0.3.1/THIRD-PARTY-NOTICE-moltenship-kiri.txt",
+      "artifacts": [
+        {
+          "id": "c74ac6ba5b731c8e38f4b6d320a1323f8cff444bdc569a1e05350f82f969b601",
+          "filename": "Kiri-Setup.exe",
+          "original_filename": "Kiri-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.3.1",
+          "size_bytes": 10010839,
+          "sha256": "c74ac6ba5b731c8e38f4b6d320a1323f8cff444bdc569a1e05350f82f969b601",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-moltenship-kiri-v0.3.1/Kiri-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-moltenship-kiri-v0.3.1"
+        },
+        {
+          "id": "0ffaed6b3c4230311e086e67946aad112979629117131bfd9fd31317679e589a",
+          "filename": "Kiri.dmg",
+          "original_filename": "Kiri.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.3.1",
+          "size_bytes": 13208815,
+          "sha256": "0ffaed6b3c4230311e086e67946aad112979629117131bfd9fd31317679e589a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-moltenship-kiri-v0.3.1/Kiri.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-moltenship-kiri-v0.3.1"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ]
     },
     {
       "id": "kauri-off-kiroku",
