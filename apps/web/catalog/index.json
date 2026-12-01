@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:12:25.645726+00:00",
+  "generated_at": "2026-12-01T10:14:01.584333+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -77059,6 +77059,144 @@
           "requested_at": "2026-11-29T08:56:28.734130+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "ralfzhang-ink-city",
+      "slug": "ralfzhang-ink-city",
+      "name": "ink-city",
+      "summary": "Your desktop wallpaper, redrawn every day as the road map of a different city.",
+      "description": "Your desktop wallpaper, redrawn every day as the road map of a different city.",
+      "translations": {
+        "en": {
+          "summary": "Your desktop wallpaper, redrawn every day as the road map of a different city.",
+          "description": "Your desktop wallpaper, redrawn every day as the road map of a different city."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/RalfZhang/ink-city/main/apps/web/src/assets/logo.svg",
+      "repository_url": "https://github.com/RalfZhang/ink-city",
+      "github_repo_id": "1252091292",
+      "source_updated_at": "2026-11-09T09:31:04Z",
+      "homepage_url": "inkcity.ralfz.com",
+      "owner": "RalfZhang",
+      "default_branch": "main",
+      "source_commit_sha": "991791a31bdcf47b83b4bae948183bc2590f0c38",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Ralf Zhang\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "linux",
+        "macos-app",
+        "map",
+        "tools",
+        "wallpaper",
+        "windows-app"
+      ],
+      "latest_version": "v0.16.0",
+      "release_url": "https://github.com/RalfZhang/ink-city/releases/tag/v0.16.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ralfzhang-ink-city-v0.16.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ralfzhang-ink-city-v0.16.0/THIRD-PARTY-NOTICE-ralfzhang-ink-city.txt",
+      "artifacts": [
+        {
+          "id": "f64cc651af149292efbc0a94f729ae394aac6b84f88cddd335cccf00b8f00e30",
+          "filename": "InkCity_amd64.deb",
+          "original_filename": "InkCity_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.16.0",
+          "size_bytes": 61519322,
+          "sha256": "f64cc651af149292efbc0a94f729ae394aac6b84f88cddd335cccf00b8f00e30",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ralfzhang-ink-city-v0.16.0/InkCity_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ralfzhang-ink-city-v0.16.0"
+        },
+        {
+          "id": "c661f68c87599420245e46ea47092f2cec6110781583deccb877a5157029b1b3",
+          "filename": "InkCity_universal.dmg",
+          "original_filename": "InkCity_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.16.0",
+          "size_bytes": 102359622,
+          "sha256": "c661f68c87599420245e46ea47092f2cec6110781583deccb877a5157029b1b3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ralfzhang-ink-city-v0.16.0/InkCity_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ralfzhang-ink-city-v0.16.0"
+        },
+        {
+          "id": "f4554b25115d27acb98f4c88e7bb9f7ba6348c262d617c6cdf64ae2ce67d4928",
+          "filename": "InkCity_x64-setup.exe",
+          "original_filename": "InkCity_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.16.0",
+          "size_bytes": 46410731,
+          "sha256": "f4554b25115d27acb98f4c88e7bb9f7ba6348c262d617c6cdf64ae2ce67d4928",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ralfzhang-ink-city-v0.16.0/InkCity_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ralfzhang-ink-city-v0.16.0"
+        },
+        {
+          "id": "c9e762b9baca1a80dafb48e106e1af4556d393950636b052dee293ab0f880174",
+          "filename": "InkCity_x64.msi",
+          "original_filename": "InkCity_x64.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v0.16.0",
+          "size_bytes": 61505536,
+          "sha256": "c9e762b9baca1a80dafb48e106e1af4556d393950636b052dee293ab0f880174",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ralfzhang-ink-city-v0.16.0/InkCity_x64.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ralfzhang-ink-city-v0.16.0"
+        },
+        {
+          "id": "f64fe6698a14e6af4379fb6da5b03984fdbbaa864a87b18462c9b6d8044cee23",
+          "filename": "InkCity_x86_64.rpm",
+          "original_filename": "InkCity_x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.16.0",
+          "size_bytes": 61516817,
+          "sha256": "f64fe6698a14e6af4379fb6da5b03984fdbbaa864a87b18462c9b6d8044cee23",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ralfzhang-ink-city-v0.16.0/InkCity_x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ralfzhang-ink-city-v0.16.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
