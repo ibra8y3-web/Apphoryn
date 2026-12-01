@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:32:33.059817+00:00",
+  "generated_at": "2026-12-01T06:33:33.853254+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -164141,6 +164141,89 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "zephyr4123-snug",
+      "slug": "zephyr4123-snug",
+      "name": "snug",
+      "summary": "macOS menu bar app that creates virtual displays for remote control software (UU Remote, CrossDesk, AskLink, Sunlogin) to provide native touch gestures, per-device screen layouts, and an App Library on phones, tablets, and computers. Requir",
+      "description": "Snug is a macOS utility that enhances remote desktop sessions by creating dedicated virtual displays tailored to each controlling device — phone, tablet, or computer. It integrates with UU Remote, CrossDesk, AskLink (连连控), and the official Sunlogin (向日葵) port. On mobile devices, Snug maps touch gestures to native scrolling, right-click via long-press, and text selection, while automatically scaling fonts in supported apps (Terminal, VS Code, etc.). Tablets gain a two-pane App Library in landscape. Computer screens match the client resolution exactly, eliminating black bars. Up to four virtual screens can be configured with custom resolutions, orientations, and device profiles from a built-in model library. The App Library lets users launch, switch, and move windows across screens from the remote device. Snug runs as a menu bar app, requires macOS 14+, supports Apple Silicon and Intel, is signed and notarized by Apple, and is released under the MIT license.",
+      "translations": {
+        "en": "macOS menu bar app that creates virtual displays for remote control software (UU Remote, CrossDesk, AskLink, Sunlogin) to provide native touch gestures, per-device screen layouts, and an App Library on phones, tablets, and computers. Requir",
+        "ar": "تطبيق macOS في شريط القوائم ينشئ شاشات افتراضية لبرامج التحكم عن بُعد (UU Remote، CrossDesk، AskLink، Sunlogin) لتوفير إيماءات لمس أصلية، وتخطيطات شاشة لكل جهاز، ومكتبة تطبيقات على الهواتف والأجهزة اللوحية وأجهزة الكمبيوتر. يتطلب macOS 14 أ"
+      },
+      "description_translations": {
+        "en": "Snug is a macOS utility that enhances remote desktop sessions by creating dedicated virtual displays tailored to each controlling device — phone, tablet, or computer. It integrates with UU Remote, CrossDesk, AskLink (连连控), and the official Sunlogin (向日葵) port. On mobile devices, Snug maps touch gestures to native scrolling, right-click via long-press, and text selection, while automatically scaling fonts in supported apps (Terminal, VS Code, etc.). Tablets gain a two-pane App Library in landscape. Computer screens match the client resolution exactly, eliminating black bars. Up to four virtual screens can be configured with custom resolutions, orientations, and device profiles from a built-in model library. The App Library lets users launch, switch, and move windows across screens from the remote device. Snug runs as a menu bar app, requires macOS 14+, supports Apple Silicon and Intel, is signed and notarized by Apple, and is released under the MIT license.",
+        "ar": "Snug أداة لـ macOS تُحسّن جلسات سطح المكتب البعيد عبر إنشاء شاشات افتراضية مخصصة لكل جهاز تحكم — هاتف، جهاز لوحي، أو كمبيوتر. يتكامل مع UU Remote و CrossDesk و AskLink (连连控) ونسخة Sunlogin (向日葵) الرسمية. على الأجهزة المحمولة، يحوّل Snug إيماءات اللمس إلى تمرير أصلي، ونقر يمين بالضغط المطول، وتحديد نص، مع تكبير تلقائي للخط في التطبيقات المدعومة (Terminal، VS Code، إلخ). تكتسب الأجهزة اللوحية مكتبة تطبيقات ثنائية الأجزاء في الوضع الأفقي. تطابق شاشات الكمبيوتر دقة العميل بدقة، مما يزيل الحواف السوداء. يمكن تكوين ما يصل إلى أربع شاشات افتراضية بدقة واتجاه وملفات تعريف أجهزة مخصصة من مكتبة مدمجة للنماذج. تتيح مكتبة التطبيقات تشغيل التطبيقات والتبديل بينها ونقل النوافذ عبر الشاشات من الجهاز البعيد. يعمل Snug كتطبيق في شريط القوائم، يتطلب macOS 14+، يدعم Apple Silicon و Intel، موقع وموثق من Apple، وصادر تحت ترخيص MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/zephyr4123/snug/main/Assets/AppIcon/AppIcon-1024.png",
+      "repository_url": "https://github.com/zephyr4123/snug",
+      "github_repo_id": "1456105425",
+      "source_updated_at": "2026-12-01T05:48:26Z",
+      "homepage_url": null,
+      "owner": "zephyr4123",
+      "default_branch": "main",
+      "source_commit_sha": "8ee369b335ad0a8dfa75d07bc3c5bd059aef8afb",
+      "license_text": "MIT License\n\nCopyright (c) 2026 AoyamaShou\nCopyright (c) 2026 zephyr4123\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone macOS menu-bar application written in Swift/SwiftUI with a clear build path (Xcode project, signed/notarized releases, supports Apple Silicon and Intel, requires macOS 14+). It is an end-user productivity tool that enhances remote desktop sessions by creating virtual displays and remapping touch gestures for supported remote-control clients (UU Remote, CrossDesk, AskLink, Sunlogin). Evi",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "android",
+        "asklink",
+        "crossdesk",
+        "gestures",
+        "ipad",
+        "iphone",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "multi-monitor",
+        "productivity",
+        "remote-control",
+        "remote-desktop",
+        "sunlogin",
+        "swift",
+        "swiftui",
+        "tablet",
+        "uu-remote",
+        "virtual-display",
+        "window-management"
+      ],
+      "latest_version": "v2.11.0",
+      "release_url": "https://github.com/zephyr4123/snug/releases/tag/v2.11.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zephyr4123-snug-v2.11.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zephyr4123-snug-v2.11.0/THIRD-PARTY-NOTICE-zephyr4123-snug.txt",
+      "artifacts": [
+        {
+          "id": "48fcf2d0fe77cba2388d9b213229d061efdc8cf7a54ca7312928487e48ea7e82",
+          "filename": "Snug-2.11.0.dmg",
+          "original_filename": "Snug-2.11.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.11.0",
+          "size_bytes": 4598036,
+          "sha256": "48fcf2d0fe77cba2388d9b213229d061efdc8cf7a54ca7312928487e48ea7e82",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zephyr4123-snug-v2.11.0/Snug-2.11.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zephyr4123-snug-v2.11.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
