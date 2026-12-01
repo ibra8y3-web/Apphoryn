@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:50:03.312777+00:00",
+  "generated_at": "2026-12-01T10:02:35.239726+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -8893,6 +8893,88 @@
       ],
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-higale-anas-agent-v5.2.31",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-higale-anas-agent-v5.2.31/THIRD-PARTY-NOTICE-higale-anas-agent.txt"
+    },
+    {
+      "id": "v0val0x-andonmac",
+      "slug": "v0val0x-andonmac",
+      "name": "AndOnMac",
+      "summary": "Native macOS SwiftUI, Metal & VideoToolbox app for up to 120 FPS Android mirroring — HEVC/H.264 streaming, QR/Hotspot/BT bypass, Continuity, Vision OCR, SQLite FTS5 Recall & built-in MCP server.",
+      "description": "Native macOS SwiftUI, Metal & VideoToolbox app for up to 120 FPS Android mirroring — HEVC/H.264 streaming, QR/Hotspot/BT bypass, Continuity, Vision OCR, SQLite FTS5 Recall & built-in MCP server.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS SwiftUI, Metal & VideoToolbox app for up to 120 FPS Android mirroring — HEVC/H.264 streaming, QR/Hotspot/BT bypass, Continuity, Vision OCR, SQLite FTS5 Recall & built-in MCP server.",
+          "description": "Native macOS SwiftUI, Metal & VideoToolbox app for up to 120 FPS Android mirroring — HEVC/H.264 streaming, QR/Hotspot/BT bypass, Continuity, Vision OCR, SQLite FTS5 Recall & built-in MCP server."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/80632008?v=4",
+      "repository_url": "https://github.com/V0val0x/AndOnMac",
+      "github_repo_id": "1455933319",
+      "source_updated_at": "2026-11-21T13:24:05Z",
+      "homepage_url": null,
+      "owner": "V0val0x",
+      "default_branch": "main",
+      "source_commit_sha": "d18bacb06ad6e8109c7ede591cbb9eda5e78aa2c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Kirill Zaitsev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "adb",
+        "ai-agents",
+        "android",
+        "apple-vision",
+        "hevc",
+        "macos",
+        "macos-app",
+        "mcp",
+        "mcp-server",
+        "metal",
+        "ocr",
+        "open-source",
+        "promotion",
+        "scrcpy",
+        "screen-memory",
+        "screen-mirroring",
+        "sqlite-fts5",
+        "swift",
+        "swiftui",
+        "videotoolbox"
+      ],
+      "latest_version": "v2.5.1",
+      "release_url": "https://github.com/V0val0x/AndOnMac/releases/tag/v2.5.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-v0val0x-andonmac-v2.5.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-v0val0x-andonmac-v2.5.1/THIRD-PARTY-NOTICE-v0val0x-andonmac.txt",
+      "artifacts": [
+        {
+          "id": "0364ca0290c79aa41247fbeb4ce473e00c838359caccdb0c01cfc652c3b5b204",
+          "filename": "AndOnMac.dmg",
+          "original_filename": "AndOnMac.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.5.1",
+          "size_bytes": 15157945,
+          "sha256": "0364ca0290c79aa41247fbeb4ce473e00c838359caccdb0c01cfc652c3b5b204",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-v0val0x-andonmac-v2.5.1/AndOnMac.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-v0val0x-andonmac-v2.5.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "home-assistant-android",
