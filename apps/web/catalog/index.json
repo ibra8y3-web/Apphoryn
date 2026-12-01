@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:01:20.063179+00:00",
+  "generated_at": "2026-12-01T06:02:50.324635+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -112624,6 +112624,89 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "alpozaydin-neatly",
+      "slug": "alpozaydin-neatly",
+      "name": "neatly",
+      "summary": "AI-powered file renamer for macOS that automatically gives clear names to downloads, screenshots, and photos using on-device Apple Intelligence. Private, free, and open source. Requires macOS 26+ and Apple silicon. Menu-bar app with Finder ",
+      "description": "neatly is a macOS menu-bar application that uses Apple Intelligence on-device to automatically rename files with clear, descriptive names. It handles downloads, screenshots, and photos, suggesting both a new name and an appropriate destination folder. The app integrates with Finder (right-click → Rename with neatly) and can batch-rename entire folders (Desktop, Downloads, or any folder) with a preview of every change. All renaming history is kept with one-click revert, and \"Always do this\" turns a choice into a persistent rule. Naming style is customizable: natural language, short or long, dashes or spaces, date formats, light/dark mode. Privacy is central: everything runs locally on the Mac; no account, no tracking, no cloud AI. Only three optional online requests exist: update checks (GitHub), arXiv paper title lookups, and GPS-to-place-name via Apple Maps — each can be disabled. The app requires a Mac with Apple silicon running macOS 26 or later; Apple Intelligence must be enabled for best results. It is signed and notarized by Apple, free, and open source under the MIT license. Installation options include a DMG download, Homebrew (brew install alpozaydin/tap/neatly), or a curl",
+      "translations": {
+        "en": "AI-powered file renamer for macOS that automatically gives clear names to downloads, screenshots, and photos using on-device Apple Intelligence. Private, free, and open source.",
+        "ar": "أداة مدعومة بالذكاء الاصطناعي لإعادة تسمية الملفات على macOS، تمنح أسماء واضحة للتحميلات ولقطات الشاشة والصور تلقائيًا باستخدام Apple Intelligence على الجهاز. خاصة، مجانية، ومفتوحة المصدر."
+      },
+      "description_translations": {
+        "en": "neatly is a macOS menu-bar application that uses Apple Intelligence on-device to automatically rename files with clear, descriptive names. It handles downloads, screenshots, and photos, suggesting both a new name and an appropriate destination folder. The app integrates with Finder (right-click → Rename with neatly) and can batch-rename entire folders (Desktop, Downloads, or any folder) with a preview of every change. All renaming history is kept with one-click revert, and \"Always do this\" turns a choice into a persistent rule. Naming style is customizable: natural language, short or long, dashes or spaces, date formats, light/dark mode. Privacy is central: everything runs locally on the Mac; no account, no tracking, no cloud AI. Only three optional online requests exist: update checks (GitHub), arXiv paper title lookups, and GPS-to-place-name via Apple Maps — each can be disabled. The app requires a Mac with Apple silicon running macOS 26 or later; Apple Intelligence must be enabled for best results. It is signed and notarized by Apple, free, and open source under the MIT license. Installation options include a DMG download, Homebrew (brew install alpozaydin/tap/neatly), or a curl",
+        "ar": "neatly هو تطبيق macOS في شريط القوائم يستخدم Apple Intelligence على الجهاز لإعادة تسمية الملفات تلقائيًا بأسماء واضحة ووصفية. يتعامل مع التحميلات ولقطات الشاشة والصور، مقترحًا اسمًا جديدًا ومجلد وجهة مناسبًا. يتكامل التطبيق مع Finder (النقر الأيمن → إعادة التسمية بـ neatly) ويمكنه إعادة تسمية مجلدات كاملة (سطح المكتب، التحميلات، أو أي مجلد) مع معاينة لكل تغيير. يُحتفظ بسجل إعادة التسمية مع إمكانية التراجع بنقرة واحدة، وتحول خيار \"Always do this\" الاختيار إلى قاعدة دائمة. نمط التسمية قابل للتخصيص: لغة طبيعية، أسماء قصيرة أو طويلة، شرطات أو مسافات، تنسيقات التاريخ، الوضع الفاتح/الداكن. الخصوصية محورية: كل شيء يعمل محليًا على جهاز Mac؛ لا حسابات، لا تتبع، لا ذكاء اصطناعي سحابي. توجد ثلاثة طلبات اختيارية عبر الإنترنت فقط: فحص التحديثات (GitHub)، البحث عن عناوين أوراق arXiv، وتحويل إحداثيات GPS إلى أسماء أماكن عبر خرائط Apple — ويمكن تعطيل كل منها. يتطلب التطبيق جهاز Mac بشرائح Apple يعمل بنظام macOS 26 أو أحدث؛ يجب تفعيل Apple Intelligence للحصول على أفضل النتائج. التطبيق موقع وموثق من Apple، مجاني، ومفتوح المصدر تحت رخصة MIT. خيارات التثبيت تشمل تحميل DMG، Homebrew (brew install alpozaydin/tap/neatly)، أو سكريبت curl. المشروع مبني بـ Swift و SwiftUI؛ توثيق التطوير (docs/DEVELOPMENT.md"
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/alpozaydin/neatly/main/docs/assets/icon.png",
+      "repository_url": "https://github.com/alpozaydin/neatly",
+      "github_repo_id": "1453030535",
+      "source_updated_at": "2026-11-30T13:50:43Z",
+      "homepage_url": "https://alpozaydin.github.io/neatly/",
+      "owner": "alpozaydin",
+      "default_branch": "main",
+      "source_commit_sha": "e8d37b97ac000e04a3f7aeb941aa9c50c59c702a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Alp Ozaydin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "neatly is a standalone end-user macOS application (menu-bar app) with a clear user-facing purpose: automatic file renaming using on-device AI. It provides installation artifacts (DMG, Homebrew formula, install script) and is signed/notarized by Apple. The repository includes development documentation (docs/DEVELOPMENT.md) describing how to build from source, run tests, and create releases, confirm",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "ai",
+        "apple-intelligence",
+        "automation",
+        "downloads",
+        "file-organizer",
+        "file-renamer",
+        "local-ai",
+        "mac",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "on-device-ai",
+        "open-source",
+        "privacy",
+        "productivity",
+        "rename-files",
+        "screenshot",
+        "screenshots",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.7.0",
+      "release_url": "https://github.com/alpozaydin/neatly/releases/tag/v0.7.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alpozaydin-neatly-v0.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alpozaydin-neatly-v0.7.0/THIRD-PARTY-NOTICE-alpozaydin-neatly.txt",
+      "artifacts": [
+        {
+          "id": "73cde78fc3a85f0303bbdbe8829d150ecb30573c45afa962336ff1bd8f1eb24b",
+          "filename": "neatly.dmg",
+          "original_filename": "neatly.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 1979018,
+          "sha256": "73cde78fc3a85f0303bbdbe8829d150ecb30573c45afa962336ff1bd8f1eb24b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alpozaydin-neatly-v0.7.0/neatly.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alpozaydin-neatly-v0.7.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
