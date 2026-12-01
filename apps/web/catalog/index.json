@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:34:19.764642+00:00",
+  "generated_at": "2026-12-01T05:40:55.756659+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -19662,6 +19662,147 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "beaver-notes-beaver-notes",
+      "slug": "beaver-notes-beaver-notes",
+      "name": "Beaver-Notes",
+      "summary": "Beaver Notes is an open-source, local-first workspace for notes, projects, and meetings with rich editing, encryption, and cross-platform support.",
+      "description": "Beaver Notes brings documents, notes, and knowledge together in one workspace. It includes a rich editor for structured documents, tables, drawings, code, math, and rich content; Markdown support; folders, labels, linked notes and backlinks; application-level encryption; encrypted Beaver Sync cloud synchronization with real-time collaboration and shared workspaces; and import/export for moving notes between apps. It is local-first and open source, with the workspace stored on your device and encryption protecting synchronized data. You can use your own storage or Beaver Sync, and no account is needed for the local application. The project also mentions future databases, plugins, integrations, and privacy-conscious AI.",
+      "translations": {
+        "en": "Beaver Notes is an open-source, local-first workspace for notes, projects, and meetings with rich editing, encryption, and cross-platform support.",
+        "ar": "ملاحظات بيفر هو مساحة عمل مفتوحة المصدر ومحلية أولًا للملاحظات والمشاريع والاجتماعات، مع تحرير منسق وتشفير ودعم متعدد المنصات."
+      },
+      "description_translations": {
+        "en": "Beaver Notes brings documents, notes, and knowledge together in one workspace. It includes a rich editor for structured documents, tables, drawings, code, math, and rich content; Markdown support; folders, labels, linked notes and backlinks; application-level encryption; encrypted Beaver Sync cloud synchronization with real-time collaboration and shared workspaces; and import/export for moving notes between apps. It is local-first and open source, with the workspace stored on your device and encryption protecting synchronized data. You can use your own storage or Beaver Sync, and no account is needed for the local application. The project also mentions future databases, plugins, integrations, and privacy-conscious AI.",
+        "ar": "تجمع ملاحظات بيفر المستندات والملاحظات والمعرفة في مساحة عمل واحدة. تتضمن محرر نصوص منسقًا للمستندات المنظمة والجداول والرسومات والشيفرة والرياضيات والمحتوى الغني، ودعم Markdown، ومجلدات وعلامات وملاحظات مترابطة وروابط خلفية، وتشفيرًا على مستوى التطبيق، ومزامنة Beaver Sync السحابية المشفرة مع تعاون فوري ومساحات عمل مشتركة، واستيرادًا وتصديرًا لنقل الملاحظات بين التطبيقات. وهي محلية أولًا ومفتوحة المصدر، مع تخزين مساحة العمل على جهازك وحماية البيانات المتزامنة بالتشفير. يمكنك استخدام التخزين الخاص بك أو Beaver Sync، ولا يلزم حساب للبدء باستخدام التطبيق المحلي. ويذكر المشروع مستقبلًا قواعد بيانات وملحقات وتكاملات وذكاء اصطناعيًا يراعي الخصوصية."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Beaver-Notes/Beaver-Notes",
+      "github_repo_id": "665999824",
+      "source_updated_at": "2026-12-01T00:39:01Z",
+      "homepage_url": "https://www.beavernotes.com",
+      "owner": "Beaver-Notes",
+      "default_branch": "main",
+      "source_commit_sha": "b5d0ffe7dbd49ca46a31df923762808a1e4ecb60",
+      "license_text": "MIT License\n\nCopyright (c) 2023 Daniele Rolli\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "The README describes Beaver Notes as a standalone cross-platform end-user note-taking application. No explicit source build path or build instructions are provided in the supplied evidence, so automatic source-build is not recommended.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "beaver-notes",
+        "linux-app",
+        "macos-app",
+        "note-taking-app",
+        "notes",
+        "open-source",
+        "privacy",
+        "windows-app"
+      ],
+      "latest_version": "v5.0.0",
+      "release_url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/tag/v5.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-beaver-notes-beaver-notes-v5.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-beaver-notes-beaver-notes-v5.0.0/THIRD-PARTY-NOTICE-beaver-notes-beaver-notes.txt",
+      "artifacts": [
+        {
+          "id": "76de775b7e4b6417b78119253826c51d98a5a9ae9eaf14ea44b0e4e8d17d2990",
+          "filename": "Beaver-Notes-5.0.0-aarch64.AppImage",
+          "original_filename": "Beaver-Notes-5.0.0-aarch64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "arm64",
+          "version": "v5.0.0",
+          "size_bytes": 83683848,
+          "sha256": "76de775b7e4b6417b78119253826c51d98a5a9ae9eaf14ea44b0e4e8d17d2990",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-beaver-notes-beaver-notes-v5.0.0/Beaver-Notes-5.0.0-aarch64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-beaver-notes-beaver-notes-v5.0.0"
+        },
+        {
+          "id": "d55f3e578aca4527b7e62c1130cd095add893da201de254f4d687d41312a4694",
+          "filename": "Beaver-Notes-5.0.0-x86_64.AppImage",
+          "original_filename": "Beaver-Notes-5.0.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v5.0.0",
+          "size_bytes": 85834232,
+          "sha256": "d55f3e578aca4527b7e62c1130cd095add893da201de254f4d687d41312a4694",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-beaver-notes-beaver-notes-v5.0.0/Beaver-Notes-5.0.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-beaver-notes-beaver-notes-v5.0.0"
+        },
+        {
+          "id": "0d2997324ef72d000ede8b54e7c889a815ac2545c434d67f21f77276cae01c21",
+          "filename": "Beaver.Notes_5.0.0_arm64-setup.exe",
+          "original_filename": "Beaver.Notes_5.0.0_arm64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v5.0.0",
+          "size_bytes": 10963992,
+          "sha256": "0d2997324ef72d000ede8b54e7c889a815ac2545c434d67f21f77276cae01c21",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-beaver-notes-beaver-notes-v5.0.0/Beaver.Notes_5.0.0_arm64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-beaver-notes-beaver-notes-v5.0.0"
+        },
+        {
+          "id": "eb467931d8873d19b949e85dddb81fcf58f628273fe85caf796dcd91eca37194",
+          "filename": "Beaver.Notes_5.0.0_universal.dmg",
+          "original_filename": "Beaver.Notes_5.0.0_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v5.0.0",
+          "size_bytes": 24784061,
+          "sha256": "eb467931d8873d19b949e85dddb81fcf58f628273fe85caf796dcd91eca37194",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-beaver-notes-beaver-notes-v5.0.0/Beaver.Notes_5.0.0_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-beaver-notes-beaver-notes-v5.0.0"
+        },
+        {
+          "id": "f190879dc70dca844b19d94b51f9876fb9b093eb437c799486573903ab6678a2",
+          "filename": "Beaver.Notes_5.0.0_x64-setup.exe",
+          "original_filename": "Beaver.Notes_5.0.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v5.0.0",
+          "size_bytes": 11382456,
+          "sha256": "f190879dc70dca844b19d94b51f9876fb9b093eb437c799486573903ab6678a2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-beaver-notes-beaver-notes-v5.0.0/Beaver.Notes_5.0.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-beaver-notes-beaver-notes-v5.0.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
