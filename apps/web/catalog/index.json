@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:35:10.340314+00:00",
+  "generated_at": "2026-12-01T07:35:33.358591+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -142374,6 +142374,77 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rycbstudio-pml-2-v26.6.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rycbstudio-pml-2-v26.6.0/THIRD-PARTY-NOTICE-rycbstudio-pml-2.txt"
+    },
+    {
+      "id": "interaktor-pocket-game-maker-macos",
+      "slug": "interaktor-pocket-game-maker-macos",
+      "name": "Pocket-Game-Maker-macOS",
+      "summary": "Pocket Game Maker (PGM) 的 macOS 原生重写版：PSP 文字游戏引擎 + PGM Studio 编辑器",
+      "description": "Pocket Game Maker (PGM) 的 macOS 原生重写版：PSP 文字游戏引擎 + PGM Studio 编辑器",
+      "translations": {
+        "en": {
+          "summary": "Pocket Game Maker (PGM) 的 macOS 原生重写版：PSP 文字游戏引擎 + PGM Studio 编辑器",
+          "description": "Pocket Game Maker (PGM) 的 macOS 原生重写版：PSP 文字游戏引擎 + PGM Studio 编辑器"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/122592239?v=4",
+      "repository_url": "https://github.com/interaktor/Pocket-Game-Maker-macOS",
+      "github_repo_id": "1469919206",
+      "source_updated_at": "2026-11-24T09:19:41Z",
+      "homepage_url": null,
+      "owner": "interaktor",
+      "default_branch": "main",
+      "source_commit_sha": "500865e8a45e35645fbdc4eab081ba883b97df49",
+      "license_text": "MIT License\n\nCopyright (c) 2026 PGM for Mac contributors\nCopyright (c) 白枫 / 掌机开发者之家  (Pocket Game Maker)\nCopyright (c) 2012 Kun Wang <ifreedom.cn@gmail.com>  (libnge2)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "apple-silicon",
+        "engine",
+        "galgame",
+        "lua",
+        "macos-app",
+        "pocket-game-maker",
+        "psp",
+        "psp-homebrew",
+        "text-adventure"
+      ],
+      "latest_version": "v2.3.0",
+      "release_url": "https://github.com/interaktor/Pocket-Game-Maker-macOS/releases/tag/v2.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-interaktor-pocket-game-maker-macos-v2.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-interaktor-pocket-game-maker-macos-v2.3.0/THIRD-PARTY-NOTICE-interaktor-pocket-game-maker-macos.txt",
+      "artifacts": [
+        {
+          "id": "5aa6c88c1c7bfc009bff0b2e0eaef0345af229d8d1acdd200428d065f5745756",
+          "filename": "PGM-Studio.dmg",
+          "original_filename": "PGM-Studio.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.3.0",
+          "size_bytes": 10593313,
+          "sha256": "5aa6c88c1c7bfc009bff0b2e0eaef0345af229d8d1acdd200428d065f5745756",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-interaktor-pocket-game-maker-macos-v2.3.0/PGM-Studio.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-interaktor-pocket-game-maker-macos-v2.3.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "orewatokyo-pocket-theater",
