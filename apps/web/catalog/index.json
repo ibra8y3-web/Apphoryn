@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:33:33.853254+00:00",
+  "generated_at": "2026-12-01T06:33:57.909422+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -16638,6 +16638,77 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "notochen-auleum",
+      "slug": "notochen-auleum",
+      "name": "Auleum",
+      "summary": "Auleum（幕帘）：对物理世界生效、对采集通道透明的 macOS 可见性开关",
+      "description": "Auleum（幕帘）：对物理世界生效、对采集通道透明的 macOS 可见性开关",
+      "translations": {
+        "en": {
+          "summary": "Auleum（幕帘）：对物理世界生效、对采集通道透明的 macOS 可见性开关",
+          "description": "Auleum（幕帘）：对物理世界生效、对采集通道透明的 macOS 可见性开关"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/NotoChen/Auleum/main/Resources/MenuBarIcon.png",
+      "repository_url": "https://github.com/NotoChen/Auleum",
+      "github_repo_id": "1468227672",
+      "source_updated_at": "2026-11-25T09:01:58Z",
+      "homepage_url": null,
+      "owner": "NotoChen",
+      "default_branch": "main",
+      "source_commit_sha": "1d92dfe547557c9ed0abe6e3b7f5681d4c58d13f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Auleum contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "ai-agents",
+        "auleum",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "privacy",
+        "screen-capture",
+        "swift",
+        "touch-id"
+      ],
+      "latest_version": "v0.0.1",
+      "release_url": "https://github.com/NotoChen/Auleum/releases/tag/v0.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-notochen-auleum-v0.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-notochen-auleum-v0.0.1/THIRD-PARTY-NOTICE-notochen-auleum.txt",
+      "artifacts": [
+        {
+          "id": "be8dd54a9d04f1d2355d71a64507092a774928468a4df15c9cf210f76124d94e",
+          "filename": "Auleum-0.0.1.dmg",
+          "original_filename": "Auleum-0.0.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.0.1",
+          "size_bytes": 3886080,
+          "sha256": "be8dd54a9d04f1d2355d71a64507092a774928468a4df15c9cf210f76124d94e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-notochen-auleum-v0.0.1/Auleum-0.0.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-notochen-auleum-v0.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
