@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:30:46.081283+00:00",
+  "generated_at": "2026-12-01T09:31:22.312516+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -184087,6 +184087,79 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "abulkosim-tonearm",
+      "slug": "abulkosim-tonearm",
+      "name": "tonearm",
+      "summary": "Spotify mini player for the Mac menu bar, with Liner Notes: your listening history for any week, month or year, kept on your Mac. AppleScript only, no login.",
+      "description": "Spotify mini player for the Mac menu bar, with Liner Notes: your listening history for any week, month or year, kept on your Mac. AppleScript only, no login.",
+      "translations": {
+        "en": {
+          "summary": "Spotify mini player for the Mac menu bar, with Liner Notes: your listening history for any week, month or year, kept on your Mac. AppleScript only, no login.",
+          "description": "Spotify mini player for the Mac menu bar, with Liner Notes: your listening history for any week, month or year, kept on your Mac. AppleScript only, no login."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Abulkosim/tonearm/main/design/icon-1024.png",
+      "repository_url": "https://github.com/Abulkosim/tonearm",
+      "github_repo_id": "1453093552",
+      "source_updated_at": "2026-11-22T16:02:01Z",
+      "homepage_url": "https://abulkosim.github.io/tonearm/",
+      "owner": "Abulkosim",
+      "default_branch": "main",
+      "source_commit_sha": "48d78756d33e84f516e99f84beecca7d507e6976",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Abulkosim\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "applescript",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "mini-player",
+        "music",
+        "now-playing",
+        "spotify",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/Abulkosim/tonearm/releases/tag/v0.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abulkosim-tonearm-v0.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abulkosim-tonearm-v0.4.1/THIRD-PARTY-NOTICE-abulkosim-tonearm.txt",
+      "artifacts": [
+        {
+          "id": "244724f357eea292cbc97697896f18cb348883cb3756da0b899a13770db29312",
+          "filename": "Tonearm-0.4.1.dmg",
+          "original_filename": "Tonearm-0.4.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.4.1",
+          "size_bytes": 5330110,
+          "sha256": "244724f357eea292cbc97697896f18cb348883cb3756da0b899a13770db29312",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-abulkosim-tonearm-v0.4.1/Tonearm-0.4.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-abulkosim-tonearm-v0.4.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
