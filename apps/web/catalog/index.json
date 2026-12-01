@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:03:46.956369+00:00",
+  "generated_at": "2026-12-01T07:04:13.508704+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -156604,6 +156604,88 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "cykedev-seamerge",
+      "slug": "cykedev-seamerge",
+      "name": "seamerge",
+      "summary": "Free, native three-way merge and diff tool for macOS. Resolve Git merge conflicts side by side; works with git mergetool, git difftool and Git-Tower.",
+      "description": "Free, native three-way merge and diff tool for macOS. Resolve Git merge conflicts side by side; works with git mergetool, git difftool and Git-Tower.",
+      "translations": {
+        "en": {
+          "summary": "Free, native three-way merge and diff tool for macOS. Resolve Git merge conflicts side by side; works with git mergetool, git difftool and Git-Tower.",
+          "description": "Free, native three-way merge and diff tool for macOS. Resolve Git merge conflicts side by side; works with git mergetool, git difftool and Git-Tower."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/6008973?v=4",
+      "repository_url": "https://github.com/cykedev/seamerge",
+      "github_repo_id": "1457723131",
+      "source_updated_at": "2026-11-26T10:55:42Z",
+      "homepage_url": "https://www.seamerge.app",
+      "owner": "cykedev",
+      "default_branch": "main",
+      "source_commit_sha": "d639f1484a9bfd7bce23c6675293a8eb5595c364",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Christian Eiden\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "appkit",
+        "conflict-resolution",
+        "developer-tools",
+        "diff",
+        "diff-tool",
+        "diff-viewer",
+        "difftool",
+        "git",
+        "git-difftool",
+        "git-mergetool",
+        "git-tower",
+        "macos",
+        "macos-app",
+        "merge",
+        "merge-conflicts",
+        "merge-tool",
+        "mergetool",
+        "open-source",
+        "swift",
+        "three-way-merge"
+      ],
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/cykedev/seamerge/releases/tag/v0.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cykedev-seamerge-v0.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cykedev-seamerge-v0.10.0/THIRD-PARTY-NOTICE-cykedev-seamerge.txt",
+      "artifacts": [
+        {
+          "id": "019a271726f763f1e896ef25314d557ae9e5f7d6d6230c1971cde910cf26ac7e",
+          "filename": "Seamerge-0.10.0.dmg",
+          "original_filename": "Seamerge-0.10.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.10.0",
+          "size_bytes": 10706645,
+          "sha256": "019a271726f763f1e896ef25314d557ae9e5f7d6d6230c1971cde910cf26ac7e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cykedev-seamerge-v0.10.0/Seamerge-0.10.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cykedev-seamerge-v0.10.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
