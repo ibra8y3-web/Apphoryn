@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:24:01.298269+00:00",
+  "generated_at": "2026-12-01T06:24:41.024475+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -148828,6 +148828,67 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "krutikjain-relaycat",
+      "slug": "krutikjain-relaycat",
+      "artifacts": [],
+      "name": "relaycat",
+      "summary": "Relaycat is a free, open-source macOS menu bar app for running multiple Claude Desktop profiles, switching in one click, tracking session and weekly limits, and syncing the newest chats.",
+      "description": "Relaycat is a native Swift macOS 14+ menu bar application (Apple silicon and Intel) for people who use multiple Claude accounts. It lets you create, rename, recolor, and delete Claude for Mac profiles, each with its own app in Applications, and switch between them in one click. The menu bar shows each account’s 5-hour session and weekly usage limits with reset times, and marks the account with the most usage remaining. On a switch, Relaycat closes the current Claude, backs up the target profile’s chat list, copies the newest version of every chat (including notes and working folders), then opens the target profile. It also provides one-click restore and sends deleted items to the Trash. Live limits can be read from Anthropic when permitted; otherwise recorded limits are used. The project is MIT-licensed, has no third-party dependencies, and is independent of Anthropic. Build from source with Xcode Command Line Tools: git clone the repository, then run ./build.sh --install. Prebuilt releases are available, though not yet notarized.",
+      "translations": {
+        "en": "Relaycat is a free, open-source macOS menu bar app for running multiple Claude Desktop profiles, switching in one click, tracking session and weekly limits, and syncing the newest chats.",
+        "ar": "Relaycat تطبيق مجاني ومفتوح المصدر لشريط القوائم في macOS يتيح تشغيل ملفات تعريف متعددة لـ Claude Desktop، والتبديل بنقرة واحدة، وتتبع حدود الجلسة والأسبوع، ومزامنة أحدث المحادثات."
+      },
+      "description_translations": {
+        "en": "Relaycat is a native Swift macOS 14+ menu bar application (Apple silicon and Intel) for people who use multiple Claude accounts. It lets you create, rename, recolor, and delete Claude for Mac profiles, each with its own app in Applications, and switch between them in one click. The menu bar shows each account’s 5-hour session and weekly usage limits with reset times, and marks the account with the most usage remaining. On a switch, Relaycat closes the current Claude, backs up the target profile’s chat list, copies the newest version of every chat (including notes and working folders), then opens the target profile. It also provides one-click restore and sends deleted items to the Trash. Live limits can be read from Anthropic when permitted; otherwise recorded limits are used. The project is MIT-licensed, has no third-party dependencies, and is independent of Anthropic. Build from source with Xcode Command Line Tools: git clone the repository, then run ./build.sh --install. Prebuilt releases are available, though not yet notarized.",
+        "ar": "Relaycat تطبيق أصلي مكتوب بلغة Swift لنظام macOS 14 أو أحدث (يعمل على Apple silicon وIntel) ومخصص للأشخاص الذين يستخدمون حسابات Claude متعددة. يتيح إنشاء ملفات تعريف Claude for Mac وتسميتها وتغيير ألوانها وحذفها، ويحصل كل ملف على تطبيق خاص به داخل مجلد Applications، مع إمكانية التبديل بينها بنقرة واحدة. يعرض شريط القوائم حدود الجلسة (5 ساعات) وحدود الاستخدام الأسبوعية لكل حساب مع أوقات إعادة التعيين، ويشير إلى الحساب الذي لديه أكبر قدر متبقٍ. عند التبديل، يغلق Relaycat Claude الحالي، وينشئ نسخة احتياطية من قائمة المحادثات في ملف التعريف الوجهة، ثم ينسخ أحدث نسخة من كل محادثة (بما في ذلك الملاحظات ومجلدات العمل)، ويفتح ملف التعريف الوجهة. كما يوفر استعادة بنقرة واحدة، وينقل العناصر المحذوفة إلى سلة المحذوفات. يمكن قراءة الحدود المباشرة من Anthropic عند السماح بذلك، وإلا تُستخدم الحدود المسجلة. المشروع مرخص بموجب MIT، ولا يعتمد على مكتبات خارجية، وهو مستقل عن Anthropic. يمكن البناء من المصدر باستخدام أدوات سطر أوامر Xcode: استنساخ المستودع ثم تشغيل ./build.sh --install. تتوفر إصدارات جاهزة، لكنها غير موثقة من Apple."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/krutikJain/relaycat/main/docs/images/icon.png",
+      "repository_url": "https://github.com/krutikJain/relaycat",
+      "github_repo_id": "1451235711",
+      "source_updated_at": "2026-11-28T16:39:52Z",
+      "homepage_url": null,
+      "owner": "krutikJain",
+      "default_branch": "main",
+      "source_commit_sha": "6b3081b3502da26dbef2be362da62750b97f68ac",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Relaycat contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Relaycat is a standalone macOS menu bar application for end users, with a documented source build path using Xcode Command Line Tools and ./build.sh --install, plus release builds; therefore project_kind is application and build_recommended is true.",
+      "category": "productivity",
+      "topics": [
+        "account-switcher",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-desktop",
+        "claude-usage",
+        "mac",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "multi-account",
+        "multiple-accounts",
+        "productivity",
+        "profile-manager",
+        "swift",
+        "swiftui",
+        "usage-limits"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/krutikJain/relaycat/releases/tag/v1.2.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "ismael6499-remote-pocket",
