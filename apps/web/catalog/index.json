@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:23:24.822138+00:00",
+  "generated_at": "2026-12-01T10:23:59.893970+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11678,6 +11678,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "borasarang-apexkey",
+      "slug": "borasarang-apexkey",
+      "name": "ApexKey",
+      "summary": "A global-hotkey macOS menu bar launcher — trigger any app's menu command with a shortcut.",
+      "description": "A global-hotkey macOS menu bar launcher — trigger any app's menu command with a shortcut.",
+      "translations": {
+        "en": {
+          "summary": "A global-hotkey macOS menu bar launcher — trigger any app's menu command with a shortcut.",
+          "description": "A global-hotkey macOS menu bar launcher — trigger any app's menu command with a shortcut."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/BoraSarang/ApexKey/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-Dark-16.png",
+      "repository_url": "https://github.com/BoraSarang/ApexKey",
+      "github_repo_id": "1357129550",
+      "source_updated_at": "2026-11-09T12:13:54Z",
+      "homepage_url": "https://borasarang.github.io/ApexKey/",
+      "owner": "BoraSarang",
+      "default_branch": "main",
+      "source_commit_sha": "7b2dd7f75631c1b00f23ee025284d59a3ffe7c5e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 BoraSarang\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "appkit",
+        "automation",
+        "clipboard-history",
+        "command-palette",
+        "global-hotkeys",
+        "hotkey",
+        "keyboard-shortcuts",
+        "launcher",
+        "macos",
+        "macos-app",
+        "macos-menubar",
+        "menu-bar",
+        "menu-shortcuts",
+        "productivity",
+        "shortcut-manager",
+        "shortcuts",
+        "swift",
+        "swiftui",
+        "workflow",
+        "workflow-automation"
+      ],
+      "latest_version": "v1.9.0",
+      "release_url": "https://github.com/BoraSarang/ApexKey/releases/tag/v1.9.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-borasarang-apexkey-v1.9.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-borasarang-apexkey-v1.9.0/THIRD-PARTY-NOTICE-borasarang-apexkey.txt",
+      "artifacts": [
+        {
+          "id": "5e9777af559c007c5beee3f6e411699df42f53b773afe3b0575eb03878cd97f9",
+          "filename": "ApexKey-1.9.0-macOS.dmg",
+          "original_filename": "ApexKey-1.9.0-macOS.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.9.0",
+          "size_bytes": 7056658,
+          "sha256": "5e9777af559c007c5beee3f6e411699df42f53b773afe3b0575eb03878cd97f9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-borasarang-apexkey-v1.9.0/ApexKey-1.9.0-macOS.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-borasarang-apexkey-v1.9.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
