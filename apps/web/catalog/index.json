@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:25:25.257423+00:00",
+  "generated_at": "2026-12-01T07:26:36.778323+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -198108,6 +198108,84 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "shivan222-youtube-downloader-mac",
+      "slug": "shivan222-youtube-downloader-mac",
+      "name": "YouTube-Downloader-MAC",
+      "summary": "Free Youtube Downloader for Mac",
+      "description": "Free Youtube Downloader for Mac",
+      "translations": {
+        "en": {
+          "summary": "Free Youtube Downloader for Mac",
+          "description": "Free Youtube Downloader for Mac"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/shivan222/YouTube-Downloader-MAC/main/4Kly/Assets.xcassets/AppIcon.appiconset/icon_16.png",
+      "repository_url": "https://github.com/shivan222/YouTube-Downloader-MAC",
+      "github_repo_id": "1470075434",
+      "source_updated_at": "2026-11-24T11:44:46Z",
+      "homepage_url": null,
+      "owner": "shivan222",
+      "default_branch": "main",
+      "source_commit_sha": "cedd485564dc6ec72036ae5fdbdc9becdab75be3",
+      "license_text": "MIT License\n\nCopyright (c) 2025 YTMac Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "mac",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "macos-package",
+        "macos-setup",
+        "macos-tahoe",
+        "macosx",
+        "video",
+        "videodowloader",
+        "videodownload",
+        "videodownloadmanager",
+        "youtube",
+        "youtube-downloader",
+        "youtube-music",
+        "youtube-shorts"
+      ],
+      "latest_version": "v1.0.0.04",
+      "release_url": "https://github.com/shivan222/YouTube-Downloader-MAC/releases/tag/v1.0.0.04",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shivan222-youtube-downloader-mac-v1.0.0.04",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shivan222-youtube-downloader-mac-v1.0.0.04/THIRD-PARTY-NOTICE-shivan222-youtube-downloader-mac.txt",
+      "artifacts": [
+        {
+          "id": "8a413db9e67a4917f43f5473e5c1010933ff55e1b6cb52694778336bf197c0f1",
+          "filename": "4Kly-1.0.0.4.dmg",
+          "original_filename": "4Kly-1.0.0.4.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.0.04",
+          "size_bytes": 2808280,
+          "sha256": "8a413db9e67a4917f43f5473e5c1010933ff55e1b6cb52694778336bf197c0f1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shivan222-youtube-downloader-mac-v1.0.0.04/4Kly-1.0.0.4.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shivan222-youtube-downloader-mac-v1.0.0.04"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
