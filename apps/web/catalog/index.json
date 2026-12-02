@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:32:39.328862+00:00",
+  "generated_at": "2026-12-02T23:40:34.114929+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -140060,6 +140060,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "muqy1818-openyoink",
+      "slug": "muqy1818-openyoink",
+      "name": "OpenYoink",
+      "summary": "A free, open-source macOS drag-and-drop shelf and Dynamic Island for files, images, text and links. Built with SwiftUI + AppKit.",
+      "description": "A free, open-source macOS drag-and-drop shelf and Dynamic Island for files, images, text and links. Built with SwiftUI + AppKit.",
+      "translations": {
+        "en": {
+          "summary": "A free, open-source macOS drag-and-drop shelf and Dynamic Island for files, images, text and links. Built with SwiftUI + AppKit.",
+          "description": "A free, open-source macOS drag-and-drop shelf and Dynamic Island for files, images, text and links. Built with SwiftUI + AppKit."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/MuQY1818/OpenYoink/main/OpenYoink/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-16.png",
+      "repository_url": "https://github.com/MuQY1818/OpenYoink",
+      "github_repo_id": "1338000115",
+      "source_updated_at": "2026-12-02T05:58:49Z",
+      "homepage_url": "https://muqy1818.github.io/OpenYoink/",
+      "owner": "MuQY1818",
+      "default_branch": "main",
+      "source_commit_sha": "7ebd2dc344a36f326c2ecae931fc1d26c740d364",
+      "license_text": "MIT License\n\nCopyright (c) 2026 weijue\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "appkit",
+        "desktop-app",
+        "drag-and-drop",
+        "drag-drop",
+        "dropover-alternative",
+        "dynamic-island",
+        "file-management",
+        "file-shelf",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "mit-license",
+        "open-source",
+        "productivity",
+        "shelf",
+        "sparkle",
+        "swift",
+        "swiftui",
+        "utility",
+        "yoink-alternative"
+      ],
+      "latest_version": "v1.9.1",
+      "release_url": "https://github.com/MuQY1818/OpenYoink/releases/tag/v1.9.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-muqy1818-openyoink-v1.9.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-muqy1818-openyoink-v1.9.1/THIRD-PARTY-NOTICE-muqy1818-openyoink.txt",
+      "artifacts": [
+        {
+          "id": "c8799598d219b1b39fa1cac9abaa18d8410bf5c4a802567aeccc67973d9cf59c",
+          "filename": "OpenYoink-1.9.1.dmg",
+          "original_filename": "OpenYoink-1.9.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.9.1",
+          "size_bytes": 5704632,
+          "sha256": "c8799598d219b1b39fa1cac9abaa18d8410bf5c4a802567aeccc67973d9cf59c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-muqy1818-openyoink-v1.9.1/OpenYoink-1.9.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-muqy1818-openyoink-v1.9.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
