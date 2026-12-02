@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T05:11:09.904078+00:00",
+  "generated_at": "2026-12-02T05:11:49.403293+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -180374,6 +180374,105 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "lijta3u-sparse-to-raw",
+      "slug": "lijta3u-sparse-to-raw",
+      "name": "sparse-to-raw",
+      "summary": "Android firmware toolkit for Windows: Sparse ↔ RAW conversion, image validation and comparison, Super Image extraction, QFIL package validation, AVB/VBMeta inspection, and boot/ramdisk analysis with config diffing. CLI and PySide6 GUI.",
+      "description": "Android firmware toolkit for Windows: Sparse ↔ RAW conversion, image validation and comparison, Super Image extraction, QFIL package validation, AVB/VBMeta inspection, and boot/ramdisk analysis with config diffing. CLI and PySide6 GUI.",
+      "translations": {
+        "en": {
+          "summary": "Android firmware toolkit for Windows: Sparse ↔ RAW conversion, image validation and comparison, Super Image extraction, QFIL package validation, AVB/VBMeta inspection, and boot/ramdisk analysis with config diffing. CLI and PySide6 GUI.",
+          "description": "Android firmware toolkit for Windows: Sparse ↔ RAW conversion, image validation and comparison, Super Image extraction, QFIL package validation, AVB/VBMeta inspection, and boot/ramdisk analysis with config diffing. CLI and PySide6 GUI."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/270906000?v=4",
+      "repository_url": "https://github.com/LIJTA3U/sparse-to-raw",
+      "github_repo_id": "1413360878",
+      "source_updated_at": "2026-11-28T15:31:54Z",
+      "homepage_url": "https://github.com/LIJTA3U/sparse-to-raw/releases",
+      "owner": "LIJTA3U",
+      "default_branch": "main",
+      "source_commit_sha": "0635c56dff26aab20d58dc3a50b44083704aa034",
+      "license_text": "MIT License\n\nCopyright (c) 2026 sparse_to_raw contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "android",
+        "android-firmware",
+        "android-sparse-image",
+        "anrdroid-image",
+        "avb",
+        "boot-image",
+        "cli",
+        "command-line-tool",
+        "firmware-tools",
+        "image-converter",
+        "pyside6",
+        "python",
+        "qfil",
+        "ramdisk",
+        "raw-image",
+        "sparse-image",
+        "sparse-to-raw",
+        "super-partition",
+        "vbmeta",
+        "windows"
+      ],
+      "latest_version": "v0.7.0",
+      "release_url": "https://github.com/LIJTA3U/sparse-to-raw/releases/tag/v0.7.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lijta3u-sparse-to-raw-v0.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lijta3u-sparse-to-raw-v0.7.0/THIRD-PARTY-NOTICE-lijta3u-sparse-to-raw.txt",
+      "artifacts": [
+        {
+          "id": "61b5e8ee34d3fdbff323f93419fc786758a25ff0c131356969a675f18197ae42",
+          "filename": "sparse-to-raw-gui.exe",
+          "original_filename": "sparse-to-raw-gui.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 50819299,
+          "sha256": "61b5e8ee34d3fdbff323f93419fc786758a25ff0c131356969a675f18197ae42",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lijta3u-sparse-to-raw-v0.7.0/sparse-to-raw-gui.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lijta3u-sparse-to-raw-v0.7.0"
+        },
+        {
+          "id": "0e86e3eb1c7b262818ce59398b98cb1f85c130b4a5515b51b0ce594951b45651",
+          "filename": "sparse-to-raw.exe",
+          "original_filename": "sparse-to-raw.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.7.0",
+          "size_bytes": 9359205,
+          "sha256": "0e86e3eb1c7b262818ce59398b98cb1f85c130b4a5515b51b0ce594951b45651",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lijta3u-sparse-to-raw-v0.7.0/sparse-to-raw.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lijta3u-sparse-to-raw-v0.7.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
