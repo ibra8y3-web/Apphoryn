@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:38:45.283154+00:00",
+  "generated_at": "2026-12-02T03:39:18.858828+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -191527,6 +191527,83 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "ai798-lab-tokenmini",
+      "slug": "ai798-lab-tokenmini",
+      "name": "TokenMini",
+      "summary": "Free AI usage monitor for Mac. Claude Code & Codex tokens, quotas and system health. Local-first. 原 MacPulse。",
+      "description": "Free AI usage monitor for Mac. Claude Code & Codex tokens, quotas and system health. Local-first. 原 MacPulse。",
+      "translations": {
+        "en": {
+          "summary": "Free AI usage monitor for Mac. Claude Code & Codex tokens, quotas and system health. Local-first. 原 MacPulse。",
+          "description": "Free AI usage monitor for Mac. Claude Code & Codex tokens, quotas and system health. Local-first. 原 MacPulse。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ai798-Lab/TokenMini/main/site/icon.png",
+      "repository_url": "https://github.com/ai798-Lab/TokenMini",
+      "github_repo_id": "1303546731",
+      "source_updated_at": "2026-11-07T12:16:15Z",
+      "homepage_url": "https://tokenmini.cc",
+      "owner": "ai798-Lab",
+      "default_branch": "main",
+      "source_commit_sha": "d7654b3e75a43d96c94f31d2d94d77ab3fe2fe33",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Liang Heping\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "ai-usage",
+        "apple-silicon",
+        "claude-code",
+        "codex-cli",
+        "cpu-monitor",
+        "macos",
+        "macos-app",
+        "memory-monitor",
+        "menu-bar",
+        "menubar-app",
+        "smc",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "token-usage"
+      ],
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/ai798-Lab/TokenMini/releases/tag/v0.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ai798-lab-tokenmini-v0.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ai798-lab-tokenmini-v0.10.0/THIRD-PARTY-NOTICE-ai798-lab-tokenmini.txt",
+      "artifacts": [
+        {
+          "id": "be249e03e38030aebb66d76c923a87c6017a8969de653b461af8594a66ce0db6",
+          "filename": "MacPulse-0.10.0.dmg",
+          "original_filename": "MacPulse-0.10.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.10.0",
+          "size_bytes": 4142975,
+          "sha256": "be249e03e38030aebb66d76c923a87c6017a8969de653b461af8594a66ce0db6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ai798-lab-tokenmini-v0.10.0/MacPulse-0.10.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ai798-lab-tokenmini-v0.10.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
