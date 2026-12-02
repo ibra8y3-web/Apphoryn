@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:21:57.955424+00:00",
+  "generated_at": "2026-12-02T23:22:22.514848+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -26161,6 +26161,77 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "offbr0wn-budswitch",
+      "slug": "offbr0wn-budswitch",
+      "name": "BudSwitch",
+      "summary": "macOS menubar app that automatically moves Bluetooth earbuds between your Mac and your phone",
+      "description": "macOS menubar app that automatically moves Bluetooth earbuds between your Mac and your phone",
+      "translations": {
+        "en": {
+          "summary": "macOS menubar app that automatically moves Bluetooth earbuds between your Mac and your phone",
+          "description": "macOS menubar app that automatically moves Bluetooth earbuds between your Mac and your phone"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/offbr0wn/BudSwitch/main/docs/images/icon.png",
+      "repository_url": "https://github.com/offbr0wn/BudSwitch",
+      "github_repo_id": "1329816182",
+      "source_updated_at": "2026-08-20T10:30:59Z",
+      "homepage_url": null,
+      "owner": "offbr0wn",
+      "default_branch": "main",
+      "source_commit_sha": "b261ff1c7b2e235920e6713a9f1225b10fbd2f36",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shashank\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "bluetooth",
+        "coreaudio",
+        "earbuds",
+        "macos",
+        "macos-app",
+        "menubar",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v2.0.1",
+      "release_url": "https://github.com/offbr0wn/BudSwitch/releases/tag/v2.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-offbr0wn-budswitch-v2.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-offbr0wn-budswitch-v2.0.1/THIRD-PARTY-NOTICE-offbr0wn-budswitch.txt",
+      "artifacts": [
+        {
+          "id": "92832eab8d822e870c2e07fe619cb63faa322d708903f07c83625608526914d8",
+          "filename": "BudSwitch-2.0.1.dmg",
+          "original_filename": "BudSwitch-2.0.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.0.1",
+          "size_bytes": 3743439,
+          "sha256": "92832eab8d822e870c2e07fe619cb63faa322d708903f07c83625608526914d8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-offbr0wn-budswitch-v2.0.1/BudSwitch-2.0.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-offbr0wn-budswitch-v2.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
