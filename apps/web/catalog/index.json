@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:32:07.472970+00:00",
+  "generated_at": "2026-12-02T04:33:43.745301+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -169332,6 +169332,80 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "coprimal-segdown",
+      "slug": "coprimal-segdown",
+      "name": "SegDown",
+      "summary": "Video download manager for macOS browsers: download whole videos, or only the time ranges you mark (Chrome, Firefox, Safari).",
+      "description": "Video download manager for macOS browsers: download whole videos, or only the time ranges you mark (Chrome, Firefox, Safari).",
+      "translations": {
+        "en": {
+          "summary": "Video download manager for macOS browsers: download whole videos, or only the time ranges you mark (Chrome, Firefox, Safari).",
+          "description": "Video download manager for macOS browsers: download whole videos, or only the time ranges you mark (Chrome, Firefox, Safari)."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Coprimal/SegDown/main/assets/logo.png",
+      "repository_url": "https://github.com/Coprimal/SegDown",
+      "github_repo_id": "1425714025",
+      "source_updated_at": "2026-11-21T08:53:01Z",
+      "homepage_url": "https://coprimal.dev",
+      "owner": "Coprimal",
+      "default_branch": "main",
+      "source_commit_sha": "885dc935b0b94ea2f4a0febc9c11d6dd23871769",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Coprimal\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "browser-extension",
+        "chrome-extension",
+        "dinhanhthi",
+        "downloader",
+        "ffmpeg",
+        "firefox-addon",
+        "firefox-extension",
+        "idm",
+        "internet-download-manager",
+        "macos",
+        "macos-app",
+        "safari-extension"
+      ],
+      "latest_version": "v0.7.8",
+      "release_url": "https://github.com/Coprimal/SegDown/releases/tag/v0.7.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-coprimal-segdown-v0.7.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-coprimal-segdown-v0.7.8/THIRD-PARTY-NOTICE-coprimal-segdown.txt",
+      "artifacts": [
+        {
+          "id": "cb2d99c7e444f49583e4b3b95c62a0246f37d891392aa07c3848ef7531403605",
+          "filename": "SegDown-0.7.8.dmg",
+          "original_filename": "SegDown-0.7.8.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.7.8",
+          "size_bytes": 8388228,
+          "sha256": "cb2d99c7e444f49583e4b3b95c62a0246f37d891392aa07c3848ef7531403605",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-coprimal-segdown-v0.7.8/SegDown-0.7.8.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-coprimal-segdown-v0.7.8"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
