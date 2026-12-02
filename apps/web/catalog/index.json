@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:11:36.913035+00:00",
+  "generated_at": "2026-12-02T04:20:31.618984+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -72373,6 +72373,56 @@
       "platforms": [
         "linux"
       ]
+    },
+    {
+      "id": "umb-maker-groundbar",
+      "slug": "umb-maker-groundbar",
+      "artifacts": [],
+      "name": "GroundBar",
+      "summary": "A Windows-style taskbar for macOS: Start menu, per-app document list, recent files, Bitcoin widget, themes.",
+      "description": "A Windows-style taskbar for macOS: Start menu, per-app document list, recent files, Bitcoin widget, themes.",
+      "translations": {
+        "en": {
+          "summary": "A Windows-style taskbar for macOS: Start menu, per-app document list, recent files, Bitcoin widget, themes.",
+          "description": "A Windows-style taskbar for macOS: Start menu, per-app document list, recent files, Bitcoin widget, themes."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/umb-maker/GroundBar/main/Resources/StartIcon.png",
+      "repository_url": "https://github.com/umb-maker/GroundBar",
+      "github_repo_id": "1440997759",
+      "source_updated_at": "2026-11-11T11:46:50Z",
+      "homepage_url": null,
+      "owner": "umb-maker",
+      "default_branch": "main",
+      "source_commit_sha": "1888c649c0f2c914b0a975d52823ce062b6a0ed9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 csvnm\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "dock-replacement",
+        "macos",
+        "macos-app",
+        "productivity",
+        "swift",
+        "swiftui",
+        "taskbar",
+        "taskbar-application",
+        "windows-taskbar",
+        "windows-taskbar-customization"
+      ],
+      "latest_version": "v0.8.0",
+      "release_url": "https://github.com/umb-maker/GroundBar/releases/tag/v0.8.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "resurrectdev1-grove",
