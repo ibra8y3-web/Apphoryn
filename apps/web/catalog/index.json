@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:34:19.109213+00:00",
+  "generated_at": "2026-12-02T00:43:50.279014+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -140055,6 +140055,81 @@
           "signer_certificate_sha256": "32a0cd7db7a56db68519e20d62c27e7ec4f45a9a620a552dcc2c75899e2334f0",
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-persian-calendar-persian-calendar-v10.1.7/PersianCalendar-10.1.7-main-12421-34e84e7b6-release.apk",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-persian-calendar-persian-calendar-v10.1.7"
+        }
+      ],
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "id": "karthikshabari-personalplanner",
+      "slug": "karthikshabari-personalplanner",
+      "name": "PersonalPlanner",
+      "summary": "Offline-first cross-platform daily planner with timeline scheduling, time tracking, daily/weekly reviews, insights, and optional self-hosted Supabase sync.",
+      "description": "Personal Planner is a free, offline-first productivity application for Linux, Android, Windows, and macOS. It lets you plan your day on a visual timeline, track actual time spent with built-in timers, and review daily and weekly progress with notes and reflections. Insights provide a yearly consistency heatmap and experiment tracking for routines. An Inbox holds ideas until they're ready to be scheduled. All data stays local; optional device sync uses your own Supabase project. Built with Flutter, it offers native builds for each platform via GitHub Releases (Windows and macOS builds are unsigned). No account or subscription required for local use.",
+      "translations": {
+        "en": "Offline-first cross-platform daily planner with timeline scheduling, time tracking, daily/weekly reviews, insights, and optional self-hosted Supabase sync.",
+        "ar": "مخطط يومي متعدد المنصات يعمل دون اتصال أولاً، مع جدولة على خط زمني، تتبع الوقت، مراجعات يومية وأسبوعية، رؤى تحليلية، ومزامنة ذاتية الاستضافة عبر Supabase اختيارية."
+      },
+      "description_translations": {
+        "en": "Personal Planner is a free, offline-first productivity application for Linux, Android, Windows, and macOS. It lets you plan your day on a visual timeline, track actual time spent with built-in timers, and review daily and weekly progress with notes and reflections. Insights provide a yearly consistency heatmap and experiment tracking for routines. An Inbox holds ideas until they're ready to be scheduled. All data stays local; optional device sync uses your own Supabase project. Built with Flutter, it offers native builds for each platform via GitHub Releases (Windows and macOS builds are unsigned). No account or subscription required for local use.",
+        "ar": "Personal Planner هو تطبيق إنتاجية مجاني يعمل دون اتصال أولاً لأنظمة Linux و Android و Windows و macOS. يتيح لك تخطيط يومك على خط زمني مرئي، وتتبع الوقت الفعلي المستغرق عبر مؤقتات مدمجة، ومراجعة التقدم اليومي والأسبوعي مع الملاحظات والتأملات. توفر الرؤى خريطة حرارية سنوية للاستمرارية وتتبع التجارب للروتينات. يحتفظ صندوق الوارد بالأفكار حتى تصبح جاهزة للجدولة. تبقى جميع البيانات محلياً؛ والمزامنة الاختيارية بين الأجهزة تستخدم مشروع Supabase الخاص بك. مبني بـ Flutter، ويوفر بنى أصلية لكل منصة عبر إصدارات GitHub (بنى Windows و macOS غير موقعة). لا يتطلب حساباً أو اشتراكاً للاستخدام المحلي."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/Karthikshabari/PersonalPlanner/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/Karthikshabari/PersonalPlanner",
+      "github_repo_id": "1309923687",
+      "source_updated_at": "2026-11-15T15:14:51Z",
+      "homepage_url": "https://karthikshabari.github.io/PersonalPlanner/",
+      "owner": "Karthikshabari",
+      "default_branch": "main",
+      "source_commit_sha": "971202fb98862364ddefc12dfabb85d29a0a0552",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Karthik Shabari\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user productivity application with native builds for Linux, Android, Windows, and macOS distributed via GitHub Releases. Evidence of supported build path includes release artifacts (APK, tarball, ZIP) and Flutter tooling. The project is an application, not a library or framework.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "android-application",
+        "cross-platform",
+        "daily-planner",
+        "flutter",
+        "linux-app",
+        "linux-desktop",
+        "local-first-software",
+        "macos",
+        "planner",
+        "productivity",
+        "time-tracking-app",
+        "windows"
+      ],
+      "latest_version": "v1.1.1",
+      "release_url": "https://github.com/Karthikshabari/PersonalPlanner/releases/tag/v1.1.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-karthikshabari-personalplanner-v1.1.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-karthikshabari-personalplanner-v1.1.1/THIRD-PARTY-NOTICE-karthikshabari-personalplanner.txt",
+      "artifacts": [
+        {
+          "id": "2e1445acb5107e3094edfda799105c412742bcb5e3a94ad727b66ea668e86a20",
+          "filename": "PersonalPlanner-v1.1.1-android.apk",
+          "original_filename": "PersonalPlanner-v1.1.1-android.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.1.1",
+          "size_bytes": 82725933,
+          "sha256": "2e1445acb5107e3094edfda799105c412742bcb5e3a94ad727b66ea668e86a20",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "83ddf31406254939aaa0ddad6ebeb642aaf689f57e00b6683d84ecdef28c4717",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-karthikshabari-personalplanner-v1.1.1/PersonalPlanner-v1.1.1-android.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-karthikshabari-personalplanner-v1.1.1"
         }
       ],
       "platforms": [
