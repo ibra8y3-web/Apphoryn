@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:19:24.405520+00:00",
+  "generated_at": "2026-12-02T23:20:14.628069+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -206107,6 +206107,77 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "vsnthdev-velquo",
+      "slug": "vsnthdev-velquo",
+      "name": "Velquo",
+      "summary": "KDE Connect, reborn natively for Apple Silicon Macs.",
+      "description": "KDE Connect, reborn natively for Apple Silicon Macs.",
+      "translations": {
+        "en": {
+          "summary": "KDE Connect, reborn natively for Apple Silicon Macs.",
+          "description": "KDE Connect, reborn natively for Apple Silicon Macs."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/vsnthdev/Velquo/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/vsnthdev/Velquo",
+      "github_repo_id": "1423367270",
+      "source_updated_at": "2026-11-14T02:59:41Z",
+      "homepage_url": null,
+      "owner": "vsnthdev",
+      "default_branch": "main",
+      "source_commit_sha": "dc8d6662c68a5f05d530f0b0d5e04dd7da914661",
+      "license_text": "# zlib License\n\nCopyright (c) 2026 Vasanth Srivatsa\n\nThis software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of this software.\n\nPermission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions:\n\n1. The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required.\n2. Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.\n3. This notice may not be removed or altered from any source distribution.\n",
+      "license_spdx": "Zlib",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "kde",
+        "kde-connect",
+        "kdeconnect",
+        "mac",
+        "macos",
+        "macos-app",
+        "tauri",
+        "tauri-app",
+        "tauri-v2"
+      ],
+      "latest_version": "v1.4.1",
+      "release_url": "https://github.com/vsnthdev/Velquo/releases/tag/v1.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vsnthdev-velquo-v1.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vsnthdev-velquo-v1.4.1/THIRD-PARTY-NOTICE-vsnthdev-velquo.txt",
+      "artifacts": [
+        {
+          "id": "f8a7547132104dba12727e9237bd51d5e256c1c39e78f7a0cefafb8e9e2644fd",
+          "filename": "Velquo_1.4.1_aarch64.dmg",
+          "original_filename": "Velquo_1.4.1_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.4.1",
+          "size_bytes": 8497975,
+          "sha256": "f8a7547132104dba12727e9237bd51d5e256c1c39e78f7a0cefafb8e9e2644fd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vsnthdev-velquo-v1.4.1/Velquo_1.4.1_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vsnthdev-velquo-v1.4.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
