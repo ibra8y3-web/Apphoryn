@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:31:45.260370+00:00",
+  "generated_at": "2026-12-02T23:32:39.328862+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -105824,6 +105824,78 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "111seek-mac-butler",
+      "slug": "111seek-mac-butler",
+      "name": "mac-butler",
+      "summary": "macOS 桌面集合 + 系统管家｜Tauri 2 原生小工具：浮在壁纸上的桌面整理、垃圾清理、应用卸载、重复文件，DMG 仅 2.2 MB",
+      "description": "macOS 桌面集合 + 系统管家｜Tauri 2 原生小工具：浮在壁纸上的桌面整理、垃圾清理、应用卸载、重复文件，DMG 仅 2.2 MB",
+      "translations": {
+        "en": {
+          "summary": "macOS 桌面集合 + 系统管家｜Tauri 2 原生小工具：浮在壁纸上的桌面整理、垃圾清理、应用卸载、重复文件，DMG 仅 2.2 MB",
+          "description": "macOS 桌面集合 + 系统管家｜Tauri 2 原生小工具：浮在壁纸上的桌面整理、垃圾清理、应用卸载、重复文件，DMG 仅 2.2 MB"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/111seek/mac-butler/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/111seek/mac-butler",
+      "github_repo_id": "1465176296",
+      "source_updated_at": "2026-12-02T02:11:11Z",
+      "homepage_url": null,
+      "owner": "111seek",
+      "default_branch": "main",
+      "source_commit_sha": "ac8f0b7922c0f09fe82c32033b0b0d7d4982d166",
+      "license_text": "MIT License\n\nCopyright (c) 2026 seek-shao\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "desktop",
+        "desktop-organizer",
+        "macos",
+        "macos-app",
+        "react",
+        "rust",
+        "system-cleaner",
+        "tauri",
+        "tauri-app",
+        "typescript"
+      ],
+      "latest_version": "v0.8.0",
+      "release_url": "https://github.com/111seek/mac-butler/releases/tag/v0.8.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-111seek-mac-butler-v0.8.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-111seek-mac-butler-v0.8.0/THIRD-PARTY-NOTICE-111seek-mac-butler.txt",
+      "artifacts": [
+        {
+          "id": "a25ce8715cc4b15a4c1d11167d68e83c2329dccae7c8d0e2412d4904eff9129c",
+          "filename": "MacButler_0.8.0_aarch64.dmg",
+          "original_filename": "MacButler_0.8.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.8.0",
+          "size_bytes": 2204616,
+          "sha256": "a25ce8715cc4b15a4c1d11167d68e83c2329dccae7c8d0e2412d4904eff9129c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-111seek-mac-butler-v0.8.0/MacButler_0.8.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-111seek-mac-butler-v0.8.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
