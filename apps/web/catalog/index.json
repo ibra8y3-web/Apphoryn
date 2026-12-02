@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:20:14.628069+00:00",
+  "generated_at": "2026-12-02T23:20:40.553647+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -191393,6 +191393,77 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "alexandrpkhm-tartmanager",
+      "slug": "alexandrpkhm-tartmanager",
+      "name": "TartManager",
+      "summary": "A native macOS control center for managing local tart virtual machines without the terminal.",
+      "description": "A native macOS control center for managing local tart virtual machines without the terminal.",
+      "translations": {
+        "en": {
+          "summary": "A native macOS control center for managing local tart virtual machines without the terminal.",
+          "description": "A native macOS control center for managing local tart virtual machines without the terminal."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AlexandrPkhm/TartManager/main/Assets/AppIcon.png",
+      "repository_url": "https://github.com/AlexandrPkhm/TartManager",
+      "github_repo_id": "1424728645",
+      "source_updated_at": "2026-11-16T18:41:13Z",
+      "homepage_url": "https://alexandrpkhm.github.io/TartManager/",
+      "owner": "AlexandrPkhm",
+      "default_branch": "main",
+      "source_commit_sha": "cdc6293e6e75576f2ebe6e3b3ebd9476de0c91d2",
+      "license_text": "MIT License\n\nCopyright (c) 2026 TartManager contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "apple-silicon",
+        "gui",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui",
+        "tart",
+        "virtual-machine",
+        "virtualization"
+      ],
+      "latest_version": "v1.5.0",
+      "release_url": "https://github.com/AlexandrPkhm/TartManager/releases/tag/v1.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexandrpkhm-tartmanager-v1.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexandrpkhm-tartmanager-v1.5.0/THIRD-PARTY-NOTICE-alexandrpkhm-tartmanager.txt",
+      "artifacts": [
+        {
+          "id": "758c336d841439be3ac22f6b943a5c572b6e225221a4d3ded7dc0968782ebf8b",
+          "filename": "TartManager-1.5.0.dmg",
+          "original_filename": "TartManager-1.5.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5.0",
+          "size_bytes": 31549860,
+          "sha256": "758c336d841439be3ac22f6b943a5c572b6e225221a4d3ded7dc0968782ebf8b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-alexandrpkhm-tartmanager-v1.5.0/TartManager-1.5.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-alexandrpkhm-tartmanager-v1.5.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
