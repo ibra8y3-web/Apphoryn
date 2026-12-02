@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:38:41.848558+00:00",
+  "generated_at": "2026-12-02T04:40:40.656812+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -127803,6 +127803,81 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-systemadmin-ai-notchdeck-v2.2.0-preview.1/NotchDeck-2.2.0-AppleSilicon.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-systemadmin-ai-notchdeck-v2.2.0-preview.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "lglglglglg-notchly",
+      "slug": "lglglglglg-notchly",
+      "name": "Notchly",
+      "summary": "面向带刘海 MacBook 的音乐优先型灵动岛桌面伴侣，基于 SwiftUI 与 AppKit 构建。",
+      "description": "面向带刘海 MacBook 的音乐优先型灵动岛桌面伴侣，基于 SwiftUI 与 AppKit 构建。",
+      "translations": {
+        "en": {
+          "summary": "面向带刘海 MacBook 的音乐优先型灵动岛桌面伴侣，基于 SwiftUI 与 AppKit 构建。",
+          "description": "面向带刘海 MacBook 的音乐优先型灵动岛桌面伴侣，基于 SwiftUI 与 AppKit 构建。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/lglglglglg/Notchly/main/Notchly/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "repository_url": "https://github.com/lglglglglg/Notchly",
+      "github_repo_id": "1361110991",
+      "source_updated_at": "2026-11-14T09:18:55Z",
+      "homepage_url": "https://lglglglglg.github.io/Notchly/",
+      "owner": "lglglglglg",
+      "default_branch": "main",
+      "source_commit_sha": "f122396a80af6f60439145bffe920e09b2db5d48",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Stephan Li (Hanshijiu Studio).\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "appkit",
+        "desktop-lyrics",
+        "dynamic-island",
+        "lyrics",
+        "macbook-notch",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "music-player",
+        "pomodoro",
+        "privacy-first",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.14.5",
+      "release_url": "https://github.com/lglglglglg/Notchly/releases/tag/v0.14.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lglglglglg-notchly-v0.14.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lglglglglg-notchly-v0.14.5/THIRD-PARTY-NOTICE-lglglglglg-notchly.txt",
+      "artifacts": [
+        {
+          "id": "91da0fad93fe827ff2eb112cdb108f20271f00c48dec5b92e8a8288df6c776d8",
+          "filename": "Notchly-0.14.5-universal.dmg",
+          "original_filename": "Notchly-0.14.5-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.14.5",
+          "size_bytes": 3821611,
+          "sha256": "91da0fad93fe827ff2eb112cdb108f20271f00c48dec5b92e8a8288df6c776d8",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lglglglglg-notchly-v0.14.5/Notchly-0.14.5-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lglglglglg-notchly-v0.14.5"
         }
       ],
       "platforms": [
