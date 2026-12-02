@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:59:27.476748+00:00",
+  "generated_at": "2026-12-02T05:00:29.678154+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -187252,6 +187252,53 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "nurik-dz-sweep",
+      "slug": "nurik-dz-sweep",
+      "artifacts": [],
+      "name": "Sweep",
+      "summary": "Native macOS cache cleaner and complete app uninstaller. Clears caches, removes apps with every leftover file.",
+      "description": "Native macOS cache cleaner and complete app uninstaller. Clears caches, removes apps with every leftover file.",
+      "translations": {
+        "en": {
+          "summary": "Native macOS cache cleaner and complete app uninstaller. Clears caches, removes apps with every leftover file.",
+          "description": "Native macOS cache cleaner and complete app uninstaller. Clears caches, removes apps with every leftover file."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Nurik-dz/Sweep/main/docs/icon.png",
+      "repository_url": "https://github.com/Nurik-dz/Sweep",
+      "github_repo_id": "1464824494",
+      "source_updated_at": "2026-11-20T00:51:57Z",
+      "homepage_url": "https://github.com/Nurik-dz/Sweep/releases/latest",
+      "owner": "Nurik-dz",
+      "default_branch": "main",
+      "source_commit_sha": "cb8024576e0ab9f2bbcfc7640809dcd6e70c4c51",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Nurik-dz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "cache-cleaner",
+        "cleaner",
+        "macos",
+        "macos-app",
+        "swift",
+        "swiftui",
+        "uninstaller"
+      ],
+      "latest_version": "v1.0",
+      "release_url": "https://github.com/Nurik-dz/Sweep/releases/tag/v1.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "whynbnb-swiftinsight",
