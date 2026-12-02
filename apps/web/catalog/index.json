@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:59:26.809045+00:00",
+  "generated_at": "2026-12-02T03:06:19.256900+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -125572,6 +125572,80 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-allenreder-not-boring-notch-v1.5.2/Not-Boring-Notch-v1.5.2.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-allenreder-not-boring-notch-v1.5.2"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "systemadmin-ai-notchdeck",
+      "slug": "systemadmin-ai-notchdeck",
+      "name": "NotchDeck",
+      "summary": "A neon notch control center for MacBook — system metrics, media, quick notes and screen recording. Apple Silicon · macOS 14+",
+      "description": "A neon notch control center for MacBook — system metrics, media, quick notes and screen recording. Apple Silicon · macOS 14+",
+      "translations": {
+        "en": {
+          "summary": "A neon notch control center for MacBook — system metrics, media, quick notes and screen recording. Apple Silicon · macOS 14+",
+          "description": "A neon notch control center for MacBook — system metrics, media, quick notes and screen recording. Apple Silicon · macOS 14+"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/systemAdmin-ai/NotchDeck/main/Assets/Logo.png",
+      "repository_url": "https://github.com/systemAdmin-ai/NotchDeck",
+      "github_repo_id": "1458095241",
+      "source_updated_at": "2026-11-23T09:46:34Z",
+      "homepage_url": "https://systemAdmin-ai.github.io/NotchDeck/",
+      "owner": "systemAdmin-ai",
+      "default_branch": "main",
+      "source_commit_sha": "3ea24d3dfa89ae69b918b51f765e83f1dd204327",
+      "license_text": "MIT License\n\nCopyright (c) 2026 NotchDeck contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "apple-silicon",
+        "dynamic-island",
+        "macbook",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "notch",
+        "open-source",
+        "screen-recorder",
+        "swift",
+        "swiftui",
+        "system-monitor"
+      ],
+      "latest_version": "v2.2.0-preview.1",
+      "release_url": "https://github.com/systemAdmin-ai/NotchDeck/releases/tag/v2.2.0-preview.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-systemadmin-ai-notchdeck-v2.2.0-preview.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-systemadmin-ai-notchdeck-v2.2.0-preview.1/THIRD-PARTY-NOTICE-systemadmin-ai-notchdeck.txt",
+      "artifacts": [
+        {
+          "id": "05529a70bfad97fc01ec9e59f5bb054301bb2ca4a0982ea47fa5c5a6cdeec8d7",
+          "filename": "NotchDeck-2.2.0-AppleSilicon.dmg",
+          "original_filename": "NotchDeck-2.2.0-AppleSilicon.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.2.0-preview.1",
+          "size_bytes": 2923130,
+          "sha256": "05529a70bfad97fc01ec9e59f5bb054301bb2ca4a0982ea47fa5c5a6cdeec8d7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-systemadmin-ai-notchdeck-v2.2.0-preview.1/NotchDeck-2.2.0-AppleSilicon.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-systemadmin-ai-notchdeck-v2.2.0-preview.1"
         }
       ],
       "platforms": [
