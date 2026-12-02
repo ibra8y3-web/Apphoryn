@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:59:02.229004+00:00",
+  "generated_at": "2026-12-02T04:02:34.785054+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -39403,6 +39403,98 @@
       "platforms": [
         "android",
         "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "liu-bot24-course-navigator",
+      "slug": "liu-bot24-course-navigator",
+      "name": "course-navigator",
+      "summary": "视频课程学习工作台：字幕提取、课程管理、AI 学习材料与 ASR 校正。Video course workspace for subtitles, course collections, AI study notes, and ASR correction.",
+      "description": "视频课程学习工作台：字幕提取、课程管理、AI 学习材料与 ASR 校正。Video course workspace for subtitles, course collections, AI study notes, and ASR correction.",
+      "translations": {
+        "en": {
+          "summary": "视频课程学习工作台：字幕提取、课程管理、AI 学习材料与 ASR 校正。Video course workspace for subtitles, course collections, AI study notes, and ASR correction.",
+          "description": "视频课程学习工作台：字幕提取、课程管理、AI 学习材料与 ASR 校正。Video course workspace for subtitles, course collections, AI study notes, and ASR correction."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Liu-Bot24/course-navigator/main/launcher/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Liu-Bot24/course-navigator",
+      "github_repo_id": "1229054518",
+      "source_updated_at": "2026-11-08T10:47:34Z",
+      "homepage_url": null,
+      "owner": "Liu-Bot24",
+      "default_branch": "main",
+      "source_commit_sha": "8b07ebc7762d83995ebf716dcb81627901fb63df",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Liu-Bot24\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-study-notes",
+        "asr-correction",
+        "course-management",
+        "education",
+        "homebrew-cask",
+        "macos-app",
+        "speech-to-text",
+        "subtitle-editor",
+        "subtitles",
+        "tauri",
+        "video-learning",
+        "yt-dlp"
+      ],
+      "latest_version": "v0.1.9",
+      "release_url": "https://github.com/Liu-Bot24/course-navigator/releases/tag/v0.1.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-liu-bot24-course-navigator-v0.1.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-liu-bot24-course-navigator-v0.1.9/THIRD-PARTY-NOTICE-liu-bot24-course-navigator.txt",
+      "artifacts": [
+        {
+          "id": "78469106ba2065d62e942c230c0916f0d960084f35490fc5aafea99e3b8fd064",
+          "filename": "Course.Navigator-0.1.9-macos-arm64.dmg",
+          "original_filename": "Course.Navigator-0.1.9-macos-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.1.9",
+          "size_bytes": 109967573,
+          "sha256": "78469106ba2065d62e942c230c0916f0d960084f35490fc5aafea99e3b8fd064",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-liu-bot24-course-navigator-v0.1.9/Course.Navigator-0.1.9-macos-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-liu-bot24-course-navigator-v0.1.9"
+        },
+        {
+          "id": "9b7eef62a39b596817a29a823fe1183d40623b2ea480defff652e8e2ff6ae0f7",
+          "filename": "Course.Navigator-0.1.9-windows-x64-setup.exe",
+          "original_filename": "Course.Navigator-0.1.9-windows-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.9",
+          "size_bytes": 104897738,
+          "sha256": "9b7eef62a39b596817a29a823fe1183d40623b2ea480defff652e8e2ff6ae0f7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-liu-bot24-course-navigator-v0.1.9/Course.Navigator-0.1.9-windows-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-liu-bot24-course-navigator-v0.1.9"
+        }
+      ],
+      "platforms": [
         "macos",
         "windows"
       ]
