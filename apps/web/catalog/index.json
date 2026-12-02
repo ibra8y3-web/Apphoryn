@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:39:30.756141+00:00",
+  "generated_at": "2026-12-02T22:41:03.547722+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -129028,6 +129028,59 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "andy1924-notch-player",
+      "slug": "andy1924-notch-player",
+      "artifacts": [],
+      "name": "notch-player",
+      "summary": "Spotify and Apple Music in your MacBook notch. Open-source macOS Dynamic Island with playback controls, album art, and a vinyl lock-screen player.",
+      "description": "Spotify and Apple Music in your MacBook notch. Open-source macOS Dynamic Island with playback controls, album art, and a vinyl lock-screen player.",
+      "translations": {
+        "en": {
+          "summary": "Spotify and Apple Music in your MacBook notch. Open-source macOS Dynamic Island with playback controls, album art, and a vinyl lock-screen player.",
+          "description": "Spotify and Apple Music in your MacBook notch. Open-source macOS Dynamic Island with playback controls, album art, and a vinyl lock-screen player."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/86890832?v=4",
+      "repository_url": "https://github.com/andy1924/notch-player",
+      "github_repo_id": "1454994541",
+      "source_updated_at": "2026-11-25T20:22:17Z",
+      "homepage_url": null,
+      "owner": "andy1924",
+      "default_branch": "main",
+      "source_commit_sha": "d928bea6aa050490b3f487f45a1aee059d213df1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Arnav Deshpande\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "apple-music",
+        "dynamic-island",
+        "lock-screen",
+        "macbook",
+        "macbook-notch",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "music-player",
+        "now-playing",
+        "spotify",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "systemadmin-ai-notchdeck",
