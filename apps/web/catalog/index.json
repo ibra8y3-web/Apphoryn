@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:09:19.136713+00:00",
+  "generated_at": "2026-12-02T04:10:04.684601+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -191523,6 +191523,78 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "initiator1-timeannouncer",
+      "slug": "initiator1-timeannouncer",
+      "name": "timeannouncer",
+      "summary": "Hear the time without looking at a screen — a macOS menu bar app that announces the time aloud at any interval you choose. Free, signed, no analytics.",
+      "description": "Hear the time without looking at a screen — a macOS menu bar app that announces the time aloud at any interval you choose. Free, signed, no analytics.",
+      "translations": {
+        "en": {
+          "summary": "Hear the time without looking at a screen — a macOS menu bar app that announces the time aloud at any interval you choose. Free, signed, no analytics.",
+          "description": "Hear the time without looking at a screen — a macOS menu bar app that announces the time aloud at any interval you choose. Free, signed, no analytics."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/initiator1/timeannouncer/main/TimeAnnouncer/Assets.xcassets/AppIcon.appiconset/app-icon-1616.png",
+      "repository_url": "https://github.com/initiator1/timeannouncer",
+      "github_repo_id": "1250705222",
+      "source_updated_at": "2026-08-21T10:23:39Z",
+      "homepage_url": "https://github.com/initiator1/timeannouncer/releases/latest",
+      "owner": "initiator1",
+      "default_branch": "main",
+      "source_commit_sha": "b9979e6d1f73018dd7c3cdc40a9f2ea3efbcc22f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 INITIATOR LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "accessibility",
+        "clock",
+        "macos",
+        "macos-app",
+        "menubar",
+        "productivity",
+        "swift",
+        "text-to-speech",
+        "time",
+        "voice"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/initiator1/timeannouncer/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-initiator1-timeannouncer-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-initiator1-timeannouncer-v1.0.1/THIRD-PARTY-NOTICE-initiator1-timeannouncer.txt",
+      "artifacts": [
+        {
+          "id": "48291ed88ac5d1e1c9a68e6372cef905e548e3d13943fb9f3610f0cad5eae7a5",
+          "filename": "TimeAnnouncer.dmg",
+          "original_filename": "TimeAnnouncer.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.1",
+          "size_bytes": 3288704,
+          "sha256": "48291ed88ac5d1e1c9a68e6372cef905e548e3d13943fb9f3610f0cad5eae7a5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-initiator1-timeannouncer-v1.0.1/TimeAnnouncer.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-initiator1-timeannouncer-v1.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
