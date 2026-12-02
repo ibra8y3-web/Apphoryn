@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:47:20.341177+00:00",
+  "generated_at": "2026-12-02T03:48:18.025963+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -74721,6 +74721,74 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "piro0919-hawky",
+      "slug": "piro0919-hawky",
+      "name": "hawky",
+      "summary": "A macOS menu bar app that tells you when Claude Code is waiting for permission, and takes you to it",
+      "description": "A macOS menu bar app that tells you when Claude Code is waiting for permission, and takes you to it",
+      "translations": {
+        "en": {
+          "summary": "A macOS menu bar app that tells you when Claude Code is waiting for permission, and takes you to it",
+          "description": "A macOS menu bar app that tells you when Claude Code is waiting for permission, and takes you to it"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/hawky/main/assets/AppIcon.png",
+      "repository_url": "https://github.com/piro0919/hawky",
+      "github_repo_id": "1388256379",
+      "source_updated_at": "2026-11-08T22:00:22Z",
+      "homepage_url": "https://hawky.kkweb.io",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "7559d969017736128aa1fcf8fa5935d757231f21",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "claude-code",
+        "cursor",
+        "macos-app",
+        "menu-bar",
+        "swift",
+        "vscode"
+      ],
+      "latest_version": "v0.2.4",
+      "release_url": "https://github.com/piro0919/hawky/releases/tag/v0.2.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-hawky-v0.2.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-hawky-v0.2.4/THIRD-PARTY-NOTICE-piro0919-hawky.txt",
+      "artifacts": [
+        {
+          "id": "e61eecb669a9fa837b98fc2b07825da477089bed37cd372eec40010a977f51f3",
+          "filename": "Hawky-0.2.4.dmg",
+          "original_filename": "Hawky-0.2.4.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.4",
+          "size_bytes": 3035006,
+          "sha256": "e61eecb669a9fa837b98fc2b07825da477089bed37cd372eec40010a977f51f3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-hawky-v0.2.4/Hawky-0.2.4.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-hawky-v0.2.4"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
