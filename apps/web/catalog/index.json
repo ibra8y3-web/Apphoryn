@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:30:52.279404+00:00",
+  "generated_at": "2026-12-02T23:31:45.260370+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -196727,6 +196727,101 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "s3onghyun-token-yugong",
+      "slug": "s3onghyun-token-yugong",
+      "name": "token-yugong",
+      "summary": "Grandpa Yugong (愚公) moves a mountain one token at a time: a pixel-art menu-bar pet for your Claude Code and Codex usage limits. Native Swift, local-only, no telemetry.",
+      "description": "Grandpa Yugong (愚公) moves a mountain one token at a time: a pixel-art menu-bar pet for your Claude Code and Codex usage limits. Native Swift, local-only, no telemetry.",
+      "translations": {
+        "en": {
+          "summary": "Grandpa Yugong (愚公) moves a mountain one token at a time: a pixel-art menu-bar pet for your Claude Code and Codex usage limits. Native Swift, local-only, no telemetry.",
+          "description": "Grandpa Yugong (愚公) moves a mountain one token at a time: a pixel-art menu-bar pet for your Claude Code and Codex usage limits. Native Swift, local-only, no telemetry."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/s3onghyun/token-yugong/main/desktop/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/s3onghyun/token-yugong",
+      "github_repo_id": "1443213779",
+      "source_updated_at": "2026-11-28T09:17:09Z",
+      "homepage_url": null,
+      "owner": "s3onghyun",
+      "default_branch": "main",
+      "source_commit_sha": "21e2237cc04cd73b9c520924795f53f40516717f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Seonghyun (Joshua) Hong\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai-agents",
+        "chinese-mythology",
+        "claude-code",
+        "codex",
+        "desktop-pet",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "openai-codex",
+        "pixel-art",
+        "rate-limit",
+        "swift",
+        "swiftui",
+        "token-usage",
+        "usage-monitor",
+        "yugong"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/s3onghyun/token-yugong/releases/tag/v0.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-s3onghyun-token-yugong-v0.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-s3onghyun-token-yugong-v0.4.0/THIRD-PARTY-NOTICE-s3onghyun-token-yugong.txt",
+      "artifacts": [
+        {
+          "id": "a0ff42342e41ec65e476b6a6918a4a373d8e9a2474a818a61d279f1b78bd5897",
+          "filename": "TokenYugong-0.4.0-linux-amd64-beta.AppImage",
+          "original_filename": "TokenYugong-0.4.0-linux-amd64-beta.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.4.0",
+          "size_bytes": 83192312,
+          "sha256": "a0ff42342e41ec65e476b6a6918a4a373d8e9a2474a818a61d279f1b78bd5897",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-s3onghyun-token-yugong-v0.4.0/TokenYugong-0.4.0-linux-amd64-beta.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-s3onghyun-token-yugong-v0.4.0"
+        },
+        {
+          "id": "5a1b01e709dd8a00c0097bbdadaa8589e554840896a29d13016a037bfdf2a04a",
+          "filename": "TokenYugong-0.4.0-linux-amd64-beta.deb",
+          "original_filename": "TokenYugong-0.4.0-linux-amd64-beta.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.4.0",
+          "size_bytes": 4397630,
+          "sha256": "5a1b01e709dd8a00c0097bbdadaa8589e554840896a29d13016a037bfdf2a04a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-s3onghyun-token-yugong-v0.4.0/TokenYugong-0.4.0-linux-amd64-beta.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-s3onghyun-token-yugong-v0.4.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
