@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:50:49.080156+00:00",
+  "generated_at": "2026-12-02T04:52:17.542204+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -29206,6 +29206,88 @@
       "release_url": "https://github.com/CatosTV/CatOSTV/releases/tag/v1.0.3.19",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "dynaeye-causality",
+      "slug": "dynaeye-causality",
+      "name": "causality",
+      "summary": "Causality · A Writing Tool for Game Design and Narrative Structure (macOS)",
+      "description": "Causality · A Writing Tool for Game Design and Narrative Structure (macOS)",
+      "translations": {
+        "en": {
+          "summary": "Causality · A Writing Tool for Game Design and Narrative Structure (macOS)",
+          "description": "Causality · A Writing Tool for Game Design and Narrative Structure (macOS)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/dynaeye/causality/main/Sources/Causality/Assets.xcassets/AppIcon.appiconset/icon_16.png",
+      "repository_url": "https://github.com/dynaeye/causality",
+      "github_repo_id": "1463542015",
+      "source_updated_at": "2026-11-19T16:34:21Z",
+      "homepage_url": "https://github.com/dynaeye/causality/releases/latest",
+      "owner": "dynaeye",
+      "default_branch": "main",
+      "source_commit_sha": "e4faf2c1edbd3d7c376ec119ee9cbe325a358c4c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Causality contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai",
+        "branching-narrative",
+        "character-development",
+        "creative-writing",
+        "graph-editor",
+        "interactive-fiction",
+        "llm",
+        "local-first",
+        "macos",
+        "macos-app",
+        "narrative-design",
+        "novel-writing",
+        "open-source",
+        "plot-structure",
+        "story-writing",
+        "swift",
+        "swift-6",
+        "swiftui",
+        "visual-novel",
+        "writing-tool"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/dynaeye/causality/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dynaeye-causality-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dynaeye-causality-v1.0.1/THIRD-PARTY-NOTICE-dynaeye-causality.txt",
+      "artifacts": [
+        {
+          "id": "c2064da8a699a571486477e462981dd8607dda3417de1430925577b9f0f235b0",
+          "filename": "Causality-1.0.1.dmg",
+          "original_filename": "Causality-1.0.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.1",
+          "size_bytes": 10112646,
+          "sha256": "c2064da8a699a571486477e462981dd8607dda3417de1430925577b9f0f235b0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dynaeye-causality-v1.0.1/Causality-1.0.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dynaeye-causality-v1.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "farion1231-cc-switch",
