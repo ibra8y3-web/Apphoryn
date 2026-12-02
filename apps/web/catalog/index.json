@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:10:52.882038+00:00",
+  "generated_at": "2026-12-02T01:11:42.073105+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -10160,6 +10160,71 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "manuel-prg-anicursor",
+      "slug": "manuel-prg-anicursor",
+      "name": "anicursor",
+      "summary": "AniCursor is a Linux desktop app that converts Windows animated cursors (.ani/.cur) into native XCursor themes with drag-and-drop, live preview, and system installation.",
+      "description": "AniCursor is a Flutter-based Linux desktop app for converting Windows animated cursors (.ani/.cur) into native Linux XCursor themes. It supports drag-and-drop folder conversion, automatic frame extraction and mapping, live animated preview, shareable .zip export, and local or global installation (pkexec), plus post-conversion validation. It requires imagemagick and xcursorgen, uses Material 3 with light/dark mode, and provides downloadable releases.",
+      "translations": {
+        "en": "AniCursor is a Linux desktop app that converts Windows animated cursors (.ani/.cur) into native XCursor themes with drag-and-drop, live preview, and system installation.",
+        "ar": "AniCursor تطبيق سطح مكتب لنظام Linux يحوّل مؤشرات Windows المتحركة (.ani/.cur) إلى سِمات XCursor أصلية عبر السحب والإفلات مع معاينة مباشرة وتثبيت على النظام."
+      },
+      "description_translations": {
+        "en": "AniCursor is a Flutter-based Linux desktop app for converting Windows animated cursors (.ani/.cur) into native Linux XCursor themes. It supports drag-and-drop folder conversion, automatic frame extraction and mapping, live animated preview, shareable .zip export, and local or global installation (pkexec), plus post-conversion validation. It requires imagemagick and xcursorgen, uses Material 3 with light/dark mode, and provides downloadable releases.",
+        "ar": "AniCursor تطبيق سطح مكتب مكتوب باستخدام Flutter لنظام Linux، يتيح تحويل مؤشرات Windows المتحركة بصيغتي .ani و.cur إلى سِمات XCursor أصلية. يتضمن السحب والإفلات لتحويل المجلدات تلقائيًا، ومعاينة متحركة في الوقت الفعلي، وتصدير حزمة .zip قابلة للمشاركة، وتثبيتًا محليًا أو عامًا باستخدام pkexec، وربطًا تلقائيًا بين مؤشرات Windows وLinux، والتحقق بعد التحويل. يتطلب imagemagick وxcursorgen، ويستخدم Material 3 مع الوضع الفاتح والداكن. تتوفر تنزيلات من صفحة Releases."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/Manuel-Prg/anicursor/main/assets/ani_xcursor_logo_v3.svg",
+      "repository_url": "https://github.com/Manuel-Prg/anicursor",
+      "github_repo_id": "1208232650",
+      "source_updated_at": "2026-08-31T03:12:19Z",
+      "homepage_url": null,
+      "owner": "Manuel-Prg",
+      "default_branch": "main",
+      "source_commit_sha": "f2d30f2b84fd1d45d410c52db77d3389ab9820ac",
+      "license_text": "MIT License\n\nCopyright (c) 2026 José Manuel Pérez Gutiérrez\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Linux desktop end-user application; the README documents release downloads and runtime use, but provides no source build instructions, so automatic source builds are not recommended.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "flutter-apps",
+        "linux-app"
+      ],
+      "latest_version": "v1.6.1",
+      "release_url": "https://github.com/Manuel-Prg/anicursor/releases/tag/v1.6.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-manuel-prg-anicursor-v1.6.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-manuel-prg-anicursor-v1.6.1/THIRD-PARTY-NOTICE-manuel-prg-anicursor.txt",
+      "artifacts": [
+        {
+          "id": "82ce972158ebecc13ab1faf73d7f0e2a3c28f676d17d6d9240d8edbaa5107f96",
+          "filename": "AniCursor-x86_64.AppImage",
+          "original_filename": "AniCursor-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.6.1",
+          "size_bytes": 12534976,
+          "sha256": "82ce972158ebecc13ab1faf73d7f0e2a3c28f676d17d6d9240d8edbaa5107f96",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-manuel-prg-anicursor-v1.6.1/AniCursor-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-manuel-prg-anicursor-v1.6.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
