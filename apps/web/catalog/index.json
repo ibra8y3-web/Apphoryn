@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:01:52.797322+00:00",
+  "generated_at": "2026-12-02T23:10:14.422206+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -163034,6 +163034,71 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-qyangcv-rede-v2.7.2/Rede-2.7.2.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-qyangcv-rede-v2.7.2"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "sdusteric-reel",
+      "slug": "sdusteric-reel",
+      "name": "reel",
+      "summary": "Open-source other project maintained by sdusteric.",
+      "description": "Open-source other project maintained by sdusteric.",
+      "translations": {
+        "en": {
+          "summary": "Open-source other project maintained by sdusteric.",
+          "description": "Open-source other project maintained by sdusteric."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/7050316?v=4",
+      "repository_url": "https://github.com/sdusteric/reel",
+      "github_repo_id": "1432611981",
+      "source_updated_at": "2026-11-15T18:27:49Z",
+      "homepage_url": null,
+      "owner": "sdusteric",
+      "default_branch": "main",
+      "source_commit_sha": "7a665c5526376883a4f69540e8e2632a0805eace",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Eric Lee\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "macos-app",
+        "setapp-replacement",
+        "swift"
+      ],
+      "latest_version": "v0.1.2",
+      "release_url": "https://github.com/sdusteric/reel/releases/tag/v0.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sdusteric-reel-v0.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sdusteric-reel-v0.1.2/THIRD-PARTY-NOTICE-sdusteric-reel.txt",
+      "artifacts": [
+        {
+          "id": "b75e60b455bba7ff6c2c577ffa49cf6651cb4cd29597e7310f640a4b60ac04a2",
+          "filename": "Reel-0.1.2.dmg",
+          "original_filename": "Reel-0.1.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.2",
+          "size_bytes": 8077879,
+          "sha256": "b75e60b455bba7ff6c2c577ffa49cf6651cb4cd29597e7310f640a4b60ac04a2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sdusteric-reel-v0.1.2/Reel-0.1.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sdusteric-reel-v0.1.2"
         }
       ],
       "platforms": [
