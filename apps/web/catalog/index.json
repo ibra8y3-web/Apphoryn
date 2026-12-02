@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:40:40.656812+00:00",
+  "generated_at": "2026-12-02T04:41:08.773354+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -58422,6 +58422,81 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "prmotorworks-fenestra",
+      "slug": "prmotorworks-fenestra",
+      "name": "Fenestra",
+      "summary": "The Windows 11 desktop on your Mac: taskbar, Start menu, Quick Settings, Snap Layouts, Alt+Tab and clipboard history. Native, free, reversible.",
+      "description": "The Windows 11 desktop on your Mac: taskbar, Start menu, Quick Settings, Snap Layouts, Alt+Tab and clipboard history. Native, free, reversible.",
+      "translations": {
+        "en": {
+          "summary": "The Windows 11 desktop on your Mac: taskbar, Start menu, Quick Settings, Snap Layouts, Alt+Tab and clipboard history. Native, free, reversible.",
+          "description": "The Windows 11 desktop on your Mac: taskbar, Start menu, Quick Settings, Snap Layouts, Alt+Tab and clipboard history. Native, free, reversible."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/PRMotorWorks/Fenestra/main/docs/images/icon.png",
+      "repository_url": "https://github.com/PRMotorWorks/Fenestra",
+      "github_repo_id": "1459099584",
+      "source_updated_at": "2026-11-30T13:14:12Z",
+      "homepage_url": null,
+      "owner": "PRMotorWorks",
+      "default_branch": "main",
+      "source_commit_sha": "5d8593e91c679f0877674734645d55a55841a0e4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 PRMotorWorks\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "alt-tab",
+        "dock-replacement",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "snap-layouts",
+        "start-menu",
+        "swift",
+        "swiftui",
+        "taskbar",
+        "window-manager",
+        "window-snapping",
+        "windows-11"
+      ],
+      "latest_version": "v1.3.1",
+      "release_url": "https://github.com/PRMotorWorks/Fenestra/releases/tag/v1.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-prmotorworks-fenestra-v1.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-prmotorworks-fenestra-v1.3.1/THIRD-PARTY-NOTICE-prmotorworks-fenestra.txt",
+      "artifacts": [
+        {
+          "id": "8565a8fd1cf9837e3c5feddb586c420316d9083c332a6363d3bdc4e8373ac906",
+          "filename": "Fenestra.dmg",
+          "original_filename": "Fenestra.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.3.1",
+          "size_bytes": 3971775,
+          "sha256": "8565a8fd1cf9837e3c5feddb586c420316d9083c332a6363d3bdc4e8373ac906",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-prmotorworks-fenestra-v1.3.1/Fenestra.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-prmotorworks-fenestra-v1.3.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
