@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:50:13.623649+00:00",
+  "generated_at": "2026-12-02T03:50:40.948995+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -90103,6 +90103,73 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-superkoh-koloft-v0.75.0/Koloft-0.75.0-arm64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-superkoh-koloft-v0.75.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "piro0919-konechi",
+      "slug": "piro0919-konechi",
+      "name": "konechi",
+      "summary": "A tiny macOS menu bar app that shows whether you are on ethernet or Wi-Fi",
+      "description": "A tiny macOS menu bar app that shows whether you are on ethernet or Wi-Fi",
+      "translations": {
+        "en": {
+          "summary": "A tiny macOS menu bar app that shows whether you are on ethernet or Wi-Fi",
+          "description": "A tiny macOS menu bar app that shows whether you are on ethernet or Wi-Fi"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/konechi/main/lp/public/icon.png",
+      "repository_url": "https://github.com/piro0919/konechi",
+      "github_repo_id": "1331231187",
+      "source_updated_at": "2026-11-08T22:16:50Z",
+      "homepage_url": "https://konechi.kkweb.io/",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "8d01b59c6927323711d6b35be7606706292ec4ae",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "macos-app",
+        "menu-bar",
+        "network",
+        "swift",
+        "wifi"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/piro0919/konechi/releases/tag/v0.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-konechi-v0.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-konechi-v0.1.4/THIRD-PARTY-NOTICE-piro0919-konechi.txt",
+      "artifacts": [
+        {
+          "id": "99e1a27680cf389da67bdc60675ceeb906515727c33b0e0dae5acb2c4677ff4b",
+          "filename": "Konechi-0.1.4.dmg",
+          "original_filename": "Konechi-0.1.4.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.4",
+          "size_bytes": 4645961,
+          "sha256": "99e1a27680cf389da67bdc60675ceeb906515727c33b0e0dae5acb2c4677ff4b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-konechi-v0.1.4/Konechi-0.1.4.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-konechi-v0.1.4"
         }
       ],
       "platforms": [
