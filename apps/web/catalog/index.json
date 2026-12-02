@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:40:34.114929+00:00",
+  "generated_at": "2026-12-02T23:41:32.595685+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -80445,6 +80445,80 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "devclone20-icloneos",
+      "slug": "devclone20-icloneos",
+      "name": "icloneos",
+      "summary": "The desktop for iNFT agents. An AI agent on your own Mac, with the iNFT you hold at the centre. Signed, notarised macOS app for Apple silicon.",
+      "description": "The desktop for iNFT agents. An AI agent on your own Mac, with the iNFT you hold at the centre. Signed, notarised macOS app for Apple silicon.",
+      "translations": {
+        "en": {
+          "summary": "The desktop for iNFT agents. An AI agent on your own Mac, with the iNFT you hold at the centre. Signed, notarised macOS app for Apple silicon.",
+          "description": "The desktop for iNFT agents. An AI agent on your own Mac, with the iNFT you hold at the centre. Signed, notarised macOS app for Apple silicon."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/devclone20/icloneos/main/apps/desktop/assets/icon.png",
+      "repository_url": "https://github.com/devclone20/icloneos",
+      "github_repo_id": "1439538301",
+      "source_updated_at": "2026-11-05T01:00:03Z",
+      "homepage_url": "https://cloneframe.io",
+      "owner": "devclone20",
+      "default_branch": "main",
+      "source_commit_sha": "ddf54cd87efd23a32f00e3276dd13c84cd766173",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Nous Research\nCopyright (c) 2026 devclone20 (icloneOS contributors)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "apple-silicon",
+        "desktop-app",
+        "electron",
+        "hermes-agent",
+        "inft",
+        "llm",
+        "macos",
+        "macos-app",
+        "nft",
+        "web3"
+      ],
+      "latest_version": "v0.0.9",
+      "release_url": "https://github.com/devclone20/icloneos/releases/tag/v0.0.9",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devclone20-icloneos-v0.0.9",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devclone20-icloneos-v0.0.9/THIRD-PARTY-NOTICE-devclone20-icloneos.txt",
+      "artifacts": [
+        {
+          "id": "c91cea1a37f5b4fb6c780ee33e7103b4d1aa9857e6c1d04845c6f23329e30e71",
+          "filename": "iclone-os-mac-arm64.dmg",
+          "original_filename": "iclone-os-mac-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.0.9",
+          "size_bytes": 220455215,
+          "sha256": "c91cea1a37f5b4fb6c780ee33e7103b4d1aa9857e6c1d04845c6f23329e30e71",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-devclone20-icloneos-v0.0.9/iclone-os-mac-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-devclone20-icloneos-v0.0.9"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
