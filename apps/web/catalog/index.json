@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:42:58.483959+00:00",
+  "generated_at": "2026-12-02T23:43:21.732774+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -172989,6 +172989,81 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "azurliu-sheer",
+      "slug": "azurliu-sheer",
+      "name": "sheer",
+      "summary": "macOS 26-style transparent menu bar for macOS 15 Sequoia. Native, lightweight, no settings.",
+      "description": "macOS 26-style transparent menu bar for macOS 15 Sequoia. Native, lightweight, no settings.",
+      "translations": {
+        "en": {
+          "summary": "macOS 26-style transparent menu bar for macOS 15 Sequoia. Native, lightweight, no settings.",
+          "description": "macOS 26-style transparent menu bar for macOS 15 Sequoia. Native, lightweight, no settings."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AzurLiu/sheer/main/docs/icon.png",
+      "repository_url": "https://github.com/AzurLiu/sheer",
+      "github_repo_id": "1456882850",
+      "source_updated_at": "2026-11-25T05:54:14Z",
+      "homepage_url": null,
+      "owner": "AzurLiu",
+      "default_branch": "main",
+      "source_commit_sha": "b835847e94fb762ce2b81e7aaa7f2196779a8289",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Sheer contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "appkit",
+        "liquid-glass",
+        "macos",
+        "macos-app",
+        "macos-customization",
+        "macos-sequoia",
+        "macos-tahoe",
+        "menu-bar",
+        "menubar",
+        "ricing",
+        "swift",
+        "transparency",
+        "wallpaper"
+      ],
+      "latest_version": "v1.4.2",
+      "release_url": "https://github.com/AzurLiu/sheer/releases/tag/v1.4.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-azurliu-sheer-v1.4.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-azurliu-sheer-v1.4.2/THIRD-PARTY-NOTICE-azurliu-sheer.txt",
+      "artifacts": [
+        {
+          "id": "d30496cec547782e386244d9c4224be19a97bd0ed8ba2dcd13da165194e49c2d",
+          "filename": "Sheer.dmg",
+          "original_filename": "Sheer.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.2",
+          "size_bytes": 2158196,
+          "sha256": "d30496cec547782e386244d9c4224be19a97bd0ed8ba2dcd13da165194e49c2d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-azurliu-sheer-v1.4.2/Sheer.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-azurliu-sheer-v1.4.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
