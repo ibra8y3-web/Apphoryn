@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:55:59.258014+00:00",
+  "generated_at": "2026-12-02T02:56:22.766068+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -161624,6 +161624,82 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "xonika9-rusifikator-macos",
+      "slug": "xonika9-rusifikator-macos",
+      "name": "rusifikator-macos",
+      "summary": "Утилита строки меню для macOS: превращает голосовую расшифровку в аккуратный русский текст",
+      "description": "Утилита строки меню для macOS: превращает голосовую расшифровку в аккуратный русский текст",
+      "translations": {
+        "en": {
+          "summary": "Утилита строки меню для macOS: превращает голосовую расшифровку в аккуратный русский текст",
+          "description": "Утилита строки меню для macOS: превращает голосовую расшифровку в аккуратный русский текст"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/xonika9/rusifikator-macos/main/docs/research/2026-07-30-transcript-cleaner/artifacts/icons/app-icon-paragraph.svg",
+      "repository_url": "https://github.com/xonika9/rusifikator-macos",
+      "github_repo_id": "1318089773",
+      "source_updated_at": "2026-10-14T15:45:16Z",
+      "homepage_url": "https://github.com/xonika9/rusifikator-macos/releases/latest",
+      "owner": "xonika9",
+      "default_branch": "main",
+      "source_commit_sha": "51de7c1ea5eb22a45878108285565f841866434b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 xonika9\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "appkit",
+        "llm",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "openai",
+        "russian",
+        "sparkle",
+        "speech-to-text",
+        "swift",
+        "swift-package",
+        "swiftui",
+        "transcription"
+      ],
+      "latest_version": "v26.11.22.1",
+      "release_url": "https://github.com/xonika9/rusifikator-macos/releases/tag/v26.11.22.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xonika9-rusifikator-macos-v26.11.22.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xonika9-rusifikator-macos-v26.11.22.1/THIRD-PARTY-NOTICE-xonika9-rusifikator-macos.txt",
+      "artifacts": [
+        {
+          "id": "3d0d4b67180be95be5c933cf3770d9bb15b5b860e98a401b1de8f5d2d4f3d01a",
+          "filename": "Rusifikator-26.11.22.1.dmg",
+          "original_filename": "Rusifikator-26.11.22.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v26.11.22.1",
+          "size_bytes": 3114581,
+          "sha256": "3d0d4b67180be95be5c933cf3770d9bb15b5b860e98a401b1de8f5d2d4f3d01a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xonika9-rusifikator-macos-v26.11.22.1/Rusifikator-26.11.22.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xonika9-rusifikator-macos-v26.11.22.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
