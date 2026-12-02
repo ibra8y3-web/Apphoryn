@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:55:08.584116+00:00",
+  "generated_at": "2026-12-02T02:55:34.003164+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -102345,6 +102345,74 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "piro0919-mac-classic-player",
+      "slug": "piro0919-mac-classic-player",
+      "name": "mac-classic-player",
+      "summary": "A lightweight, keyboard-friendly media player for macOS — inspired by Media Player Classic",
+      "description": "A lightweight, keyboard-friendly media player for macOS — inspired by Media Player Classic",
+      "translations": {
+        "en": {
+          "summary": "A lightweight, keyboard-friendly media player for macOS — inspired by Media Player Classic",
+          "description": "A lightweight, keyboard-friendly media player for macOS — inspired by Media Player Classic"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/mac-classic-player/main/assets/icon.png",
+      "repository_url": "https://github.com/piro0919/mac-classic-player",
+      "github_repo_id": "964325860",
+      "source_updated_at": "2026-11-14T04:02:19Z",
+      "homepage_url": "https://mcp.kkweb.io/",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "6ad0bc77e0833dde92770a318e9e22d672f4b40b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "macos-app",
+        "media-player",
+        "rust",
+        "tauri",
+        "typescript",
+        "video-player"
+      ],
+      "latest_version": "v0.4.2",
+      "release_url": "https://github.com/piro0919/mac-classic-player/releases/tag/v0.4.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-mac-classic-player-v0.4.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-mac-classic-player-v0.4.2/THIRD-PARTY-NOTICE-piro0919-mac-classic-player.txt",
+      "artifacts": [
+        {
+          "id": "50803f7c365a2f8abab5d1502894dc68fc48747af4d7ca450b3f911640b70722",
+          "filename": "Mac.Classic.Player_0.4.2_aarch64.dmg",
+          "original_filename": "Mac.Classic.Player_0.4.2_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.4.2",
+          "size_bytes": 6975295,
+          "sha256": "50803f7c365a2f8abab5d1502894dc68fc48747af4d7ca450b3f911640b70722",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-mac-classic-player-v0.4.2/Mac.Classic.Player_0.4.2_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-mac-classic-player-v0.4.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
