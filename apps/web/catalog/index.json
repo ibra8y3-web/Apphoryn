@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:41:03.547722+00:00",
+  "generated_at": "2026-12-02T22:41:23.605323+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -34118,6 +34118,61 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "adinathchaudhari-claude-at-a-glance",
+      "slug": "adinathchaudhari-claude-at-a-glance",
+      "artifacts": [],
+      "name": "claude-at-a-glance",
+      "summary": "Track Claude session, weekly & per-model usage limits with reset times from the macOS menu bar — a native Swift/SwiftUI MenuBarExtra app on Claude Code's own login & usage endpoint.",
+      "description": "Track Claude session, weekly & per-model usage limits with reset times from the macOS menu bar — a native Swift/SwiftUI MenuBarExtra app on Claude Code's own login & usage endpoint.",
+      "translations": {
+        "en": {
+          "summary": "Track Claude session, weekly & per-model usage limits with reset times from the macOS menu bar — a native Swift/SwiftUI MenuBarExtra app on Claude Code's own login & usage endpoint.",
+          "description": "Track Claude session, weekly & per-model usage limits with reset times from the macOS menu bar — a native Swift/SwiftUI MenuBarExtra app on Claude Code's own login & usage endpoint."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/51221717?v=4",
+      "repository_url": "https://github.com/AdinathChaudhari/claude-at-a-glance",
+      "github_repo_id": "1468348816",
+      "source_updated_at": "2026-11-23T05:55:43Z",
+      "homepage_url": null,
+      "owner": "AdinathChaudhari",
+      "default_branch": "main",
+      "source_commit_sha": "1c0af7a61bc8c3bcd82e94da99b5854b2a0559ad",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Adinath Chaudhari\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "menubarextra",
+        "productivity",
+        "rate-limits",
+        "swift",
+        "swiftui",
+        "usage-tracker"
+      ],
+      "latest_version": "v0.4.1",
+      "release_url": "https://github.com/AdinathChaudhari/claude-at-a-glance/releases/tag/v0.4.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "aaditya-v-more-claude-graft",
