@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:49:04.699733+00:00",
+  "generated_at": "2026-12-02T04:50:07.022533+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -138028,6 +138028,103 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "gentpan-openstats",
+      "slug": "gentpan-openstats",
+      "name": "OpenStats",
+      "summary": "轻量原生的 macOS 菜单栏系统监控：CPU、GPU、内存、网络、温度，支持风扇调速与防休眠。Swift 6 + SwiftUI，液态玻璃界面。",
+      "description": "轻量原生的 macOS 菜单栏系统监控：CPU、GPU、内存、网络、温度，支持风扇调速与防休眠。Swift 6 + SwiftUI，液态玻璃界面。",
+      "translations": {
+        "en": {
+          "summary": "轻量原生的 macOS 菜单栏系统监控：CPU、GPU、内存、网络、温度，支持风扇调速与防休眠。Swift 6 + SwiftUI，液态玻璃界面。",
+          "description": "轻量原生的 macOS 菜单栏系统监控：CPU、GPU、内存、网络、温度，支持风扇调速与防休眠。Swift 6 + SwiftUI，液态玻璃界面。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/gentpan/OpenStats/main/Assets/icon.png",
+      "repository_url": "https://github.com/gentpan/OpenStats",
+      "github_repo_id": "1367716506",
+      "source_updated_at": "2026-11-30T12:41:57Z",
+      "homepage_url": "https://getopenstats.com",
+      "owner": "gentpan",
+      "default_branch": "main",
+      "source_commit_sha": "af4057d78657f4b295f94f7d8ad7599af21d454f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 GiantAccel, LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "activity-monitor",
+        "appkit",
+        "apple-silicon",
+        "cpu-monitor",
+        "fan-control",
+        "gpu-monitor",
+        "keep-awake",
+        "liquid-glass",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "menubar",
+        "network-monitor",
+        "smc",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "temperature"
+      ],
+      "latest_version": "v0.7.6",
+      "release_url": "https://github.com/gentpan/OpenStats/releases/tag/v0.7.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gentpan-openstats-v0.7.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gentpan-openstats-v0.7.6/THIRD-PARTY-NOTICE-gentpan-openstats.txt",
+      "artifacts": [
+        {
+          "id": "443e0328d6ad5ba1ab375146b0ab02386418ed70cb18d2b88eb9ae4cba132df9",
+          "filename": "OpenStats-0.7.6-AppleSilicon.dmg",
+          "original_filename": "OpenStats-0.7.6-AppleSilicon.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.7.6",
+          "size_bytes": 6705258,
+          "sha256": "443e0328d6ad5ba1ab375146b0ab02386418ed70cb18d2b88eb9ae4cba132df9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gentpan-openstats-v0.7.6/OpenStats-0.7.6-AppleSilicon.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gentpan-openstats-v0.7.6"
+        },
+        {
+          "id": "40bb4190d2b940e347b6d81c8fee217e9ce95410b758d2cb465eed79736c7520",
+          "filename": "OpenStats-0.7.6-Intel.dmg",
+          "original_filename": "OpenStats-0.7.6-Intel.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.7.6",
+          "size_bytes": 7077463,
+          "sha256": "40bb4190d2b940e347b6d81c8fee217e9ce95410b758d2cb465eed79736c7520",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gentpan-openstats-v0.7.6/OpenStats-0.7.6-Intel.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gentpan-openstats-v0.7.6"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
