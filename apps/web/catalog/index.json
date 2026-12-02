@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:10:14.422206+00:00",
+  "generated_at": "2026-12-02T23:12:00.711849+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -39464,6 +39464,72 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "mdkasif0-cookie",
+      "slug": "mdkasif0-cookie",
+      "name": "Cookie",
+      "summary": "A quiet, warm, intelligent desktop companion that lives on your Mac.",
+      "description": "A quiet, warm, intelligent desktop companion that lives on your Mac.",
+      "translations": {
+        "en": {
+          "summary": "A quiet, warm, intelligent desktop companion that lives on your Mac.",
+          "description": "A quiet, warm, intelligent desktop companion that lives on your Mac."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/MdKasif0/Cookie/main/Cookie/Assets/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/MdKasif0/Cookie",
+      "github_repo_id": "1406392350",
+      "source_updated_at": "2026-11-07T17:54:02Z",
+      "homepage_url": "https://cookie-v1.netlify.app/",
+      "owner": "MdKasif0",
+      "default_branch": "main",
+      "source_commit_sha": "b90071fe4869597097430d994eb7b4971d2bf435",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Md Kasif Uddin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cat-pet",
+        "desktop-companion",
+        "desktop-pet",
+        "macos-app"
+      ],
+      "latest_version": "windows-v1.4.1",
+      "release_url": "https://github.com/MdKasif0/Cookie/releases/tag/windows-v1.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mdkasif0-cookie-windows-v1.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mdkasif0-cookie-windows-v1.4.1/THIRD-PARTY-NOTICE-mdkasif0-cookie.txt",
+      "artifacts": [
+        {
+          "id": "0fd43a60db94507e4ba7167837a16d869fc40839909b375ee2e2b6ef065c10bb",
+          "filename": "Cookie-Setup.exe",
+          "original_filename": "Cookie-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "windows-v1.4.1",
+          "size_bytes": 75055260,
+          "sha256": "0fd43a60db94507e4ba7167837a16d869fc40839909b375ee2e2b6ef065c10bb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mdkasif0-cookie-windows-v1.4.1/Cookie-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mdkasif0-cookie-windows-v1.4.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
