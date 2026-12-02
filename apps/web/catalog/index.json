@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:50:07.022533+00:00",
+  "generated_at": "2026-12-02T04:50:49.080156+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -187231,6 +187231,55 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "sorrowfeng-swiftui-control-gallery",
+      "slug": "sorrowfeng-swiftui-control-gallery",
+      "artifacts": [],
+      "name": "swiftui-control-gallery",
+      "summary": "可交互的 macOS SwiftUI 控件与交互示例库：10 个分类、58 个示例，内置可复制代码、浅色/深色外观与自适应桌面布局。",
+      "description": "可交互的 macOS SwiftUI 控件与交互示例库：10 个分类、58 个示例，内置可复制代码、浅色/深色外观与自适应桌面布局。",
+      "translations": {
+        "en": {
+          "summary": "可交互的 macOS SwiftUI 控件与交互示例库：10 个分类、58 个示例，内置可复制代码、浅色/深色外观与自适应桌面布局。",
+          "description": "可交互的 macOS SwiftUI 控件与交互示例库：10 个分类、58 个示例，内置可复制代码、浅色/深色外观与自适应桌面布局。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/sorrowfeng/swiftui-control-gallery/main/ControlGallery/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/sorrowfeng/swiftui-control-gallery",
+      "github_repo_id": "1465051934",
+      "source_updated_at": "2026-11-20T06:09:53Z",
+      "homepage_url": null,
+      "owner": "sorrowfeng",
+      "default_branch": "main",
+      "source_commit_sha": "b8845debc31862bfd22a112891bd2752baa3eaf3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 sorrowfeng\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "control-gallery",
+        "desktop-app",
+        "macos",
+        "macos-app",
+        "swift",
+        "swift-charts",
+        "swiftui",
+        "swiftui-demo",
+        "ui-components"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/sorrowfeng/swiftui-control-gallery/releases/tag/v1.0.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "regardedmra-dev-swipepen",
