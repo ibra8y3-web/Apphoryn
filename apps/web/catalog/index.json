@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:31:11.085983+00:00",
+  "generated_at": "2026-12-02T03:36:19.715377+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -65571,6 +65571,88 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "proteinr-geniustyper",
+      "slug": "proteinr-geniustyper",
+      "name": "GeniusTyper",
+      "summary": "Free Punto Switcher / Caramba alternative for Mac: auto-fix RU/EN keyboard layout, Caps Lock switching, clipboard history (Maccy-style) and offline voice dictation on the Apple Silicon Neural Engine. Native Swift, 23 MB.",
+      "description": "Free Punto Switcher / Caramba alternative for Mac: auto-fix RU/EN keyboard layout, Caps Lock switching, clipboard history (Maccy-style) and offline voice dictation on the Apple Silicon Neural Engine. Native Swift, 23 MB.",
+      "translations": {
+        "en": {
+          "summary": "Free Punto Switcher / Caramba alternative for Mac: auto-fix RU/EN keyboard layout, Caps Lock switching, clipboard history (Maccy-style) and offline voice dictation on the Apple Silicon Neural Engine. Native Swift, 23 MB.",
+          "description": "Free Punto Switcher / Caramba alternative for Mac: auto-fix RU/EN keyboard layout, Caps Lock switching, clipboard history (Maccy-style) and offline voice dictation on the Apple Silicon Neural Engine. Native Swift, 23 MB."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ProteinR/GeniusTyper/main/GeniusTyper/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/ProteinR/GeniusTyper",
+      "github_repo_id": "1433647655",
+      "source_updated_at": "2026-10-29T12:33:07Z",
+      "homepage_url": null,
+      "owner": "ProteinR",
+      "default_branch": "main",
+      "source_commit_sha": "f510a3404573e2b27ca5538a599b273a37f39259",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Dmitriy Memruk\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "apple-silicon",
+        "caps-lock",
+        "clipboard-manager",
+        "coreml",
+        "dictation",
+        "keyboard-layout",
+        "keyboard-layout-switcher",
+        "layout-switcher",
+        "maccy-alternative",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "neural-engine",
+        "offline-speech-recognition",
+        "parakeet",
+        "punto-switcher",
+        "russian",
+        "speech-to-text",
+        "swift",
+        "voice-typing"
+      ],
+      "latest_version": "v0.24.1",
+      "release_url": "https://github.com/ProteinR/GeniusTyper/releases/tag/v0.24.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-proteinr-geniustyper-v0.24.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-proteinr-geniustyper-v0.24.1/THIRD-PARTY-NOTICE-proteinr-geniustyper.txt",
+      "artifacts": [
+        {
+          "id": "9a65cfc8ade11b088a9f0fece9620c8d644e13a21668c96841187e041af0b2a9",
+          "filename": "GeniusTyper-0.24.1.dmg",
+          "original_filename": "GeniusTyper-0.24.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.24.1",
+          "size_bytes": 23239734,
+          "sha256": "9a65cfc8ade11b088a9f0fece9620c8d644e13a21668c96841187e041af0b2a9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-proteinr-geniustyper-v0.24.1/GeniusTyper-0.24.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-proteinr-geniustyper-v0.24.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
