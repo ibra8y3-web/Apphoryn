@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:29:05.420546+00:00",
+  "generated_at": "2026-12-02T00:29:44.386667+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -98565,6 +98565,78 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "sammmartins-lsdisk",
+      "slug": "sammmartins-lsdisk",
+      "name": "lsdisk",
+      "summary": "lsdisk is a read-only Linux CLI tool for inspecting disks, partitions, storage topology, mounted filesystems, and fstab configuration across distributions.",
+      "description": "lsdisk is a read-only Linux command-line storage explorer that reports hierarchical physical disks and partitions, mounted filesystem capacity, read-only filesystem signature probes, verified relationships, partition metadata, conservative unallocated regions, and persistent /etc/fstab entries. It supports compact, expanded, table, classic, and JSON output, with adaptive terminal layouts and color controls. It targets Linux systems with /sys and /proc/self/mountinfo and Python 3.11+, using rich>=13.0. Optional lsblk, blkid, LVM tools, and mdadm improve metadata collection. It can be installed from PyPI, via pipx, a per-user shell installer, a Debian package, or a source checkout. lsdisk never modifies storage.",
+      "translations": {
+        "en": "lsdisk is a read-only Linux CLI tool for inspecting disks, partitions, storage topology, mounted filesystems, and fstab configuration across distributions.",
+        "ar": "lsdisk أداة سطر أوامر لنظام Linux للقراءة فقط لفحص الأقراص والأقسام وبنية التخزين وأنظمة الملفات المثبتة وتهيئة fstab عبر توزيعات متعددة."
+      },
+      "description_translations": {
+        "en": "lsdisk is a read-only Linux command-line storage explorer that reports hierarchical physical disks and partitions, mounted filesystem capacity, read-only filesystem signature probes, verified relationships, partition metadata, conservative unallocated regions, and persistent /etc/fstab entries. It supports compact, expanded, table, classic, and JSON output, with adaptive terminal layouts and color controls. It targets Linux systems with /sys and /proc/self/mountinfo and Python 3.11+, using rich>=13.0. Optional lsblk, blkid, LVM tools, and mdadm improve metadata collection. It can be installed from PyPI, via pipx, a per-user shell installer, a Debian package, or a source checkout. lsdisk never modifies storage.",
+        "ar": "lsdisk مستكشف تخزين لسطر الأوامر في Linux للقراءة فقط، يعرض الأقراص والأقسام المادية بشكل هرمي، وسعة أنظمة الملفات المثبتة، وفحص توقيعات أنظمة الملفات للقراءة فقط، والعلاقات المتحقق منها، وبيانات الأقسام، والمناطق غير المخصصة المحافظة، وإدخالات /etc/fstab الدائمة. يدعم إخراجًا مضغوطًا وموسعًا وجدوليًا وكلاسيكيًا وJSON، مع تخطيطات طرفية متكيفة وألوان قابلة للتحكم. يستهدف أنظمة Linux المزودة بـ /sys و /proc/self/mountinfo وPython 3.11+، ويعتمد على rich>=13.0. تستخدم الأدوات الاختيارية lsblk وblkid وأدوات LVM وmdadm لتحسين جمع البيانات الوصفية عند توفرها. يمكن تثبيته من PyPI أو pipx أو مثبت صدفي لكل مستخدم أو حزمة Debian أو مستودع مصدر. لا يعدل lsdisk التخزين أبدًا."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/118392533?v=4",
+      "repository_url": "https://github.com/SammMartins/lsdisk",
+      "github_repo_id": "1414869241",
+      "source_updated_at": "2026-10-24T20:07:25Z",
+      "homepage_url": "https://pypi.org/project/lsdisk/",
+      "owner": "SammMartins",
+      "default_branch": "main",
+      "source_commit_sha": "0cb4fc7f5081b4f7944d6e54807f57093f2fe025",
+      "license_text": "MIT License\n\nCopyright (c) 2026 SammMartins\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone read-only Linux CLI application with documented PyPI, pipx, Debian package, shell installer, and source checkout installation paths.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "cli",
+        "comand-line-tool",
+        "disk-usage",
+        "filesystem",
+        "linux",
+        "linux-app",
+        "storage",
+        "storage-analyzer",
+        "sysadmin"
+      ],
+      "latest_version": "v0.1.3",
+      "release_url": "https://github.com/SammMartins/lsdisk/releases/tag/v0.1.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sammmartins-lsdisk-v0.1.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sammmartins-lsdisk-v0.1.3/THIRD-PARTY-NOTICE-sammmartins-lsdisk.txt",
+      "artifacts": [
+        {
+          "id": "8795fc6fd6a18a2fac61b93ff2ae6c3b9f51e0bb7cb7139832b0bab42b01f4b3",
+          "filename": "lsdisk_0.1.3_all.deb",
+          "original_filename": "lsdisk_0.1.3_all.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v0.1.3",
+          "size_bytes": 23804,
+          "sha256": "8795fc6fd6a18a2fac61b93ff2ae6c3b9f51e0bb7cb7139832b0bab42b01f4b3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sammmartins-lsdisk-v0.1.3/lsdisk_0.1.3_all.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sammmartins-lsdisk-v0.1.3"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
