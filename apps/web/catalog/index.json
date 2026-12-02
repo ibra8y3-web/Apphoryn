@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:36:47.543629+00:00",
+  "generated_at": "2026-12-02T03:37:14.019222+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -97709,6 +97709,88 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "umutcetinkaya-live-translator",
+      "slug": "umutcetinkaya-live-translator",
+      "name": "live-translator",
+      "summary": "Free, private, real-time translation for any audio on your Mac. Runs on-device with TranslateGemma and reads translations aloud. No account, no API key.",
+      "description": "Free, private, real-time translation for any audio on your Mac. Runs on-device with TranslateGemma and reads translations aloud. No account, no API key.",
+      "translations": {
+        "en": {
+          "summary": "Free, private, real-time translation for any audio on your Mac. Runs on-device with TranslateGemma and reads translations aloud. No account, no API key.",
+          "description": "Free, private, real-time translation for any audio on your Mac. Runs on-device with TranslateGemma and reads translations aloud. No account, no API key."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/umutcetinkaya/live-translator/main/assets/icon.png",
+      "repository_url": "https://github.com/umutcetinkaya/live-translator",
+      "github_repo_id": "1196237476",
+      "source_updated_at": "2026-12-01T13:37:10Z",
+      "homepage_url": "https://umutcetinkaya.com/en/live-translator/",
+      "owner": "umutcetinkaya",
+      "default_branch": "main",
+      "source_commit_sha": "6c86b0b0efaaedc11e9183a829e4c1bbf4e02e82",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Umut Çetinkaya (umutcetinkaya.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "apple-silicon",
+        "free",
+        "gemini",
+        "local-ai",
+        "macos",
+        "macos-app",
+        "mlx",
+        "offline",
+        "on-device",
+        "openai",
+        "privacy",
+        "real-time",
+        "realtime-translation",
+        "screencapturekit",
+        "simultaneous-translation",
+        "speech-recognition",
+        "subtitle",
+        "text-to-speech",
+        "translategemma",
+        "translation"
+      ],
+      "latest_version": "v0.2.4",
+      "release_url": "https://github.com/umutcetinkaya/live-translator/releases/tag/v0.2.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-umutcetinkaya-live-translator-v0.2.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-umutcetinkaya-live-translator-v0.2.4/THIRD-PARTY-NOTICE-umutcetinkaya-live-translator.txt",
+      "artifacts": [
+        {
+          "id": "ded2c91761a51dad11788fdb98acd93a4deb0098f70091c25f41bb958f7b8afa",
+          "filename": "LiveTranslator-v0.2.4-macOS.dmg",
+          "original_filename": "LiveTranslator-v0.2.4-macOS.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.4",
+          "size_bytes": 1408609,
+          "sha256": "ded2c91761a51dad11788fdb98acd93a4deb0098f70091c25f41bb958f7b8afa",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-umutcetinkaya-live-translator-v0.2.4/LiveTranslator-v0.2.4-macOS.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-umutcetinkaya-live-translator-v0.2.4"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
