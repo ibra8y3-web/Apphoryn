@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:00:29.566523+00:00",
+  "generated_at": "2026-12-02T01:01:13.968675+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -42957,6 +42957,56 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "chriskol-desktop-for-google-keep-electron",
+      "slug": "chriskol-desktop-for-google-keep-electron",
+      "artifacts": [],
+      "name": "Desktop-for-Google-Keep-Electron",
+      "summary": "Electron-based cross-platform desktop app that lets users access Google Keep from their desktop.",
+      "description": "Desktop-for-Google-Keep-Electron is a simple Electron-based application that displays Google Keep as a desktop app. It is cross-platform and includes build scripts for macOS, Linux, and Windows. The project requires Node.js and Electron, and can be installed with npm install, run with npm start, and built with npm run build:darwin, build:linux, or build:windows.",
+      "translations": {
+        "en": "Electron-based cross-platform desktop app that lets users access Google Keep from their desktop.",
+        "ar": "تطبيق مكتبي متعدد المنصات مبني على Electron يتيح للمستخدمين الوصول إلى Google Keep من سطح المكتب."
+      },
+      "description_translations": {
+        "en": "Desktop-for-Google-Keep-Electron is a simple Electron-based application that displays Google Keep as a desktop app. It is cross-platform and includes build scripts for macOS, Linux, and Windows. The project requires Node.js and Electron, and can be installed with npm install, run with npm start, and built with npm run build:darwin, build:linux, or build:windows.",
+        "ar": "Desktop-for-Google-Keep-Electron هو تطبيق بسيط مبني على Electron يعرض Google Keep كتطبيق مكتبي. التطبيق متعدد المنصات ويتضمن أوامر بناء لـ macOS وLinux وWindows. يتطلب المشروع Node.js وElectron، ويمكن تثبيته باستخدام npm install، وتشغيله باستخدام npm start، وبناؤه باستخدام npm run build:darwin أو build:linux أو build:windows."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/chriskol/Desktop-for-Google-Keep-Electron/master/assets/icon.png",
+      "repository_url": "https://github.com/chriskol/Desktop-for-Google-Keep-Electron",
+      "github_repo_id": "62261980",
+      "source_updated_at": "2026-10-12T11:03:13Z",
+      "homepage_url": null,
+      "owner": "chriskol",
+      "default_branch": "master",
+      "source_commit_sha": "28e247883bfd0d68e0a5bd5882c6413b18b7b9f1",
+      "license_text": "The MIT License (MIT)\n\nCopyright (c) 2016 Christopher Kolmatycki\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository describes a standalone Electron desktop application for viewing Google Keep, with documented installation, run, and platform-specific build commands.",
+      "category": "other",
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "electron",
+        "google",
+        "google-keep",
+        "javascript",
+        "linux-app",
+        "mac-app",
+        "windows-app"
+      ],
+      "latest_version": "v0.4",
+      "release_url": "https://github.com/chriskol/Desktop-for-Google-Keep-Electron/releases/tag/v0.4",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "longyinstudio-devcrate",
