@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:11:42.073105+00:00",
+  "generated_at": "2026-12-02T01:12:44.788662+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -94305,6 +94305,78 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-7sh1d0w7x-linux-doctor-v0.9.0/THIRD-PARTY-NOTICE-7sh1d0w7x-linux-doctor.txt"
+    },
+    {
+      "id": "rashidsohaib-linux-image-viewer",
+      "slug": "rashidsohaib-linux-image-viewer",
+      "name": "Linux-Image-Viewer",
+      "summary": "Fast, minimal Linux image viewer distributed as an AppImage, supporting JPEG, PNG, WebP, AVIF, and more with smooth zoom, folder navigation, and dark theme.",
+      "description": "Linux Image Viewer is a lightweight, fast image viewer for Linux desktops, packaged as a portable AppImage. It supports a wide range of formats including JPEG, PNG, GIF, WebP, BMP, SVG, TIFF, ICO, and AVIF. Features include smooth zoom via scroll wheel or keyboard shortcuts, click-and-drag panning, folder navigation to browse all images in a directory, drag-and-drop opening, full-screen mode, and a dark theme. Keyboard shortcuts cover navigation (arrow keys), zoom (Ctrl++/Ctrl+-), fit-to-window (Ctrl+0), actual size (Ctrl+1), fullscreen toggle (F11), file/folder opening (Ctrl+O / Ctrl+Shift+O), and exit fullscreen (Esc). Double-click toggles between actual size and fit-to-window. The application is built with Node.js (v18+) and npm, producing an AppImage via `npm run build`. It can also be run directly from source with `npm start`. No installation is required; the AppImage can be made executable and run directly, with optional desktop integration via `--appimage-install`.",
+      "translations": {
+        "en": "Fast, minimal Linux image viewer distributed as an AppImage, supporting JPEG, PNG, WebP, AVIF, and more with smooth zoom, folder navigation, and dark theme.",
+        "ar": "عارض صور سريع وبسيط لنظام Linux، موزع كملف AppImage، يدعم صيغ JPEG وPNG وWebP وAVIF وغيرها، مع تكبير سلس، تنقل بين المجلدات، ووضع داكن."
+      },
+      "description_translations": {
+        "en": "Linux Image Viewer is a lightweight, fast image viewer for Linux desktops, packaged as a portable AppImage. It supports a wide range of formats including JPEG, PNG, GIF, WebP, BMP, SVG, TIFF, ICO, and AVIF. Features include smooth zoom via scroll wheel or keyboard shortcuts, click-and-drag panning, folder navigation to browse all images in a directory, drag-and-drop opening, full-screen mode, and a dark theme. Keyboard shortcuts cover navigation (arrow keys), zoom (Ctrl++/Ctrl+-), fit-to-window (Ctrl+0), actual size (Ctrl+1), fullscreen toggle (F11), file/folder opening (Ctrl+O / Ctrl+Shift+O), and exit fullscreen (Esc). Double-click toggles between actual size and fit-to-window. The application is built with Node.js (v18+) and npm, producing an AppImage via `npm run build`. It can also be run directly from source with `npm start`. No installation is required; the AppImage can be made executable and run directly, with optional desktop integration via `--appimage-install`.",
+        "ar": "عارض صور Linux هو عارض صور خفيف وسريع لبيئات سطح مكتب Linux، معبأ كملف AppImage محمول. يدعم مجموعة واسعة من الصيغ بما في ذلك JPEG وPNG وGIF وWebP وBMP وSVG وTIFF وICO وAVIF. تتضمن الميزات تكبيرًا سلسًا عبر عجلة التمرير أو اختصارات لوحة المفاتيح، وسحبًا وإفلاتًا للتنقل، وتنقلًا بين المجلدات لاستعراض جميع الصور في دليل، وفتح الصور بالسحب والإفلات، ووضع ملء الشاشة، وسمة داكنة. تغطي اختصارات لوحة المفاتيح التنقل (أسهم الاتجاه)، والتكبير (Ctrl++/Ctrl+-)، والتكيف مع النافذة (Ctrl+0)، والحجم الفعلي (Ctrl+1)، وتبديل ملء الشاشة (F11)، وفتح ملف/مجلد (Ctrl+O / Ctrl+Shift+O)، والخروج من ملء الشاشة (Esc). النقر المزدوج يتبديل بين الحجم الفعلي والتكيف مع النافذة. يُبنى التطبيق باستخدام Node.js (الإصدار 18+) وnpm، وينتج ملف AppImage عبر الأمر `npm run build`. يمكن أيضًا تشغيله مباشرة من الكود المصدري عبر `npm start`. لا يتطلب تثبيتًا؛ يمكن جعل ملف AppImage قابلًا للتنفيذ وتشغيله مباشرة، مع تكامل اختياري مع سطح المكتب عبر الخيار `--appimage-install`."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/127169073?v=4",
+      "repository_url": "https://github.com/rashidsohaib/Linux-Image-Viewer",
+      "github_repo_id": "1333871477",
+      "source_updated_at": "2026-08-14T08:58:43Z",
+      "homepage_url": "https://github.com/rashidsohaib/Linux-Image-Viewer",
+      "owner": "rashidsohaib",
+      "default_branch": "main",
+      "source_commit_sha": "f1b368ef77e83ca05b2911514ab0f9dd4e5776fd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 rashidsohaib\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "This is a standalone end-user desktop application (image viewer) distributed as an AppImage. The repository provides clear build instructions using Node.js/npm and a build script that produces an AppImage, indicating a supported build path. Therefore it is classified as an application with build_recommended set to true.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "gallery",
+        "gallery-app",
+        "gallery-images",
+        "gallery-viewer",
+        "image-view",
+        "image-viewer",
+        "image-viewing",
+        "linux",
+        "linux-app"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/rashidsohaib/Linux-Image-Viewer/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashidsohaib-linux-image-viewer-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashidsohaib-linux-image-viewer-v1.0.0/THIRD-PARTY-NOTICE-rashidsohaib-linux-image-viewer.txt",
+      "artifacts": [
+        {
+          "id": "0fa5ebfc7d018f98c8b288075f2ec134818f882fa9c52017054d5adbb2188941",
+          "filename": "Image.Viewer-1.0.0.AppImage",
+          "original_filename": "Image.Viewer-1.0.0.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 109072057,
+          "sha256": "0fa5ebfc7d018f98c8b288075f2ec134818f882fa9c52017054d5adbb2188941",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rashidsohaib-linux-image-viewer-v1.0.0/Image.Viewer-1.0.0.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rashidsohaib-linux-image-viewer-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "jjjyu1940-linux-learning",
