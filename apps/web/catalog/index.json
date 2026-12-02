@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:06:19.256900+00:00",
+  "generated_at": "2026-12-02T03:07:38.713242+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -109689,6 +109689,97 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-dsidxavekko-menufold-v0.9.3/MenuFold-0.9.3.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-dsidxavekko-menufold-v0.9.3"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "huangy7-meowout",
+      "slug": "huangy7-meowout",
+      "name": "MeowOut",
+      "summary": "A native macOS menu bar toolkit with a pixel pet that keeps you healthy. Clipboard, 2FA, dropzone, memos, snippets and a live system monitor — in one app. 原生 macOS 菜单栏工具箱，附带守护健康的像素宠物。",
+      "description": "A native macOS menu bar toolkit with a pixel pet that keeps you healthy. Clipboard, 2FA, dropzone, memos, snippets and a live system monitor — in one app. 原生 macOS 菜单栏工具箱，附带守护健康的像素宠物。",
+      "translations": {
+        "en": {
+          "summary": "A native macOS menu bar toolkit with a pixel pet that keeps you healthy. Clipboard, 2FA, dropzone, memos, snippets and a live system monitor — in one app. 原生 macOS 菜单栏工具箱，附带守护健康的像素宠物。",
+          "description": "A native macOS menu bar toolkit with a pixel pet that keeps you healthy. Clipboard, 2FA, dropzone, memos, snippets and a live system monitor — in one app. 原生 macOS 菜单栏工具箱，附带守护健康的像素宠物。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/huangy7/MeowOut/main/.github/assets/app_icon.png",
+      "repository_url": "https://github.com/huangy7/MeowOut",
+      "github_repo_id": "1241223459",
+      "source_updated_at": "2026-11-16T11:49:04Z",
+      "homepage_url": "https://meow.huangy.top",
+      "owner": "huangy7",
+      "default_branch": "main",
+      "source_commit_sha": "2cb2ddf83b6dd877ef583f38e9be58068baf2eb3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 huangy\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "clipboard-manager",
+        "desktop-pet",
+        "developer-tools",
+        "macos-app",
+        "menu-bar",
+        "pixel-art",
+        "productivity",
+        "reminder",
+        "swiftui",
+        "system-monitor",
+        "totp",
+        "wellness"
+      ],
+      "latest_version": "v1.10.0",
+      "release_url": "https://github.com/huangy7/MeowOut/releases/tag/v1.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huangy7-meowout-v1.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huangy7-meowout-v1.10.0/THIRD-PARTY-NOTICE-huangy7-meowout.txt",
+      "artifacts": [
+        {
+          "id": "7903c6236a96d271a8bce920c9108fe5bcc49a04a3ed1d15a805a9c933595241",
+          "filename": "MeowOut-arm64.dmg",
+          "original_filename": "MeowOut-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.10.0",
+          "size_bytes": 7229597,
+          "sha256": "7903c6236a96d271a8bce920c9108fe5bcc49a04a3ed1d15a805a9c933595241",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huangy7-meowout-v1.10.0/MeowOut-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huangy7-meowout-v1.10.0"
+        },
+        {
+          "id": "62f2ed53437da4191fc3784cb64f06cb32fa8efb1fb468321b8ff32cf05b7b7d",
+          "filename": "MeowOut-x86_64.dmg",
+          "original_filename": "MeowOut-x86_64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v1.10.0",
+          "size_bytes": 7327026,
+          "sha256": "62f2ed53437da4191fc3784cb64f06cb32fa8efb1fb468321b8ff32cf05b7b7d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huangy7-meowout-v1.10.0/MeowOut-x86_64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huangy7-meowout-v1.10.0"
         }
       ],
       "platforms": [
