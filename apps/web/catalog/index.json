@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:52:01.165088+00:00",
+  "generated_at": "2026-12-02T03:57:05.476069+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -130385,6 +130385,72 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "piro0919-okigae",
+      "slug": "piro0919-okigae",
+      "name": "okigae",
+      "summary": "Replace your macOS menu bar icons with artwork of your choosing",
+      "description": "Replace your macOS menu bar icons with artwork of your choosing",
+      "translations": {
+        "en": {
+          "summary": "Replace your macOS menu bar icons with artwork of your choosing",
+          "description": "Replace your macOS menu bar icons with artwork of your choosing"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/okigae/main/lp/public/icon.png",
+      "repository_url": "https://github.com/piro0919/okigae",
+      "github_repo_id": "1332490927",
+      "source_updated_at": "2026-11-08T20:33:34Z",
+      "homepage_url": "https://okigae.kkweb.io",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "645bd95bdaf177cc2fa1ccd8328d00ec8f9e5250",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "customization",
+        "macos-app",
+        "menu-bar",
+        "swift"
+      ],
+      "latest_version": "v0.2.1",
+      "release_url": "https://github.com/piro0919/okigae/releases/tag/v0.2.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-okigae-v0.2.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-okigae-v0.2.1/THIRD-PARTY-NOTICE-piro0919-okigae.txt",
+      "artifacts": [
+        {
+          "id": "0aa227e7df57fc99fbf2d80f968d2c6308868b7833bcb7523583f0fa814db7db",
+          "filename": "Okigae-0.2.1.dmg",
+          "original_filename": "Okigae-0.2.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.1",
+          "size_bytes": 4710881,
+          "sha256": "0aa227e7df57fc99fbf2d80f968d2c6308868b7833bcb7523583f0fa814db7db",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-okigae-v0.2.1/Okigae-0.2.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-okigae-v0.2.1"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
