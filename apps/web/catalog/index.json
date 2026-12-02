@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:39:18.858828+00:00",
+  "generated_at": "2026-12-02T03:39:47.848020+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -78680,6 +78680,88 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/THIRD-PARTY-NOTICE-fabiocmazzo-idetea.txt"
+    },
+    {
+      "id": "niyamvora-ilovenotch",
+      "slug": "niyamvora-ilovenotch",
+      "name": "ILoveNotch",
+      "summary": "Free, open-source notch app for MacBooks, in ten themes: now playing, file shelf, calendar, Reminders, notes, a teleprompter, timers, per-app volume, and your Claude, Codex, Cursor, and Copilot usage. Native SwiftUI, near-zero idle CPU.",
+      "description": "Free, open-source notch app for MacBooks, in ten themes: now playing, file shelf, calendar, Reminders, notes, a teleprompter, timers, per-app volume, and your Claude, Codex, Cursor, and Copilot usage. Native SwiftUI, near-zero idle CPU.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source notch app for MacBooks, in ten themes: now playing, file shelf, calendar, Reminders, notes, a teleprompter, timers, per-app volume, and your Claude, Codex, Cursor, and Copilot usage. Native SwiftUI, near-zero idle CPU.",
+          "description": "Free, open-source notch app for MacBooks, in ten themes: now playing, file shelf, calendar, Reminders, notes, a teleprompter, timers, per-app volume, and your Claude, Codex, Cursor, and Copilot usage. Native SwiftUI, near-zero idle CPU."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/niyamvora/ILoveNotch/main/App/Assets.xcassets/AppIcon.appiconset/icon-16.png",
+      "repository_url": "https://github.com/niyamvora/ILoveNotch",
+      "github_repo_id": "1384787308",
+      "source_updated_at": "2026-12-01T07:54:50Z",
+      "homepage_url": "https://niyamvora.github.io/ILoveNotch/",
+      "owner": "niyamvora",
+      "default_branch": "main",
+      "source_commit_sha": "761ba29c0d5d9c564789e5e0c6e301c454b4f33e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Niyam Vora\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "ai-usage",
+        "appkit",
+        "claude",
+        "codex",
+        "dynamic-island",
+        "macbook",
+        "macbook-notch",
+        "macos",
+        "macos-app",
+        "menubar",
+        "notch",
+        "notch-app",
+        "notchnook-alternative",
+        "now-playing",
+        "open-source",
+        "productivity",
+        "swift",
+        "swiftui",
+        "teleprompter",
+        "themes"
+      ],
+      "latest_version": "v2.0.0",
+      "release_url": "https://github.com/niyamvora/ILoveNotch/releases/tag/v2.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-niyamvora-ilovenotch-v2.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-niyamvora-ilovenotch-v2.0.0/THIRD-PARTY-NOTICE-niyamvora-ilovenotch.txt",
+      "artifacts": [
+        {
+          "id": "b48849e6ac2b8a46e9c1c80babe2bed7bbb2bc93e867379b091a874c6c90474a",
+          "filename": "ILoveNotch-2.0.0.dmg",
+          "original_filename": "ILoveNotch-2.0.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v2.0.0",
+          "size_bytes": 13792106,
+          "sha256": "b48849e6ac2b8a46e9c1c80babe2bed7bbb2bc93e867379b091a874c6c90474a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-niyamvora-ilovenotch-v2.0.0/ILoveNotch-2.0.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-niyamvora-ilovenotch-v2.0.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "howtoexitvim-imagededupe",
