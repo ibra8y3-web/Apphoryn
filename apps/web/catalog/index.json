@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:50:40.948995+00:00",
+  "generated_at": "2026-12-02T03:52:01.165088+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -59197,6 +59197,80 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fuongz-file-viewers-v0.8.0/File.Viewers_0.8.0_universal.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fuongz-file-viewers-v0.8.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "malenitaa-filecompare",
+      "slug": "malenitaa-filecompare",
+      "name": "FileCompare",
+      "summary": "Native macOS app (Swift/SwiftUI) to compare two text or code files side by side — free visual diff, offline, zero telemetry, in English and Spanish",
+      "description": "Native macOS app (Swift/SwiftUI) to compare two text or code files side by side — free visual diff, offline, zero telemetry, in English and Spanish",
+      "translations": {
+        "en": {
+          "summary": "Native macOS app (Swift/SwiftUI) to compare two text or code files side by side — free visual diff, offline, zero telemetry, in English and Spanish",
+          "description": "Native macOS app (Swift/SwiftUI) to compare two text or code files side by side — free visual diff, offline, zero telemetry, in English and Spanish"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/malenitaa/FileCompare/main/FileCompare/Assets.xcassets/AppIcon.appiconset/icon_16.png",
+      "repository_url": "https://github.com/malenitaa/FileCompare",
+      "github_repo_id": "1319083513",
+      "source_updated_at": "2026-11-07T06:12:02Z",
+      "homepage_url": null,
+      "owner": "malenitaa",
+      "default_branch": "main",
+      "source_commit_sha": "274e30d183c5135efea90da1e8174248c491705f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 malenitaa\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "developer-tools",
+        "diff",
+        "file-compare",
+        "macos",
+        "macos-app",
+        "offline-first",
+        "open-source",
+        "productivity",
+        "swift",
+        "swiftui",
+        "text-comparison"
+      ],
+      "latest_version": "v1.2",
+      "release_url": "https://github.com/malenitaa/FileCompare/releases/tag/v1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-malenitaa-filecompare-v1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-malenitaa-filecompare-v1.2/THIRD-PARTY-NOTICE-malenitaa-filecompare.txt",
+      "artifacts": [
+        {
+          "id": "3219107f2da110d3ca0fff6c0a2fdf3c66883314f2062f9c9f505d66bbbf593c",
+          "filename": "FileCompare-1.2.dmg",
+          "original_filename": "FileCompare-1.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.2",
+          "size_bytes": 1189274,
+          "sha256": "3219107f2da110d3ca0fff6c0a2fdf3c66883314f2062f9c9f505d66bbbf593c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-malenitaa-filecompare-v1.2/FileCompare-1.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-malenitaa-filecompare-v1.2"
         }
       ],
       "platforms": [
