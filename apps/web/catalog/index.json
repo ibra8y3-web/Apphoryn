@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:13:45.723620+00:00",
+  "generated_at": "2026-12-02T23:19:24.405520+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -34555,6 +34555,81 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "harshitbwc-claude-usage-bar",
+      "slug": "harshitbwc-claude-usage-bar",
+      "name": "claude-usage-bar",
+      "summary": "A tiny macOS menu-bar widget showing your \"real Claude subscription usage\"",
+      "description": "A tiny macOS menu-bar widget showing your \"real Claude subscription usage\"",
+      "translations": {
+        "en": {
+          "summary": "A tiny macOS menu-bar widget showing your \"real Claude subscription usage\"",
+          "description": "A tiny macOS menu-bar widget showing your \"real Claude subscription usage\""
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/harshitbwc/claude-usage-bar/main/docs/assets/logo.svg",
+      "repository_url": "https://github.com/harshitbwc/claude-usage-bar",
+      "github_repo_id": "1434933555",
+      "source_updated_at": "2026-10-28T21:46:48Z",
+      "homepage_url": "https://harshitbwc.github.io/claude-usage-bar/",
+      "owner": "harshitbwc",
+      "default_branch": "main",
+      "source_commit_sha": "2ca598a757962b7411b575d5509f4fa00e8b6d28",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Harshit Sharma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "open-source",
+        "productivity",
+        "swift",
+        "swiftui",
+        "usage-tracker"
+      ],
+      "latest_version": "v1.0",
+      "release_url": "https://github.com/harshitbwc/claude-usage-bar/releases/tag/v1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-harshitbwc-claude-usage-bar-v1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-harshitbwc-claude-usage-bar-v1.0/THIRD-PARTY-NOTICE-harshitbwc-claude-usage-bar.txt",
+      "artifacts": [
+        {
+          "id": "54fe5abe186e0c6915855f38dc2043edc7e26682d9353a2a8bc650570084a234",
+          "filename": "ClaudeUsageBar.dmg",
+          "original_filename": "ClaudeUsageBar.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0",
+          "size_bytes": 969908,
+          "sha256": "54fe5abe186e0c6915855f38dc2043edc7e26682d9353a2a8bc650570084a234",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-harshitbwc-claude-usage-bar-v1.0/ClaudeUsageBar.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-harshitbwc-claude-usage-bar-v1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
