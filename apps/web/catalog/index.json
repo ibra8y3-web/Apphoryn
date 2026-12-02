@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:35:38.956307+00:00",
+  "generated_at": "2026-12-02T01:36:02.044793+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -34532,6 +34532,73 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "zheng-bote-cli-sshsync",
+      "slug": "zheng-bote-cli-sshsync",
+      "name": "cli_sshsync",
+      "summary": "command-line application that recursively copies a local folder to a remote server using SFTP/SSH.",
+      "description": "command-line application that recursively copies a local folder to a remote server using SFTP/SSH.",
+      "translations": {
+        "en": {
+          "summary": "command-line application that recursively copies a local folder to a remote server using SFTP/SSH.",
+          "description": "command-line application that recursively copies a local folder to a remote server using SFTP/SSH."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/78920748?v=4",
+      "repository_url": "https://github.com/Zheng-Bote/cli_sshsync",
+      "github_repo_id": "1172440036",
+      "source_updated_at": "2026-03-04T14:11:17Z",
+      "homepage_url": null,
+      "owner": "Zheng-Bote",
+      "default_branch": "main",
+      "source_commit_sha": "23c2b1619830879212ff4187a87c0eb12aa4b6fe",
+      "license_text": "MIT License\n\nCopyright (c) 2024 ZHENG Robert\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "cpp23",
+        "linux-app",
+        "macos-app",
+        "sftp",
+        "ssh"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/Zheng-Bote/cli_sshsync/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zheng-bote-cli-sshsync-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zheng-bote-cli-sshsync-v1.1.0/THIRD-PARTY-NOTICE-zheng-bote-cli-sshsync.txt",
+      "artifacts": [
+        {
+          "id": "23fed164f2c8516435f772a4f5cc32c7c39edbaf57d9d736923f710e540c3b9b",
+          "filename": "ssh_sync-1.1.0-macOS.pkg",
+          "original_filename": "ssh_sync-1.1.0-macOS.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "v1.1.0",
+          "size_bytes": 667268,
+          "sha256": "23fed164f2c8516435f772a4f5cc32c7c39edbaf57d9d736923f710e540c3b9b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zheng-bote-cli-sshsync-v1.1.0/ssh_sync-1.1.0-macOS.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zheng-bote-cli-sshsync-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
