@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:28:08.847391+00:00",
+  "generated_at": "2026-12-02T04:32:07.472970+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -23410,6 +23410,77 @@
       ],
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-rchrp-blame-v1.3.4",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-rchrp-blame-v1.3.4/THIRD-PARTY-NOTICE-rchrp-blame.txt"
+    },
+    {
+      "id": "guf-hub-blankly",
+      "slug": "guf-hub-blankly",
+      "name": "blankly",
+      "summary": "Create a new file or folder right where you are on macOS. Press Control+Option+N, pick a format, type a name.",
+      "description": "Create a new file or folder right where you are on macOS. Press Control+Option+N, pick a format, type a name.",
+      "translations": {
+        "en": {
+          "summary": "Create a new file or folder right where you are on macOS. Press Control+Option+N, pick a format, type a name.",
+          "description": "Create a new file or folder right where you are on macOS. Press Control+Option+N, pick a format, type a name."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Guf-Hub/blankly/main/docs/icon.png",
+      "repository_url": "https://github.com/Guf-Hub/blankly",
+      "github_repo_id": "1446338689",
+      "source_updated_at": "2026-11-09T23:37:30Z",
+      "homepage_url": null,
+      "owner": "Guf-Hub",
+      "default_branch": "main",
+      "source_commit_sha": "abd340767afdd123891fc9359dcc27aef6f09445",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mikhail Nosaev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "appkit",
+        "finder",
+        "hotkey",
+        "macos",
+        "macos-app",
+        "new-file",
+        "productivity",
+        "swift",
+        "utility"
+      ],
+      "latest_version": "v1.5.5",
+      "release_url": "https://github.com/Guf-Hub/blankly/releases/tag/v1.5.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-guf-hub-blankly-v1.5.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-guf-hub-blankly-v1.5.5/THIRD-PARTY-NOTICE-guf-hub-blankly.txt",
+      "artifacts": [
+        {
+          "id": "0988c5a574498a8330721c1112d7d36ab93953b9184fd0dd733c7cefd09c1985",
+          "filename": "Blankly.dmg",
+          "original_filename": "Blankly.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5.5",
+          "size_bytes": 2497268,
+          "sha256": "0988c5a574498a8330721c1112d7d36ab93953b9184fd0dd733c7cefd09c1985",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-guf-hub-blankly-v1.5.5/Blankly.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-guf-hub-blankly-v1.5.5"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "shell-ninja-blocker-app",
