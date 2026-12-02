@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:57:05.476069+00:00",
+  "generated_at": "2026-12-02T03:59:02.229004+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -209564,6 +209564,78 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "ntfstool-wxshot",
+      "slug": "ntfstool-wxshot",
+      "name": "wxShot",
+      "summary": "微信截图替代品：不登录微信也能用的 macOS 截图工具，仅 2.8 MB、Apple 公证、后台运行 · WeChat-style screenshot for Mac, works when WeChat is signed out",
+      "description": "微信截图替代品：不登录微信也能用的 macOS 截图工具，仅 2.8 MB、Apple 公证、后台运行 · WeChat-style screenshot for Mac, works when WeChat is signed out",
+      "translations": {
+        "en": {
+          "summary": "微信截图替代品：不登录微信也能用的 macOS 截图工具，仅 2.8 MB、Apple 公证、后台运行 · WeChat-style screenshot for Mac, works when WeChat is signed out",
+          "description": "微信截图替代品：不登录微信也能用的 macOS 截图工具，仅 2.8 MB、Apple 公证、后台运行 · WeChat-style screenshot for Mac, works when WeChat is signed out"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/61356069?v=4",
+      "repository_url": "https://github.com/ntfstool/wxShot",
+      "github_repo_id": "1416441709",
+      "source_updated_at": "2026-11-27T19:32:20Z",
+      "homepage_url": "https://ntfstool.com/wxshot/",
+      "owner": "ntfstool",
+      "default_branch": "main",
+      "source_commit_sha": "698250ca3bb585cf38ad056cc234349ff36ac5ab",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ntfstool\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "macos",
+        "macos-app",
+        "menubar-less",
+        "notarized",
+        "ocr",
+        "screenshot",
+        "screenshot-tool",
+        "swift",
+        "wechat",
+        "wechat-screenshot"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/ntfstool/wxShot/releases/tag/v0.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ntfstool-wxshot-v0.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ntfstool-wxshot-v0.1.4/THIRD-PARTY-NOTICE-ntfstool-wxshot.txt",
+      "artifacts": [
+        {
+          "id": "a1cde40dccc2cf86bdbf5f483aae943646d3975d747038c32aa5b9f5157f2c91",
+          "filename": "wxShot.dmg",
+          "original_filename": "wxShot.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.4",
+          "size_bytes": 2929650,
+          "sha256": "a1cde40dccc2cf86bdbf5f483aae943646d3975d747038c32aa5b9f5157f2c91",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ntfstool-wxshot-v0.1.4/wxShot.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ntfstool-wxshot-v0.1.4"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
