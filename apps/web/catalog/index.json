@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:29:44.386667+00:00",
+  "generated_at": "2026-12-02T00:34:19.109213+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -69584,6 +69584,56 @@
       "platforms": [
         "windows"
       ]
+    },
+    {
+      "id": "4fixxx-gpupanel",
+      "slug": "4fixxx-gpupanel",
+      "artifacts": [],
+      "name": "GPUPanel",
+      "summary": "GPU monitoring application for Arch Linux and CachyOS with multi-GPU support, live stats, history graphs, and overlay widgets. Requires LACT daemon.",
+      "description": "GPU Panel is a C++ application built with Qt 6 for monitoring GPU hardware on Arch Linux and CachyOS. It provides a multi-GPU sidebar, live readings for temperature, core/memory clocks, load, VRAM usage, power, voltage, fan speed, and throttle status. History graphs record every reading since startup with full-screen view and PNG export. Per-GPU info dialogs show name, ID, vendor, PCI slot, driver, and details. Overlay widgets can display GPU stats in a chosen screen corner, optionally including CPU/RAM stats. The app auto-starts the lactd service if not running. Requirements: Qt 6 Widgets, CMake 3.16+, C++20 compiler (GCC or Clang), LACT (lactd service), X11 or Wayland via XWayland. Build with `bash build.sh` and install with `bash install.sh`. Launch via terminal (`gpupanel`) or application menu.",
+      "translations": {
+        "en": "GPU monitoring application for Arch Linux and CachyOS with multi-GPU support, live stats, history graphs, and overlay widgets. Requires LACT daemon.",
+        "ar": "تطبيق مراقبة GPU لأنظمة Arch Linux و CachyOS مع دعم متعدد للـ GPU، وإحصائيات مباشرة، ورسوم بيانية تاريخية، وأدوات تراكب. يتطلب خدمة LACT."
+      },
+      "description_translations": {
+        "en": "GPU Panel is a C++ application built with Qt 6 for monitoring GPU hardware on Arch Linux and CachyOS. It provides a multi-GPU sidebar, live readings for temperature, core/memory clocks, load, VRAM usage, power, voltage, fan speed, and throttle status. History graphs record every reading since startup with full-screen view and PNG export. Per-GPU info dialogs show name, ID, vendor, PCI slot, driver, and details. Overlay widgets can display GPU stats in a chosen screen corner, optionally including CPU/RAM stats. The app auto-starts the lactd service if not running. Requirements: Qt 6 Widgets, CMake 3.16+, C++20 compiler (GCC or Clang), LACT (lactd service), X11 or Wayland via XWayland. Build with `bash build.sh` and install with `bash install.sh`. Launch via terminal (`gpupanel`) or application menu.",
+        "ar": "GPU Panel هو تطبيق C++ مبني بـ Qt 6 لمراقبة عتاد GPU على Arch Linux و CachyOS. يوفر شريطًا جانبيًا متعدد الـ GPU، وقراءات مباشرة لدرجة الحرارة، وترددات النواة/الذاكرة، والحمل، واستخدام VRAM، والطاقة، والجهد، وسرعة المروحة، وحالة الاختناق. تسجل الرسوم البيانية التاريخية كل قراءة منذ بدء التشغيل مع عرض بملء الشاشة وتصدير PNG. تعرض نوافذ معلومات كل GPU الاسم، المعرف، البائع، فتحة PCI، برنامج التشغيل، والتفاصيل. يمكن لأدوات التراكب عرض إحصائيات GPU في زاوية مختارة من الشاشة، مع خيار تضمين إحصائيات CPU/RAM. يبدأ التطبيق خدمة lactd تلقائيًا إذا لم تكن قيد التشغيل. المتطلبات: Qt 6 Widgets، CMake 3.16+، مترجم C++20 (GCC أو Clang)، LACT (خدمة lactd)، X11 أو Wayland عبر XWayland. يُبنى بـ `bash build.sh` ويُثبت بـ `bash install.sh`. يُشغل عبر الطرفية (`gpupanel`) أو قائمة التطبيقات."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/4Fixxx/GPUPanel/main/logo.png",
+      "repository_url": "https://github.com/4Fixxx/GPUPanel",
+      "github_repo_id": "1450701545",
+      "source_updated_at": "2026-11-08T22:28:49Z",
+      "homepage_url": null,
+      "owner": "4Fixxx",
+      "default_branch": "main",
+      "source_commit_sha": "14bee50af821cf82f62501680751e32c4ef9bc2e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 4Fix\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository provides a standalone end-user GUI application (GPU monitoring tool) with clear build instructions (build.sh, install.sh) and documented dependencies (Qt 6, CMake, C++20, LACT). It is not a library, framework, or service. The presence of a supported build path and executable output justifies build_recommended = true.",
+      "category": "system",
+      "topics": [
+        "archlinux",
+        "cachyos",
+        "cpp",
+        "gpu",
+        "gpu-monitoring",
+        "hardware-monitoring",
+        "linux",
+        "linux-app",
+        "system-monitor"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "hpagniez-grace",
