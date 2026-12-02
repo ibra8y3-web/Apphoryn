@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:38:31.347634+00:00",
+  "generated_at": "2026-12-02T02:39:22.580329+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -62610,6 +62610,77 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "happys1ngh-free-roam",
+      "slug": "happys1ngh-free-roam",
+      "name": "free-roam",
+      "summary": "Hold a key, flick the mouse, switch Apple Music stations. A radio wheel for macOS.",
+      "description": "Hold a key, flick the mouse, switch Apple Music stations. A radio wheel for macOS.",
+      "translations": {
+        "en": {
+          "summary": "Hold a key, flick the mouse, switch Apple Music stations. A radio wheel for macOS.",
+          "description": "Hold a key, flick the mouse, switch Apple Music stations. A radio wheel for macOS."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/HAPPYS1NGH/free-roam/main/Sources/FreeRoam/Resources/MenuBarIconTemplate.png",
+      "repository_url": "https://github.com/HAPPYS1NGH/free-roam",
+      "github_repo_id": "1428798905",
+      "source_updated_at": "2026-11-21T19:18:10Z",
+      "homepage_url": "https://freeroam.happys1ngh.com/",
+      "owner": "HAPPYS1NGH",
+      "default_branch": "main",
+      "source_commit_sha": "29bb20f525881688327e14c8bec15e10d91878a0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Harpreet Singh\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "apple-music",
+        "hotkey",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "music",
+        "radio",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/HAPPYS1NGH/free-roam/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-happys1ngh-free-roam-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-happys1ngh-free-roam-v0.2.0/THIRD-PARTY-NOTICE-happys1ngh-free-roam.txt",
+      "artifacts": [
+        {
+          "id": "01bfb6099a83c38717e80b1b03db9132c2f506e3ec1e0a5e0f80d447fcd98037",
+          "filename": "Free.Roam-0.2.0.dmg",
+          "original_filename": "Free.Roam-0.2.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.0",
+          "size_bytes": 3514238,
+          "sha256": "01bfb6099a83c38717e80b1b03db9132c2f506e3ec1e0a5e0f80d447fcd98037",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-happys1ngh-free-roam-v0.2.0/Free.Roam-0.2.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-happys1ngh-free-roam-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
