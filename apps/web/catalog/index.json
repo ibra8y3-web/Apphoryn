@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:33:54.746770+00:00",
+  "generated_at": "2026-12-02T01:34:20.748170+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -134284,6 +134284,78 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "xvoland-optigrid",
+      "slug": "xvoland-optigrid",
+      "name": "optigrid",
+      "summary": "OptiGrid App - Grid Optical Illusion Pattern Studio",
+      "description": "OptiGrid App - Grid Optical Illusion Pattern Studio",
+      "translations": {
+        "en": {
+          "summary": "OptiGrid App - Grid Optical Illusion Pattern Studio",
+          "description": "OptiGrid App - Grid Optical Illusion Pattern Studio"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/75009?v=4",
+      "repository_url": "https://github.com/xvoland/optigrid",
+      "github_repo_id": "1185682857",
+      "source_updated_at": "2026-03-25T00:31:17Z",
+      "homepage_url": "https://dotoca.net/optigrid",
+      "owner": "xvoland",
+      "default_branch": "main",
+      "source_commit_sha": "fbc99bd62a880bcb15042986ac6284425984e209",
+      "license_text": "MIT License\n\nCopyright (c) 2026 xVoLAnD\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "app",
+        "application",
+        "illusion",
+        "illusion-games",
+        "illusions",
+        "linux-app",
+        "macos",
+        "macos-app",
+        "optical",
+        "windows-app"
+      ],
+      "latest_version": "v0.0.5",
+      "release_url": "https://github.com/xvoland/optigrid/releases/tag/v0.0.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xvoland-optigrid-v0.0.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xvoland-optigrid-v0.0.5/THIRD-PARTY-NOTICE-xvoland-optigrid.txt",
+      "artifacts": [
+        {
+          "id": "9ad64bce4fb36a1c2aa6a0566a595a550af1d0d71a4f197599331d68a63959ad",
+          "filename": "optigrid_windows_amd64.exe",
+          "original_filename": "optigrid_windows_amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.0.5",
+          "size_bytes": 12941312,
+          "sha256": "9ad64bce4fb36a1c2aa6a0566a595a550af1d0d71a4f197599331d68a63959ad",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xvoland-optigrid-v0.0.5/optigrid_windows_amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xvoland-optigrid-v0.0.5"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
