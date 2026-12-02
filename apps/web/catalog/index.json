@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T05:14:06.795649+00:00",
+  "generated_at": "2026-12-02T05:20:42.528209+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -35186,7 +35186,7 @@
         }
       },
       "description_translations": {},
-      "translation_status": "english_only",
+      "translation_status": "pending",
       "ai_provider": null,
       "ai_model": null,
       "icon_url": "https://avatars.githubusercontent.com/u/184025186?v=4",
@@ -35196,7 +35196,7 @@
       "homepage_url": "https://internetdata.io",
       "owner": "internetdata",
       "default_branch": "main",
-      "source_commit_sha": "105b1bf7ecab8c69187ffc43de298452fb99fec5",
+      "source_commit_sha": "a054de38a2da3bf29625328ba12cdb8d957be3dc",
       "license_text": "MIT License\n\nCopyright (c) 2025-now Mslm Dev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -35217,10 +35217,10 @@
         "ip-database",
         "ip-intelligence"
       ],
-      "latest_version": "v1.10.1",
-      "release_url": "https://github.com/internetdata/cli/releases/tag/v1.10.1",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v1.10.1",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v1.10.1/THIRD-PARTY-NOTICE-internetdata-cli.txt",
+      "latest_version": "v2.0.0",
+      "release_url": "https://github.com/internetdata/cli/releases/tag/v2.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v2.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v2.0.0/THIRD-PARTY-NOTICE-internetdata-cli.txt",
       "artifacts": [
         {
           "id": "dca123f201fa9f261df181e26b171e26e794cc7f47c447e2c458af3e7d3f5939",
@@ -35289,6 +35289,74 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v1.10.1/internetdata_1.10.1_linux_arm64.deb",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v1.10.1"
+        },
+        {
+          "id": "98c4179eb9afd681a134d35a14f2d8a68b587006a077bc4fc885ea6575375f0d",
+          "filename": "internetdata_2.0.0_linux_386.deb",
+          "original_filename": "internetdata_2.0.0_linux_386.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v2.0.0",
+          "size_bytes": 3380234,
+          "sha256": "98c4179eb9afd681a134d35a14f2d8a68b587006a077bc4fc885ea6575375f0d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v2.0.0/internetdata_2.0.0_linux_386.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v2.0.0"
+        },
+        {
+          "id": "696af292f6d743c6ed596539456c53520e80714fc84d28feea3e119a268ac917",
+          "filename": "internetdata_2.0.0_linux_amd64.deb",
+          "original_filename": "internetdata_2.0.0_linux_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v2.0.0",
+          "size_bytes": 3458770,
+          "sha256": "696af292f6d743c6ed596539456c53520e80714fc84d28feea3e119a268ac917",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v2.0.0/internetdata_2.0.0_linux_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v2.0.0"
+        },
+        {
+          "id": "48d691ee1cf0e204ae98efb1cdc8148d2f1a4d576f8cd62aee1b31a7dbde1378",
+          "filename": "internetdata_2.0.0_linux_arm.deb",
+          "original_filename": "internetdata_2.0.0_linux_arm.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "v2.0.0",
+          "size_bytes": 3339900,
+          "sha256": "48d691ee1cf0e204ae98efb1cdc8148d2f1a4d576f8cd62aee1b31a7dbde1378",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v2.0.0/internetdata_2.0.0_linux_arm.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v2.0.0"
+        },
+        {
+          "id": "aa980f11f295e913a27776141f3b5d1ff6119cff8e61c3d1b0ceb5d0fae1c356",
+          "filename": "internetdata_2.0.0_linux_arm64.deb",
+          "original_filename": "internetdata_2.0.0_linux_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v2.0.0",
+          "size_bytes": 3109982,
+          "sha256": "aa980f11f295e913a27776141f3b5d1ff6119cff8e61c3d1b0ceb5d0fae1c356",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-internetdata-cli-v2.0.0/internetdata_2.0.0_linux_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-internetdata-cli-v2.0.0"
         }
       ],
       "platforms": [
