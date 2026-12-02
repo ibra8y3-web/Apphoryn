@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:26:42.753744+00:00",
+  "generated_at": "2026-12-02T03:29:33.835484+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -184415,6 +184415,73 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftinsight-v1.4/SwiftInsight.v1.4.20261124.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftinsight-v1.4"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "whynbnb-swiftlens",
+      "slug": "whynbnb-swiftlens",
+      "name": "SwiftLens",
+      "summary": "for inspecting .app bundles",
+      "description": "for inspecting .app bundles",
+      "translations": {
+        "en": {
+          "summary": "for inspecting .app bundles",
+          "description": "for inspecting .app bundles"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/whynbnb/SwiftLens/main/SwiftLens/Assets.xcassets/AppIcon.appiconset/appicon-mac-16%401x.png",
+      "repository_url": "https://github.com/whynbnb/SwiftLens",
+      "github_repo_id": "1278170172",
+      "source_updated_at": "2026-07-05T14:03:28Z",
+      "homepage_url": null,
+      "owner": "whynbnb",
+      "default_branch": "main",
+      "source_commit_sha": "e5d9970bd095db60d61dfcf87f71fd7cd7c6dced",
+      "license_text": "MIT License\n\nCopyright (c) 2026 0x574859\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "information",
+        "macos-app",
+        "quarantine",
+        "sandbox",
+        "swiftui"
+      ],
+      "latest_version": "v1.3",
+      "release_url": "https://github.com/whynbnb/SwiftLens/releases/tag/v1.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftlens-v1.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftlens-v1.3/THIRD-PARTY-NOTICE-whynbnb-swiftlens.txt",
+      "artifacts": [
+        {
+          "id": "cd07623ba9df84f5e6687b9876e352cdd239e6556c01ab448cf1ad2dd803d043",
+          "filename": "SwiftLens.v1.3.20261121.dmg",
+          "original_filename": "SwiftLens.v1.3.20261121.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.3",
+          "size_bytes": 2368241,
+          "sha256": "cd07623ba9df84f5e6687b9876e352cdd239e6556c01ab448cf1ad2dd803d043",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftlens-v1.3/SwiftLens.v1.3.20261121.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftlens-v1.3"
         }
       ],
       "platforms": [
