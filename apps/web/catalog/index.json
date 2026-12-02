@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:48:18.025963+00:00",
+  "generated_at": "2026-12-02T03:49:19.072900+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -129282,6 +129282,73 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "piro0919-ocomenu",
+      "slug": "piro0919-ocomenu",
+      "name": "ocomenu",
+      "summary": "Replace Finder's right-click menu with one you design — hide the built-in items you never use, add your own",
+      "description": "Replace Finder's right-click menu with one you design — hide the built-in items you never use, add your own",
+      "translations": {
+        "en": {
+          "summary": "Replace Finder's right-click menu with one you design — hide the built-in items you never use, add your own",
+          "description": "Replace Finder's right-click menu with one you design — hide the built-in items you never use, add your own"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/ocomenu/main/lp/public/icon.png",
+      "repository_url": "https://github.com/piro0919/ocomenu",
+      "github_repo_id": "1397813535",
+      "source_updated_at": "2026-11-29T03:03:11Z",
+      "homepage_url": "https://ocomenu.kkweb.io",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "b340bb127a32b018fd1823b5b01eb72fccd6d7cb",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "context-menu",
+        "finder",
+        "macos-app",
+        "menu-bar",
+        "swift"
+      ],
+      "latest_version": "v0.1.4",
+      "release_url": "https://github.com/piro0919/ocomenu/releases/tag/v0.1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-ocomenu-v0.1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-ocomenu-v0.1.4/THIRD-PARTY-NOTICE-piro0919-ocomenu.txt",
+      "artifacts": [
+        {
+          "id": "2369de4d4f6e17ff3667976862d152b376dca4140133c1438e32b9f06b4ccd66",
+          "filename": "Ocomenu-0.1.4.dmg",
+          "original_filename": "Ocomenu-0.1.4.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.4",
+          "size_bytes": 3041337,
+          "sha256": "2369de4d4f6e17ff3667976862d152b376dca4140133c1438e32b9f06b4ccd66",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-ocomenu-v0.1.4/Ocomenu-0.1.4.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-ocomenu-v0.1.4"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
