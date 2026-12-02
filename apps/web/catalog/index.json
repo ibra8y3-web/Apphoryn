@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:22:19.184883+00:00",
+  "generated_at": "2026-12-02T04:22:46.034237+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -45697,6 +45697,81 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ai-babai-disk-atlas-v0.15.8/Disk-Atlas-0.15.8-universal.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ai-babai-disk-atlas-v0.15.8"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "kekincai-diskferry",
+      "slug": "kekincai-diskferry",
+      "name": "DiskFerry",
+      "summary": "Native macOS copy tool for external drives, NAS and Windows shares — accurate live progress, saved routes, smb:// paste. Powered by rclone. 原生 macOS 大文件夹复制工具",
+      "description": "Native macOS copy tool for external drives, NAS and Windows shares — accurate live progress, saved routes, smb:// paste. Powered by rclone. 原生 macOS 大文件夹复制工具",
+      "translations": {
+        "en": {
+          "summary": "Native macOS copy tool for external drives, NAS and Windows shares — accurate live progress, saved routes, smb:// paste. Powered by rclone. 原生 macOS 大文件夹复制工具",
+          "description": "Native macOS copy tool for external drives, NAS and Windows shares — accurate live progress, saved routes, smb:// paste. Powered by rclone. 原生 macOS 大文件夹复制工具"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/kekincai/DiskFerry/main/Assets/DiskFerry-icon.png",
+      "repository_url": "https://github.com/kekincai/DiskFerry",
+      "github_repo_id": "1231926086",
+      "source_updated_at": "2026-11-11T01:32:17Z",
+      "homepage_url": "https://github.com/kekincai/DiskFerry",
+      "owner": "kekincai",
+      "default_branch": "main",
+      "source_commit_sha": "be2bc6c6c4d30f1940f426ad7551a8430c6b1457",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Kejin Cai\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "backup",
+        "external-drive",
+        "file-copy",
+        "file-transfer",
+        "macos",
+        "macos-app",
+        "nas",
+        "photos",
+        "rclone",
+        "resume",
+        "smb",
+        "swiftui",
+        "windows-share"
+      ],
+      "latest_version": "v0.2.0",
+      "release_url": "https://github.com/kekincai/DiskFerry/releases/tag/v0.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kekincai-diskferry-v0.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kekincai-diskferry-v0.2.0/THIRD-PARTY-NOTICE-kekincai-diskferry.txt",
+      "artifacts": [
+        {
+          "id": "699feb12ee6f77528356f9d61da38701b19a13eb72a345c14fcbe7ef4d63b218",
+          "filename": "DiskFerry-0.2.0.dmg",
+          "original_filename": "DiskFerry-0.2.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.0",
+          "size_bytes": 1631219,
+          "sha256": "699feb12ee6f77528356f9d61da38701b19a13eb72a345c14fcbe7ef4d63b218",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kekincai-diskferry-v0.2.0/DiskFerry-0.2.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kekincai-diskferry-v0.2.0"
         }
       ],
       "platforms": [
