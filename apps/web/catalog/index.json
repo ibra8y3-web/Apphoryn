@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T05:04:25.340434+00:00",
+  "generated_at": "2026-12-02T05:11:09.904078+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -126279,6 +126279,104 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "linktech-engineering-llc-nms-tools",
+      "slug": "linktech-engineering-llc-nms-tools",
+      "name": "NMS_Tools",
+      "summary": "Internal operations toolkit providing workflow automation, credential vault integration, weather telemetry, and cross‑platform frozen distribution packaging.",
+      "description": "Internal operations toolkit providing workflow automation, credential vault integration, weather telemetry, and cross‑platform frozen distribution packaging.",
+      "translations": {
+        "en": {
+          "summary": "Internal operations toolkit providing workflow automation, credential vault integration, weather telemetry, and cross‑platform frozen distribution packaging.",
+          "description": "Internal operations toolkit providing workflow automation, credential vault integration, weather telemetry, and cross‑platform frozen distribution packaging."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/262856855?v=4",
+      "repository_url": "https://github.com/Linktech-Engineering-LLC/NMS_Tools",
+      "github_repo_id": "1184582159",
+      "source_updated_at": "2026-11-10T21:52:42Z",
+      "homepage_url": "https://www.linktechengineering.net/projects/nms-tools.html",
+      "owner": "Linktech-Engineering-LLC",
+      "default_branch": "main",
+      "source_commit_sha": "2ebcb8b2589ba86c8ef9681c4a22fbff716926c9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Linktech Engineering\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the “Software”), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "automation-tools",
+        "certificate-management",
+        "certificate-monitoring",
+        "command-line-tool",
+        "devops",
+        "diagnostics",
+        "infrastructure",
+        "monitoring-tool",
+        "nagios-checks",
+        "nagios-plugins",
+        "network-automation",
+        "network-monitoring",
+        "network-tools",
+        "observability",
+        "python",
+        "snmp",
+        "snmpv2",
+        "sysadmin",
+        "tls"
+      ],
+      "latest_version": "nightly",
+      "release_url": "https://github.com/Linktech-Engineering-LLC/NMS_Tools/releases/tag/nightly",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-linktech-engineering-llc-nms-tools-nightly",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-linktech-engineering-llc-nms-tools-nightly/THIRD-PARTY-NOTICE-linktech-engineering-llc-nms-tools.txt",
+      "artifacts": [
+        {
+          "id": "80cea6096fd817e35da3ec4420b593a7eaca6ff6b2bbdf406e5097036e464fa1",
+          "filename": "nms-tools_1.0.0-1.x86_64.rpm",
+          "original_filename": "nms-tools_1.0.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "nightly",
+          "size_bytes": 194795407,
+          "sha256": "80cea6096fd817e35da3ec4420b593a7eaca6ff6b2bbdf406e5097036e464fa1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-linktech-engineering-llc-nms-tools-nightly/nms-tools_1.0.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-linktech-engineering-llc-nms-tools-nightly"
+        },
+        {
+          "id": "040a587f4c483c3e7f1c667f3fe95183424fd15587387cac5a5fadb2d71e0af6",
+          "filename": "nms-tools_1.0.0.deb",
+          "original_filename": "nms-tools_1.0.0.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "nightly",
+          "size_bytes": 193965388,
+          "sha256": "040a587f4c483c3e7f1c667f3fe95183424fd15587387cac5a5fadb2d71e0af6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-linktech-engineering-llc-nms-tools-nightly/nms-tools_1.0.0.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-linktech-engineering-llc-nms-tools-nightly"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
