@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:42:37.023079+00:00",
+  "generated_at": "2026-12-02T23:42:58.483959+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -28132,6 +28132,66 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "malik1942-calmmouse",
+      "slug": "malik1942-calmmouse",
+      "artifacts": [],
+      "name": "CalmMouse",
+      "summary": "Magic Mouse fixes for macOS: the page stops scrolling when you click. Plus smooth scrolling for wheel mice and a game controller as a mouse.",
+      "description": "Magic Mouse fixes for macOS: the page stops scrolling when you click. Plus smooth scrolling for wheel mice and a game controller as a mouse.",
+      "translations": {
+        "en": {
+          "summary": "Magic Mouse fixes for macOS: the page stops scrolling when you click. Plus smooth scrolling for wheel mice and a game controller as a mouse.",
+          "description": "Magic Mouse fixes for macOS: the page stops scrolling when you click. Plus smooth scrolling for wheel mice and a game controller as a mouse."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Malik1942/CalmMouse/main/docs/images/icon-256.png",
+      "repository_url": "https://github.com/Malik1942/CalmMouse",
+      "github_repo_id": "1339219244",
+      "source_updated_at": "2026-11-24T03:06:32Z",
+      "homepage_url": "https://calmmouse.malikzhang.com",
+      "owner": "Malik1942",
+      "default_branch": "main",
+      "source_commit_sha": "7fffe23381beffaf4accd4be07e9a1fa852ca43b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MalikZ\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "blender",
+        "cad",
+        "cgeventtap",
+        "design-tools",
+        "dualsense",
+        "figma",
+        "game-controller",
+        "gamepad",
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "magic-mouse",
+        "menu-bar-app",
+        "mouse",
+        "mouse-utility",
+        "productivity",
+        "scrolling",
+        "smooth-scrolling",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.4.1",
+      "release_url": "https://github.com/Malik1942/CalmMouse/releases/tag/v1.4.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "longvo92-can-toolbox",
