@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:20:40.553647+00:00",
+  "generated_at": "2026-12-02T23:21:57.955424+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -52448,6 +52448,58 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "garavitgabriel-edgy",
+      "slug": "garavitgabriel-edgy",
+      "artifacts": [],
+      "name": "edgy",
+      "summary": "Every trackpad edge and corner, mapped to whatever you want. macOS menu-bar app.",
+      "description": "Every trackpad edge and corner, mapped to whatever you want. macOS menu-bar app.",
+      "translations": {
+        "en": {
+          "summary": "Every trackpad edge and corner, mapped to whatever you want. macOS menu-bar app.",
+          "description": "Every trackpad edge and corner, mapped to whatever you want. macOS menu-bar app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/garavitgabriel/edgy/main/docs/design/assets/icon-1024.png",
+      "repository_url": "https://github.com/garavitgabriel/edgy",
+      "github_repo_id": "1445136894",
+      "source_updated_at": "2026-11-20T16:17:22Z",
+      "homepage_url": "https://edgy.to",
+      "owner": "garavitgabriel",
+      "default_branch": "main",
+      "source_commit_sha": "ddb4ff25fd53b93ad6d526efc2753cbde7c019fd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gabriel Garavit\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "accessibility",
+        "gestures",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "multitouch",
+        "open-source",
+        "productivity",
+        "swift",
+        "swiftui",
+        "trackpad"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "notandrej-edufosspage",
