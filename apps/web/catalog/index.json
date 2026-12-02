@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:38:07.604570+00:00",
+  "generated_at": "2026-12-02T02:38:31.347634+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -33018,6 +33018,73 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "clang-error-clangnotch",
+      "slug": "clang-error-clangnotch",
+      "name": "clangnotch",
+      "summary": "Claude Code and Codex at Mac Notch. | Claude Code와 Codex를 맥 노치에서.",
+      "description": "Claude Code and Codex at Mac Notch. | Claude Code와 Codex를 맥 노치에서.",
+      "translations": {
+        "en": {
+          "summary": "Claude Code and Codex at Mac Notch. | Claude Code와 Codex를 맥 노치에서.",
+          "description": "Claude Code and Codex at Mac Notch. | Claude Code와 Codex를 맥 노치에서."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Clang-error/clangnotch/main/icon.png",
+      "repository_url": "https://github.com/Clang-error/clangnotch",
+      "github_repo_id": "1435121279",
+      "source_updated_at": "2026-11-18T07:04:32Z",
+      "homepage_url": null,
+      "owner": "Clang-error",
+      "default_branch": "main",
+      "source_commit_sha": "04f8647121dd796c991fec1954b873bcc9251baf",
+      "license_text": "MIT License\n\nCopyright (c) 2026 AppGram\nCopyright (c) 2026 Clang_error\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "claude-code",
+        "codex",
+        "macos-app",
+        "notch-app",
+        "telemetry"
+      ],
+      "latest_version": "v1.5.0",
+      "release_url": "https://github.com/Clang-error/clangnotch/releases/tag/v1.5.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-clang-error-clangnotch-v1.5.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-clang-error-clangnotch-v1.5.0/THIRD-PARTY-NOTICE-clang-error-clangnotch.txt",
+      "artifacts": [
+        {
+          "id": "1e9c8574160f9e04c3751f3c4a491d54cc0f98983331c2fae8939d35b255ee9a",
+          "filename": "ClangNotch.dmg",
+          "original_filename": "ClangNotch.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.5.0",
+          "size_bytes": 7895229,
+          "sha256": "1e9c8574160f9e04c3751f3c4a491d54cc0f98983331c2fae8939d35b255ee9a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-clang-error-clangnotch-v1.5.0/ClangNotch.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-clang-error-clangnotch-v1.5.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
