@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:18:52.144517+00:00",
+  "generated_at": "2026-12-02T00:19:35.541767+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -57826,6 +57826,77 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mrkups-file-tile-v0.2.0/file-tile_0.2.0_aarch64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mrkups-file-tile-v0.2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "fuongz-file-viewers",
+      "slug": "fuongz-file-viewers",
+      "name": "file-viewers",
+      "summary": "Cross-platform desktop app (Tauri 2 + React) that opens local Markdown, JSON, JSONL, CSV, XLSX, Parquet and SQLite files in tabs with previews, editing and SQL queries.",
+      "description": "File Viewers is a cross-platform desktop workspace for opening local files in tabs, dragging to reorder them, or switching via a command palette. Supported formats: Markdown, .mdx and text files with GFM preview, highlighted code blocks and a split editor; JSON with a collapsible tree, raw view and formatting; JSONL with paginated records and line-numbered parse errors; CSV with search, sort, column resizing, cell editing, SQL queries and split or merge; XLSX with sheet switching, search, sorting and cell selection; Parquet explored and queried with local DuckDB-WASM; and SQLite databases with table and view browsing, read-only SQL, eligible row editing and a relationship diagram. Settings offer system, light and dark themes and separate interface and editor font controls. The app checks GitHub Releases for updates and asks before installing them. Built with Tauri 2 and React, it is distributed for macOS, Windows and Linux, and the repository also contains a landing page. MIT licensed.",
+      "translations": {
+        "en": "Cross-platform desktop app (Tauri 2 + React) that opens local Markdown, JSON, JSONL, CSV, XLSX, Parquet and SQLite files in tabs with previews, editing and SQL queries.",
+        "ar": "file-viewers تطبيق مكتبي متعدد المنصات يعرض ويحرر Markdown وJSON وCSV وExcel وParquet وSQLite في علامات تبويب، مع سمات فاتحة وداكنة وفحص للتحديثات من GitHub Releases."
+      },
+      "description_translations": {
+        "en": "File Viewers is a cross-platform desktop workspace for opening local files in tabs, dragging to reorder them, or switching via a command palette. Supported formats: Markdown, .mdx and text files with GFM preview, highlighted code blocks and a split editor; JSON with a collapsible tree, raw view and formatting; JSONL with paginated records and line-numbered parse errors; CSV with search, sort, column resizing, cell editing, SQL queries and split or merge; XLSX with sheet switching, search, sorting and cell selection; Parquet explored and queried with local DuckDB-WASM; and SQLite databases with table and view browsing, read-only SQL, eligible row editing and a relationship diagram. Settings offer system, light and dark themes and separate interface and editor font controls. The app checks GitHub Releases for updates and asks before installing them. Built with Tauri 2 and React, it is distributed for macOS, Windows and Linux, and the repository also contains a landing page. MIT licensed.",
+        "ar": "file-viewers مساحة عمل مكتبية متعددة المنصات تتيح فتح الملفات المحلية في علامات تبويب وإعادة ترتيبها بالسحب أو التبديل بينها عبر لوحة الأوامر. الصيغ المدعومة: Markdown و.mdx والنصوص مع معاينة GFM وكتل شيفرة ملونة ومحرر منقسم؛ وJSON عبر شجرة قابلة للطي وعرض خام وتنسيق؛ وJSONL بسجلات مقسمة إلى صفحات وأخطاء تحليل مرقمة الأسطر؛ وCSV مع البحث والفرز وتغيير حجم الأعمدة وتحرير الخلايا وتنفيذ استعلامات SQL ودمج الملفات أو تقسيمها؛ وXLSX مع التنقل بين أوراق العمل والبحث والفرز وتحديد الخلايا؛ وParquet يُستكشف ويُستعلم محليًا باستخدام DuckDB-WASM؛ وSQLite مع تصفح الجداول وطرق العرض وتنفيذ SQL للقراءة فقط وتحرير الصفوف المؤهلة ومخطط للعلاقات. تتيح الإعدادات سمات النظام والفاتحة والداكنة وتحكمًا منفصلًا بخط الواجهة وخط المحرر. يفحص التطبيق GitHub Releases بحثًا عن التحديثات ويطلب الإذن قبل تثبيتها. بُني باستخدام Tauri 2 وReact، ويتوفر للأنظمة macOS وWindows وLinux، ويضم المستودع أيضًا صفحة تعريفية. الترخيص: MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/fuongz/file-viewers/main/apps/desktop-app/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/fuongz/file-viewers",
+      "github_repo_id": "1170730878",
+      "source_updated_at": "2026-05-13T16:30:45Z",
+      "homepage_url": "https://files.phake.app",
+      "owner": "fuongz",
+      "default_branch": "main",
+      "source_commit_sha": "5e27e25b410f3f841f52e743563198f9ab870210",
+      "license_text": "MIT License\n\nCopyright (c) 2026 fuongz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone cross-platform end-user desktop app (Tauri 2 with React and native SQLite) with a GitHub release workflow, documented build commands (mise install, bun install --frozen-lockfile, mise run app:build) and platform prerequisites for Tauri 2, so it qualifies for source-build attempts.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "desktop-app",
+        "files-viewer",
+        "linux-app",
+        "macos-app",
+        "reactjs",
+        "tauri-app",
+        "tauri-v2",
+        "windows-app"
+      ],
+      "latest_version": "v0.8.0",
+      "release_url": "https://github.com/fuongz/file-viewers/releases/tag/v0.8.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fuongz-file-viewers-v0.8.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fuongz-file-viewers-v0.8.0/THIRD-PARTY-NOTICE-fuongz-file-viewers.txt",
+      "artifacts": [
+        {
+          "id": "46ba1c0f2e554be0f34b44d5142cfd7a4ebaf2f9b14df98a563088136039970d",
+          "filename": "File.Viewers_0.8.0_universal.dmg",
+          "original_filename": "File.Viewers_0.8.0_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.8.0",
+          "size_bytes": 52209433,
+          "sha256": "46ba1c0f2e554be0f34b44d5142cfd7a4ebaf2f9b14df98a563088136039970d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fuongz-file-viewers-v0.8.0/File.Viewers_0.8.0_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fuongz-file-viewers-v0.8.0"
         }
       ],
       "platforms": [
