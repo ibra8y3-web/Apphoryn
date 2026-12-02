@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:53:03.447920+00:00",
+  "generated_at": "2026-12-02T01:55:07.040201+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -67883,6 +67883,85 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shadijhade-glint-v0.18.2",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shadijhade-glint-v0.18.2/THIRD-PARTY-NOTICE-shadijhade-glint.txt"
+    },
+    {
+      "id": "adham-eltawil-glint",
+      "slug": "adham-eltawil-glint",
+      "name": "glint",
+      "summary": "A fast, simple video player for Windows with YouTube-style controls, shortcuts, and a Continue watching home screen. Free and open source.",
+      "description": "A fast, simple video player for Windows with YouTube-style controls, shortcuts, and a Continue watching home screen. Free and open source.",
+      "translations": {
+        "en": {
+          "summary": "A fast, simple video player for Windows with YouTube-style controls, shortcuts, and a Continue watching home screen. Free and open source.",
+          "description": "A fast, simple video player for Windows with YouTube-style controls, shortcuts, and a Continue watching home screen. Free and open source."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Adham-ELtawil/glint/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/Adham-ELtawil/glint",
+      "github_repo_id": "1432299525",
+      "source_updated_at": "2026-12-01T11:10:50Z",
+      "homepage_url": "https://adham-eltawil.github.io/glint/",
+      "owner": "Adham-ELtawil",
+      "default_branch": "main",
+      "source_commit_sha": "896a66537c5ab26af06290bbc4a62f4429e92b2d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Adham Yasser\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "desktop-app",
+        "desktop-application",
+        "free",
+        "media-player",
+        "media-player-tools",
+        "open-source",
+        "open-source-project",
+        "rust",
+        "tauri-app",
+        "typescript",
+        "video-player",
+        "video-player-software",
+        "webview2",
+        "windows",
+        "windows-app",
+        "youtube",
+        "youtube-video"
+      ],
+      "latest_version": "v0.2.4",
+      "release_url": "https://github.com/Adham-ELtawil/glint/releases/tag/v0.2.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-adham-eltawil-glint-v0.2.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-adham-eltawil-glint-v0.2.4/THIRD-PARTY-NOTICE-adham-eltawil-glint.txt",
+      "artifacts": [
+        {
+          "id": "5c1f0c396406c98a0678facbd191a14759a4edd7b5ced1042aeb395eb693dfae",
+          "filename": "Glint_0.2.4_x64-setup.exe",
+          "original_filename": "Glint_0.2.4_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.4",
+          "size_bytes": 5619073,
+          "sha256": "5c1f0c396406c98a0678facbd191a14759a4edd7b5ced1042aeb395eb693dfae",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-adham-eltawil-glint-v0.2.4/Glint_0.2.4_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-adham-eltawil-glint-v0.2.4"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "shazamifius-glucosegit",
