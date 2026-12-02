@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T05:35:18.373847+00:00",
+  "generated_at": "2026-12-02T05:40:59.365507+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -197448,6 +197448,59 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "rdavid-transcode",
+      "slug": "rdavid-transcode",
+      "artifacts": [],
+      "name": "transcode",
+      "summary": "Transcodes, inspects, and converts videos",
+      "description": "Transcodes, inspects, and converts videos",
+      "translations": {
+        "en": {
+          "summary": "Transcodes, inspects, and converts videos",
+          "description": "Transcodes, inspects, and converts videos"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/rdavid/transcode/master/.github/pages/favicon.svg",
+      "repository_url": "https://github.com/rdavid/transcode",
+      "github_repo_id": "270249870",
+      "source_updated_at": "2026-11-25T09:04:31Z",
+      "homepage_url": "https://rdavid.github.io/transcode/",
+      "owner": "rdavid",
+      "default_branch": "master",
+      "source_commit_sha": "76fe26a37b895525c3f2b6af361ca8287db1d799",
+      "license_text": "Copyright 2020-2026 David Rabkin\n\nPermission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n",
+      "license_spdx": "0BSD",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "audio",
+        "cli",
+        "command-line-tool",
+        "ffmpeg",
+        "handbrake",
+        "mkv",
+        "mp3",
+        "ruby",
+        "rubygem",
+        "subtitles",
+        "transcode",
+        "video",
+        "video-transcoding"
+      ],
+      "latest_version": "1.0.7",
+      "release_url": "https://github.com/rdavid/transcode/releases/tag/1.0.7",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "sbaranau-transcribe",
