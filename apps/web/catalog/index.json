@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:18:13.196431+00:00",
+  "generated_at": "2026-12-02T03:19:51.167963+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -68562,6 +68562,80 @@
         "android",
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "ok9xnirab-glance",
+      "slug": "ok9xnirab-glance",
+      "name": "Glance",
+      "summary": "A native macOS git client for reviewing what AI coding agents (Claude Code, Codex, Copilot) change across your worktrees: live diffs, hunk discards, commit history and files in one SwiftUI app.",
+      "description": "A native macOS git client for reviewing what AI coding agents (Claude Code, Codex, Copilot) change across your worktrees: live diffs, hunk discards, commit history and files in one SwiftUI app.",
+      "translations": {
+        "en": {
+          "summary": "A native macOS git client for reviewing what AI coding agents (Claude Code, Codex, Copilot) change across your worktrees: live diffs, hunk discards, commit history and files in one SwiftUI app.",
+          "description": "A native macOS git client for reviewing what AI coding agents (Claude Code, Codex, Copilot) change across your worktrees: live diffs, hunk discards, commit history and files in one SwiftUI app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Ok9xNirab/Glance/main/docs/icon.png",
+      "repository_url": "https://github.com/Ok9xNirab/Glance",
+      "github_repo_id": "1429130903",
+      "source_updated_at": "2026-10-22T04:48:31Z",
+      "homepage_url": "https://glance.nirab.me",
+      "owner": "Ok9xNirab",
+      "default_branch": "main",
+      "source_commit_sha": "bd2917f2bbd1352c308b49b6b8825a860424db0b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Istiaq Nirab\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "diff-viewer",
+        "git",
+        "git-client",
+        "git-worktree",
+        "macos",
+        "macos-app",
+        "open-source",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/Ok9xNirab/Glance/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ok9xnirab-glance-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ok9xnirab-glance-v1.1.0/THIRD-PARTY-NOTICE-ok9xnirab-glance.txt",
+      "artifacts": [
+        {
+          "id": "14ad9a0a468f4056333e2baee9988249f75b56ff5a55b947d14b1a450fca0a9d",
+          "filename": "Glance-1.1.0.dmg",
+          "original_filename": "Glance-1.1.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.1.0",
+          "size_bytes": 9384214,
+          "sha256": "14ad9a0a468f4056333e2baee9988249f75b56ff5a55b947d14b1a450fca0a9d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ok9xnirab-glance-v1.1.0/Glance-1.1.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ok9xnirab-glance-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
