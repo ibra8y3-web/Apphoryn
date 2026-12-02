@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:15:08.540261+00:00",
+  "generated_at": "2026-12-02T00:16:32.697058+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -149313,6 +149313,95 @@
           "requested_at": "2026-11-29T23:41:34.493469+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "shripad-jyothinath-procharbor",
+      "slug": "shripad-jyothinath-procharbor",
+      "name": "procharbor",
+      "summary": "A lightweight native Linux task manager and system monitor written in Rust",
+      "description": "A lightweight native Linux task manager and system monitor written in Rust",
+      "translations": {
+        "en": {
+          "summary": "A lightweight native Linux task manager and system monitor written in Rust",
+          "description": "A lightweight native Linux task manager and system monitor written in Rust"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "english_only",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/shripad-jyothinath/procharbor/main/assets/logo.svg",
+      "repository_url": "https://github.com/shripad-jyothinath/procharbor",
+      "github_repo_id": "1461521056",
+      "source_updated_at": "2026-11-30T23:05:06Z",
+      "homepage_url": "https://shripad-jyothinath.github.io/procharbor/",
+      "owner": "shripad-jyothinath",
+      "default_branch": "main",
+      "source_commit_sha": "a81d9e8ece9359172555d68a822681417f79f992",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shripad\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "debian",
+        "desktop-app",
+        "eframe",
+        "egui",
+        "linux",
+        "linux-app",
+        "process-monitor",
+        "rust",
+        "system-monitor",
+        "task-manager"
+      ],
+      "latest_version": "v1.3.0",
+      "release_url": "https://github.com/shripad-jyothinath/procharbor/releases/tag/v1.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shripad-jyothinath-procharbor-v1.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shripad-jyothinath-procharbor-v1.3.0/THIRD-PARTY-NOTICE-shripad-jyothinath-procharbor.txt",
+      "artifacts": [
+        {
+          "id": "7720c76d4fc06bf32c78c1e55b4b9a171e735749ef2921b5779db810b0cf154e",
+          "filename": "procharbor_1.3.0_amd64.deb",
+          "original_filename": "procharbor_1.3.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.3.0",
+          "size_bytes": 188602,
+          "sha256": "7720c76d4fc06bf32c78c1e55b4b9a171e735749ef2921b5779db810b0cf154e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shripad-jyothinath-procharbor-v1.3.0/procharbor_1.3.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shripad-jyothinath-procharbor-v1.3.0"
+        },
+        {
+          "id": "700b229a2d20501d68321ae5e0bd25b4a53d041a2ddc6c9d8bd5f2057345bc70",
+          "filename": "procharbor_1.3.0_arm64.deb",
+          "original_filename": "procharbor_1.3.0_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v1.3.0",
+          "size_bytes": 188602,
+          "sha256": "700b229a2d20501d68321ae5e0bd25b4a53d041a2ddc6c9d8bd5f2057345bc70",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-shripad-jyothinath-procharbor-v1.3.0/procharbor_1.3.0_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-shripad-jyothinath-procharbor-v1.3.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
