@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:54:43.887517+00:00",
+  "generated_at": "2026-12-02T02:55:08.584116+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -63928,6 +63928,74 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "piro0919-galopen",
+      "slug": "piro0919-galopen",
+      "name": "galopen",
+      "summary": "macOS menu bar app that auto-opens meeting URLs from your calendar",
+      "description": "macOS menu bar app that auto-opens meeting URLs from your calendar",
+      "translations": {
+        "en": {
+          "summary": "macOS menu bar app that auto-opens meeting URLs from your calendar",
+          "description": "macOS menu bar app that auto-opens meeting URLs from your calendar"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/piro0919/galopen/main/src-tauri/icons/icon.svg",
+      "repository_url": "https://github.com/piro0919/galopen",
+      "github_repo_id": "1158880685",
+      "source_updated_at": "2026-11-08T20:50:05Z",
+      "homepage_url": "https://galopen.kkweb.io",
+      "owner": "piro0919",
+      "default_branch": "main",
+      "source_commit_sha": "e4d085988dfc27f9d66504e38976676ec882159a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 piro0919\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "calendar",
+        "macos-app",
+        "menu-bar",
+        "rust",
+        "tauri",
+        "typescript"
+      ],
+      "latest_version": "v0.8.2",
+      "release_url": "https://github.com/piro0919/galopen/releases/tag/v0.8.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-galopen-v0.8.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-galopen-v0.8.2/THIRD-PARTY-NOTICE-piro0919-galopen.txt",
+      "artifacts": [
+        {
+          "id": "79e51ab067c5a5e7d7b2c64d22aad5ff401ab7a2b26a8afdfa5c77d7ace2fcf9",
+          "filename": "Galopen_0.8.2_aarch64.dmg",
+          "original_filename": "Galopen_0.8.2_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.8.2",
+          "size_bytes": 7109883,
+          "sha256": "79e51ab067c5a5e7d7b2c64d22aad5ff401ab7a2b26a8afdfa5c77d7ace2fcf9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-piro0919-galopen-v0.8.2/Galopen_0.8.2_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-piro0919-galopen-v0.8.2"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "dr-nerdlove-game-night",
