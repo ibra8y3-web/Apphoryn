@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:59:24.682593+00:00",
+  "generated_at": "2026-12-02T01:00:29.566523+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -112449,6 +112449,98 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "pgrono-monochat",
+      "slug": "pgrono-monochat",
+      "name": "monochat",
+      "summary": "MonoChat is an independent Electron app for Linux that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window with separate account sessions.",
+      "description": "MonoChat is a standalone Electron/TypeScript app for Linux x86_64 that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window. It supports multiple accounts per service, separate sign-in sessions, sidebar switching without reloading, per-account audio and notification controls, reordering, and pausing a service while keeping settings. Users can add, rename, enable, disable and remove accounts with confirmation; attachments use the system file picker, downloads go to a chosen location, and downloaded files are never run automatically. The interface supports automatic, English, Polish, German, French, Spanish and Italian. MonoChat remembers window size and position, prevents duplicate instances, and can optionally close to the tray. Service pages run in a Chromium sandbox without Node.js, app API or preload access; login uses the selected account session. Version 0.1.0 is provided as AppImage and deb packages; AppImage may need FUSE 2. MonoChat uses official provider sites, requires no MonoChat account, collects no telemetry, and does not send SMS itself. Google Messages depends on the user's phone/account; Instagram Direct opens after login re",
+      "translations": {
+        "en": "MonoChat is an independent Electron app for Linux that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window with separate account sessions.",
+        "ar": "MonoChat تطبيق Electron مستقل لنظام Linux يجمع WhatsApp وMessenger وGoogle Messages وInstagram Direct وSlack وGmail في نافذة واحدة مع جلسات مستقلة لكل حساب."
+      },
+      "description_translations": {
+        "en": "MonoChat is a standalone Electron/TypeScript app for Linux x86_64 that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window. It supports multiple accounts per service, separate sign-in sessions, sidebar switching without reloading, per-account audio and notification controls, reordering, and pausing a service while keeping settings. Users can add, rename, enable, disable and remove accounts with confirmation; attachments use the system file picker, downloads go to a chosen location, and downloaded files are never run automatically. The interface supports automatic, English, Polish, German, French, Spanish and Italian. MonoChat remembers window size and position, prevents duplicate instances, and can optionally close to the tray. Service pages run in a Chromium sandbox without Node.js, app API or preload access; login uses the selected account session. Version 0.1.0 is provided as AppImage and deb packages; AppImage may need FUSE 2. MonoChat uses official provider sites, requires no MonoChat account, collects no telemetry, and does not send SMS itself. Google Messages depends on the user's phone/account; Instagram Direct opens after login re",
+        "ar": "MonoChat تطبيق مستقل مكتوب بـTypeScript وElectron لنظام Linux x86_64، يتيح استخدام WhatsApp وMessenger وGoogle Messages وInstagram Direct وSlack وGmail في نافذة واحدة. يدعم حسابات متعددة لكل خدمة وجلسات تسجيل دخول منفصلة، والتبديل من الشريط الجانبي دون إعادة تحميل، وتحكمًا مستقلًا بالصوت والإشعارات لكل حساب، وإعادة الترتيب، وإيقاف خدمة مؤقتًا مع الاحتفاظ بالإعدادات. يمكن إضافة الحسابات وتسميتها وتفعيلها أو تعطيلها وإزالتها بعد التأكيد، ويستخدم منتقي ملفات النظام للمرفقات، ويُحدد مكان تنزيل الملفات، ولا تُشغَّل الملفات المنزلة تلقائيًا. تتوفر واجهة تلقائية وبالإنجليزية والبولندية والألمانية والفرنسية والإسبانية والإيطالية. يتذكر التطبيق حجم النافذة وموضعها، ويمنع تشغيل نسخة ثانية، ويمكن إغلاقه إلى علبة النظام إن دعم سطح المكتب ذلك. تعمل صفحات الخدمات في بيئة Chromium معزولة دون وصول إلى Node.js أو واجهة التطبيق أو preload، ويستخدم تسجيل الدخول جلسة الحساب المحدد. الإصدار 0.1.0 متاح بصيغتي AppImage وdeb، وقد يتطلب AppImage دعم FUSE 2. يستخدم MonoChat مواقع الخدمات الرسمية، ولا يتطلب حساب MonoChat، ولا يجمع بيانات قياس، ولا يرسل رسائل SMS بنفسه. يعتمد Google Messages على هاتف المستخدم وحسابه، ويُفتح Instagram Direct بعد إعادة التوجيه عند تسجيل الدخول."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/12998489?v=4",
+      "repository_url": "https://github.com/pgrono/monochat",
+      "github_repo_id": "1411435972",
+      "source_updated_at": "2026-10-10T10:42:00Z",
+      "homepage_url": "https://strony.olsztyn.pl/portfolio/monochat",
+      "owner": "pgrono",
+      "default_branch": "main",
+      "source_commit_sha": "27a676ce7e91e946a62c780d3fa1e0ca2eaca796",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Piotr Grono\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Electron desktop application for Linux with documented AppImage and deb release packages, so it is an end-user app with a supported build/package path.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "electron-app",
+        "gmail",
+        "instagram",
+        "instragram-inbox",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "messenger",
+        "rambox",
+        "whatsapp",
+        "whatsapp-chat",
+        "whatsapp-web"
+      ],
+      "latest_version": "v0.1.0",
+      "release_url": "https://github.com/pgrono/monochat/releases/tag/v0.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pgrono-monochat-v0.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pgrono-monochat-v0.1.0/THIRD-PARTY-NOTICE-pgrono-monochat.txt",
+      "artifacts": [
+        {
+          "id": "5df214b6b3b46cdbcf0dbc17a98ed9be305310fe217cbf09959a545dcfd57bb9",
+          "filename": "MonoChat-0.1.0.AppImage",
+          "original_filename": "MonoChat-0.1.0.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.1.0",
+          "size_bytes": 125531217,
+          "sha256": "5df214b6b3b46cdbcf0dbc17a98ed9be305310fe217cbf09959a545dcfd57bb9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pgrono-monochat-v0.1.0/MonoChat-0.1.0.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pgrono-monochat-v0.1.0"
+        },
+        {
+          "id": "4c38d304a226a75450cb4114c8654e3f8463a65e16fbe2416aaecbfe03210088",
+          "filename": "monochat_0.1.0_amd64.deb",
+          "original_filename": "monochat_0.1.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.0",
+          "size_bytes": 99629808,
+          "sha256": "4c38d304a226a75450cb4114c8654e3f8463a65e16fbe2416aaecbfe03210088",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pgrono-monochat-v0.1.0/monochat_0.1.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pgrono-monochat-v0.1.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
