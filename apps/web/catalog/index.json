@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:11:07.027424+00:00",
+  "generated_at": "2026-12-02T04:11:36.913035+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -105031,6 +105031,88 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pawelorzech-mactorn-v2.0.1/MacTorn-v2.0.1.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pawelorzech-mactorn-v2.0.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "macvm-dev-macvm",
+      "slug": "macvm-dev-macvm",
+      "name": "macvm",
+      "summary": "Run macOS, Linux and Windows 11 (ARM64) virtual machines on Apple Silicon Macs. Native SwiftUI app + CLI built on Apple Virtualization.framework, with unattended installs, snapshots and optional QEMU for 3D. 在 Apple Silicon Mac 上运行 macOS、Li",
+      "description": "Run macOS, Linux and Windows 11 (ARM64) virtual machines on Apple Silicon Macs. Native SwiftUI app + CLI built on Apple Virtualization.framework, with unattended installs, snapshots and optional QEMU for 3D. 在 Apple Silicon Mac 上运行 macOS、Linux、Windows 虚拟机。",
+      "translations": {
+        "en": {
+          "summary": "Run macOS, Linux and Windows 11 (ARM64) virtual machines on Apple Silicon Macs. Native SwiftUI app + CLI built on Apple Virtualization.framework, with unattended installs, snapshots and optional QEMU for 3D. 在 Apple Silicon Mac 上运行 macOS、Li",
+          "description": "Run macOS, Linux and Windows 11 (ARM64) virtual machines on Apple Silicon Macs. Native SwiftUI app + CLI built on Apple Virtualization.framework, with unattended installs, snapshots and optional QEMU for 3D. 在 Apple Silicon Mac 上运行 macOS、Linux、Windows 虚拟机。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/macvm-dev/macvm/main/docs/images/icon.png",
+      "repository_url": "https://github.com/macvm-dev/macvm",
+      "github_repo_id": "1445039107",
+      "source_updated_at": "2026-11-12T15:03:40Z",
+      "homepage_url": null,
+      "owner": "macvm-dev",
+      "default_branch": "main",
+      "source_commit_sha": "2a8d5dbfb7d9df6d03eddbaa4e0e1ecea8c813b1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 MacVM contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "cli",
+        "developer-tools",
+        "hypervisor",
+        "linux",
+        "m1",
+        "macos",
+        "macos-app",
+        "qemu",
+        "rosetta",
+        "swift",
+        "swiftui",
+        "virtual-machine",
+        "virtual-machines",
+        "virtualization",
+        "virtualization-framework",
+        "vm",
+        "windows",
+        "windows-11"
+      ],
+      "latest_version": "v0.3.2",
+      "release_url": "https://github.com/macvm-dev/macvm/releases/tag/v0.3.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-macvm-dev-macvm-v0.3.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-macvm-dev-macvm-v0.3.2/THIRD-PARTY-NOTICE-macvm-dev-macvm.txt",
+      "artifacts": [
+        {
+          "id": "2d8033ed969f07c5f78d3c8249c2d5a8725a8fd12dd579872bc82c01e2a5c49d",
+          "filename": "MacVM-0.3.2.dmg",
+          "original_filename": "MacVM-0.3.2.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.3.2",
+          "size_bytes": 35111159,
+          "sha256": "2d8033ed969f07c5f78d3c8249c2d5a8725a8fd12dd579872bc82c01e2a5c49d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-macvm-dev-macvm-v0.3.2/MacVM-0.3.2.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-macvm-dev-macvm-v0.3.2"
         }
       ],
       "platforms": [
