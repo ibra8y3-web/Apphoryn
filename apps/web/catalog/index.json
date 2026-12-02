@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:02:34.785054+00:00",
+  "generated_at": "2026-12-02T04:07:51.224559+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -46551,6 +46551,85 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "zarinlab-doppeldock",
+      "slug": "zarinlab-doppeldock",
+      "name": "doppeldock",
+      "summary": "Use two accounts in the same Mac app, side by side: a second, separately signed-in copy of Slack, Discord, VS Code, Claude and other Electron apps, with its own Dock icon",
+      "description": "Use two accounts in the same Mac app, side by side: a second, separately signed-in copy of Slack, Discord, VS Code, Claude and other Electron apps, with its own Dock icon",
+      "translations": {
+        "en": {
+          "summary": "Use two accounts in the same Mac app, side by side: a second, separately signed-in copy of Slack, Discord, VS Code, Claude and other Electron apps, with its own Dock icon",
+          "description": "Use two accounts in the same Mac app, side by side: a second, separately signed-in copy of Slack, Discord, VS Code, Claude and other Electron apps, with its own Dock icon"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ZarinLab/doppeldock/main/docs/favicon.png",
+      "repository_url": "https://github.com/ZarinLab/doppeldock",
+      "github_repo_id": "1463724455",
+      "source_updated_at": "2026-11-23T16:41:59Z",
+      "homepage_url": "https://zarinlab.github.io/doppeldock/",
+      "owner": "ZarinLab",
+      "default_branch": "main",
+      "source_commit_sha": "0f0d8fc5df713868a42921bd3cc0fa682c35357b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 The DoppelDock authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "bash",
+        "claude",
+        "discord",
+        "dock",
+        "dock-icon",
+        "electron",
+        "homebrew",
+        "mac",
+        "macos",
+        "macos-app",
+        "multi-account",
+        "multiple-accounts",
+        "open-source",
+        "productivity",
+        "profiles",
+        "slack",
+        "vscode"
+      ],
+      "latest_version": "v1.1.2",
+      "release_url": "https://github.com/ZarinLab/doppeldock/releases/tag/v1.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zarinlab-doppeldock-v1.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zarinlab-doppeldock-v1.1.2/THIRD-PARTY-NOTICE-zarinlab-doppeldock.txt",
+      "artifacts": [
+        {
+          "id": "7c6e40be960710c12c4d7fc7f4fe54b9984ed9e56fd08b1ea10d7c63d6d93836",
+          "filename": "DoppelDock.dmg",
+          "original_filename": "DoppelDock.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.1.2",
+          "size_bytes": 451537,
+          "sha256": "7c6e40be960710c12c4d7fc7f4fe54b9984ed9e56fd08b1ea10d7c63d6d93836",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-zarinlab-doppeldock-v1.1.2/DoppelDock.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-zarinlab-doppeldock-v1.1.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
