@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:24:36.496561+00:00",
+  "generated_at": "2026-12-02T02:25:21.121922+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -190971,6 +190971,101 @@
           "requested_at": "2026-11-29T18:23:54.512854+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "sbaranau-transcribe",
+      "slug": "sbaranau-transcribe",
+      "name": "transcribe",
+      "summary": "Private local meeting transcription for macOS, Windows and Linux — live text, speakers, translation, screenshots and optional AI summaries.",
+      "description": "Private local meeting transcription for macOS, Windows and Linux — live text, speakers, translation, screenshots and optional AI summaries.",
+      "translations": {
+        "en": {
+          "summary": "Private local meeting transcription for macOS, Windows and Linux — live text, speakers, translation, screenshots and optional AI summaries.",
+          "description": "Private local meeting transcription for macOS, Windows and Linux — live text, speakers, translation, screenshots and optional AI summaries."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/5033942?v=4",
+      "repository_url": "https://github.com/sbaranau/transcribe",
+      "github_repo_id": "1454201266",
+      "source_updated_at": "2026-11-15T10:54:33Z",
+      "homepage_url": "https://github.com/sbaranau/transcribe/releases/latest",
+      "owner": "sbaranau",
+      "default_branch": "main",
+      "source_commit_sha": "e6552e46da6161848eafd9a3361c0691baffd3b7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 sbaranau\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "faster-whisper",
+        "machine-translation",
+        "macos",
+        "macos-app",
+        "meeting-notes",
+        "python",
+        "python-3",
+        "python3",
+        "speaker-diarization",
+        "speech-to-text",
+        "speech-to-text-transcription",
+        "transcription",
+        "whisper",
+        "windows",
+        "windows-11"
+      ],
+      "latest_version": "v1.39",
+      "release_url": "https://github.com/sbaranau/transcribe/releases/tag/v1.39",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sbaranau-transcribe-v1.39",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sbaranau-transcribe-v1.39/THIRD-PARTY-NOTICE-sbaranau-transcribe.txt",
+      "artifacts": [
+        {
+          "id": "f664b9d19e5c2d8485e06767315be4ccd892f0985e8bbd58538cc50a370d2901",
+          "filename": "Live-Transcription-macOS-Apple-Silicon-v1.39.dmg",
+          "original_filename": "Live-Transcription-macOS-Apple-Silicon-v1.39.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.39",
+          "size_bytes": 149689878,
+          "sha256": "f664b9d19e5c2d8485e06767315be4ccd892f0985e8bbd58538cc50a370d2901",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sbaranau-transcribe-v1.39/Live-Transcription-macOS-Apple-Silicon-v1.39.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sbaranau-transcribe-v1.39"
+        },
+        {
+          "id": "d79d5a81cb5e20098908c69177e5861a12f26ccb565991a41c15399f9ecdc62f",
+          "filename": "Live-Transcription-Windows-x64-v1.39-Setup.exe",
+          "original_filename": "Live-Transcription-Windows-x64-v1.39-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.39",
+          "size_bytes": 85518136,
+          "sha256": "d79d5a81cb5e20098908c69177e5861a12f26ccb565991a41c15399f9ecdc62f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sbaranau-transcribe-v1.39/Live-Transcription-Windows-x64-v1.39-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sbaranau-transcribe-v1.39"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
