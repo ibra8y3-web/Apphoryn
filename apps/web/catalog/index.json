@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:52:41.558713+00:00",
+  "generated_at": "2026-12-02T23:53:00.653520+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -170270,6 +170270,59 @@
       "platforms": [
         "linux"
       ]
+    },
+    {
+      "id": "hyacinthe-primus-scanlayer",
+      "slug": "hyacinthe-primus-scanlayer",
+      "artifacts": [],
+      "name": "scanlayer",
+      "summary": "A Python library around Tesseract OCR that turns a scan or photo into a searchable PDF, or exports raw OCR as text, JSON, TSV, or hOCR with automatic deskew, noise reduction, and multi-column reading order.",
+      "description": "A Python library around Tesseract OCR that turns a scan or photo into a searchable PDF, or exports raw OCR as text, JSON, TSV, or hOCR with automatic deskew, noise reduction, and multi-column reading order.",
+      "translations": {
+        "en": {
+          "summary": "A Python library around Tesseract OCR that turns a scan or photo into a searchable PDF, or exports raw OCR as text, JSON, TSV, or hOCR with automatic deskew, noise reduction, and multi-column reading order.",
+          "description": "A Python library around Tesseract OCR that turns a scan or photo into a searchable PDF, or exports raw OCR as text, JSON, TSV, or hOCR with automatic deskew, noise reduction, and multi-column reading order."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/197085388?v=4",
+      "repository_url": "https://github.com/Hyacinthe-primus/scanlayer",
+      "github_repo_id": "1350845553",
+      "source_updated_at": "2026-11-27T20:09:38Z",
+      "homepage_url": "https://hyacinthe-primus.github.io/scanlayer/",
+      "owner": "Hyacinthe-primus",
+      "default_branch": "main",
+      "source_commit_sha": "b12dca8e8a170890d63caf8d0c63befadf792902",
+      "license_text": "MIT License\n\nCopyright (c) 2026 scanlayer contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "multimedia",
+      "topics": [
+        "command-line-tool",
+        "computer-vision",
+        "document-processing",
+        "ocr",
+        "ocr-python",
+        "pdf",
+        "pdf-generation",
+        "pdf-processing",
+        "pytesseract",
+        "python",
+        "tesseract",
+        "tesseract-ocr",
+        "text-recognition"
+      ],
+      "latest_version": "v1.3.0",
+      "release_url": "https://github.com/Hyacinthe-primus/scanlayer/releases/tag/v1.3.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "awizemann-scarf",
