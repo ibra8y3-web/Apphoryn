@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:44:17.077743+00:00",
+  "generated_at": "2026-12-02T02:46:47.956973+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -119391,6 +119391,88 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vaultdbai-nandi-v0.3.4",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vaultdbai-nandi-v0.3.4/THIRD-PARTY-NOTICE-vaultdbai-nandi.txt"
+    },
+    {
+      "id": "valenxi0-nano",
+      "slug": "valenxi0-nano",
+      "name": "Nano",
+      "summary": "Free, open source Dynamic Island for your Mac's notch: approve Claude Code and Codex from the notch, dictate anywhere with on-device speech to text, per-app volume, to-dos, music, calendar and more.",
+      "description": "Free, open source Dynamic Island for your Mac's notch: approve Claude Code and Codex from the notch, dictate anywhere with on-device speech to text, per-app volume, to-dos, music, calendar and more.",
+      "translations": {
+        "en": {
+          "summary": "Free, open source Dynamic Island for your Mac's notch: approve Claude Code and Codex from the notch, dictate anywhere with on-device speech to text, per-app volume, to-dos, music, calendar and more.",
+          "description": "Free, open source Dynamic Island for your Mac's notch: approve Claude Code and Codex from the notch, dictate anywhere with on-device speech to text, per-app volume, to-dos, music, calendar and more."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/valenxi0/Nano/main/Nano/AppIcon.icon/Assets/Icon.png",
+      "repository_url": "https://github.com/valenxi0/Nano",
+      "github_repo_id": "1363300027",
+      "source_updated_at": "2026-12-02T00:26:03Z",
+      "homepage_url": "https://trynano.app",
+      "owner": "valenxi0",
+      "default_branch": "main",
+      "source_commit_sha": "ab682dc56e8dfd67f708aaf14039de06c9412294",
+      "license_text": "MIT License\n\nCopyright (c) 2026 valenxi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "ai-agents",
+        "apple-silicon",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "dictation",
+        "dynamic-island",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "notch",
+        "open-source",
+        "per-app-volume",
+        "productivity",
+        "speech-to-text",
+        "swift",
+        "swiftui",
+        "todo",
+        "whisper"
+      ],
+      "latest_version": "v0.2.7",
+      "release_url": "https://github.com/valenxi0/Nano/releases/tag/v0.2.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valenxi0-nano-v0.2.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valenxi0-nano-v0.2.7/THIRD-PARTY-NOTICE-valenxi0-nano.txt",
+      "artifacts": [
+        {
+          "id": "4d37a3fefc31874b41eb659dc46363fe9c5857ef41d47fe2e274f8548382cf42",
+          "filename": "Nano-0.2.7.dmg",
+          "original_filename": "Nano-0.2.7.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.2.7",
+          "size_bytes": 38276763,
+          "sha256": "4d37a3fefc31874b41eb659dc46363fe9c5857ef41d47fe2e274f8548382cf42",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-valenxi0-nano-v0.2.7/Nano-0.2.7.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-valenxi0-nano-v0.2.7"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "nano-muse-nanomuse",
