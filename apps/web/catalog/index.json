@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:49:19.072900+00:00",
+  "generated_at": "2026-12-02T03:50:13.623649+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -141174,6 +141174,79 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "jonaprieto-papershelf",
+      "slug": "jonaprieto-papershelf",
+      "name": "papershelf",
+      "summary": "The macOS PDF reader and library manager I wished I had. Search, highlight, cite and file papers, with an MCP server so an assistant can read them without the files leaving your Mac.",
+      "description": "The macOS PDF reader and library manager I wished I had. Search, highlight, cite and file papers, with an MCP server so an assistant can read them without the files leaving your Mac.",
+      "translations": {
+        "en": {
+          "summary": "The macOS PDF reader and library manager I wished I had. Search, highlight, cite and file papers, with an MCP server so an assistant can read them without the files leaving your Mac.",
+          "description": "The macOS PDF reader and library manager I wished I had. Search, highlight, cite and file papers, with an MCP server so an assistant can read them without the files leaving your Mac."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/jonaprieto/papershelf/main/Plugin/papershelf/assets/logo.png",
+      "repository_url": "https://github.com/jonaprieto/papershelf",
+      "github_repo_id": "1078969273",
+      "source_updated_at": "2026-11-11T06:52:59Z",
+      "homepage_url": "https://jonaprieto.github.io/papershelf/",
+      "owner": "jonaprieto",
+      "default_branch": "main",
+      "source_commit_sha": "0ded8fba3cb84ce9ab6aa8acd979ecc4c0d45332",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Jonathan Prieto-Cubides\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "decryption",
+        "file-renaming",
+        "llm-assisted",
+        "macos",
+        "macos-app",
+        "pdf",
+        "pdf-tools",
+        "pdfkit",
+        "productivity",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.22.0",
+      "release_url": "https://github.com/jonaprieto/papershelf/releases/tag/v1.22.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jonaprieto-papershelf-v1.22.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jonaprieto-papershelf-v1.22.0/THIRD-PARTY-NOTICE-jonaprieto-papershelf.txt",
+      "artifacts": [
+        {
+          "id": "29b462c239a6bb725677583cd79d1b8036235d312566cddccd2eddde37cb3824",
+          "filename": "PaperShelf-1.22.0.dmg",
+          "original_filename": "PaperShelf-1.22.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.22.0",
+          "size_bytes": 7050407,
+          "sha256": "29b462c239a6bb725677583cd79d1b8036235d312566cddccd2eddde37cb3824",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jonaprieto-papershelf-v1.22.0/PaperShelf-1.22.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jonaprieto-papershelf-v1.22.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
