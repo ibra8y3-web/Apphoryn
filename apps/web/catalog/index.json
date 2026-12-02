@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:41:23.605323+00:00",
+  "generated_at": "2026-12-02T22:59:01.386427+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -189119,6 +189119,75 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftlens-v1.3/SwiftLens.v1.3.20261121.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftlens-v1.3"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "whynbnb-swiftpaste",
+      "slug": "whynbnb-swiftpaste",
+      "name": "SwiftPaste",
+      "summary": "A low-memory clipboard history for the macOS menu bar",
+      "description": "A low-memory clipboard history for the macOS menu bar",
+      "translations": {
+        "en": {
+          "summary": "A low-memory clipboard history for the macOS menu bar",
+          "description": "A low-memory clipboard history for the macOS menu bar"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/whynbnb/SwiftPaste/main/Support/Assets.xcassets/AppIcon.appiconset/appicon-mac-16%401x.png",
+      "repository_url": "https://github.com/whynbnb/SwiftPaste",
+      "github_repo_id": "1389995304",
+      "source_updated_at": "2026-10-04T04:01:52Z",
+      "homepage_url": null,
+      "owner": "whynbnb",
+      "default_branch": "main",
+      "source_commit_sha": "c264bd52b373b4728a94137c1585629929bc427d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 0x574859\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "macos",
+        "macos-app",
+        "menubar",
+        "menubar-app",
+        "pasteboard",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v1.3",
+      "release_url": "https://github.com/whynbnb/SwiftPaste/releases/tag/v1.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftpaste-v1.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftpaste-v1.3/THIRD-PARTY-NOTICE-whynbnb-swiftpaste.txt",
+      "artifacts": [
+        {
+          "id": "47eadfa7011e518113bd7dc504a7436baa01d4ec954f07cdc38f95e5c97f1b41",
+          "filename": "SwiftPaste.v1.3.20261121.dmg",
+          "original_filename": "SwiftPaste.v1.3.20261121.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.3",
+          "size_bytes": 1555501,
+          "sha256": "47eadfa7011e518113bd7dc504a7436baa01d4ec954f07cdc38f95e5c97f1b41",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-whynbnb-swiftpaste-v1.3/SwiftPaste.v1.3.20261121.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-whynbnb-swiftpaste-v1.3"
         }
       ],
       "platforms": [
