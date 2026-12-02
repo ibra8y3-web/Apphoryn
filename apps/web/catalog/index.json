@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:25:21.121922+00:00",
+  "generated_at": "2026-12-02T02:25:44.481393+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -195847,6 +195847,76 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "helson-lin-umamibar",
+      "slug": "helson-lin-umamibar",
+      "name": "umamibar",
+      "summary": "Native Umami analytics for your macOS menu bar. Pure AppKit, multi-site insights, and light/dark appearance.",
+      "description": "Native Umami analytics for your macOS menu bar. Pure AppKit, multi-site insights, and light/dark appearance.",
+      "translations": {
+        "en": {
+          "summary": "Native Umami analytics for your macOS menu bar. Pure AppKit, multi-site insights, and light/dark appearance.",
+          "description": "Native Umami analytics for your macOS menu bar. Pure AppKit, multi-site insights, and light/dark appearance."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/helson-lin/umamibar/main/assets/AppIcon-preview.png",
+      "repository_url": "https://github.com/helson-lin/umamibar",
+      "github_repo_id": "1420593820",
+      "source_updated_at": "2026-11-13T23:05:44Z",
+      "homepage_url": "https://umamibar.jarin.me/",
+      "owner": "helson-lin",
+      "default_branch": "main",
+      "source_commit_sha": "c757d0459c58fd8be568d46ce00bd2e419147729",
+      "license_text": "MIT License\n\nCopyright (c) 2026 JarinHe\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "analytics",
+        "appkit",
+        "homebrew",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "swift",
+        "umami"
+      ],
+      "latest_version": "v0.1.6",
+      "release_url": "https://github.com/helson-lin/umamibar/releases/tag/v0.1.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-helson-lin-umamibar-v0.1.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-helson-lin-umamibar-v0.1.6/THIRD-PARTY-NOTICE-helson-lin-umamibar.txt",
+      "artifacts": [
+        {
+          "id": "1940a94ac6fe52a087b3877c4dd8ff1ccbc76084dc0f35ef4a670efaaa3325dc",
+          "filename": "UmamiBar-0.1.6-universal.dmg",
+          "original_filename": "UmamiBar-0.1.6-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.1.6",
+          "size_bytes": 4181182,
+          "sha256": "1940a94ac6fe52a087b3877c4dd8ff1ccbc76084dc0f35ef4a670efaaa3325dc",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-helson-lin-umamibar-v0.1.6/UmamiBar-0.1.6-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-helson-lin-umamibar-v0.1.6"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
