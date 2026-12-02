@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:41:08.773354+00:00",
+  "generated_at": "2026-12-02T04:42:02.865588+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -93534,6 +93534,66 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "afiqsazlan-lapang",
+      "slug": "afiqsazlan-lapang",
+      "artifacts": [],
+      "name": "lapang",
+      "summary": "Lapang: macOS menu bar app that shows what's using a developer's disk space and memory (Xcode DerivedData, simulators, stale dev processes) and what's safe to clean",
+      "description": "Lapang: macOS menu bar app that shows what's using a developer's disk space and memory (Xcode DerivedData, simulators, stale dev processes) and what's safe to clean",
+      "translations": {
+        "en": {
+          "summary": "Lapang: macOS menu bar app that shows what's using a developer's disk space and memory (Xcode DerivedData, simulators, stale dev processes) and what's safe to clean",
+          "description": "Lapang: macOS menu bar app that shows what's using a developer's disk space and memory (Xcode DerivedData, simulators, stale dev processes) and what's safe to clean"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/afiqsazlan/lapang/main/docs/icon.png",
+      "repository_url": "https://github.com/afiqsazlan/lapang",
+      "github_repo_id": "1454988678",
+      "source_updated_at": "2026-11-12T16:17:19Z",
+      "homepage_url": "https://afiqsazlan.com/tools/lapang",
+      "owner": "afiqsazlan",
+      "default_branch": "main",
+      "source_commit_sha": "e71c0589e63b0d00d070780e751335743bb3e302",
+      "license_text": "MIT License\n\nCopyright (c) 2026 afiqsazlan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "claude-code",
+        "cli",
+        "derived-data",
+        "developer-tools",
+        "disk-cleaner",
+        "disk-cleanup",
+        "disk-space",
+        "disk-usage",
+        "flutter",
+        "ios-simulator",
+        "macos",
+        "macos-app",
+        "memory",
+        "menu-bar",
+        "menubar",
+        "menubar-app",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "xcode"
+      ],
+      "latest_version": "v0.2.5",
+      "release_url": "https://github.com/afiqsazlan/lapang/releases/tag/v0.2.5",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "aaritdev-laph",
