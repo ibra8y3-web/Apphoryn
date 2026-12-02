@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:55:34.003164+00:00",
+  "generated_at": "2026-12-02T02:55:59.258014+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -168489,6 +168489,93 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "ixiehao-shotmap",
+      "slug": "ixiehao-shotmap",
+      "name": "ShotMap",
+      "summary": "ShotMap — Video Contact Sheet Maker for Mac. Turn each clip into a screenshot grid with automatic frame selection, timeline edits and batch PNG/JPG/WebP export.",
+      "description": "ShotMap — Video Contact Sheet Maker for Mac. Turn each clip into a screenshot grid with automatic frame selection, timeline edits and batch PNG/JPG/WebP export.",
+      "translations": {
+        "en": {
+          "summary": "ShotMap — Video Contact Sheet Maker for Mac. Turn each clip into a screenshot grid with automatic frame selection, timeline edits and batch PNG/JPG/WebP export.",
+          "description": "ShotMap — Video Contact Sheet Maker for Mac. Turn each clip into a screenshot grid with automatic frame selection, timeline edits and batch PNG/JPG/WebP export."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ixiehao/ShotMap/main/Sources/ShotMapApp/Resources/AppIcon.png",
+      "repository_url": "https://github.com/ixiehao/ShotMap",
+      "github_repo_id": "1371519303",
+      "source_updated_at": "2026-11-30T11:53:55Z",
+      "homepage_url": "https://ixiehao.github.io/ShotMap/",
+      "owner": "ixiehao",
+      "default_branch": "main",
+      "source_commit_sha": "41394a9bbd4fa4525406ca2d6ec1736e9a7c0df1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ShotMap contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "contact-sheet",
+        "frame-extraction",
+        "macos",
+        "macos-app",
+        "open-source",
+        "privacy",
+        "video-storyboard",
+        "video-thumbnail"
+      ],
+      "latest_version": "v0.2.20",
+      "release_url": "https://github.com/ixiehao/ShotMap/releases/tag/v0.2.20",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ixiehao-shotmap-v0.2.20",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ixiehao-shotmap-v0.2.20/THIRD-PARTY-NOTICE-ixiehao-shotmap.txt",
+      "artifacts": [
+        {
+          "id": "6c8bf6b91072109691459bccf51f059fae875684f1b35bbd9e8de014fb9a772f",
+          "filename": "ShotMap-0.2.20-arm64.dmg",
+          "original_filename": "ShotMap-0.2.20-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.2.20",
+          "size_bytes": 15761519,
+          "sha256": "6c8bf6b91072109691459bccf51f059fae875684f1b35bbd9e8de014fb9a772f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ixiehao-shotmap-v0.2.20/ShotMap-0.2.20-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ixiehao-shotmap-v0.2.20"
+        },
+        {
+          "id": "30971349c71c737659e5d10ade45b082bab1eefd8b8ff8642b144c2aee192782",
+          "filename": "ShotMap-0.2.20-x86_64.dmg",
+          "original_filename": "ShotMap-0.2.20-x86_64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.2.20",
+          "size_bytes": 15872278,
+          "sha256": "30971349c71c737659e5d10ade45b082bab1eefd8b8ff8642b144c2aee192782",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ixiehao-shotmap-v0.2.20/ShotMap-0.2.20-x86_64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ixiehao-shotmap-v0.2.20"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
