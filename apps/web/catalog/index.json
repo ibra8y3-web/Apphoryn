@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T03:40:23.174222+00:00",
+  "generated_at": "2026-12-02T03:47:20.341177+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -288,6 +288,83 @@
       "release_url": "https://github.com/retired64/3D-All-Stars-Linux-EDITION/releases/tag/V1.0",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "pigeondx-4kly",
+      "slug": "pigeondx-4kly",
+      "name": "4KLY",
+      "summary": "4Kly  -  Universal video downloader for Mac",
+      "description": "4Kly  -  Universal video downloader for Mac",
+      "translations": {
+        "en": {
+          "summary": "4Kly  -  Universal video downloader for Mac",
+          "description": "4Kly  -  Universal video downloader for Mac"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/PigeonDX/4KLY/main/4Kly/Assets.xcassets/AppIcon.appiconset/icon_16.png",
+      "repository_url": "https://github.com/PigeonDX/4KLY",
+      "github_repo_id": "1466101128",
+      "source_updated_at": "2026-11-24T11:11:06Z",
+      "homepage_url": "https://4kly.com",
+      "owner": "PigeonDX",
+      "default_branch": "main",
+      "source_commit_sha": "e6a2e1e5dba4e264c8d7af65f7dfaaf8b3bd069c",
+      "license_text": "MIT License\n\nCopyright (c) 2025 YTMac Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "4kdownloader",
+        "mac-app",
+        "mac-apps",
+        "maco",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "macosx",
+        "reddit-video",
+        "video-downlaoder",
+        "video-editing",
+        "x-downloader",
+        "youtube-downloader",
+        "youtube-shorts",
+        "yt-dlp"
+      ],
+      "latest_version": "v1.0.0.4",
+      "release_url": "https://github.com/PigeonDX/4KLY/releases/tag/v1.0.0.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pigeondx-4kly-v1.0.0.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pigeondx-4kly-v1.0.0.4/THIRD-PARTY-NOTICE-pigeondx-4kly.txt",
+      "artifacts": [
+        {
+          "id": "8a413db9e67a4917f43f5473e5c1010933ff55e1b6cb52694778336bf197c0f1",
+          "filename": "4Kly-1.0.0.4.dmg",
+          "original_filename": "4Kly-1.0.0.4.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.0.4",
+          "size_bytes": 2808280,
+          "sha256": "8a413db9e67a4917f43f5473e5c1010933ff55e1b6cb52694778336bf197c0f1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pigeondx-4kly-v1.0.0.4/4Kly-1.0.0.4.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pigeondx-4kly-v1.0.0.4"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "ysicing-51code",
