@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:26:27.255644+00:00",
+  "generated_at": "2026-12-03T02:27:47.376235+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -122675,6 +122675,62 @@
       "platforms": [
         "windows"
       ]
+    },
+    {
+      "id": "anthonymaley-musictui",
+      "slug": "anthonymaley-musictui",
+      "artifacts": [],
+      "name": "MusicTUI",
+      "summary": "Apple Music TUI and CLI for macOS: verified multi-room AirPlay, library browsing with real cover art, venue EQ. Optional Claude Code plugin adds natural-language control.",
+      "description": "Apple Music TUI and CLI for macOS: verified multi-room AirPlay, library browsing with real cover art, venue EQ. Optional Claude Code plugin adds natural-language control.",
+      "translations": {
+        "en": {
+          "summary": "Apple Music TUI and CLI for macOS: verified multi-room AirPlay, library browsing with real cover art, venue EQ. Optional Claude Code plugin adds natural-language control.",
+          "description": "Apple Music TUI and CLI for macOS: verified multi-room AirPlay, library browsing with real cover art, venue EQ. Optional Claude Code plugin adds natural-language control."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/anthonymaley/MusicTUI/main/site/assets/icon.svg",
+      "repository_url": "https://github.com/anthonymaley/MusicTUI",
+      "github_repo_id": "1193181280",
+      "source_updated_at": "2026-11-30T17:34:48Z",
+      "homepage_url": "https://musictui.com/",
+      "owner": "anthonymaley",
+      "default_branch": "main",
+      "source_commit_sha": "264608ba81e9ba422e848c14394df050211d0b63",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Anthony Maley\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "airplay",
+        "apple-music",
+        "applescript",
+        "automation",
+        "claude-code",
+        "claude-plugin",
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "macos",
+        "music",
+        "music-player",
+        "osascript",
+        "swift",
+        "terminal",
+        "tui"
+      ],
+      "latest_version": "v3.29.0",
+      "release_url": "https://github.com/anthonymaley/MusicTUI/releases/tag/v3.29.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "gokadzev-musify",
