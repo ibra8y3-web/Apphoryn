@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:01:21.329724+00:00",
+  "generated_at": "2026-12-03T23:02:45.856770+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -62383,6 +62383,96 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "falk-werner-fetch",
+      "slug": "falk-werner-fetch",
+      "name": "fetch",
+      "summary": "Download artifact and verify it's checksum.",
+      "description": "Download artifact and verify it's checksum.",
+      "translations": {
+        "en": {
+          "summary": "Download artifact and verify it's checksum.",
+          "description": "Download artifact and verify it's checksum."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/falk-werner/fetch/main/logo/logo.png",
+      "repository_url": "https://github.com/falk-werner/fetch",
+      "github_repo_id": "918428636",
+      "source_updated_at": "2026-10-30T15:21:53Z",
+      "homepage_url": null,
+      "owner": "falk-werner",
+      "default_branch": "main",
+      "source_commit_sha": "dc403adc360a4dee9dfe24ebfe325082ecb111d4",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Falk Werner\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "checksum",
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "curl",
+        "download",
+        "fetch",
+        "md5",
+        "sha256",
+        "tool",
+        "wget"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/falk-werner/fetch/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-falk-werner-fetch-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-falk-werner-fetch-v1.0.1/THIRD-PARTY-NOTICE-falk-werner-fetch.txt",
+      "artifacts": [
+        {
+          "id": "bd4e4cc2054fee2469e3cd7219ffdb6df56ce6a10de8d92d07efbf83025fdbe5",
+          "filename": "fetch_1.0.1-ubuntu-22.04_amd64.deb",
+          "original_filename": "fetch_1.0.1-ubuntu-22.04_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.0.1",
+          "size_bytes": 1703280,
+          "sha256": "bd4e4cc2054fee2469e3cd7219ffdb6df56ce6a10de8d92d07efbf83025fdbe5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-falk-werner-fetch-v1.0.1/fetch_1.0.1-ubuntu-22.04_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-falk-werner-fetch-v1.0.1"
+        },
+        {
+          "id": "9faceb713fc90d3985689b340d3c8d836088e003a71c1d23b0ce4ea21589f281",
+          "filename": "fetch_1.0.1-ubuntu-24.04_amd64.deb",
+          "original_filename": "fetch_1.0.1-ubuntu-24.04_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.0.1",
+          "size_bytes": 1702072,
+          "sha256": "9faceb713fc90d3985689b340d3c8d836088e003a71c1d23b0ce4ea21589f281",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-falk-werner-fetch-v1.0.1/fetch_1.0.1-ubuntu-24.04_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-falk-werner-fetch-v1.0.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
