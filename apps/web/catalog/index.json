@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:01:51.066282+00:00",
+  "generated_at": "2026-12-03T00:02:46.016754+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -51231,6 +51231,112 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "mihaigalos-dusage",
+      "slug": "mihaigalos-dusage",
+      "name": "dusage",
+      "summary": "💾 A command line disk usage information tool.",
+      "description": "💾 A command line disk usage information tool.",
+      "translations": {
+        "en": {
+          "summary": "💾 A command line disk usage information tool.",
+          "description": "💾 A command line disk usage information tool."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/16443090?v=4",
+      "repository_url": "https://github.com/mihaigalos/dusage",
+      "github_repo_id": "447953437",
+      "source_updated_at": "2026-10-30T15:54:42Z",
+      "homepage_url": null,
+      "owner": "mihaigalos",
+      "default_branch": "main",
+      "source_commit_sha": "d0d4c91290a6c2d4768359c21ac52ebd3eb90063",
+      "license_text": "MIT License\n\nCopyright (c) 2022 Mihai Galos\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "bash",
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "commandline-tool",
+        "df",
+        "fish",
+        "rust",
+        "shell",
+        "zsh"
+      ],
+      "latest_version": "0.4.1",
+      "release_url": "https://github.com/mihaigalos/dusage/releases/tag/0.4.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mihaigalos-dusage-0.4.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mihaigalos-dusage-0.4.1/THIRD-PARTY-NOTICE-mihaigalos-dusage.txt",
+      "artifacts": [
+        {
+          "id": "015b454d716af53738f83ed5b15270378bdab935b51359ca876792295010df88",
+          "filename": "dusage-musl_0.4.1_amd64.deb",
+          "original_filename": "dusage-musl_0.4.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "0.4.1",
+          "size_bytes": 401944,
+          "sha256": "015b454d716af53738f83ed5b15270378bdab935b51359ca876792295010df88",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mihaigalos-dusage-0.4.1/dusage-musl_0.4.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mihaigalos-dusage-0.4.1"
+        },
+        {
+          "id": "90ef761cc7de68ec234597d373f99b090ca98fac3ca59c6e3f1ef8f3a4f5bfec",
+          "filename": "dusage_0.4.1_amd64.deb",
+          "original_filename": "dusage_0.4.1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "0.4.1",
+          "size_bytes": 358344,
+          "sha256": "90ef761cc7de68ec234597d373f99b090ca98fac3ca59c6e3f1ef8f3a4f5bfec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mihaigalos-dusage-0.4.1/dusage_0.4.1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mihaigalos-dusage-0.4.1"
+        },
+        {
+          "id": "9bd825901bccc6310e60eff786287d4f981cc309e51a59ff191cd626c4017ee6",
+          "filename": "dusage_0.4.1_arm64.deb",
+          "original_filename": "dusage_0.4.1_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "0.4.1",
+          "size_bytes": 330010,
+          "sha256": "9bd825901bccc6310e60eff786287d4f981cc309e51a59ff191cd626c4017ee6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mihaigalos-dusage-0.4.1/dusage_0.4.1_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mihaigalos-dusage-0.4.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
