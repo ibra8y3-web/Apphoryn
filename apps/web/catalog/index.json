@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:28:50.957766+00:00",
+  "generated_at": "2026-12-03T22:29:14.144753+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -89184,6 +89184,55 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "mike-engel-jwt-cli",
+      "slug": "mike-engel-jwt-cli",
+      "artifacts": [],
+      "name": "jwt-cli",
+      "summary": "A super fast CLI tool to decode and encode JWTs built in Rust",
+      "description": "A super fast CLI tool to decode and encode JWTs built in Rust",
+      "translations": {
+        "en": {
+          "summary": "A super fast CLI tool to decode and encode JWTs built in Rust",
+          "description": "A super fast CLI tool to decode and encode JWTs built in Rust"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/464447?v=4",
+      "repository_url": "https://github.com/mike-engel/jwt-cli",
+      "github_repo_id": "84038847",
+      "source_updated_at": "2026-11-29T01:02:51Z",
+      "homepage_url": null,
+      "owner": "mike-engel",
+      "default_branch": "main",
+      "source_commit_sha": "3de3de949fc41f1271433f3bbe6fd60004dc4b2e",
+      "license_text": "Copyright 2017 Mike Engel <mike@mike-engel.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "json",
+        "json-web-token",
+        "jsonwebtoken",
+        "jwt",
+        "jwt-cli",
+        "jwt-token",
+        "rust"
+      ],
+      "latest_version": "6.2.0",
+      "release_url": "https://github.com/mike-engel/jwt-cli/releases/tag/6.2.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "biplov13b-kaihatch",
