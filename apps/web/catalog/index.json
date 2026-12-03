@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:50:30.012359+00:00",
+  "generated_at": "2026-12-03T22:50:48.729471+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -80611,6 +80611,52 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "yegor256-hoc",
+      "slug": "yegor256-hoc",
+      "artifacts": [],
+      "name": "hoc",
+      "summary": "Hits-of-Code Command Line Calculator, for Git and Subversion",
+      "description": "Hits-of-Code Command Line Calculator, for Git and Subversion",
+      "translations": {
+        "en": {
+          "summary": "Hits-of-Code Command Line Calculator, for Git and Subversion",
+          "description": "Hits-of-Code Command Line Calculator, for Git and Subversion"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/526301?v=4",
+      "repository_url": "https://github.com/yegor256/hoc",
+      "github_repo_id": "26473118",
+      "source_updated_at": "2026-11-11T11:49:46Z",
+      "homepage_url": "https://www.yegor256.com/2014/11/14/hits-of-code.html",
+      "owner": "yegor256",
+      "default_branch": "master",
+      "source_commit_sha": "dc767133679564a06448dd097fde95e11689935d",
+      "license_text": "(The MIT License)\n\nCopyright (c) 2014-2026 Yegor Bugayenko\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the 'Software'), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "command-line-tool",
+        "git",
+        "hits-of-code",
+        "metrics",
+        "ruby",
+        "subversion"
+      ],
+      "latest_version": "0.10.0",
+      "release_url": "https://github.com/yegor256/hoc/releases/tag/0.10.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "tthheusalmeida-homelab",
