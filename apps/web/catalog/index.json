@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:27:47.376235+00:00",
+  "generated_at": "2026-12-03T02:39:17.450540+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -112031,6 +112031,121 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "must-be-the-airconditi-mc-motd",
+      "slug": "must-be-the-airconditi-mc-motd",
+      "name": "mc-motd",
+      "summary": "mc-motd — Minecraft Java 服务器 MOTD 查看器（CLI / 网页 / 桌面 GUI），直连 SLP 协议，零依赖 | CLI / web / desktop MOTD viewer",
+      "description": "mc-motd — Minecraft Java 服务器 MOTD 查看器（CLI / 网页 / 桌面 GUI），直连 SLP 协议，零依赖 | CLI / web / desktop MOTD viewer",
+      "translations": {
+        "en": {
+          "summary": "mc-motd — Minecraft Java 服务器 MOTD 查看器（CLI / 网页 / 桌面 GUI），直连 SLP 协议，零依赖 | CLI / web / desktop MOTD viewer",
+          "description": "mc-motd — Minecraft Java 服务器 MOTD 查看器（CLI / 网页 / 桌面 GUI），直连 SLP 协议，零依赖 | CLI / web / desktop MOTD viewer"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/must-be-the-Airconditi/mc-motd/main/site/public/assets/icon.png",
+      "repository_url": "https://github.com/must-be-the-Airconditi/mc-motd",
+      "github_repo_id": "1449926701",
+      "source_updated_at": "2026-11-30T05:34:41Z",
+      "homepage_url": "https://must-be-the-airconditi.github.io/mc-motd/",
+      "owner": "must-be-the-Airconditi",
+      "default_branch": "main",
+      "source_commit_sha": "6cf614becc7210e617b9c68bcc5a84dfe5f312f0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 mc-motd\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "bedrock",
+        "catppuccin",
+        "cli",
+        "command-line-tool",
+        "gui",
+        "java",
+        "javafx",
+        "material3",
+        "minecraft",
+        "minecraft-server",
+        "minecraft-tools",
+        "motd",
+        "nodejs",
+        "raknet",
+        "server-list-ping",
+        "server-status",
+        "srv"
+      ],
+      "latest_version": "gui-v1.6.0",
+      "release_url": "https://github.com/must-be-the-Airconditi/mc-motd/releases/tag/gui-v1.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0/THIRD-PARTY-NOTICE-must-be-the-airconditi-mc-motd.txt",
+      "artifacts": [
+        {
+          "id": "52879fb1a112ecbc8d6f0ae57667fa5141dbbaa6d550a0b0346dbf08fbcf86eb",
+          "filename": "mc-motd-1.6.0.dmg",
+          "original_filename": "mc-motd-1.6.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "gui-v1.6.0",
+          "size_bytes": 66708431,
+          "sha256": "52879fb1a112ecbc8d6f0ae57667fa5141dbbaa6d550a0b0346dbf08fbcf86eb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0/mc-motd-1.6.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0"
+        },
+        {
+          "id": "e9535ffafe4d42b60e505aaeda3a5c5978b718f5aec9adbc84e8919d079ac046",
+          "filename": "mc-motd-android-1.6.0.apk",
+          "original_filename": "mc-motd-android-1.6.0.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "gui-v1.6.0",
+          "size_bytes": 4614451,
+          "sha256": "e9535ffafe4d42b60e505aaeda3a5c5978b718f5aec9adbc84e8919d079ac046",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "1b6db6f95f0bf44856f474790ccc14f42eec42010131e5c4d863a23776eb83d2",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0/mc-motd-android-1.6.0.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0"
+        },
+        {
+          "id": "ec0c09f314fe86e1aa6526a674aa2201a27e68a932c73755cc027006efd1c568",
+          "filename": "mc-motd-gui.jar",
+          "original_filename": "mc-motd-gui.jar",
+          "platform": "java",
+          "package_type": "Java archive",
+          "architecture": null,
+          "version": "gui-v1.6.0",
+          "size_bytes": 58251,
+          "sha256": "ec0c09f314fe86e1aa6526a674aa2201a27e68a932c73755cc027006efd1c568",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0/mc-motd-gui.jar",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-must-be-the-airconditi-mc-motd-gui-v1.6.0"
+        }
+      ],
+      "platforms": [
+        "android",
+        "java",
+        "macos"
       ]
     },
     {
