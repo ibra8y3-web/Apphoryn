@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:08:19.523549+00:00",
+  "generated_at": "2026-12-03T03:09:36.834326+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -42278,6 +42278,86 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "theacharya-csv2notion-neo",
+      "slug": "theacharya-csv2notion-neo",
+      "name": "csv2notion-neo",
+      "summary": "Upload & Merge CSV or JSON Data with Images to Notion Database",
+      "description": "Upload & Merge CSV or JSON Data with Images to Notion Database",
+      "translations": {
+        "en": {
+          "summary": "Upload & Merge CSV or JSON Data with Images to Notion Database",
+          "description": "Upload & Merge CSV or JSON Data with Images to Notion Database"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/TheAcharya/csv2notion-neo/master/tests/assets/icon-marker.png",
+      "repository_url": "https://github.com/TheAcharya/csv2notion-neo",
+      "github_repo_id": "701342545",
+      "source_updated_at": "2026-11-24T23:41:11Z",
+      "homepage_url": "https://tech.theacharya.co",
+      "owner": "TheAcharya",
+      "default_branch": "master",
+      "source_commit_sha": "4623682b7192462296d70909959445601875e10f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 The Acharya\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "automation",
+        "cli",
+        "command-line-tool",
+        "csv",
+        "database",
+        "huggingface",
+        "huggingface-models",
+        "image-uploader",
+        "imageuploader",
+        "json",
+        "linux",
+        "macos",
+        "mechine-learning",
+        "nocode",
+        "notion",
+        "python",
+        "terminal",
+        "windows"
+      ],
+      "latest_version": "v2.2.2",
+      "release_url": "https://github.com/TheAcharya/csv2notion-neo/releases/tag/v2.2.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-theacharya-csv2notion-neo-v2.2.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-theacharya-csv2notion-neo-v2.2.2/THIRD-PARTY-NOTICE-theacharya-csv2notion-neo.txt",
+      "artifacts": [
+        {
+          "id": "4046868f4a40c3372673f96affced2306b9a9788f31ba8680ad963412c9b1540",
+          "filename": "CSV2Notion-Neo_2.2.2.pkg",
+          "original_filename": "CSV2Notion-Neo_2.2.2.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "v2.2.2",
+          "size_bytes": 16698593,
+          "sha256": "4046868f4a40c3372673f96affced2306b9a9788f31ba8680ad963412c9b1540",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-theacharya-csv2notion-neo-v2.2.2/CSV2Notion-Neo_2.2.2.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-theacharya-csv2notion-neo-v2.2.2"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
