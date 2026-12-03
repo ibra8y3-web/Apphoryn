@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:18:35.926128+00:00",
+  "generated_at": "2026-12-03T02:26:27.255644+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -73724,6 +73724,134 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "larsartmann-golangci-lint-auto-configure",
+      "slug": "larsartmann-golangci-lint-auto-configure",
+      "name": "golangci-lint-auto-configure",
+      "summary": "Go CLI that auto-configures and optimizes golangci-lint for Go projects — smart linter recommendations, deprecated-linter replacement, auto-fixes, v1→v2 migration, anti-gaming policy enforcement, audit trail, and HTML/JSON/SARIF reports.",
+      "description": "Go CLI that auto-configures and optimizes golangci-lint for Go projects — smart linter recommendations, deprecated-linter replacement, auto-fixes, v1→v2 migration, anti-gaming policy enforcement, audit trail, and HTML/JSON/SARIF reports.",
+      "translations": {
+        "en": {
+          "summary": "Go CLI that auto-configures and optimizes golangci-lint for Go projects — smart linter recommendations, deprecated-linter replacement, auto-fixes, v1→v2 migration, anti-gaming policy enforcement, audit trail, and HTML/JSON/SARIF reports.",
+          "description": "Go CLI that auto-configures and optimizes golangci-lint for Go projects — smart linter recommendations, deprecated-linter replacement, auto-fixes, v1→v2 migration, anti-gaming policy enforcement, audit trail, and HTML/JSON/SARIF reports."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/23587853?v=4",
+      "repository_url": "https://github.com/LarsArtmann/golangci-lint-auto-configure",
+      "github_repo_id": "1141557717",
+      "source_updated_at": "2026-11-12T16:14:57Z",
+      "homepage_url": null,
+      "owner": "LarsArtmann",
+      "default_branch": "master",
+      "source_commit_sha": "5b1423f1520828027306d4f1d9e0206fb8b6346b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Lars Artmann\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ci-cd",
+        "cli",
+        "code-analysis",
+        "code-quality",
+        "code-scanning",
+        "command-line-tool",
+        "configuration-management",
+        "developer-tools",
+        "go",
+        "golang",
+        "golangci-lint",
+        "linter",
+        "linting",
+        "sarif",
+        "static-analysis"
+      ],
+      "latest_version": "v0.13.0",
+      "release_url": "https://github.com/LarsArtmann/golangci-lint-auto-configure/releases/tag/v0.13.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0/THIRD-PARTY-NOTICE-larsartmann-golangci-lint-auto-configure.txt",
+      "artifacts": [
+        {
+          "id": "13ccfb4bb49e169022910f00b27f1183e2f003c47d804c50b868c31fc97f1469",
+          "filename": "golangci-lint-auto-configure-0.13.0-1.aarch64.rpm",
+          "original_filename": "golangci-lint-auto-configure-0.13.0-1.aarch64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "arm64",
+          "version": "v0.13.0",
+          "size_bytes": 7061993,
+          "sha256": "13ccfb4bb49e169022910f00b27f1183e2f003c47d804c50b868c31fc97f1469",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0/golangci-lint-auto-configure-0.13.0-1.aarch64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0"
+        },
+        {
+          "id": "efb3069e3dbc6e0155613dfdf5eb1fefbde3b1d5ece028e0ed05868e063d7c6f",
+          "filename": "golangci-lint-auto-configure-0.13.0-1.x86_64.rpm",
+          "original_filename": "golangci-lint-auto-configure-0.13.0-1.x86_64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.13.0",
+          "size_bytes": 7800635,
+          "sha256": "efb3069e3dbc6e0155613dfdf5eb1fefbde3b1d5ece028e0ed05868e063d7c6f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0/golangci-lint-auto-configure-0.13.0-1.x86_64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0"
+        },
+        {
+          "id": "2c784671edaead330c197b669ecc009fb9f5584a1fdbfc7c9011c849e1288db1",
+          "filename": "golangci-lint-auto-configure_0.13.0_amd64.deb",
+          "original_filename": "golangci-lint-auto-configure_0.13.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.13.0",
+          "size_bytes": 7600176,
+          "sha256": "2c784671edaead330c197b669ecc009fb9f5584a1fdbfc7c9011c849e1288db1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0/golangci-lint-auto-configure_0.13.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0"
+        },
+        {
+          "id": "75db8044195d5c3a97902bf7ac56a7d550ff1fde3ff26259f4e1dd466d2c33af",
+          "filename": "golangci-lint-auto-configure_0.13.0_arm64.deb",
+          "original_filename": "golangci-lint-auto-configure_0.13.0_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.13.0",
+          "size_bytes": 6874022,
+          "sha256": "75db8044195d5c3a97902bf7ac56a7d550ff1fde3ff26259f4e1dd466d2c33af",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0/golangci-lint-auto-configure_0.13.0_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-larsartmann-golangci-lint-auto-configure-v0.13.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
