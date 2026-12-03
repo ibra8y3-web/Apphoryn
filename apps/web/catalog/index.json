@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:21:45.566891+00:00",
+  "generated_at": "2026-12-03T00:23:33.231668+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -172905,6 +172905,53 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "hhandika-segul",
+      "slug": "hhandika-segul",
+      "artifacts": [],
+      "name": "segul",
+      "summary": "SEGUL is an ultrafast, memory-efficient phylogenomics toolkit with CLI, GUI, Rust library, and Python bindings for sequence alignment manipulation, summarization, and analysis.",
+      "description": "SEGUL (Simple and Efficient Genomic Utilities) is a high-performance bioinformatics toolkit designed for phylogenomic data wrangling and summarization. Written in Rust, it provides a command-line interface (CLI), a graphical user interface (GUI) for desktop and mobile, a Rust library (segul-core), and Python bindings (pysegul). It runs on Linux, macOS, Windows (x86_64 and ARM64), mobile devices, and HPC clusters.\n\nKey capabilities include alignment concatenation, conversion, filtering, and splitting across FASTA, NEXUS, PHYLIP, MAF, and FASTQ formats (VCF support in development). It computes alignment summaries, pairwise distances, and detailed read summaries with quality metrics (Q20/Q30, N50, per-position quality, GC distribution, adapter content). New in v0.25 are an interactive terminal alignment viewer (`segul view align`) and a terminal summary browser (`segul view summary`) with sortable tables, charts, and heatmaps, plus PNG/SVG export with colorblind-safe palettes.\n\nSEGUL emphasizes speed and low memory usage: benchmarks show orders-of-magnitude improvements over alternatives. Installation is available via pre-built binaries, Bioconda, Cargo, pip, Snap, Microsoft Store, Ap",
+      "translations": {
+        "en": "SEGUL is an ultrafast, memory-efficient phylogenomics toolkit with CLI, GUI, Rust library, and Python bindings for sequence alignment manipulation, summarization, and analysis.",
+        "ar": "SEGUL هي أداة فائقة السرعة وفعالة في الذاكرة لعلم الوراثة التطوري، توفر واجهة سطر أوامر، واجهة رسومية، مكتبة Rust، وروابط Python لمعالجة وتلخيص وتحليل اصطفافات التسلسل."
+      },
+      "description_translations": {
+        "en": "SEGUL (Simple and Efficient Genomic Utilities) is a high-performance bioinformatics toolkit designed for phylogenomic data wrangling and summarization. Written in Rust, it provides a command-line interface (CLI), a graphical user interface (GUI) for desktop and mobile, a Rust library (segul-core), and Python bindings (pysegul). It runs on Linux, macOS, Windows (x86_64 and ARM64), mobile devices, and HPC clusters.\n\nKey capabilities include alignment concatenation, conversion, filtering, and splitting across FASTA, NEXUS, PHYLIP, MAF, and FASTQ formats (VCF support in development). It computes alignment summaries, pairwise distances, and detailed read summaries with quality metrics (Q20/Q30, N50, per-position quality, GC distribution, adapter content). New in v0.25 are an interactive terminal alignment viewer (`segul view align`) and a terminal summary browser (`segul view summary`) with sortable tables, charts, and heatmaps, plus PNG/SVG export with colorblind-safe palettes.\n\nSEGUL emphasizes speed and low memory usage: benchmarks show orders-of-magnitude improvements over alternatives. Installation is available via pre-built binaries, Bioconda, Cargo, pip, Snap, Microsoft Store, Ap",
+        "ar": "SEGUL (أدوات جينومية بسيطة وفعالة) هي مجموعة أدوات معلوماتية حيوية عالية الأداء مصممة لمعالجة وتلخيص بيانات علم الوراثة التطوري. مكتوبة بلغة Rust، توفر واجهة سطر أوامر (CLI)، واجهة مستخدم رسومية (GUI) لأجهزة سطح المكتب والجوال، مكتبة Rust (segul-core)، وروابط Python (pysegul). تعمل على Linux وmacOS وWindows (x86_64 وARM64) والأجهزة المحمولة وعناقيد الحوسبة عالية الأداء.\n\nتتضمن القدرات الرئيسية دمج الاصطفافات وتحويلها وتصفيتها وتقسيمها عبر تنسيقات FASTA وNEXUS وPHYLIP وMAF وFASTQ (دعم VCF قيد التطوير). تحسب ملخصات الاصطفافات، المسافات الزوجية، وملخصات قراءة مفصلة مع مقاييس الجودة (Q20/Q30، N50، جودة لكل موضع، توزيع GC، محتوى المحولات). يتضمن الإصدار 0.25 عارض اصطفاف تفاعلي في الطرفية (`segul view align`) ومتصفح ملخصات طرفي (`segul view summary`) مع جداول قابلة للفرز، رسوم بيانية، وخرائط حرارية، بالإضافة إلى تصدير PNG/SVG بألوان آمنة لعمى الألوان.\n\nتؤكد SEGUL على السرعة واستخدام الذاكرة المنخفض: تُظهر المعايير تحسينات بأمر من حيث الحجم مقارنة بالبدائل. التثبيت متاح عبر ثنائيات مبنية مسبقًا، Bioconda، Cargo، pip، Snap، متجر Microsoft، متجر تطبيقات Apple، وGoogle Play. المشروع مستشهد به في Molecular Ecology Resources (2024) ويضم توثيقًا شاملاً في segul.app."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/44328036?v=4",
+      "repository_url": "https://github.com/hhandika/segul",
+      "github_repo_id": "374192915",
+      "source_updated_at": "2026-11-25T09:06:33Z",
+      "homepage_url": "https://segul.app",
+      "owner": "hhandika",
+      "default_branch": "main",
+      "source_commit_sha": "f3de5134ff9cfeb9985920bb1d87c2a4c8346ead",
+      "license_text": "MIT License\n\nCopyright (c) 2021 Heru Handika\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "SEGUL is a standalone end-user application with both CLI and GUI interfaces, distributed as pre-built binaries for multiple platforms and installable via package managers. It also provides developer libraries (Rust crate and Python package) with documented build-from-source instructions using Cargo and pip, meeting criteria for build_recommended.",
+      "category": "other",
+      "topics": [
+        "alignment",
+        "bioinformatics",
+        "command-line-tool",
+        "phylogenetics",
+        "phylogenomics",
+        "rust"
+      ],
+      "latest_version": "v0.25.0",
+      "release_url": "https://github.com/hhandika/segul/releases/tag/v0.25.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "luke255-seidr",
