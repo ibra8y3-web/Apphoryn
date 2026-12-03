@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:42:32.370047+00:00",
+  "generated_at": "2026-12-03T22:43:12.333010+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -210393,6 +210393,93 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "usbtemp-utmp-cli",
+      "slug": "usbtemp-utmp-cli",
+      "name": "utmp-cli",
+      "summary": "Command line interface for reading the temperature from USB thermometer",
+      "description": "Command line interface for reading the temperature from USB thermometer",
+      "translations": {
+        "en": {
+          "summary": "Command line interface for reading the temperature from USB thermometer",
+          "description": "Command line interface for reading the temperature from USB thermometer"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/37029625?v=4",
+      "repository_url": "https://github.com/usbtemp/utmp-cli",
+      "github_repo_id": "124141424",
+      "source_updated_at": "2026-11-30T18:41:50Z",
+      "homepage_url": null,
+      "owner": "usbtemp",
+      "default_branch": "master",
+      "source_commit_sha": "6dafff5a3b680a6660ef4ff692f29baee24ab4b9",
+      "license_text": "MIT License\n\nCopyright (c) 2018 usbtemp.com opensource software\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "command-line-tool",
+        "ds18b20",
+        "linux",
+        "mit",
+        "thermometer",
+        "usb",
+        "usb-thermometer",
+        "windows"
+      ],
+      "latest_version": "v1.093",
+      "release_url": "https://github.com/usbtemp/utmp-cli/releases/tag/v1.093",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-usbtemp-utmp-cli-v1.093",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-usbtemp-utmp-cli-v1.093/THIRD-PARTY-NOTICE-usbtemp-utmp-cli.txt",
+      "artifacts": [
+        {
+          "id": "fe1e26dff7ad0ac3a1610fd0226f3902b0cde81b651cb543d6dfbb5b7ec796f1",
+          "filename": "utmp-cli-w64.exe",
+          "original_filename": "utmp-cli-w64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.093",
+          "size_bytes": 48640,
+          "sha256": "fe1e26dff7ad0ac3a1610fd0226f3902b0cde81b651cb543d6dfbb5b7ec796f1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-usbtemp-utmp-cli-v1.093/utmp-cli-w64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-usbtemp-utmp-cli-v1.093"
+        },
+        {
+          "id": "19971d2993e774267c42683e4bccf5c9174aebcd300608c51b6629fc8e18534a",
+          "filename": "utmp-cli.exe",
+          "original_filename": "utmp-cli.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.093",
+          "size_bytes": 52750,
+          "sha256": "19971d2993e774267c42683e4bccf5c9174aebcd300608c51b6629fc8e18534a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-usbtemp-utmp-cli-v1.093/utmp-cli.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-usbtemp-utmp-cli-v1.093"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
