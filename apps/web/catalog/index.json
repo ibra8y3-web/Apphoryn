@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:17:40.225641+00:00",
+  "generated_at": "2026-12-03T01:18:47.988414+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -166133,6 +166133,78 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "burntsushi-ripgrep",
+      "slug": "burntsushi-ripgrep",
+      "name": "ripgrep",
+      "summary": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "translations": {
+        "en": {
+          "summary": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+          "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/456674?v=4",
+      "repository_url": "https://github.com/BurntSushi/ripgrep",
+      "github_repo_id": "53631945",
+      "source_updated_at": "2026-12-03T01:07:51Z",
+      "homepage_url": null,
+      "owner": "BurntSushi",
+      "default_branch": "master",
+      "source_commit_sha": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+      "license_text": "This is free and unencumbered software released into the public domain.\n\nAnyone is free to copy, modify, publish, use, compile, sell, or\ndistribute this software, either in source code form or as a compiled\nbinary, for any purpose, commercial or non-commercial, and by any\nmeans.\n\nIn jurisdictions that recognize copyright laws, the author or authors\nof this software dedicate any and all copyright interest in the\nsoftware to the public domain. We make this dedication for the benefit\nof the public at large and to the detriment of our heirs and\nsuccessors. We intend this dedication to be an overt act of\nrelinquishment in perpetuity of all present and future rights to this\nsoftware under copyright law.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\nIN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR\nOTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,\nARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n\nFor more information, please refer to <http://unlicense.org/>\n",
+      "license_spdx": "Unlicense",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gitignore",
+        "grep",
+        "recursively-search",
+        "regex",
+        "ripgrep",
+        "rust",
+        "search"
+      ],
+      "latest_version": "16.0.0",
+      "release_url": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-burntsushi-ripgrep-16.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-burntsushi-ripgrep-16.0.0/THIRD-PARTY-NOTICE-burntsushi-ripgrep.txt",
+      "artifacts": [
+        {
+          "id": "85805ba7789271983505acf690c9d9dcc53219e71cff87311e84e64cd1632939",
+          "filename": "ripgrep_16.0.0-1_amd64.deb",
+          "original_filename": "ripgrep_16.0.0-1_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "16.0.0",
+          "size_bytes": 1700988,
+          "sha256": "85805ba7789271983505acf690c9d9dcc53219e71cff87311e84e64cd1632939",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-burntsushi-ripgrep-16.0.0/ripgrep_16.0.0-1_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-burntsushi-ripgrep-16.0.0"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "xniperbuilds-riplox-ig",
