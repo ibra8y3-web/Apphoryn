@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:53:15.760453+00:00",
+  "generated_at": "2026-12-03T22:54:01.677241+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -70473,6 +70473,63 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "mohammad-khiabani-get-hub",
+      "slug": "mohammad-khiabani-get-hub",
+      "artifacts": [],
+      "name": "Get-hub",
+      "summary": "A Node.js CLI tool for browsing and downloading packages from your GitHub repositories.",
+      "description": "A Node.js CLI tool for browsing and downloading packages from your GitHub repositories.",
+      "translations": {
+        "en": {
+          "summary": "A Node.js CLI tool for browsing and downloading packages from your GitHub repositories.",
+          "description": "A Node.js CLI tool for browsing and downloading packages from your GitHub repositories."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/178083587?v=4",
+      "repository_url": "https://github.com/Mohammad-Khiabani/Get-hub",
+      "github_repo_id": "1078817668",
+      "source_updated_at": "2026-11-20T16:34:16Z",
+      "homepage_url": "https://www.npmjs.com/package/@mohammad-khiabani/get-hub",
+      "owner": "Mohammad-Khiabani",
+      "default_branch": "main",
+      "source_commit_sha": "f5eede6e7d2e9edf9e1bb45f17f551bf681f76c8",
+      "license_text": "MIT License\n\nCopyright (c) 2025 mohammad\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "cli",
+        "cli-app",
+        "cli-tool",
+        "command-line-tool",
+        "command-line-tools",
+        "degit",
+        "degital-design",
+        "developer-tools",
+        "github",
+        "github-api",
+        "javascript",
+        "node-js",
+        "nodejs",
+        "npm",
+        "npm-module",
+        "npm-package",
+        "repository-downloader"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "khanshaheb34-gg",
