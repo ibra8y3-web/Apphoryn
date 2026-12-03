@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:38:58.210213+00:00",
+  "generated_at": "2026-12-03T22:41:55.291967+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -46875,6 +46875,93 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "hamrezoffic-source-devkit",
+      "slug": "hamrezoffic-source-devkit",
+      "name": "devkit",
+      "summary": "A fast, portable developer toolkit for formatting JSON, converting between JSON and YAML, and checking TCP ports.",
+      "description": "A fast, portable developer toolkit for formatting JSON, converting between JSON and YAML, and checking TCP ports.",
+      "translations": {
+        "en": {
+          "summary": "A fast, portable developer toolkit for formatting JSON, converting between JSON and YAML, and checking TCP ports.",
+          "description": "A fast, portable developer toolkit for formatting JSON, converting between JSON and YAML, and checking TCP ports."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/304277313?v=4",
+      "repository_url": "https://github.com/hamrezoffic-source/devkit",
+      "github_repo_id": "1467448670",
+      "source_updated_at": "2026-11-23T00:58:15Z",
+      "homepage_url": null,
+      "owner": "hamrezoffic-source",
+      "default_branch": "main",
+      "source_commit_sha": "051c7a627e08bbeb649425a3d6c6b32f2d7955df",
+      "license_text": "MIT License\n\nCopyright (c) 2026 hamrezoffic-source\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "cli",
+        "cli-tool",
+        "command-line-tool",
+        "developer-tools",
+        "go",
+        "golang",
+        "json",
+        "yam"
+      ],
+      "latest_version": "v0.1.0",
+      "release_url": "https://github.com/hamrezoffic-source/devkit/releases/tag/v0.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hamrezoffic-source-devkit-v0.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hamrezoffic-source-devkit-v0.1.0/THIRD-PARTY-NOTICE-hamrezoffic-source-devkit.txt",
+      "artifacts": [
+        {
+          "id": "a58d117226aabb079fda04ee2cda7ab3e1668b2bca93ac9142faea2aee5b8505",
+          "filename": "devkit-windows-amd64.exe",
+          "original_filename": "devkit-windows-amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.0",
+          "size_bytes": 3925504,
+          "sha256": "a58d117226aabb079fda04ee2cda7ab3e1668b2bca93ac9142faea2aee5b8505",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hamrezoffic-source-devkit-v0.1.0/devkit-windows-amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hamrezoffic-source-devkit-v0.1.0"
+        },
+        {
+          "id": "6d75bb8419b5b45f6b672c52bc77fe80c6a6a395384b988fde1e415b6eb96942",
+          "filename": "devkit-windows-arm64.exe",
+          "original_filename": "devkit-windows-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v0.1.0",
+          "size_bytes": 3630080,
+          "sha256": "6d75bb8419b5b45f6b672c52bc77fe80c6a6a395384b988fde1e415b6eb96942",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hamrezoffic-source-devkit-v0.1.0/devkit-windows-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hamrezoffic-source-devkit-v0.1.0"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
