@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:36:24.262018+00:00",
+  "generated_at": "2026-12-03T01:37:09.919204+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -70344,6 +70344,72 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "sanders41-github-status",
+      "slug": "sanders41-github-status",
+      "name": "github-status",
+      "summary": "CLI to check the status of GitHub",
+      "description": "CLI to check the status of GitHub",
+      "translations": {
+        "en": {
+          "summary": "CLI to check the status of GitHub",
+          "description": "CLI to check the status of GitHub"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/25045024?v=4",
+      "repository_url": "https://github.com/sanders41/github-status",
+      "github_repo_id": "532943566",
+      "source_updated_at": "2026-10-24T20:11:52Z",
+      "homepage_url": null,
+      "owner": "sanders41",
+      "default_branch": "main",
+      "source_commit_sha": "6503c99a5e0823c3a46b3a27a92d406f622cd7be",
+      "license_text": "MIT License\n\nCopyright (c) 20222 Paul Sanders\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "github",
+        "github-status"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/sanders41/github-status/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sanders41-github-status-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sanders41-github-status-v1.2.0/THIRD-PARTY-NOTICE-sanders41-github-status.txt",
+      "artifacts": [
+        {
+          "id": "4cead97f342293df2ea1ae2ae16dd9fc6998c58b2583f4039cb12fe6cdb39d0f",
+          "filename": "github-status_1.2.0_amd64.deb",
+          "original_filename": "github-status_1.2.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.2.0",
+          "size_bytes": 1092188,
+          "sha256": "4cead97f342293df2ea1ae2ae16dd9fc6998c58b2583f4039cb12fe6cdb39d0f",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sanders41-github-status-v1.2.0/github-status_1.2.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sanders41-github-status-v1.2.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
