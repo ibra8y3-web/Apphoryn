@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:42:52.107599+00:00",
+  "generated_at": "2026-12-03T23:43:53.104736+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -90219,6 +90219,127 @@
       "release_url": "https://github.com/mike-engel/jwt-cli/releases/tag/6.2.0",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "webcodr-jwtd",
+      "slug": "webcodr-jwtd",
+      "name": "jwtd",
+      "summary": "Decode JWTs, verify signatures, and decrypt JWEs with clear, syntax-highlighted output. Everything runs locally, so your tokens never leave your machine.",
+      "description": "Decode JWTs, verify signatures, and decrypt JWEs with clear, syntax-highlighted output. Everything runs locally, so your tokens never leave your machine.",
+      "translations": {
+        "en": {
+          "summary": "Decode JWTs, verify signatures, and decrypt JWEs with clear, syntax-highlighted output. Everything runs locally, so your tokens never leave your machine.",
+          "description": "Decode JWTs, verify signatures, and decrypt JWEs with clear, syntax-highlighted output. Everything runs locally, so your tokens never leave your machine."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/webcodr/jwtd/main/site/favicon.svg",
+      "repository_url": "https://github.com/webcodr/jwtd",
+      "github_repo_id": "1171987635",
+      "source_updated_at": "2026-11-12T10:15:16Z",
+      "homepage_url": "http://jwtd.sh",
+      "owner": "webcodr",
+      "default_branch": "main",
+      "source_commit_sha": "4fa9c70c42553fccb421011a2323c58f3475d8e8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 jwtd contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "jwe",
+        "jwt",
+        "jwt-decode",
+        "jwt-decoder",
+        "jwt-token"
+      ],
+      "latest_version": "v5.11.0",
+      "release_url": "https://github.com/webcodr/jwtd/releases/tag/v5.11.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-webcodr-jwtd-v5.11.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-webcodr-jwtd-v5.11.0/THIRD-PARTY-NOTICE-webcodr-jwtd.txt",
+      "artifacts": [
+        {
+          "id": "55f284f4be11084bbee037a0e906a693f16f1f527dc4494933cf43cc12385dd4",
+          "filename": "jwtd-linux-amd64.deb",
+          "original_filename": "jwtd-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v5.11.0",
+          "size_bytes": 2727376,
+          "sha256": "55f284f4be11084bbee037a0e906a693f16f1f527dc4494933cf43cc12385dd4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-webcodr-jwtd-v5.11.0/jwtd-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-webcodr-jwtd-v5.11.0"
+        },
+        {
+          "id": "33226b8666935be93e708a87e68cd860194f690b981f40cfc594069471b7a7ea",
+          "filename": "jwtd-linux-amd64.rpm",
+          "original_filename": "jwtd-linux-amd64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v5.11.0",
+          "size_bytes": 2798052,
+          "sha256": "33226b8666935be93e708a87e68cd860194f690b981f40cfc594069471b7a7ea",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-webcodr-jwtd-v5.11.0/jwtd-linux-amd64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-webcodr-jwtd-v5.11.0"
+        },
+        {
+          "id": "44f759ed28fc146a5c938226d4fabcdcaf9c7dca31eef65e7e333d44cdc5b1b6",
+          "filename": "jwtd-linux-arm64.deb",
+          "original_filename": "jwtd-linux-arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v5.11.0",
+          "size_bytes": 2474922,
+          "sha256": "44f759ed28fc146a5c938226d4fabcdcaf9c7dca31eef65e7e333d44cdc5b1b6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-webcodr-jwtd-v5.11.0/jwtd-linux-arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-webcodr-jwtd-v5.11.0"
+        },
+        {
+          "id": "944fe34e0016132f9d00aea96f14b13d97bcdca2dfb9f2a85031fb83b2162699",
+          "filename": "jwtd-linux-arm64.rpm",
+          "original_filename": "jwtd-linux-arm64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "arm64",
+          "version": "v5.11.0",
+          "size_bytes": 2532683,
+          "sha256": "944fe34e0016132f9d00aea96f14b13d97bcdca2dfb9f2a85031fb83b2162699",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-webcodr-jwtd-v5.11.0/jwtd-linux-arm64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-webcodr-jwtd-v5.11.0"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
     },
     {
       "id": "biplov13b-kaihatch",
