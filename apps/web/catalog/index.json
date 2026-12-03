@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:23:33.231668+00:00",
+  "generated_at": "2026-12-03T00:26:24.892671+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -195527,6 +195527,51 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "testmaster217-textscaletoggler",
+      "slug": "testmaster217-textscaletoggler",
+      "artifacts": [],
+      "name": "TextScaleToggler",
+      "summary": "Windows command-line utility that toggles Text Scaling between 100% and a preferred value for accessibility workflows.",
+      "description": "TextScaleToggler is a small Windows command-line tool for toggling the Windows Text Scaling setting between 100% and a chosen value. It is intended to be invoked from automation tools such as AutoHotKey, using an integer preferred value from 100 to 225 inclusive. The repository provides a downloadable ZIP containing ToggleTextScale.exe, targets Windows, and requires .NET 9.0. Standard help and version command-line options are not implemented, and code contributions are not accepted.",
+      "translations": {
+        "en": "Windows command-line utility that toggles Text Scaling between 100% and a preferred value for accessibility workflows.",
+        "ar": "أداة سطر أوامر لنظام Windows تبدّل إعداد تحجيم النص بين 100% وقيمة مفضلة لدعم سير عمل إمكانية الوصول."
+      },
+      "description_translations": {
+        "en": "TextScaleToggler is a small Windows command-line tool for toggling the Windows Text Scaling setting between 100% and a chosen value. It is intended to be invoked from automation tools such as AutoHotKey, using an integer preferred value from 100 to 225 inclusive. The repository provides a downloadable ZIP containing ToggleTextScale.exe, targets Windows, and requires .NET 9.0. Standard help and version command-line options are not implemented, and code contributions are not accepted.",
+        "ar": "TextScaleToggler أداة صغيرة لسطر الأوامر في Windows تبدّل إعداد تحجيم النص في Windows بين 100% وقيمة مختارة. صُممت لاستدعائها من أدوات أتمتة مثل AutoHotKey باستخدام قيمة عددية مفضلة من 100 إلى 225 شاملة الطرفين. يوفر المستودع ملف ZIP قابلاً للتنزيل يحتوي على ToggleTextScale.exe، وتستهدف الأداة Windows وتتطلب .NET 9.0. لا تتوفر خيارات سطر أوامر قياسية للمساعدة أو معلومات الإصدار، ولا تُقبل المساهمات في الشيفرة."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/55296006?v=4",
+      "repository_url": "https://github.com/testmaster217/TextScaleToggler",
+      "github_repo_id": "1231306601",
+      "source_updated_at": "2026-09-07T21:04:42Z",
+      "homepage_url": null,
+      "owner": "testmaster217",
+      "default_branch": "main",
+      "source_commit_sha": "a9021938716a7b69cf026d883c7fc8eeee940f97",
+      "license_text": "MIT License\n\nCopyright (c) [year] [fullname]\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Windows command-line utility with a prebuilt executable distributed in the repository; no supported source build path is documented.",
+      "category": "other",
+      "topics": [
+        "accessibility",
+        "command-line-tool",
+        "settings",
+        "windows"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "phongguy-tf2tools",
