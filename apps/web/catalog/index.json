@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:36:06.685527+00:00",
+  "generated_at": "2026-12-03T00:37:09.430620+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -145073,6 +145073,52 @@
       ],
       "latest_version": "24",
       "release_url": "https://github.com/sebschaef/Papaya/releases/tag/24",
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "matiaskorhonen-paper-age",
+      "slug": "matiaskorhonen-paper-age",
+      "artifacts": [],
+      "name": "paper-age",
+      "summary": "Command-line tool that encrypts secrets with Age and prints them as QR codes on PDF for secure paper backups.",
+      "description": "PaperAge is a Rust command-line utility for creating secure paper backups of small secrets (up to ~1.9 KiB) using the Age encryption format. It accepts input from a file or stdin, encrypts it with a user-provided passphrase, and generates a PDF containing a QR code of the ciphertext. The passphrase is intentionally omitted from the printed PDF, allowing the use of untrusted printers. Recovery requires only a QR code scanner and any Age implementation—no PaperAge installation needed. Supports A4 and Letter paper sizes, optimizes QR error correction, and offers customizable titles, notes, and footers. Pre-built binaries are available for macOS (Intel and Apple Silicon), Linux (x86_64 and ARM), and Windows (x86_64). Installation options include Homebrew, direct binary download, and Cargo. An experimental web version (WASM) and an iOS companion app (Needles) extend usability. Licensed under MIT.",
+      "translations": {
+        "en": "Command-line tool that encrypts secrets with Age and prints them as QR codes on PDF for secure paper backups.",
+        "ar": "أداة سطر أوامر تشفر الأسرار باستخدام Age وتطبعها كرموز QR على ملف PDF للنسخ الاحتياطي الورقي الآمن."
+      },
+      "description_translations": {
+        "en": "PaperAge is a Rust command-line utility for creating secure paper backups of small secrets (up to ~1.9 KiB) using the Age encryption format. It accepts input from a file or stdin, encrypts it with a user-provided passphrase, and generates a PDF containing a QR code of the ciphertext. The passphrase is intentionally omitted from the printed PDF, allowing the use of untrusted printers. Recovery requires only a QR code scanner and any Age implementation—no PaperAge installation needed. Supports A4 and Letter paper sizes, optimizes QR error correction, and offers customizable titles, notes, and footers. Pre-built binaries are available for macOS (Intel and Apple Silicon), Linux (x86_64 and ARM), and Windows (x86_64). Installation options include Homebrew, direct binary download, and Cargo. An experimental web version (WASM) and an iOS companion app (Needles) extend usability. Licensed under MIT.",
+        "ar": "PaperAge هي أداة مساعدة بلغة Rust تعمل من سطر الأوامر لإنشاء نسخ احتياطية ورقية آمنة للأسرار الصغيرة (حتى ~1.9 كيلوبايت) باستخدام تنسيق تشفير Age. تقبل الإدخال من ملف أو من المدخلات القياسية، وتشفّره بعبارة مرور يوفرها المستخدم، وتنتج ملف PDF يحتوي على رمز QR للنص المشفر. تُستبعد عبارة المرور عمدًا من ملف PDF المطبوع، مما يسمح باستخدام طابعات غير موثوقة. لا يتطلب الاسترداد سوى ماسح رمز QR وأي تطبيق لـ Age—دون الحاجة لتثبيت PaperAge. تدعم أحجام الورق A4 و Letter، وتحسّن تصحيح أخطاء QR، وتوفر عناوين وملاحظات وتذييلات قابلة للتخصيص. تتوفر ثنائيات مبنية مسبقًا لأنظمة macOS (Intel و Apple Silicon) و Linux (x86_64 و ARM) و Windows (x86_64). خيارات التثبيت تشمل Homebrew، وتحميل الثنائي مباشرة، و Cargo. نسخة ويب تجريبية (WASM) وتطبيق مرافق لـ iOS (Needles) توسعان نطاق الاستخدام. مرخصة تحت رخصة MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/43314?v=4",
+      "repository_url": "https://github.com/matiaskorhonen/paper-age",
+      "github_repo_id": "593642872",
+      "source_updated_at": "2026-11-28T07:20:50Z",
+      "homepage_url": "https://paper-age.matiaskorhonen.fi/",
+      "owner": "matiaskorhonen",
+      "default_branch": "main",
+      "source_commit_sha": "ad9a34b34daf4e4ba3b5658657f836564cd074c7",
+      "license_text": "MIT License\n\nCopyright (c) 2023 Matias Korhonen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "PaperAge is a standalone command-line application written in Rust with a clear build path via Cargo (cargo install paper-age) and documented development workflow (cargo test, cargo run). It produces executable binaries for multiple platforms and is intended for direct end-user use, making it suitable for automatic source builds.",
+      "category": "security",
+      "topics": [
+        "age-encryption",
+        "backups",
+        "command-line-tool",
+        "cryptography",
+        "utility"
+      ],
+      "latest_version": "v1.6.1",
+      "release_url": "https://github.com/matiaskorhonen/paper-age/releases/tag/v1.6.1",
       "platforms": [],
       "project_status": "source_available"
     },
