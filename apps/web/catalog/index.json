@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:49:28.536893+00:00",
+  "generated_at": "2026-12-03T22:50:30.012359+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -143137,6 +143137,74 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "narezzurri-openvpn-config-manager",
+      "slug": "narezzurri-openvpn-config-manager",
+      "name": "OpenVPN-Config-Manager",
+      "summary": "Deploy the OpenVPN configs in bulk",
+      "description": "Deploy the OpenVPN configs in bulk",
+      "translations": {
+        "en": {
+          "summary": "Deploy the OpenVPN configs in bulk",
+          "description": "Deploy the OpenVPN configs in bulk"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/110226856?v=4",
+      "repository_url": "https://github.com/Narezzurri/OpenVPN-Config-Manager",
+      "github_repo_id": "1346783940",
+      "source_updated_at": "2026-11-11T04:46:22Z",
+      "homepage_url": null,
+      "owner": "Narezzurri",
+      "default_branch": "main",
+      "source_commit_sha": "c29c3936969c69a3fc196084543a8d8fa21df1c5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Narezzurri\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "command-line-tool",
+        "openvpn",
+        "openvpn-auth",
+        "openvpn-client",
+        "openvpn-configuration",
+        "windows-tools"
+      ],
+      "latest_version": "v2.4.0",
+      "release_url": "https://github.com/Narezzurri/OpenVPN-Config-Manager/releases/tag/v2.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-narezzurri-openvpn-config-manager-v2.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-narezzurri-openvpn-config-manager-v2.4.0/THIRD-PARTY-NOTICE-narezzurri-openvpn-config-manager.txt",
+      "artifacts": [
+        {
+          "id": "e2f605cb8743971932eed144dcd2e6a77703ad4e33381e2f063ffaf43d70126a",
+          "filename": "OpenVPNConfigManagerSetup-2.4.0.exe",
+          "original_filename": "OpenVPNConfigManagerSetup-2.4.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.4.0",
+          "size_bytes": 920095,
+          "sha256": "e2f605cb8743971932eed144dcd2e6a77703ad4e33381e2f063ffaf43d70126a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-narezzurri-openvpn-config-manager-v2.4.0/OpenVPNConfigManagerSetup-2.4.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-narezzurri-openvpn-config-manager-v2.4.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
