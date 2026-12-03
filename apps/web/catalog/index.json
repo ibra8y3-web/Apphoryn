@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:03:13.561251+00:00",
+  "generated_at": "2026-12-03T23:11:14.231547+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -190167,6 +190167,134 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-peter-l-svk-sql-schema-studio-v0.9.5-SP1/sql-schema-studio_0.9.5_all.deb",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-peter-l-svk-sql-schema-studio-v0.9.5-SP1"
+        }
+      ],
+      "platforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "nao1215-sqly",
+      "slug": "nao1215-sqly",
+      "name": "sqly",
+      "summary": "executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel™ , ACH, and Fedwire files with shell.",
+      "description": "executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel™ , ACH, and Fedwire files with shell.",
+      "translations": {
+        "en": {
+          "summary": "executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel™ , ACH, and Fedwire files with shell.",
+          "description": "executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel™ , ACH, and Fedwire files with shell."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/22737008?v=4",
+      "repository_url": "https://github.com/nao1215/sqly",
+      "github_repo_id": "559441860",
+      "source_updated_at": "2026-11-19T05:49:38Z",
+      "homepage_url": "https://nao1215.github.io/sqly/",
+      "owner": "nao1215",
+      "default_branch": "main",
+      "source_commit_sha": "5aed5ee3eb1fb0c064c4f9ccb5daab63cf620aa5",
+      "license_text": "MIT License\n\nCopyright (c) 2022 CHIKAMATSU Naohiro\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ach",
+        "command-line",
+        "command-line-tool",
+        "cross-platform",
+        "csv",
+        "excel",
+        "fedwire",
+        "golang",
+        "json",
+        "jsonl",
+        "ltsv",
+        "parquet",
+        "sql",
+        "sqlite3",
+        "tsv"
+      ],
+      "latest_version": "v1.8.1",
+      "release_url": "https://github.com/nao1215/sqly/releases/tag/v1.8.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-sqly-v1.8.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-sqly-v1.8.1/THIRD-PARTY-NOTICE-nao1215-sqly.txt",
+      "artifacts": [
+        {
+          "id": "abddbbb3a1189a129d69bd09d128083d821d7990aaae6f8090dcc72b19f7b53b",
+          "filename": "sqly_1.8.1_linux_amd64.deb",
+          "original_filename": "sqly_1.8.1_linux_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v1.8.1",
+          "size_bytes": 13370638,
+          "sha256": "abddbbb3a1189a129d69bd09d128083d821d7990aaae6f8090dcc72b19f7b53b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-sqly-v1.8.1/sqly_1.8.1_linux_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-sqly-v1.8.1"
+        },
+        {
+          "id": "dec7b1caf5ebaa5272232be35e39b61158975a1921f398355c291f5e1990ab1f",
+          "filename": "sqly_1.8.1_linux_amd64.rpm",
+          "original_filename": "sqly_1.8.1_linux_amd64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v1.8.1",
+          "size_bytes": 13349317,
+          "sha256": "dec7b1caf5ebaa5272232be35e39b61158975a1921f398355c291f5e1990ab1f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-sqly-v1.8.1/sqly_1.8.1_linux_amd64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-sqly-v1.8.1"
+        },
+        {
+          "id": "a053f7861c84e124d835ab86cdc61d64b5b105f6cf2f12ebbc0fdaf91dfb227e",
+          "filename": "sqly_1.8.1_linux_arm64.deb",
+          "original_filename": "sqly_1.8.1_linux_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v1.8.1",
+          "size_bytes": 12167600,
+          "sha256": "a053f7861c84e124d835ab86cdc61d64b5b105f6cf2f12ebbc0fdaf91dfb227e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-sqly-v1.8.1/sqly_1.8.1_linux_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-sqly-v1.8.1"
+        },
+        {
+          "id": "e9735c15a0bc7987e754fb0c68c9495c268c1dff4298f889e13e147200add974",
+          "filename": "sqly_1.8.1_linux_arm64.rpm",
+          "original_filename": "sqly_1.8.1_linux_arm64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "arm64",
+          "version": "v1.8.1",
+          "size_bytes": 12109838,
+          "sha256": "e9735c15a0bc7987e754fb0c68c9495c268c1dff4298f889e13e147200add974",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-sqly-v1.8.1/sqly_1.8.1_linux_arm64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-sqly-v1.8.1"
         }
       ],
       "platforms": [
