@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:10:29.890256+00:00",
+  "generated_at": "2026-12-03T03:18:00.235535+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -173847,6 +173847,75 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "tatsukawa-screc",
+      "slug": "tatsukawa-screc",
+      "name": "screc",
+      "summary": "Record your Mac's screen with the sound it plays — no BlackHole or virtual audio device. A ⌘⇧5-style app and a command-line tool built on ScreenCaptureKit.",
+      "description": "Record your Mac's screen with the sound it plays — no BlackHole or virtual audio device. A ⌘⇧5-style app and a command-line tool built on ScreenCaptureKit.",
+      "translations": {
+        "en": {
+          "summary": "Record your Mac's screen with the sound it plays — no BlackHole or virtual audio device. A ⌘⇧5-style app and a command-line tool built on ScreenCaptureKit.",
+          "description": "Record your Mac's screen with the sound it plays — no BlackHole or virtual audio device. A ⌘⇧5-style app and a command-line tool built on ScreenCaptureKit."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/1426972?v=4",
+      "repository_url": "https://github.com/tatsukawa/screc",
+      "github_repo_id": "1465048323",
+      "source_updated_at": "2026-11-20T06:11:31Z",
+      "homepage_url": null,
+      "owner": "tatsukawa",
+      "default_branch": "main",
+      "source_commit_sha": "be825b4e325e8231a2942500d7221840693a2e91",
+      "license_text": "MIT License\n\nCopyright (c) 2026 tatsukawa\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "command-line-tool",
+        "macos",
+        "screen-recorder",
+        "screen-recording",
+        "screencapturekit",
+        "swift",
+        "system-audio"
+      ],
+      "latest_version": "v0.1.1",
+      "release_url": "https://github.com/tatsukawa/screc/releases/tag/v0.1.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tatsukawa-screc-v0.1.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tatsukawa-screc-v0.1.1/THIRD-PARTY-NOTICE-tatsukawa-screc.txt",
+      "artifacts": [
+        {
+          "id": "304f165744f86fe16e0ed1c83e9842245f9b49b22894b2c6fd607975f0820db6",
+          "filename": "screc-0.1.1.dmg",
+          "original_filename": "screc-0.1.1.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.1.1",
+          "size_bytes": 2291525,
+          "sha256": "304f165744f86fe16e0ed1c83e9842245f9b49b22894b2c6fd607975f0820db6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tatsukawa-screc-v0.1.1/screc-0.1.1.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tatsukawa-screc-v0.1.1"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "muhammadhaseebiqbal-dev-screen-recorder",
