@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:07:09.230193+00:00",
+  "generated_at": "2026-12-03T03:08:19.523549+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -7608,6 +7608,84 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "theacharya-airlift",
+      "slug": "theacharya-airlift",
+      "name": "Airlift",
+      "summary": "Upload & Merge Data with Attachments to Airtable",
+      "description": "Upload & Merge Data with Attachments to Airtable",
+      "translations": {
+        "en": {
+          "summary": "Upload & Merge Data with Attachments to Airtable",
+          "description": "Upload & Merge Data with Attachments to Airtable"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/TheAcharya/Airlift/main/assets/Airlift_Icon.png",
+      "repository_url": "https://github.com/TheAcharya/Airlift",
+      "github_repo_id": "707923902",
+      "source_updated_at": "2026-11-05T02:39:25Z",
+      "homepage_url": "https://tech.theacharya.co",
+      "owner": "TheAcharya",
+      "default_branch": "main",
+      "source_commit_sha": "767b25eac4a9ca61e079e44cbf1ac0756eb80ba8",
+      "license_text": "MIT License\r\n\r\nCopyright (c) 2026 The Acharya\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in all\r\ncopies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\r\nSOFTWARE.\r\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "airtable",
+        "automation",
+        "cli",
+        "command-line-tool",
+        "csv",
+        "database",
+        "dropbox",
+        "image-uploader",
+        "imageuploader",
+        "json",
+        "linux",
+        "macos",
+        "nocode",
+        "python",
+        "terminal",
+        "windows"
+      ],
+      "latest_version": "v1.4.3",
+      "release_url": "https://github.com/TheAcharya/Airlift/releases/tag/v1.4.3",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-theacharya-airlift-v1.4.3",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-theacharya-airlift-v1.4.3/THIRD-PARTY-NOTICE-theacharya-airlift.txt",
+      "artifacts": [
+        {
+          "id": "d6f6e9ef1cb608108e60bcb633b570022ad56af038c58d78d1c355e910933199",
+          "filename": "Airlift_1.4.3.pkg",
+          "original_filename": "Airlift_1.4.3.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "v1.4.3",
+          "size_bytes": 21093823,
+          "sha256": "d6f6e9ef1cb608108e60bcb633b570022ad56af038c58d78d1c355e910933199",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-theacharya-airlift-v1.4.3/Airlift_1.4.3.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-theacharya-airlift-v1.4.3"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
