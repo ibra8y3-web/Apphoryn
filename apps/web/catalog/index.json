@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:46:33.241049+00:00",
+  "generated_at": "2026-12-03T01:04:36.150996+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -160105,6 +160105,76 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "aleksander-sapieha-pycreate",
+      "slug": "aleksander-sapieha-pycreate",
+      "name": "PyCreate",
+      "summary": "PyCreate is a lightweight, cross-platform command-line tool that simplifies PyInstaller builds using a custom scripting language (.pym files).",
+      "description": "PyCreate provides a scripting interface to configure and run PyInstaller without writing complex command-line arguments. Users write .pym scripts with functions like set_script(), add_file(), set_name(), set_onefile(), set_console(), and build() to define the executable. The tool supports conditional logic (if statements) and comments. It requires PyInstaller installed. Binaries are available from releases, and source can be built using provided scripts (build-old.sh for Linux, build-old.cmd for Windows, or cross-platform build.pym). It is designed for developers packaging Python applications.",
+      "translations": {
+        "en": "PyCreate is a lightweight, cross-platform command-line tool that simplifies PyInstaller builds using a custom scripting language (.pym files).",
+        "ar": "PyCreate أداة خفيفة الوزن ومتعددة المنصات لسطر الأوامر تبسط بناء PyInstaller باستخدام لغة برمجة نصية مخصصة (ملفات .pym)."
+      },
+      "description_translations": {
+        "en": "PyCreate provides a scripting interface to configure and run PyInstaller without writing complex command-line arguments. Users write .pym scripts with functions like set_script(), add_file(), set_name(), set_onefile(), set_console(), and build() to define the executable. The tool supports conditional logic (if statements) and comments. It requires PyInstaller installed. Binaries are available from releases, and source can be built using provided scripts (build-old.sh for Linux, build-old.cmd for Windows, or cross-platform build.pym). It is designed for developers packaging Python applications.",
+        "ar": "توفر PyCreate واجهة برمجة نصية لتكوين وتشغيل PyInstaller دون كتابة وسيطات سطر أوامر معقدة. يكتب المستخدمون نصوص .pym بدوال مثل set_script()، add_file()، set_name()، set_onefile()، set_console()، و build() لتعريف الملف التنفيذي. تدعم الأداة المنطق الشرطي (عبارات if) والتعليقات. تتطلب تثبيت PyInstaller. تتوفر الملفات الثنائية من الإصدارات، ويمكن بناء الكود المصدري باستخدام السكربتات المرفقة (build-old.sh للينكس، build-old.cmd لويندوز، أو build.pym متعدد المنصات). صُممت للمطورين الذين يحزمون تطبيقات بايثون."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/129301816?v=4",
+      "repository_url": "https://github.com/Aleksander-Sapieha/PyCreate",
+      "github_repo_id": "1470561558",
+      "source_updated_at": "2026-11-24T19:13:29Z",
+      "homepage_url": null,
+      "owner": "Aleksander-Sapieha",
+      "default_branch": "main",
+      "source_commit_sha": "3134574c9a8eb13d59a37a816c11e56ce39843db",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Aleksander Sapieha\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "PyCreate is a command-line utility aimed at developers for simplifying PyInstaller-based packaging of Python applications. It provides a custom scripting language and build automation, making it a developer tool. The repository includes explicit build scripts (build-old.sh, build-old.cmd, build.pym) demonstrating a supported build path, so building from source is feasible.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "command-line-tool",
+        "for-python",
+        "pyinstaller",
+        "python-packaging",
+        "python3",
+        "scripting",
+        "scripting-language"
+      ],
+      "latest_version": "v1.1",
+      "release_url": "https://github.com/Aleksander-Sapieha/PyCreate/releases/tag/v1.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aleksander-sapieha-pycreate-v1.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aleksander-sapieha-pycreate-v1.1/THIRD-PARTY-NOTICE-aleksander-sapieha-pycreate.txt",
+      "artifacts": [
+        {
+          "id": "0f282b79f490d49a7f5cf960f8d3b41b41a8afa3607566b9786a8699ac2e6a15",
+          "filename": "pycreate.exe",
+          "original_filename": "pycreate.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.1",
+          "size_bytes": 8318640,
+          "sha256": "0f282b79f490d49a7f5cf960f8d3b41b41a8afa3607566b9786a8699ac2e6a15",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aleksander-sapieha-pycreate-v1.1/pycreate.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aleksander-sapieha-pycreate-v1.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
