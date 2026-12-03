@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:13:58.195952+00:00",
+  "generated_at": "2026-12-03T00:21:45.566891+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -73653,6 +73653,55 @@
       ],
       "latest_version": null,
       "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "trailofbits-graphtage",
+      "slug": "trailofbits-graphtage",
+      "artifacts": [],
+      "name": "graphtage",
+      "summary": "Graphtage is a command-line utility and Python library for semantic diffing and merging of tree-like files such as JSON, XML, YAML, CSV, HTML, TOML, INI, plist, and pickle.",
+      "description": "Graphtage compares and merges tree-like structures semantically. It provides the graphtage command-line utility and the graphtage-git-diff external diff driver, plus an underlying Python library. It reads JSON, JSON5, XML, HTML, YAML, TOML, INI, CSV, plist, and Python pickle files, inferring types from file extensions or accepting explicit format/MIME selection. Output can use the same or a different format from the inputs. Options control dictionary matching strategies, list ordering, match constraints, edit-only output, condensed formatting, HTML output, logging, and color. It requires Python 3.10 or later and is installed with pip3 install graphtage. Exit status 0 means identical inputs, 1 means differences, and 2 means a diff could not be computed.",
+      "translations": {
+        "en": "Graphtage is a command-line utility and Python library for semantic diffing and merging of tree-like files such as JSON, XML, YAML, CSV, HTML, TOML, INI, plist, and pickle.",
+        "ar": "Graphtage هو أداة سطر أوامر ومكتبة Python للمقارنة الدلالية ودمج الملفات الشجرية مثل JSON وXML وYAML وCSV وHTML وTOML وINI وplist وpickle."
+      },
+      "description_translations": {
+        "en": "Graphtage compares and merges tree-like structures semantically. It provides the graphtage command-line utility and the graphtage-git-diff external diff driver, plus an underlying Python library. It reads JSON, JSON5, XML, HTML, YAML, TOML, INI, CSV, plist, and Python pickle files, inferring types from file extensions or accepting explicit format/MIME selection. Output can use the same or a different format from the inputs. Options control dictionary matching strategies, list ordering, match constraints, edit-only output, condensed formatting, HTML output, logging, and color. It requires Python 3.10 or later and is installed with pip3 install graphtage. Exit status 0 means identical inputs, 1 means differences, and 2 means a diff could not be computed.",
+        "ar": "يقارن Graphtage الهياكل الشجرية ويدمجها دلاليًا. يوفر أداة سطر الأوامر graphtage وبرنامج المقارنة الخارجي graphtage-git-diff، بالإضافة إلى مكتبة Python الأساسية. يقرأ ملفات JSON وJSON5 وXML وHTML وYAML وTOML وINI وCSV وplist وPython pickle، ويستنتج الأنواع من امتدادات الملفات أو يقبل اختيار تنسيق أو نوع MIME صريحًا. يمكن أن يستخدم الإخراج التنسيق نفسه أو تنسيقًا مختلفًا عن المدخلات. تتحكم الخيارات في استراتيجيات مطابقة القواميس، وترتيب القوائم، وقيود المطابقة، وإخراج التعديلات فقط، والتنسيق المضغوط، وإخراج HTML، والسجل، واللون. يتطلب Python 3.10 أو أحدث ويُثبَّت باستخدام pip3 install graphtage. تشير حالة الخروج 0 إلى تطابق المدخلات دلاليًا، و1 إلى وجود اختلافات، و2 إلى تعذر حساب المقارنة."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/2314423?v=4",
+      "repository_url": "https://github.com/trailofbits/graphtage",
+      "github_repo_id": "257655337",
+      "source_updated_at": "2026-11-28T13:52:18Z",
+      "homepage_url": null,
+      "owner": "trailofbits",
+      "default_branch": "master",
+      "source_commit_sha": "1f6688d23e75091e7fce340e1bfb6673f23f143c",
+      "license_text": "                   GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\n  This version of the GNU Lesser General Public License incorporates\nthe terms and conditions of version 3 of the GNU General Public\nLicense, supplemented by the additional permissions listed below.\n\n  0. Additional Definitions.\n\n  As used herein, \"this License\" refers to version 3 of the GNU Lesser\nGeneral Public License, and the \"GNU GPL\" refers to version 3 of the GNU\nGeneral Public License.\n\n  \"The Library\" refers to a covered work governed by this License,\nother than an Application or a Combined Work as defined below.\n\n  An \"Application\" is any work that makes use of an interface provided\nby the Library, but which is not otherwise based on the Library.\nDefining a subclass of a class defined by the Library is deemed a mode\nof using an interface provided by the Library.\n\n  A \"Combined Work\" is a work produced by combining or linking an\nApplication with the Library.  The particular version of the Library\nwith which the Combined Work was made is also called the \"Linked\nVersion\".\n\n  The \"Minimal Corresponding Source\" for a Combined Work means the\nCorresponding Source for the Combined Work, excluding any source code\nfor portions of the Combined Work that, considered in isolation, are\nbased on the Application, and not on the Linked Version.\n\n  The \"Corresponding Application Code\" for a Combined Work means the\nobject code and/or source code for the Application, including any data\nand utility programs needed for reproducing the Combined Work from the\nApplication, but excluding the System Libraries of the Combined Work.\n\n  1. Exception to Section 3 of the GNU GPL.\n\n  You may convey a covered work under sections 3 and 4 of this License\nwithout being bound by section 3 of the GNU GPL.\n\n  2. Conveying Modified Versions.\n\n  If you modify a copy of the Library, and, in your modifications, a\nfacility refers to a function or data to be supplied by an Application\nthat uses the facility (other than as an argument passed when the\nfacility is invoked), then you may convey a copy of the modified\nversion:\n\n   a) under this License, provided that you make a good faith effort to\n   ensure that, in the event an Application does not supply the\n   function or data, the facility still operates, and performs\n   whatever part of its purpose remains meaningful, or\n\n   b) under the GNU GPL, with none of the additional permissions of\n   this License applicable to that copy.\n\n  3. Object Code Incorporating Material from Library Header Files.\n\n  The object code form of an Application may incorporate material from\na header file that is part of the Library.  You may convey such object\ncode under terms of your choice, provided that, if the incorporated\nmaterial is not limited to numerical parameters, data structure\nlayouts and accessors, or small macros, inline functions and templates\n(ten or fewer lines in length), you do both of the following:\n\n   a) Give prominent notice with each copy of the object code that the\n   Library is used in it and that the Library and its use are\n   covered by this License.\n\n   b) Accompany the object code with a copy of the GNU GPL and this license\n   document.\n\n  4. Combined Works.\n\n  You may convey a Combined Work under terms of your choice that,\ntaken together, effectively do not restrict modification of the\nportions of the Library contained in the Combined Work and reverse\nengineering for debugging such modifications, if you also do each of\nthe following:\n\n   a) Give prominent notice with each copy of the Combined Work that\n   the Library is used in it and that the Library and its use are\n   covered by this License.\n\n   b) Accompany the Combined Work with a copy of the GNU GPL and this license\n   document.\n\n   c) For a Combined Work that displays copyright notices during\n   execution, include the copyright notice for the Library among\n   these notices, as well as a reference directing the user to the\n   copies of the GNU GPL and this license document.\n\n   d) Do one of the following:\n\n       0) Convey the Minimal Corresponding Source under the terms of this\n       License, and the Corresponding Application Code in a form\n       suitable for, and under terms that permit, the user to\n       recombine or relink the Application with a modified version of\n       the Linked Version to produce a modified Combined Work, in the\n       manner specified by section 6 of the GNU GPL for conveying\n       Corresponding Source.\n\n       1) Use a suitable shared library mechanism for linking with the\n       Library.  A suitable mechanism is one that (a) uses at run time\n       a copy of the Library already present on the user's computer\n       system, and (b) will operate properly with a modified version\n       of the Library that is interface-compatible with the Linked\n       Version.\n\n   e) Provide Installation Information, but only if you would otherwise\n   be required to provide such information under section 6 of the\n   GNU GPL, and only to the extent that such information is\n   necessary to install and execute a modified version of the\n   Combined Work produced by recombining or relinking the\n   Application with a modified version of the Linked Version. (If\n   you use option 4d0, the Installation Information must accompany\n   the Minimal Corresponding Source and Corresponding Application\n   Code. If you use option 4d1, you must provide the Installation\n   Information in the manner specified by section 6 of the GNU GPL\n   for conveying Corresponding Source.)\n\n  5. Combined Libraries.\n\n  You may place library facilities that are a work based on the\nLibrary side by side in a single library together with other library\nfacilities that are not Applications and are not covered by this\nLicense, and convey such a combined library under terms of your\nchoice, if you do both of the following:\n\n   a) Accompany the combined library with a copy of the same work based\n   on the Library, uncombined with any other library facilities,\n   conveyed under the terms of this License.\n\n   b) Give prominent notice with the combined library that part of it\n   is a work based on the Library, and explaining where to find the\n   accompanying uncombined form of the same work.\n\n  6. Revised Versions of the GNU Lesser General Public License.\n\n  The Free Software Foundation may publish revised and/or new versions\nof the GNU Lesser General Public License from time to time. Such new\nversions will be similar in spirit to the present version, but may\ndiffer in detail to address new problems or concerns.\n\n  Each version is given a distinguishing version number. If the\nLibrary as you received it specifies that a certain numbered version\nof the GNU Lesser General Public License \"or any later version\"\napplies to it, you have the option of following the terms and\nconditions either of that published version or of any later version\npublished by the Free Software Foundation. If the Library as you\nreceived it does not specify a version number of the GNU Lesser\nGeneral Public License, you may choose any version of the GNU Lesser\nGeneral Public License ever published by the Free Software Foundation.\n\n  If the Library as you received it specifies that a proxy can decide\nwhether future versions of the GNU Lesser General Public License shall\napply, that proxy's public statement of acceptance of any version is\npermanent authorization for you to choose that version for the\nLibrary.\n",
+      "license_spdx": "LGPL-3.0",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository provides a command-line diff utility and Python library with a documented pip installation path and executable commands, making it an executable developer tool with evidence of a supported build path.",
+      "category": "system",
+      "topics": [
+        "command-line-tool",
+        "diff",
+        "graph-algorithms",
+        "hacktoberfest",
+        "hacktoberfest2021",
+        "library",
+        "python",
+        "utility"
+      ],
+      "latest_version": "v0.5.0",
+      "release_url": "https://github.com/trailofbits/graphtage/releases/tag/v0.5.0",
       "platforms": [],
       "project_status": "source_available"
     },
