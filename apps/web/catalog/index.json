@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:19:25.166931+00:00",
+  "generated_at": "2026-12-03T23:29:25.413194+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -11298,6 +11298,57 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "multiverse-io-anonymiser",
+      "slug": "multiverse-io-anonymiser",
+      "artifacts": [],
+      "name": "anonymiser",
+      "summary": "A command line Postgresql database anonymisation tool written in rust",
+      "description": "A command line Postgresql database anonymisation tool written in rust",
+      "translations": {
+        "en": {
+          "summary": "A command line Postgresql database anonymisation tool written in rust",
+          "description": "A command line Postgresql database anonymisation tool written in rust"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/26166283?v=4",
+      "repository_url": "https://github.com/Multiverse-io/anonymiser",
+      "github_repo_id": "434149301",
+      "source_updated_at": "2026-11-11T11:16:56Z",
+      "homepage_url": null,
+      "owner": "Multiverse-io",
+      "default_branch": "main",
+      "source_commit_sha": "4529875ff5b9d0d15aadd6d371ee9e6437300161",
+      "license_text": "MIT License\n\nCopyright (c) 2022 Multiverse\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "anonymisation",
+        "anonymiser",
+        "anonymization",
+        "anonymizer",
+        "cli",
+        "command-line-tool",
+        "database",
+        "faker",
+        "postgres",
+        "postgresql",
+        "rust"
+      ],
+      "latest_version": "v0.5.2",
+      "release_url": "https://github.com/Multiverse-io/anonymiser/releases/tag/v0.5.2",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "jinkun1998-another-notch",
