@@ -166210,7 +166210,19 @@
       "latest_version": "v0.6.5",
       "release_url": "https://github.com/UnitVectorY-Labs/repver/releases/tag/v0.6.5",
       "platforms": [],
-      "project_status": "source_available"
+      "project_status": "source_available",
+      "build_attempts": [
+        {
+          "git_ref": "5c07c79b8b2199465d318143977d2c2508b5b90f",
+          "targets": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "requested_at": "2026-12-03T01:39:44.379345+00:00",
+          "adapter_revision": "74b07567f3769f7ce1b7"
+        }
+      ]
     },
     {
       "id": "jaypsmall-resonantia",
