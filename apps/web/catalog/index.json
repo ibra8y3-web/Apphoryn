@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:05:40.243445+00:00",
+  "generated_at": "2026-12-03T01:08:25.016957+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -46819,6 +46819,64 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "khaledsaeed18-dir-analysis-tool",
+      "slug": "khaledsaeed18-dir-analysis-tool",
+      "artifacts": [],
+      "name": "dir-analysis-tool",
+      "summary": "Fast, memory-bounded CLI tool for directory analysis: largest files/folders, duplicates, size budgets, diffs, and reports (HTML, Markdown, JSON, CSV).",
+      "description": "dir-analysis-tool is a zero-dependency Node.js CLI and library for fast directory scanning. It finds the largest files and folders, breaks down usage by type and extension, detects duplicate files, identifies stale or empty files, and compares directory trees. It supports size budgets for CI (failing builds when limits are exceeded), and generates self-contained HTML reports, Markdown, JSON, and CSV output. The scanner is concurrent and memory-bounded, counting hard-linked data once and handling symlinks safely. It honors .gitignore, respects size and age filters, and works on Node.js 22.12+. Install globally via npm or run with npx. Also usable as a TypeScript library.",
+      "translations": {
+        "en": "Fast, memory-bounded CLI tool for directory analysis: largest files/folders, duplicates, size budgets, diffs, and reports (HTML, Markdown, JSON, CSV).",
+        "ar": "أداة سطر أوامر سريعة ومحدودة الذاكرة لتحليل المجلدات: أكبر الملفات والمجلدات، الملفات المكررة، ميزانيات الحجم، المقارنات، وتقارير (HTML، Markdown، JSON، CSV)."
+      },
+      "description_translations": {
+        "en": "dir-analysis-tool is a zero-dependency Node.js CLI and library for fast directory scanning. It finds the largest files and folders, breaks down usage by type and extension, detects duplicate files, identifies stale or empty files, and compares directory trees. It supports size budgets for CI (failing builds when limits are exceeded), and generates self-contained HTML reports, Markdown, JSON, and CSV output. The scanner is concurrent and memory-bounded, counting hard-linked data once and handling symlinks safely. It honors .gitignore, respects size and age filters, and works on Node.js 22.12+. Install globally via npm or run with npx. Also usable as a TypeScript library.",
+        "ar": "dir-analysis-tool هي أداة CLI ومكتبة Node.js بلا تبعيات لفحص المجلدات بسرعة. تكتشف أكبر الملفات والمجلدات، وتحلل الاستخدام حسب النوع والامتداد، وتكشف الملفات المكررة، وتحدد الملفات القديمة أو الفارغة، وتقارن أشجار المجلدات. تدعم ميزانيات الحجم للتكامل المستمر (إفشال البناء عند تجاوز الحدود)، وتولد تقارير HTML مستقلة، وMarkdown، وJSON، وCSV. الماسح متزامن ومحدود الذاكرة، يحسب البيانات المرتبطة صلبًا مرة واحدة، ويتعامل مع الروابط الرمزية بأمان. تحترم .gitignore، وتدعم فلاتر الحجم والعمر، وتعمل على Node.js 22.12+. تثبت عالمياً عبر npm أو تشغل عبر npx. قابلة للاستخدام أيضاً كمكتبة TypeScript."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/147975926?v=4",
+      "repository_url": "https://github.com/KhaledSaeed18/dir-analysis-tool",
+      "github_repo_id": "1005775400",
+      "source_updated_at": "2026-11-25T18:58:13Z",
+      "homepage_url": "https://www.npmjs.com/package/dir-analysis-tool",
+      "owner": "KhaledSaeed18",
+      "default_branch": "main",
+      "source_commit_sha": "be0d4bef5a0e2af6b00595f74e2a2cd051a49619",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Khaled Saeed\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository provides a CLI tool (dat) for directory analysis, installable via npm and runnable as a standalone executable. It also offers a TypeScript library API. The presence of a CI workflow and zero-runtime-dependency distribution indicates a supported build path for the Node.js/TypeScript project.",
+      "category": "system",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "csv-export",
+        "devtools",
+        "directory-diff",
+        "disk-space",
+        "disk-usage",
+        "du",
+        "duplicate-files",
+        "filesystem",
+        "html-report",
+        "large-files",
+        "markdown-report",
+        "nodejs",
+        "size-budget",
+        "typescript",
+        "typescript-library"
+      ],
+      "latest_version": "v3.6.0",
+      "release_url": "https://github.com/KhaledSaeed18/dir-analysis-tool/releases/tag/v3.6.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "masterain98-discord-quest-helper",
