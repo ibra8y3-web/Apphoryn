@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:35:38.008935+00:00",
+  "generated_at": "2026-12-03T01:36:24.262018+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -132843,6 +132843,79 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "nitram509-ntgrrc",
+      "slug": "nitram509-ntgrrc",
+      "name": "ntgrrc",
+      "summary": "ntgrrc (Netgear Remote Control) a command line (CLI) tool to manage Netgear GS3xx switch series.",
+      "description": "ntgrrc (Netgear Remote Control) a command line (CLI) tool to manage Netgear GS3xx switch series.",
+      "translations": {
+        "en": {
+          "summary": "ntgrrc (Netgear Remote Control) a command line (CLI) tool to manage Netgear GS3xx switch series.",
+          "description": "ntgrrc (Netgear Remote Control) a command line (CLI) tool to manage Netgear GS3xx switch series."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/1189394?v=4",
+      "repository_url": "https://github.com/nitram509/ntgrrc",
+      "github_repo_id": "479247956",
+      "source_updated_at": "2026-11-30T13:55:33Z",
+      "homepage_url": null,
+      "owner": "nitram509",
+      "default_branch": "main",
+      "source_commit_sha": "d7be936c7dab3028c3209798bd27eeec2ea9dc0b",
+      "license_text": "MIT License\n\nCopyright (c) 2022 Martin W. Kirst\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gs305ep",
+        "gs305epp",
+        "gs308ep",
+        "gs308epp",
+        "gs316ep",
+        "gs316epp",
+        "hacktoberfest",
+        "netgear"
+      ],
+      "latest_version": "v0.12.1",
+      "release_url": "https://github.com/nitram509/ntgrrc/releases/tag/v0.12.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nitram509-ntgrrc-v0.12.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nitram509-ntgrrc-v0.12.1/THIRD-PARTY-NOTICE-nitram509-ntgrrc.txt",
+      "artifacts": [
+        {
+          "id": "e4b3ab12e4b844e08566268475df460fe6fad49471400e3655fda7ba37f20602",
+          "filename": "ntgrrc-v0.12.1-windows-amd64.exe",
+          "original_filename": "ntgrrc-v0.12.1-windows-amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.12.1",
+          "size_bytes": 12505088,
+          "sha256": "e4b3ab12e4b844e08566268475df460fe6fad49471400e3655fda7ba37f20602",
+          "upstream_digest_verified": false,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nitram509-ntgrrc-v0.12.1/ntgrrc-v0.12.1-windows-amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nitram509-ntgrrc-v0.12.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
