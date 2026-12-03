@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:11:43.638259+00:00",
+  "generated_at": "2026-12-03T00:12:48.025258+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -175182,6 +175182,54 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "bethropolis-sift",
+      "slug": "bethropolis-sift",
+      "artifacts": [],
+      "name": "sift",
+      "summary": "CLI tool that aggregates code from a project directory into a single document for LLM context, with git-aware file selection, token budgeting, secret redaction, and signature-mode extraction. Offers interactive TUI, web UI, and multiple out",
+      "description": "Sift is a command-line tool designed to solve the problem of large codebases exceeding LLM context windows. It walks a project directory, automatically skipping irrelevant files (those matched by .gitignore, dotfiles, binaries, lockfiles), and assembles the remaining code into a single document optimized for LLM consumption. Files are ranked by git relevance — modified files first, then files in recent diffs and commits — and a token budget (--budget) can limit the output size. Secrets (AWS, GitHub, Slack, Google, Stripe keys) are redacted before rendering. Signature mode uses tree-sitter to retain declarations and comments while dropping function bodies across many languages (Go, Rust, JavaScript/TypeScript, Python, PHP, Java, Kotlin, C#, C/C++, Ruby, Swift, Dart, Zig). Output formats include plain text, Markdown, JSON, and XML, sent to file, stdout, or clipboard. The tool provides multiple commands: dump (full render), pick (interactive TUI file picker), select (auto-select by relevance), diff/delta (incremental changes), follow (import-graph neighbors), watch (auto-re-render), serve (browser-based UI), mcp (stdio server for coding agents), and skill (install agent skills). Confi",
+      "translations": {
+        "en": "CLI tool that aggregates code from a project directory into a single document for LLM context, with git-aware file selection, token budgeting, secret redaction, and signature-mode extraction. Offers interactive TUI, web UI, and multiple out",
+        "ar": "أداة سطر أوامر تجمع الكود من دليل مشروع في مستند واحد لسياق نماذج اللغة الكبيرة، مع اختيار ملفات واعٍ لـ Git، وميزانية رموز، وإخفاء أسرار، واستخراج وضع التوقيعات. توفر واجهة تفاعلية نصية، وواجهة ويب، وتنسيقات إخراج متعددة. مكتوبة بلغة Go."
+      },
+      "description_translations": {
+        "en": "Sift is a command-line tool designed to solve the problem of large codebases exceeding LLM context windows. It walks a project directory, automatically skipping irrelevant files (those matched by .gitignore, dotfiles, binaries, lockfiles), and assembles the remaining code into a single document optimized for LLM consumption. Files are ranked by git relevance — modified files first, then files in recent diffs and commits — and a token budget (--budget) can limit the output size. Secrets (AWS, GitHub, Slack, Google, Stripe keys) are redacted before rendering. Signature mode uses tree-sitter to retain declarations and comments while dropping function bodies across many languages (Go, Rust, JavaScript/TypeScript, Python, PHP, Java, Kotlin, C#, C/C++, Ruby, Swift, Dart, Zig). Output formats include plain text, Markdown, JSON, and XML, sent to file, stdout, or clipboard. The tool provides multiple commands: dump (full render), pick (interactive TUI file picker), select (auto-select by relevance), diff/delta (incremental changes), follow (import-graph neighbors), watch (auto-re-render), serve (browser-based UI), mcp (stdio server for coding agents), and skill (install agent skills). Confi",
+        "ar": "Sift أداة سطر أوامر مصممة لحل مشكلة تجاوز قواعد الكود الكبيرة لنوافذ سياق نماذج اللغة الكبيرة. تمر على دليل المشروع، وتتجاهل تلقائيًا الملفات غير ذات الصلة (المطابقة لـ .gitignore، الملفات النقطية، الثنائيات، ملفات القفل)، وتجمع الكود المتبقي في مستند واحد محسّن لاستهلاك نماذج اللغة الكبيرة. تُرتب الملفات حسب صلتها بـ Git — الملفات المعدلة أولاً، ثم الملفات في الفروقات والالتزامات الأخيرة — ويمكن لميزانية الرموز (--budget) تحديد حجم الإخراج. تُخفي الأسرار (مفاتيح AWS، GitHub، Slack، Google، Stripe) قبل العرض. يستخدم وضع التوقيعات tree-sitter للاحتفاظ بالإعلانات والتعليقات مع إسقاط أجسام الدوال عبر العديد من اللغات (Go، Rust، JavaScript/TypeScript، Python، PHP، Java، Kotlin، C#، C/C++، Ruby، Swift، Dart، Zig). تنسيقات الإخراج تشمل نصًا عاديًا، Markdown، JSON، وXML، تُرسل إلى ملف، المخرج القياسي، أو الحافظة. توفر الأداة أوامر متعددة: dump (عرض كامل)، pick (منتقي ملفات تفاعلي نصي)، select (اختيار تلقائي حسب الصلة)، diff/delta (تغييرات تدريجية)، follow (جيران رسم الاستيراد)، watch (إعادة عرض تلقائية)، serve (واجهة ويب)، mcp (خادم stdio لوكلاء البرمجة)، وskill (تثبيت مهارات الوكلاء). التكوين عبر ملف .sift.toml يجمع الأعلام في ملفات تعريف. تتوفر ثنائيات مبنية مسبقًا لـ Linux، macOS، Wind"
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://raw.githubusercontent.com/bethropolis/sift/main/internal/desktop/icon.png",
+      "repository_url": "https://github.com/bethropolis/sift",
+      "github_repo_id": "961524198",
+      "source_updated_at": "2026-11-23T19:39:01Z",
+      "homepage_url": "https://bethropolis.github.io/sift/",
+      "owner": "bethropolis",
+      "default_branch": "main",
+      "source_commit_sha": "5c2545c01e8714443577990ec4712cfe0697ae77",
+      "license_text": "MIT License\n\nCopyright (c) 2025 bethropolis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Sift is a standalone command-line application written in Go with multiple documented build paths (go install, ./scripts/install.sh, prebuilt release archives) and installation packages for major platforms. It is an executable developer tool intended for end-user invocation, not a library or framework.",
+      "category": "ai",
+      "topics": [
+        "cli",
+        "code-context",
+        "command-line-tool",
+        "content-aggregator",
+        "go",
+        "golang",
+        "llm"
+      ],
+      "latest_version": "v1.9.0",
+      "release_url": "https://github.com/bethropolis/sift/releases/tag/v1.9.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "ahmadmhmdsy-sigha",
