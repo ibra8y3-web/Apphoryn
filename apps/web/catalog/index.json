@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:56:46.970750+00:00",
+  "generated_at": "2026-12-03T01:58:54.131105+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -41646,6 +41646,108 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "crowdin-crowdin-cli",
+      "slug": "crowdin-crowdin-cli",
+      "name": "crowdin-cli",
+      "summary": "A command-line client for the Crowdin API",
+      "description": "A command-line client for the Crowdin API",
+      "translations": {
+        "en": {
+          "summary": "A command-line client for the Crowdin API",
+          "description": "A command-line client for the Crowdin API"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/861398?v=4",
+      "repository_url": "https://github.com/crowdin/crowdin-cli",
+      "github_repo_id": "76255942",
+      "source_updated_at": "2026-11-19T20:15:30Z",
+      "homepage_url": "https://crowdin.github.io/crowdin-cli",
+      "owner": "crowdin",
+      "default_branch": "main",
+      "source_commit_sha": "9b70c452a0516fd481ef3ffef2a4612f28c4c39c",
+      "license_text": "MIT License\n\nCopyright (c) crowdin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cli",
+        "client",
+        "command-line-tool",
+        "hacktoberfest",
+        "localization",
+        "sync"
+      ],
+      "latest_version": "5.6.1",
+      "release_url": "https://github.com/crowdin/crowdin-cli/releases/tag/5.6.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-crowdin-crowdin-cli-5.6.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-crowdin-crowdin-cli-5.6.1/THIRD-PARTY-NOTICE-crowdin-crowdin-cli.txt",
+      "artifacts": [
+        {
+          "id": "18de516da267e4e1ef358e9a29a433268d06245083204b77e8d6eeea93756d2e",
+          "filename": "crowdin-installer.exe",
+          "original_filename": "crowdin-installer.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "5.6.1",
+          "size_bytes": 32366094,
+          "sha256": "18de516da267e4e1ef358e9a29a433268d06245083204b77e8d6eeea93756d2e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-crowdin-crowdin-cli-5.6.1/crowdin-installer.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-crowdin-crowdin-cli-5.6.1"
+        },
+        {
+          "id": "ecfc9497db8596f4039fe22e58816e5889bdc0d558b7b742774c64ad1d83dff3",
+          "filename": "crowdin-win32-arm64.exe",
+          "original_filename": "crowdin-win32-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "5.6.1",
+          "size_bytes": 79329792,
+          "sha256": "ecfc9497db8596f4039fe22e58816e5889bdc0d558b7b742774c64ad1d83dff3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-crowdin-crowdin-cli-5.6.1/crowdin-win32-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-crowdin-crowdin-cli-5.6.1"
+        },
+        {
+          "id": "cddf67695819aa8dfa1f26b27532c9c485fa24b0d233f04ae35ce1abfdfbaf58",
+          "filename": "crowdin.exe",
+          "original_filename": "crowdin.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "5.6.1",
+          "size_bytes": 87837696,
+          "sha256": "cddf67695819aa8dfa1f26b27532c9c485fa24b0d233f04ae35ce1abfdfbaf58",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-crowdin-crowdin-cli-5.6.1/crowdin.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-crowdin-crowdin-cli-5.6.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
