@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:16:01.998246+00:00",
+  "generated_at": "2026-12-04T22:16:22.788855+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -206794,6 +206794,56 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "amritha-lal-tide-ai",
+      "slug": "amritha-lal-tide-ai",
+      "artifacts": [],
+      "name": "tide-ai",
+      "summary": "AI-inspired productivity and task management mobile application built with Flutter and designed using Figma.",
+      "description": "AI-inspired productivity and task management mobile application built with Flutter and designed using Figma.",
+      "translations": {
+        "en": {
+          "summary": "AI-inspired productivity and task management mobile application built with Flutter and designed using Figma.",
+          "description": "AI-inspired productivity and task management mobile application built with Flutter and designed using Figma."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/AMRITHA-LAL/tide-ai/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/AMRITHA-LAL/tide-ai",
+      "github_repo_id": "1287516732",
+      "source_updated_at": "2026-07-03T14:56:04Z",
+      "homepage_url": "https://amritha-lal.github.io/tide-ai/",
+      "owner": "AMRITHA-LAL",
+      "default_branch": "main",
+      "source_commit_sha": "f80c3890daab952341e1ab12e79a8ccb640c6c6e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 AMRITHA LAL\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "computer-science",
+        "dart",
+        "figma",
+        "firebase",
+        "flutter",
+        "mobile-development",
+        "portfolio",
+        "productivity-app",
+        "student-project",
+        "ui-design"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "evilgodxu-tier-list-maker",
