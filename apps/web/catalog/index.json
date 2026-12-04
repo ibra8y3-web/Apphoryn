@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T01:36:21.151227+00:00",
+  "generated_at": "2026-12-04T01:45:02.597892+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -64571,6 +64571,80 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "hu2ie-fling",
+      "slug": "hu2ie-fling",
+      "name": "Fling",
+      "summary": "Fling is a utility designed for finding specific words within .txt files, detecting hidden Unicode characters, and uncovering text concealed within files via steganography.",
+      "description": "Fling is a utility designed for finding specific words within .txt files, detecting hidden Unicode characters, and uncovering text concealed within files via steganography.",
+      "translations": {
+        "en": {
+          "summary": "Fling is a utility designed for finding specific words within .txt files, detecting hidden Unicode characters, and uncovering text concealed within files via steganography.",
+          "description": "Fling is a utility designed for finding specific words within .txt files, detecting hidden Unicode characters, and uncovering text concealed within files via steganography."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/314981752?v=4",
+      "repository_url": "https://github.com/Hu2ie/Fling",
+      "github_repo_id": "1453005620",
+      "source_updated_at": "2026-11-11T15:13:52Z",
+      "homepage_url": "https://github.com/Hu2ie/Fling/releases/latest",
+      "owner": "Hu2ie",
+      "default_branch": "main",
+      "source_commit_sha": "5bdbcfabc4e004294c70ab5ae2f3e8ff4b707e4a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mr.Angel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "bidi",
+        "c",
+        "cli",
+        "command-line-tool",
+        "hidden-characters",
+        "secruity",
+        "secruity-tools",
+        "steganography",
+        "terminal",
+        "text-analysis",
+        "unicode",
+        "windows-11"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/Hu2ie/Fling/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hu2ie-fling-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hu2ie-fling-v1.0.1/THIRD-PARTY-NOTICE-hu2ie-fling.txt",
+      "artifacts": [
+        {
+          "id": "f5ccb642b7a830ed2307af31beaf65021cfc98c74100f272ac20d62323b400e5",
+          "filename": "fling_gui.exe",
+          "original_filename": "fling_gui.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.0.1",
+          "size_bytes": 317781,
+          "sha256": "f5ccb642b7a830ed2307af31beaf65021cfc98c74100f272ac20d62323b400e5",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hu2ie-fling-v1.0.1/fling_gui.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hu2ie-fling-v1.0.1"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
