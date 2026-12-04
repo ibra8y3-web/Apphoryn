@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:16:31.889506+00:00",
+  "generated_at": "2026-12-04T20:36:04.160270+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -85120,6 +85120,63 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-fabiocmazzo-idetea-v0.22.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-fabiocmazzo-idetea-v0.22.0/THIRD-PARTY-NOTICE-fabiocmazzo-idetea.txt"
+    },
+    {
+      "id": "otfabric-iec60870ctl",
+      "slug": "otfabric-iec60870ctl",
+      "artifacts": [],
+      "name": "iec60870ctl",
+      "summary": "IEC 60870-5-101, -102, -103 and -104 CLIs (iec101ctl, iec102ctl, iec103ctl, iec104ctl) for SCADA, RTU, meter and protection-relay testing. Built in Go on otfabric/go-iec60870-5.",
+      "description": "IEC 60870-5-101, -102, -103 and -104 CLIs (iec101ctl, iec102ctl, iec103ctl, iec104ctl) for SCADA, RTU, meter and protection-relay testing. Built in Go on otfabric/go-iec60870-5.",
+      "translations": {
+        "en": {
+          "summary": "IEC 60870-5-101, -102, -103 and -104 CLIs (iec101ctl, iec102ctl, iec103ctl, iec104ctl) for SCADA, RTU, meter and protection-relay testing. Built in Go on otfabric/go-iec60870-5.",
+          "description": "IEC 60870-5-101, -102, -103 and -104 CLIs (iec101ctl, iec102ctl, iec103ctl, iec104ctl) for SCADA, RTU, meter and protection-relay testing. Built in Go on otfabric/go-iec60870-5."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/266219325?v=4",
+      "repository_url": "https://github.com/otfabric/iec60870ctl",
+      "github_repo_id": "1455149169",
+      "source_updated_at": "2026-11-23T00:07:08Z",
+      "homepage_url": "https://otfabric.io",
+      "owner": "otfabric",
+      "default_branch": "main",
+      "source_commit_sha": "dd449247c1f56b092dfd1478dbcbead44a691e7c",
+      "license_text": "MIT License\n\nCopyright (c) 2026 OT Fabric\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "go",
+        "golang",
+        "iec-60870-5",
+        "iec-60870-5-101",
+        "iec-60870-5-102",
+        "iec-60870-5-103",
+        "iec-60870-5-104",
+        "iec101",
+        "iec102",
+        "iec103",
+        "iec104",
+        "industrial-automation",
+        "protocol-testing",
+        "rtu",
+        "scada"
+      ],
+      "latest_version": "v0.14.1",
+      "release_url": "https://github.com/otfabric/iec60870ctl/releases/tag/v0.14.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "niyamvora-ilovenotch",
