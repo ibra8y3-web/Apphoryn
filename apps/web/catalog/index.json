@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T13:38:34.353428+00:00",
+  "generated_at": "2026-12-04T13:59:07.142643+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -91963,6 +91963,78 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "jyndev-jyndo",
+      "slug": "jyndev-jyndo",
+      "name": "JynDo",
+      "summary": "JynDo 🚀 | App móvil de productividad gamificada. Gestión de tareas diarias con sistema dinámico de puntuación (XP), almacenamiento local y personalización de temas. Desarrollada con React Native, Expo y SQLite.",
+      "description": "JynDo 🚀 | App móvil de productividad gamificada. Gestión de tareas diarias con sistema dinámico de puntuación (XP), almacenamiento local y personalización de temas. Desarrollada con React Native, Expo y SQLite.",
+      "translations": {
+        "en": {
+          "summary": "JynDo 🚀 | App móvil de productividad gamificada. Gestión de tareas diarias con sistema dinámico de puntuación (XP), almacenamiento local y personalización de temas. Desarrollada con React Native, Expo y SQLite.",
+          "description": "JynDo 🚀 | App móvil de productividad gamificada. Gestión de tareas diarias con sistema dinámico de puntuación (XP), almacenamiento local y personalización de temas. Desarrollada con React Native, Expo y SQLite."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Jyndev/JynDo/main/assets/images/icon.png",
+      "repository_url": "https://github.com/Jyndev/JynDo",
+      "github_repo_id": "1263365109",
+      "source_updated_at": "2026-06-11T01:05:56Z",
+      "homepage_url": null,
+      "owner": "Jyndev",
+      "default_branch": "main",
+      "source_commit_sha": "53d55e316042306cc173e71f40af80c669fa593b",
+      "license_text": "The MIT License (MIT)\n\nCopyright (c) 2015-present 650 Industries, Inc. (aka Expo)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "expo",
+        "gamification",
+        "offline-first",
+        "productivity-app",
+        "react-native",
+        "react-native-reanimated",
+        "sqlite",
+        "task-manager",
+        "todo-list",
+        "typescript"
+      ],
+      "latest_version": "v1.1.0",
+      "release_url": "https://github.com/Jyndev/JynDo/releases/tag/v1.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jyndev-jyndo-v1.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jyndev-jyndo-v1.1.0/THIRD-PARTY-NOTICE-jyndev-jyndo.txt",
+      "artifacts": [
+        {
+          "id": "47c14e6066e2444e33da4f180bef4596faafe3dfe90d9541647ccffa6ddf6c30",
+          "filename": "jyndo_v.1.1.0.apk",
+          "original_filename": "jyndo_v.1.1.0.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.1.0",
+          "size_bytes": 94628934,
+          "sha256": "47c14e6066e2444e33da4f180bef4596faafe3dfe90d9541647ccffa6ddf6c30",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jyndev-jyndo-v1.1.0/jyndo_v.1.1.0.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jyndev-jyndo-v1.1.0"
+        }
+      ],
+      "platforms": [
+        "android"
       ]
     },
     {
