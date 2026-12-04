@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:40:43.569624+00:00",
+  "generated_at": "2026-12-04T02:47:18.056459+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -202457,6 +202457,75 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "bharath-akurathi-the-75-project",
+      "slug": "bharath-akurathi-the-75-project",
+      "name": "the-75-project",
+      "summary": "An offline-first, regulation-aware attendance tracker for JNTUH students. Built with React Native, Expo, and Supabase, featuring AI timetable extraction.",
+      "description": "An offline-first, regulation-aware attendance tracker for JNTUH students. Built with React Native, Expo, and Supabase, featuring AI timetable extraction.",
+      "translations": {
+        "en": {
+          "summary": "An offline-first, regulation-aware attendance tracker for JNTUH students. Built with React Native, Expo, and Supabase, featuring AI timetable extraction.",
+          "description": "An offline-first, regulation-aware attendance tracker for JNTUH students. Built with React Native, Expo, and Supabase, featuring AI timetable extraction."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/bharath-akurathi/the-75-project/main/assets/images/icon.png",
+      "repository_url": "https://github.com/bharath-akurathi/the-75-project",
+      "github_repo_id": "1310744649",
+      "source_updated_at": "2026-07-27T15:27:42Z",
+      "homepage_url": null,
+      "owner": "bharath-akurathi",
+      "default_branch": "main",
+      "source_commit_sha": "bf6c53926c75e983213836adcf958eb14cc961e9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 The 75 Project Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "ai-extraction",
+        "attendance-tracker",
+        "expo",
+        "jntuh",
+        "jntuhceh",
+        "productivity-app",
+        "student-tools"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/bharath-akurathi/the-75-project/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bharath-akurathi-the-75-project-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bharath-akurathi-the-75-project-v1.0.0/THIRD-PARTY-NOTICE-bharath-akurathi-the-75-project.txt",
+      "artifacts": [
+        {
+          "id": "2c6d4a1a23f132a53f0d623c9129946fc12996484aa0965edfbbcd8517ab1824",
+          "filename": "the-75-project-v1.apk",
+          "original_filename": "the-75-project-v1.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 113769798,
+          "sha256": "2c6d4a1a23f132a53f0d623c9129946fc12996484aa0965edfbbcd8517ab1824",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "e068dace83ab7f0249ce859d83e3bff279524e52f5e8f530f2d3520ea45b0317",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bharath-akurathi-the-75-project-v1.0.0/the-75-project-v1.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bharath-akurathi-the-75-project-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "android"
       ]
     },
     {
