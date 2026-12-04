@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T01:14:52.598321+00:00",
+  "generated_at": "2026-12-04T01:16:03.766726+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -63704,6 +63704,51 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "vitalii012-fishcode",
+      "slug": "vitalii012-fishcode",
+      "artifacts": [],
+      "name": "fishcode",
+      "summary": "FishCode or fishcode is an easy-to-use, cross-platform command-line tool.",
+      "description": "FishCode or fishcode is an easy-to-use, cross-platform command-line tool.",
+      "translations": {
+        "en": {
+          "summary": "FishCode or fishcode is an easy-to-use, cross-platform command-line tool.",
+          "description": "FishCode or fishcode is an easy-to-use, cross-platform command-line tool."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/295092431?v=4",
+      "repository_url": "https://github.com/vitalii012/fishcode",
+      "github_repo_id": "1403314792",
+      "source_updated_at": "2026-11-12T09:36:53Z",
+      "homepage_url": null,
+      "owner": "vitalii012",
+      "default_branch": "main",
+      "source_commit_sha": "0f08c9ad62874b250c6cb316ec1a1e969ee1b422",
+      "license_text": "Copyright (c) 2026, Vitalii Tarasenko\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this\n   list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice,\n   this list of conditions and the following disclaimer in the documentation\n   and/or other materials provided with the distribution.\n\n3. Neither the name of the copyright holder nor the names of its\n   contributors may be used to endorse or promote products derived from\n   this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\nSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\nCAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\nOR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n",
+      "license_spdx": "BSD-3-Clause",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "security",
+      "topics": [
+        "command-line-tool",
+        "cross-platform",
+        "encryption",
+        "open-source",
+        "security"
+      ],
+      "latest_version": "v0.2",
+      "release_url": "https://github.com/vitalii012/fishcode/releases/tag/v0.2",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "resurrectdev1-flac-r",
