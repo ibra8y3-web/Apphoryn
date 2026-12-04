@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:36:04.160270+00:00",
+  "generated_at": "2026-12-04T20:36:43.095089+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -227676,6 +227676,52 @@
       "platforms": [
         "windows"
       ]
+    },
+    {
+      "id": "rogerthomas-yeetr",
+      "slug": "rogerthomas-yeetr",
+      "artifacts": [],
+      "name": "yeetr",
+      "summary": "Yeeter is a HyperModern CLI Tool",
+      "description": "Yeeter is a HyperModern CLI Tool",
+      "translations": {
+        "en": {
+          "summary": "Yeeter is a HyperModern CLI Tool",
+          "description": "Yeeter is a HyperModern CLI Tool"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/RogerThomas/yeetr/main/docs/assets/favicon.png",
+      "repository_url": "https://github.com/RogerThomas/yeetr",
+      "github_repo_id": "1244927579",
+      "source_updated_at": "2026-11-06T10:07:29Z",
+      "homepage_url": "https://rogerthomas.github.io/yeetr/",
+      "owner": "RogerThomas",
+      "default_branch": "main",
+      "source_commit_sha": "5ea86e35b5343f6b6b195144b878cf8ea87f64b2",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Roger\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "cli-tool",
+        "command-line-arguments",
+        "command-line-tool",
+        "python",
+        "python-3",
+        "python3"
+      ],
+      "latest_version": "2026.12.2.post1",
+      "release_url": "https://github.com/RogerThomas/yeetr/releases/tag/2026.12.2.post1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "qier222-yesplaymusic",
