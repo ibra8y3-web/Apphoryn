@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:50:03.608684+00:00",
+  "generated_at": "2026-12-04T02:50:58.705971+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -188751,6 +188751,83 @@
       ],
       "platforms": [
         "windows"
+      ]
+    },
+    {
+      "id": "ozardali-sortdrop",
+      "slug": "ozardali-sortdrop",
+      "name": "SortDrop",
+      "summary": "SortDrop is a free, open-source macOS application that automatically organizes your Downloads folder using customizable rules.",
+      "description": "SortDrop is a free, open-source macOS application that automatically organizes your Downloads folder using customizable rules.",
+      "translations": {
+        "en": {
+          "summary": "SortDrop is a free, open-source macOS application that automatically organizes your Downloads folder using customizable rules.",
+          "description": "SortDrop is a free, open-source macOS application that automatically organizes your Downloads folder using customizable rules."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ozardali/SortDrop/master/SortDrop/Resources/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+      "repository_url": "https://github.com/ozardali/SortDrop",
+      "github_repo_id": "1269355383",
+      "source_updated_at": "2026-06-17T22:55:29Z",
+      "homepage_url": null,
+      "owner": "ozardali",
+      "default_branch": "master",
+      "source_commit_sha": "db96573b8661826d272adc9a526381695fb16206",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Göksel ÖZARDALI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "file-automation",
+        "file-management",
+        "file-manager",
+        "file-organization-tool",
+        "file-organizer",
+        "file-sorting",
+        "fsevents",
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "open-source",
+        "productivity-app",
+        "swift",
+        "swiftui",
+        "xcode"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/ozardali/SortDrop/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ozardali-sortdrop-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ozardali-sortdrop-v1.0.0/THIRD-PARTY-NOTICE-ozardali-sortdrop.txt",
+      "artifacts": [
+        {
+          "id": "9a833420acd7bce3db3fb0f921ff44c4b6924c741b35903d322d9e804d58ca26",
+          "filename": "SortDrop.dmg",
+          "original_filename": "SortDrop.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 5261024,
+          "sha256": "9a833420acd7bce3db3fb0f921ff44c4b6924c741b35903d322d9e804d58ca26",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ozardali-sortdrop-v1.0.0/SortDrop.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ozardali-sortdrop-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
