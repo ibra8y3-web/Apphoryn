@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:52:49.241341+00:00",
+  "generated_at": "2026-12-04T23:54:04.694018+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -79686,6 +79686,115 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "mre1302-h-imago",
+      "slug": "mre1302-h-imago",
+      "name": "H-Imago",
+      "summary": "Aplicación experimental para la investigación prosopográfica y visualización de redes sociales históricas",
+      "description": "Aplicación experimental para la investigación prosopográfica y visualización de redes sociales históricas",
+      "translations": {
+        "en": {
+          "summary": "Aplicación experimental para la investigación prosopográfica y visualización de redes sociales históricas",
+          "description": "Aplicación experimental para la investigación prosopográfica y visualización de redes sociales históricas"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mre1302/H-Imago/main/build/icon.png",
+      "repository_url": "https://github.com/mre1302/H-Imago",
+      "github_repo_id": "1464982228",
+      "source_updated_at": "2026-11-25T16:56:56Z",
+      "homepage_url": "https://mre1302.github.io/H-Imago/",
+      "owner": "mre1302",
+      "default_branch": "main",
+      "source_commit_sha": "5b2175d51ef25a132cf9d460f0ee44890a6f2daf",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Proyecto H-IMAGO\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "data-visualization",
+        "digital-humanities",
+        "electron",
+        "historical-network-analysis",
+        "historical-research",
+        "history",
+        "humanidades-digitales",
+        "mysql",
+        "prosopografia",
+        "prosopography",
+        "social-network-analysis",
+        "sqlite"
+      ],
+      "latest_version": "v0.0.29",
+      "release_url": "https://github.com/mre1302/H-Imago/releases/tag/v0.0.29",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mre1302-h-imago-v0.0.29",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mre1302-h-imago-v0.0.29/THIRD-PARTY-NOTICE-mre1302-h-imago.txt",
+      "artifacts": [
+        {
+          "id": "b4f72c0afc5c12deb29aae8eef542a5bfb9e629935c47a5cdddc6371f87c2619",
+          "filename": "H-IMAGO-0.0.29-Setup.exe",
+          "original_filename": "H-IMAGO-0.0.29-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.0.29",
+          "size_bytes": 124428030,
+          "sha256": "b4f72c0afc5c12deb29aae8eef542a5bfb9e629935c47a5cdddc6371f87c2619",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mre1302-h-imago-v0.0.29/H-IMAGO-0.0.29-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mre1302-h-imago-v0.0.29"
+        },
+        {
+          "id": "0383c20b4bf56c9df86a20cd1ed052f0978bf4145640ee95489a24f9a8b60672",
+          "filename": "H-IMAGO-0.0.29.AppImage",
+          "original_filename": "H-IMAGO-0.0.29.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.0.29",
+          "size_bytes": 128945529,
+          "sha256": "0383c20b4bf56c9df86a20cd1ed052f0978bf4145640ee95489a24f9a8b60672",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mre1302-h-imago-v0.0.29/H-IMAGO-0.0.29.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mre1302-h-imago-v0.0.29"
+        },
+        {
+          "id": "59f8085c02eb3c7a39255d79ec9660a91f25ba5872102c964f53359dea442abf",
+          "filename": "h-imago_0.0.29_amd64.deb",
+          "original_filename": "h-imago_0.0.29_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.0.29",
+          "size_bytes": 104380848,
+          "sha256": "59f8085c02eb3c7a39255d79ec9660a91f25ba5872102c964f53359dea442abf",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mre1302-h-imago-v0.0.29/h-imago_0.0.29_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mre1302-h-imago-v0.0.29"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
