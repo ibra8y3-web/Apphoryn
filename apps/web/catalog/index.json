@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:15:59.138793+00:00",
+  "generated_at": "2026-12-04T02:17:20.447345+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -66371,6 +66371,97 @@
           "requested_at": "2026-11-28T02:49:21.859210+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "pratikprasad1813-folio",
+      "slug": "pratikprasad1813-folio",
+      "name": "Folio",
+      "summary": "Folio — A modern, AI-powered productivity workspace to organize projects, manage tasks, capture ideas, and bring your workflow together in one place.",
+      "description": "Folio — A modern, AI-powered productivity workspace to organize projects, manage tasks, capture ideas, and bring your workflow together in one place.",
+      "translations": {
+        "en": {
+          "summary": "Folio — A modern, AI-powered productivity workspace to organize projects, manage tasks, capture ideas, and bring your workflow together in one place.",
+          "description": "Folio — A modern, AI-powered productivity workspace to organize projects, manage tasks, capture ideas, and bring your workflow together in one place."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/PratikPrasad1813/FOLIO/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/PratikPrasad1813/FOLIO",
+      "github_repo_id": "1445641565",
+      "source_updated_at": "2026-12-03T12:25:51Z",
+      "homepage_url": "https://folio-management-studio.onrender.com",
+      "owner": "PratikPrasad1813",
+      "default_branch": "main",
+      "source_commit_sha": "3c330d67f00c914f8cc7714c1528d11974a4a5ae",
+      "license_text": "Copyright 2026 PRATIK PRASAD\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-assistants",
+        "dashboard",
+        "google-calendar",
+        "neon",
+        "nextjs16",
+        "open-source",
+        "postgresql",
+        "productivity",
+        "productivity-app",
+        "project-management",
+        "task-management",
+        "typescript"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/PratikPrasad1813/Folio/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pratikprasad1813-folio-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pratikprasad1813-folio-v1.0.0/THIRD-PARTY-NOTICE-pratikprasad1813-folio.txt",
+      "artifacts": [
+        {
+          "id": "1199b5e27bd497688addd27d67e102b44a8c9b96d541bb1733f1345f734682f7",
+          "filename": "Folio_1.0.0_x64-setup.exe",
+          "original_filename": "Folio_1.0.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 3070252,
+          "sha256": "1199b5e27bd497688addd27d67e102b44a8c9b96d541bb1733f1345f734682f7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pratikprasad1813-folio-v1.0.0/Folio_1.0.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pratikprasad1813-folio-v1.0.0"
+        },
+        {
+          "id": "7cbef895a70729c36a863d88e7c2b0530cebea658908e35cd9a74eae5d89d093",
+          "filename": "Folio_1.0.0_x64_en-US.msi",
+          "original_filename": "Folio_1.0.0_x64_en-US.msi",
+          "platform": "windows",
+          "package_type": "Windows installer",
+          "architecture": "x86_64",
+          "version": "v1.0.0",
+          "size_bytes": 4296704,
+          "sha256": "7cbef895a70729c36a863d88e7c2b0530cebea658908e35cd9a74eae5d89d093",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pratikprasad1813-folio-v1.0.0/Folio_1.0.0_x64_en-US.msi",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pratikprasad1813-folio-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
