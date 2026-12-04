@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T01:27:42.806956+00:00",
+  "generated_at": "2026-12-04T01:35:29.701056+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -24090,6 +24090,95 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "excelano-blick-cli",
+      "slug": "excelano-blick-cli",
+      "name": "blick-cli",
+      "summary": "Command-line check-in for Microsoft 365: unread Outlook mail, Teams chats, and next meeting from one Go binary.",
+      "description": "Command-line check-in for Microsoft 365: unread Outlook mail, Teams chats, and next meeting from one Go binary.",
+      "translations": {
+        "en": {
+          "summary": "Command-line check-in for Microsoft 365: unread Outlook mail, Teams chats, and next meeting from one Go binary.",
+          "description": "Command-line check-in for Microsoft 365: unread Outlook mail, Teams chats, and next meeting from one Go binary."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/273894795?v=4",
+      "repository_url": "https://github.com/excelano/blick-cli",
+      "github_repo_id": "1237157693",
+      "source_updated_at": "2026-11-11T15:54:44Z",
+      "homepage_url": "https://excelano.com/blick-cli/",
+      "owner": "excelano",
+      "default_branch": "main",
+      "source_commit_sha": "a6ec95a6d729934c4eb4a46744ab806f5d189c26",
+      "license_text": "MIT License\n\nCopyright (c) 2026 David M. Anderson\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "calendar",
+        "cli",
+        "command-line-tool",
+        "go",
+        "golang",
+        "microsoft-365",
+        "microsoft-graph",
+        "outlook",
+        "productivity",
+        "teams"
+      ],
+      "latest_version": "v0.17.0",
+      "release_url": "https://github.com/excelano/blick-cli/releases/tag/v0.17.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-excelano-blick-cli-v0.17.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-excelano-blick-cli-v0.17.0/THIRD-PARTY-NOTICE-excelano-blick-cli.txt",
+      "artifacts": [
+        {
+          "id": "a0364f46a52004ef4e0aae775d59057dbccf19f4656ec50c6cb837b3357489ec",
+          "filename": "blick-cli_0.17.0_amd64.deb",
+          "original_filename": "blick-cli_0.17.0_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.17.0",
+          "size_bytes": 3961656,
+          "sha256": "a0364f46a52004ef4e0aae775d59057dbccf19f4656ec50c6cb837b3357489ec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-excelano-blick-cli-v0.17.0/blick-cli_0.17.0_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-excelano-blick-cli-v0.17.0"
+        },
+        {
+          "id": "6b045c311564184ecec39bf944aa1df106b5f7b5a2ee91d1491d568d58097101",
+          "filename": "blick-cli_0.17.0_arm64.deb",
+          "original_filename": "blick-cli_0.17.0_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.17.0",
+          "size_bytes": 3583190,
+          "sha256": "6b045c311564184ecec39bf944aa1df106b5f7b5a2ee91d1491d568d58097101",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-excelano-blick-cli-v0.17.0/blick-cli_0.17.0_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-excelano-blick-cli-v0.17.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
