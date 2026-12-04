@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:25:57.853092+00:00",
+  "generated_at": "2026-12-04T02:26:27.188351+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -162557,6 +162557,88 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "gmkamrussama-powerlockguard",
+      "slug": "gmkamrussama-powerlockguard",
+      "name": "PowerLockGuard",
+      "summary": "Windows power-management utility with charger-disconnect protection, workload-aware auto-sleep, configurable monitoring and system keep-awake support.",
+      "description": "Windows power-management utility with charger-disconnect protection, workload-aware auto-sleep, configurable monitoring and system keep-awake support.",
+      "translations": {
+        "en": {
+          "summary": "Windows power-management utility with charger-disconnect protection, workload-aware auto-sleep, configurable monitoring and system keep-awake support.",
+          "description": "Windows power-management utility with charger-disconnect protection, workload-aware auto-sleep, configurable monitoring and system keep-awake support."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/54137109?v=4",
+      "repository_url": "https://github.com/GMKamrussama/PowerLockGuard",
+      "github_repo_id": "1361455024",
+      "source_updated_at": "2026-10-28T10:14:31Z",
+      "homepage_url": "https://apps.microsoft.com/detail/9MWLZ941129S",
+      "owner": "GMKamrussama",
+      "default_branch": "master",
+      "source_commit_sha": "72ff110637cacc16609fd39d71690d3eddda0cc8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 PowerLockGuard Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "ai-agents-automation",
+        "auto-shutdown-timer",
+        "auto-sleep",
+        "battery-saver",
+        "claude-code",
+        "csharp",
+        "cursor-ai",
+        "deep-sleep",
+        "dev-tools",
+        "developer-tools",
+        "gm-kamrussama",
+        "gmk-solution",
+        "laptops",
+        "power-management-watchdog-sleep",
+        "productivity-app",
+        "productivity-tools",
+        "sleep-timer",
+        "standby-mode",
+        "windows-utility-kit"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/GMKamrussama/PowerLockGuard/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gmkamrussama-powerlockguard-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gmkamrussama-powerlockguard-v1.0.0/THIRD-PARTY-NOTICE-gmkamrussama-powerlockguard.txt",
+      "artifacts": [
+        {
+          "id": "9794f83ec1352d20d7065fa5e2bd14463e4f9059d6f0d231de270722fc5c528b",
+          "filename": "PowerLockGuard.exe",
+          "original_filename": "PowerLockGuard.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 92160,
+          "sha256": "9794f83ec1352d20d7065fa5e2bd14463e4f9059d6f0d231de270722fc5c528b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gmkamrussama-powerlockguard-v1.0.0/PowerLockGuard.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gmkamrussama-powerlockguard-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
