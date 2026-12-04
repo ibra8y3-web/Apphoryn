@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:49:06.918468+00:00",
+  "generated_at": "2026-12-04T22:57:25.566675+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -198642,6 +198642,106 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "mrrnbhd-suite-apps",
+      "slug": "mrrnbhd-suite-apps",
+      "name": "suite-apps",
+      "summary": "A local-first miniapp ecosystem powered by CRDTs. Includes a canvas, planner, and budget.",
+      "description": "A local-first miniapp ecosystem powered by CRDTs. Includes a canvas, planner, and budget.",
+      "translations": {
+        "en": {
+          "summary": "A local-first miniapp ecosystem powered by CRDTs. Includes a canvas, planner, and budget.",
+          "description": "A local-first miniapp ecosystem powered by CRDTs. Includes a canvas, planner, and budget."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/mrrnbhd/suite-apps/main/packs/help/assets/icon.svg",
+      "repository_url": "https://github.com/mrrnbhd/suite-apps",
+      "github_repo_id": "1427848391",
+      "source_updated_at": "2026-11-26T17:57:23Z",
+      "homepage_url": "https://suite.run/",
+      "owner": "mrrnbhd",
+      "default_branch": "main",
+      "source_commit_sha": "e6539ee228a6c18e5ba7c2e80cf6d5f7fa4a483e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Suite contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "budget",
+        "canvas",
+        "capacitor",
+        "collaboration",
+        "crdts",
+        "electron",
+        "excalidraw",
+        "local-first",
+        "loro",
+        "miniapps",
+        "notebook",
+        "planner",
+        "react-flow",
+        "self-hosted",
+        "superapps",
+        "task-manager",
+        "tiptap",
+        "typescript",
+        "whiteboard",
+        "zero-based-budgeting"
+      ],
+      "latest_version": "suite-2026.12.03",
+      "release_url": "https://github.com/mrrnbhd/suite-apps/releases/tag/suite-2026.12.03",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mrrnbhd-suite-apps-suite-2026.12.03",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mrrnbhd-suite-apps-suite-2026.12.03/THIRD-PARTY-NOTICE-mrrnbhd-suite-apps.txt",
+      "artifacts": [
+        {
+          "id": "bd61435ead9d1455bfe25f65bd8fb125b25d400247a3039a7f9adfdf4910be99",
+          "filename": "Suite-Desk-Setup-0.7.0.exe",
+          "original_filename": "Suite-Desk-Setup-0.7.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "suite-2026.12.03",
+          "size_bytes": 119922704,
+          "sha256": "bd61435ead9d1455bfe25f65bd8fb125b25d400247a3039a7f9adfdf4910be99",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mrrnbhd-suite-apps-suite-2026.12.03/Suite-Desk-Setup-0.7.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mrrnbhd-suite-apps-suite-2026.12.03"
+        },
+        {
+          "id": "9207698019209e462c0dbae1125a8a4daedb47bb6b832610e26323536235fd2a",
+          "filename": "suite-go-0.6.0.apk",
+          "original_filename": "suite-go-0.6.0.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "suite-2026.12.03",
+          "size_bytes": 4894322,
+          "sha256": "9207698019209e462c0dbae1125a8a4daedb47bb6b832610e26323536235fd2a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "221c6e4bdcbd1323f571eef58bdbd9d09f35ec1a33f404ea2f63e1216366d14f",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mrrnbhd-suite-apps-suite-2026.12.03/suite-go-0.6.0.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mrrnbhd-suite-apps-suite-2026.12.03"
+        }
+      ],
+      "platforms": [
+        "android",
+        "windows"
       ]
     },
     {
