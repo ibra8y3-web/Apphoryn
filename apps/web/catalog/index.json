@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T12:34:42.628824+00:00",
+  "generated_at": "2026-12-04T12:46:19.127396+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -59634,6 +59634,59 @@
       "platforms": [
         "linux"
       ]
+    },
+    {
+      "id": "keerthi-analytics-lab-excel-data-cleaner",
+      "slug": "keerthi-analytics-lab-excel-data-cleaner",
+      "artifacts": [],
+      "name": "excel-data-cleaner",
+      "summary": "Python CLI that cleans messy CSV/Excel files: fixes whitespace, casing, dates, currency amounts and phone numbers, validates emails, removes duplicates, and exports a formatted Excel workbook with a rejected-rows sheet and cleaning report.",
+      "description": "Python CLI that cleans messy CSV/Excel files: fixes whitespace, casing, dates, currency amounts and phone numbers, validates emails, removes duplicates, and exports a formatted Excel workbook with a rejected-rows sheet and cleaning report.",
+      "translations": {
+        "en": {
+          "summary": "Python CLI that cleans messy CSV/Excel files: fixes whitespace, casing, dates, currency amounts and phone numbers, validates emails, removes duplicates, and exports a formatted Excel workbook with a rejected-rows sheet and cleaning report.",
+          "description": "Python CLI that cleans messy CSV/Excel files: fixes whitespace, casing, dates, currency amounts and phone numbers, validates emails, removes duplicates, and exports a formatted Excel workbook with a rejected-rows sheet and cleaning report."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/356244490?v=4",
+      "repository_url": "https://github.com/keerthi-analytics-lab/excel-data-cleaner",
+      "github_repo_id": "1456823117",
+      "source_updated_at": "2026-11-13T16:34:17Z",
+      "homepage_url": null,
+      "owner": "keerthi-analytics-lab",
+      "default_branch": "main",
+      "source_commit_sha": "74befc14f79d3df16fd6b1814c1f8b09c1f4b214",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Keerthi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "automation",
+        "command-line-tool",
+        "csv",
+        "data-cleaning",
+        "data-processing",
+        "data-validation",
+        "etl",
+        "excel",
+        "excel-automation",
+        "openpyxl",
+        "pandas",
+        "pytest",
+        "python"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "tommy-geenexus-exif-eraser",
