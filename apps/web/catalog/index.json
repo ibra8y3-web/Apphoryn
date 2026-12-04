@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:26:27.188351+00:00",
+  "generated_at": "2026-12-04T02:26:52.072467+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -191618,6 +191618,71 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "ollygup-sprout",
+      "slug": "ollygup-sprout",
+      "name": "Sprout",
+      "summary": "Your favourite apps, shortcuts and clips in one slim dock on the side of your screen.",
+      "description": "Your favourite apps, shortcuts and clips in one slim dock on the side of your screen.",
+      "translations": {
+        "en": {
+          "summary": "Your favourite apps, shortcuts and clips in one slim dock on the side of your screen.",
+          "description": "Your favourite apps, shortcuts and clips in one slim dock on the side of your screen."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/ollygup/Sprout/master/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/ollygup/Sprout",
+      "github_repo_id": "1339540309",
+      "source_updated_at": "2026-10-26T14:11:02Z",
+      "homepage_url": null,
+      "owner": "ollygup",
+      "default_branch": "master",
+      "source_commit_sha": "304c88960f55c84b4780f7d3b7d7e33c0ec90278",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ollygup\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "productivity-app",
+        "quick-launcher",
+        "utility-app"
+      ],
+      "latest_version": "v1.3.0",
+      "release_url": "https://github.com/ollygup/Sprout/releases/tag/v1.3.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ollygup-sprout-v1.3.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ollygup-sprout-v1.3.0/THIRD-PARTY-NOTICE-ollygup-sprout.txt",
+      "artifacts": [
+        {
+          "id": "1cbf765d79506d1eae40ef83ff83452129ed93693e3498fbed19c3bdab5ecd3b",
+          "filename": "Sprout_1.3.0_x64-setup.exe",
+          "original_filename": "Sprout_1.3.0_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.3.0",
+          "size_bytes": 3307744,
+          "sha256": "1cbf765d79506d1eae40ef83ff83452129ed93693e3498fbed19c3bdab5ecd3b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ollygup-sprout-v1.3.0/Sprout_1.3.0_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ollygup-sprout-v1.3.0"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
