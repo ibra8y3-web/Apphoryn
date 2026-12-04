@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:44:50.087349+00:00",
+  "generated_at": "2026-12-04T23:51:10.071284+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -97134,6 +97134,75 @@
       "release_url": "https://github.com/tiwut/Kiprim-DC310S-Power-Studio/releases/tag/v1.0.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "aiikisaraki-kirari-desktop",
+      "slug": "aiikisaraki-kirari-desktop",
+      "name": "kirari-desktop",
+      "summary": "以桌宠为主体的 AI 机器人 · A desktop-pet-first AI chatbot — 透明无边框桌宠、AI 对话、记忆、知识库、换肤，可选接入 OneBot/QQ。Transparent frameless pet, AI chat, memory, knowledge base, skins, optional OneBot/QQ.",
+      "description": "以桌宠为主体的 AI 机器人 · A desktop-pet-first AI chatbot — 透明无边框桌宠、AI 对话、记忆、知识库、换肤，可选接入 OneBot/QQ。Transparent frameless pet, AI chat, memory, knowledge base, skins, optional OneBot/QQ.",
+      "translations": {
+        "en": {
+          "summary": "以桌宠为主体的 AI 机器人 · A desktop-pet-first AI chatbot — 透明无边框桌宠、AI 对话、记忆、知识库、换肤，可选接入 OneBot/QQ。Transparent frameless pet, AI chat, memory, knowledge base, skins, optional OneBot/QQ.",
+          "description": "以桌宠为主体的 AI 机器人 · A desktop-pet-first AI chatbot — 透明无边框桌宠、AI 对话、记忆、知识库、换肤，可选接入 OneBot/QQ。Transparent frameless pet, AI chat, memory, knowledge base, skins, optional OneBot/QQ."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Aiikisaraki/kirari-desktop/main/public/icons.svg",
+      "repository_url": "https://github.com/Aiikisaraki/kirari-desktop",
+      "github_repo_id": "1314996473",
+      "source_updated_at": "2026-10-17T04:52:03Z",
+      "homepage_url": null,
+      "owner": "Aiikisaraki",
+      "default_branch": "main",
+      "source_commit_sha": "70bd3cd1432ba29f930a4611e64edb06e9827e01",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Aii如樱如月\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai-chatbot",
+        "desktop-pet",
+        "electron",
+        "electron-builder",
+        "onebot",
+        "typescript",
+        "vue3"
+      ],
+      "latest_version": "v1.3.6",
+      "release_url": "https://github.com/Aiikisaraki/kirari-desktop/releases/tag/v1.3.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aiikisaraki-kirari-desktop-v1.3.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aiikisaraki-kirari-desktop-v1.3.6/THIRD-PARTY-NOTICE-aiikisaraki-kirari-desktop.txt",
+      "artifacts": [
+        {
+          "id": "3fb50c8dd993bbd3eb55ded7d35ccc335cc294b2e3b4f9cf4f5d46b9cfcc08ce",
+          "filename": "aki-kirari-pet-setup-1.3.6.exe",
+          "original_filename": "aki-kirari-pet-setup-1.3.6.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.3.6",
+          "size_bytes": 317259949,
+          "sha256": "3fb50c8dd993bbd3eb55ded7d35ccc335cc294b2e3b4f9cf4f5d46b9cfcc08ce",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-aiikisaraki-kirari-desktop-v1.3.6/aki-kirari-pet-setup-1.3.6.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-aiikisaraki-kirari-desktop-v1.3.6"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "moltenship-kiri",
