@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T00:04:28.503641+00:00",
+  "generated_at": "2026-12-04T00:05:20.226758+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -203600,6 +203600,56 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "pappasam-toml-sort",
+      "slug": "pappasam-toml-sort",
+      "artifacts": [],
+      "name": "toml-sort",
+      "summary": "Command-line utility and Python library for sorting and formatting TOML files with comment preservation and configurable options.",
+      "description": "toml-sort is a tool for sorting and formatting TOML files. It can be used as a command-line utility or imported as a Python library. Features include sorting tables and arrays of tables, optional sorting of table keys, inline tables, and inline arrays, preserving comments (header, footer, inline, block), standardizing whitespace and indentation, and configurable behavior via command-line flags or a pyproject.toml configuration file. It supports in-place editing, a check mode for linting, and fine-grained overrides for specific keys using glob patterns. The tool handles various comment types and maintains them attached to relevant TOML elements. Installation is via pip, and local development uses Poetry and GNU Make.",
+      "translations": {
+        "en": "Command-line utility and Python library for sorting and formatting TOML files with comment preservation and configurable options.",
+        "ar": "أداة سطر أوامر ومكتبة بايثون لفرز وتنسيق ملفات TOML مع الحفاظ على التعليقات وخيارات قابلة للتكوين."
+      },
+      "description_translations": {
+        "en": "toml-sort is a tool for sorting and formatting TOML files. It can be used as a command-line utility or imported as a Python library. Features include sorting tables and arrays of tables, optional sorting of table keys, inline tables, and inline arrays, preserving comments (header, footer, inline, block), standardizing whitespace and indentation, and configurable behavior via command-line flags or a pyproject.toml configuration file. It supports in-place editing, a check mode for linting, and fine-grained overrides for specific keys using glob patterns. The tool handles various comment types and maintains them attached to relevant TOML elements. Installation is via pip, and local development uses Poetry and GNU Make.",
+        "ar": "toml-sort هي أداة لفرز وتنسيق ملفات TOML. يمكن استخدامها كأداة سطر أوامر أو استيرادها كمكتبة بايثون. تتضمن الميزات فرز الجداول ومصفوفات الجداول، وفرز مفاتيح الجداول والجداول المضمنة والمصفوفات المضمنة اختياريًا، والحفاظ على التعليقات (الرأس، التذييل، المضمنة، الكتل)، وتوحيد المسافات البادئة والمسافات البيضاء، وسلوك قابل للتكوين عبر أعلام سطر الأوامر أو ملف تكوين pyproject.toml. تدعم الأداة التحرير في المكان، ووضع فحص للتدقيق، وتجاوزات دقيقة لمفاتيح محددة باستخدام أنماط glob. تتعامل الأداة مع أنواع مختلفة من التعليقات وتحافظ عليها مرتبطة بعناصر TOML ذات الصلة. يتم التثبيت عبر pip، والتطوير المحلي يستخدم Poetry و GNU Make."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/3723671?v=4",
+      "repository_url": "https://github.com/pappasam/toml-sort",
+      "github_repo_id": "200658112",
+      "source_updated_at": "2026-11-02T01:37:02Z",
+      "homepage_url": "https://toml-sort.readthedocs.io/en/latest/",
+      "owner": "pappasam",
+      "default_branch": "main",
+      "source_commit_sha": "bb0722c5b9b3f8ca3a7398bb3dcb9b7c26163c16",
+      "license_text": "MIT License\n\nCopyright (c) 2019 Sam Roeca\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The project is a command-line utility (toml-sort) and Python library for sorting and formatting TOML files. It is distributed as an executable CLI tool via pip, with a supported build path using Poetry and Make. Its primary use is as a developer tool for formatting and linting TOML configuration files, making 'developer_tool' the appropriate classification.",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line-parser",
+        "command-line-tool",
+        "formatter",
+        "python-library",
+        "python3",
+        "sorting",
+        "toml",
+        "toml-sort"
+      ],
+      "latest_version": "v0.26.0",
+      "release_url": "https://github.com/pappasam/toml-sort/releases/tag/v0.26.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "abulkosim-tonearm",
