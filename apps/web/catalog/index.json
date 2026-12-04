@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:51:10.071284+00:00",
+  "generated_at": "2026-12-04T23:52:49.241341+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -37943,6 +37943,55 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "grantvrp-cli-village",
+      "slug": "grantvrp-cli-village",
+      "artifacts": [],
+      "name": "cli-village",
+      "summary": "Watch your agents work in a tiny 3D village. A CLI and desktop app around the Infisical CLI: secrets stay in Infisical, and a secret-scan gate checks every commit and push.",
+      "description": "Watch your agents work in a tiny 3D village. A CLI and desktop app around the Infisical CLI: secrets stay in Infisical, and a secret-scan gate checks every commit and push.",
+      "translations": {
+        "en": {
+          "summary": "Watch your agents work in a tiny 3D village. A CLI and desktop app around the Infisical CLI: secrets stay in Infisical, and a secret-scan gate checks every commit and push.",
+          "description": "Watch your agents work in a tiny 3D village. A CLI and desktop app around the Infisical CLI: secrets stay in Infisical, and a secret-scan gate checks every commit and push."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/GrantVRP/cli-village/main/desktop/icon.png",
+      "repository_url": "https://github.com/GrantVRP/cli-village",
+      "github_repo_id": "1437547347",
+      "source_updated_at": "2026-11-23T02:01:28Z",
+      "homepage_url": null,
+      "owner": "GrantVRP",
+      "default_branch": "main",
+      "source_commit_sha": "82a9199d5224edf95514da3a9058d82a8b8a6445",
+      "license_text": "MIT License\n\nCopyright (c) 2026 GrantVRP\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "electron",
+        "infisical",
+        "secret-scanning",
+        "secrets-management",
+        "threejs",
+        "typescript"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "zheng-bote-cli-sshsync",
