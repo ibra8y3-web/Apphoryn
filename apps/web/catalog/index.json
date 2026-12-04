@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:48:17.263037+00:00",
+  "generated_at": "2026-12-04T02:50:03.608684+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -167625,6 +167625,76 @@
           "requested_at": "2026-11-29T09:58:27.583696+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "hmyunis-raito",
+      "slug": "hmyunis-raito",
+      "name": "raito",
+      "summary": "Raito is a manga-inspired offline-first productivity app with Telegram bot support for capturing tasks and manually syncing them into the app.",
+      "description": "Raito is a manga-inspired offline-first productivity app with Telegram bot support for capturing tasks and manually syncing them into the app.",
+      "translations": {
+        "en": {
+          "summary": "Raito is a manga-inspired offline-first productivity app with Telegram bot support for capturing tasks and manually syncing them into the app.",
+          "description": "Raito is a manga-inspired offline-first productivity app with Telegram bot support for capturing tasks and manually syncing them into the app."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/hmyunis/raito/main/raito-android/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "repository_url": "https://github.com/hmyunis/raito",
+      "github_repo_id": "1255458714",
+      "source_updated_at": "2026-06-22T08:34:45Z",
+      "homepage_url": "https://t.me/theraitobot",
+      "owner": "hmyunis",
+      "default_branch": "main",
+      "source_commit_sha": "dde999b2e8c439ade9e4465d452f87ea59bb6dad",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Hamdi M.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "android-jetpack-compose",
+        "manual-sync",
+        "mysql-database",
+        "offline-app",
+        "php-backend",
+        "plesk",
+        "productivity-app",
+        "telegram-bot"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/hmyunis/raito/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hmyunis-raito-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hmyunis-raito-v1.2.0/THIRD-PARTY-NOTICE-hmyunis-raito.txt",
+      "artifacts": [
+        {
+          "id": "0e20d8e125a29569da76fc4fca672057c499b1bc5e0a33ecd8052116bca8422a",
+          "filename": "raito-v1.2.0-release.apk",
+          "original_filename": "raito-v1.2.0-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.2.0",
+          "size_bytes": 17854424,
+          "sha256": "0e20d8e125a29569da76fc4fca672057c499b1bc5e0a33ecd8052116bca8422a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "46e950345188b33629fb27c360c9550f472a39291cfbcb32ffbe45cb4abad7e8",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-hmyunis-raito-v1.2.0/raito-v1.2.0-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-hmyunis-raito-v1.2.0"
+        }
+      ],
+      "platforms": [
+        "android"
       ]
     },
     {
