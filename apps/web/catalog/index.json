@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T11:11:07.158233+00:00",
+  "generated_at": "2026-12-04T11:21:06.927498+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -110842,6 +110842,88 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xuanji86-macdown2-0-v0.3.2/MacDown2-0.3.2.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xuanji86-macdown2-0-v0.3.2"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "itsnotsimple-macglance",
+      "slug": "itsnotsimple-macglance",
+      "name": "macglance",
+      "summary": "Free, lightweight menu bar system monitor for Apple Silicon Macs: CPU, GPU, RAM, watts, temperatures, SSD health and network per app. Native Swift, macOS widgets, English and Bulgarian.",
+      "description": "Free, lightweight menu bar system monitor for Apple Silicon Macs: CPU, GPU, RAM, watts, temperatures, SSD health and network per app. Native Swift, macOS widgets, English and Bulgarian.",
+      "translations": {
+        "en": {
+          "summary": "Free, lightweight menu bar system monitor for Apple Silicon Macs: CPU, GPU, RAM, watts, temperatures, SSD health and network per app. Native Swift, macOS widgets, English and Bulgarian.",
+          "description": "Free, lightweight menu bar system monitor for Apple Silicon Macs: CPU, GPU, RAM, watts, temperatures, SSD health and network per app. Native Swift, macOS widgets, English and Bulgarian."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/itsnotsimple/macglance/main/Resources/AppIcon.png",
+      "repository_url": "https://github.com/itsnotsimple/macglance",
+      "github_repo_id": "1427090551",
+      "source_updated_at": "2026-11-20T16:25:09Z",
+      "homepage_url": "https://github.com/itsnotsimple/macglance/releases/latest",
+      "owner": "itsnotsimple",
+      "default_branch": "main",
+      "source_commit_sha": "15ccd08749187676d97435c3909185c907cfe26a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Kristiyan Dzhenev\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "activity-monitor",
+        "apple-silicon",
+        "battery-monitor",
+        "cpu-monitor",
+        "gpu-monitor",
+        "istat-menus-alternative",
+        "m-series",
+        "macos",
+        "macos-app",
+        "macos-widgets",
+        "menu-bar",
+        "menubar-app",
+        "network-monitor",
+        "power-consumption",
+        "ram-monitor",
+        "ssd-health",
+        "swift",
+        "swiftui",
+        "system-monitor",
+        "temperature-monitor"
+      ],
+      "latest_version": "v0.34",
+      "release_url": "https://github.com/itsnotsimple/macglance/releases/tag/v0.34",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-itsnotsimple-macglance-v0.34",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-itsnotsimple-macglance-v0.34/THIRD-PARTY-NOTICE-itsnotsimple-macglance.txt",
+      "artifacts": [
+        {
+          "id": "10d855ed499b81529c5061f793cbcd3cc6d0e806e43e79972832c38ca4d289f6",
+          "filename": "MacGlance-0.34.dmg",
+          "original_filename": "MacGlance-0.34.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.34",
+          "size_bytes": 1765063,
+          "sha256": "10d855ed499b81529c5061f793cbcd3cc6d0e806e43e79972832c38ca4d289f6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-itsnotsimple-macglance-v0.34/MacGlance-0.34.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-itsnotsimple-macglance-v0.34"
         }
       ],
       "platforms": [
