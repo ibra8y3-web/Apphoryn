@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T21:37:43.273772+00:00",
+  "generated_at": "2026-12-04T22:06:35.787956+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -65666,6 +65666,84 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-xmasdong-flipic-v1.0.70/Flipic.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-xmasdong-flipic-v1.0.70"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "lucaslus-floatick",
+      "slug": "lucaslus-floatick",
+      "name": "floatick",
+      "summary": "Open-source floating menu bar todo list and local-first Markdown notes for macOS & Linux, built with Tauri 2, Rust, and React 19.",
+      "description": "Open-source floating menu bar todo list and local-first Markdown notes for macOS & Linux, built with Tauri 2, Rust, and React 19.",
+      "translations": {
+        "en": {
+          "summary": "Open-source floating menu bar todo list and local-first Markdown notes for macOS & Linux, built with Tauri 2, Rust, and React 19.",
+          "description": "Open-source floating menu bar todo list and local-first Markdown notes for macOS & Linux, built with Tauri 2, Rust, and React 19."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/lucaslus/floatick/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/lucaslus/floatick",
+      "github_repo_id": "1309796710",
+      "source_updated_at": "2026-11-16T10:50:40Z",
+      "homepage_url": "https://floatick.pages.dev",
+      "owner": "lucaslus",
+      "default_branch": "main",
+      "source_commit_sha": "55e3816d829bfbf1d7d1211a02c1c4421f4149e7",
+      "license_text": "MIT License\n\nCopyright (c) 2026 lucaslushuo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "appkit",
+        "desktop-app",
+        "floating-window",
+        "flutter",
+        "flutter-desktop",
+        "local-first",
+        "macos",
+        "macos-app",
+        "offline-first",
+        "open-source",
+        "productivity",
+        "productivity-app",
+        "sparkle",
+        "task-manager",
+        "todo",
+        "todo-list"
+      ],
+      "latest_version": "v0.4.2",
+      "release_url": "https://github.com/lucaslus/floatick/releases/tag/v0.4.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lucaslus-floatick-v0.4.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lucaslus-floatick-v0.4.2/THIRD-PARTY-NOTICE-lucaslus-floatick.txt",
+      "artifacts": [
+        {
+          "id": "4bfb38bb51826a68b1cc3518da96363d333b6ec31c4112e4cb07fa47177ffdbe",
+          "filename": "Floatick-0.4.2-macos-universal.dmg",
+          "original_filename": "Floatick-0.4.2-macos-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v0.4.2",
+          "size_bytes": 9492641,
+          "sha256": "4bfb38bb51826a68b1cc3518da96363d333b6ec31c4112e4cb07fa47177ffdbe",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-lucaslus-floatick-v0.4.2/Floatick-0.4.2-macos-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-lucaslus-floatick-v0.4.2"
         }
       ],
       "platforms": [
