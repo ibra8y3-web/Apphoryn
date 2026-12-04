@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T01:50:33.507427+00:00",
+  "generated_at": "2026-12-04T01:54:42.529853+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -198264,6 +198264,52 @@
       "platforms": [
         "macos"
       ]
+    },
+    {
+      "id": "zaiim23-taskflow-cli",
+      "slug": "zaiim23-taskflow-cli",
+      "artifacts": [],
+      "name": "taskflow-cli",
+      "summary": "A command-line task manager written in C with file-based storage.",
+      "description": "A command-line task manager written in C with file-based storage.",
+      "translations": {
+        "en": {
+          "summary": "A command-line task manager written in C with file-based storage.",
+          "description": "A command-line task manager written in C with file-based storage."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/235273270?v=4",
+      "repository_url": "https://github.com/Zaiim23/taskflow-cli",
+      "github_repo_id": "1346674689",
+      "source_updated_at": "2026-11-13T12:35:30Z",
+      "homepage_url": null,
+      "owner": "Zaiim23",
+      "default_branch": "main",
+      "source_commit_sha": "b8260a5cf1210f74fb4c6f4a8d7158eeb928acb4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Zaiim23\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "c",
+        "cli",
+        "command-line-tool",
+        "file-io",
+        "makefile",
+        "task-manager"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "project-tsurugi-tateyama-bootstrap",
