@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:18:29.176285+00:00",
+  "generated_at": "2026-12-04T23:20:11.981441+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -173891,6 +173891,91 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "gagbi123-rl-journal",
+      "slug": "gagbi123-rl-journal",
+      "name": "rl-journal",
+      "summary": "Rocket League training & games journal for Windows and Linux: seasons, daily log, statistics and automatic game logging.",
+      "description": "Rocket League training & games journal for Windows and Linux: seasons, daily log, statistics and automatic game logging.",
+      "translations": {
+        "en": {
+          "summary": "Rocket League training & games journal for Windows and Linux: seasons, daily log, statistics and automatic game logging.",
+          "description": "Rocket League training & games journal for Windows and Linux: seasons, daily log, statistics and automatic game logging."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/GAGBI123/rl-journal/main/assets/icon.png",
+      "repository_url": "https://github.com/GAGBI123/rl-journal",
+      "github_repo_id": "1471151586",
+      "source_updated_at": "2026-11-25T19:39:39Z",
+      "homepage_url": null,
+      "owner": "GAGBI123",
+      "default_branch": "main",
+      "source_commit_sha": "946b7a66dac1a7f50ed5399cb623cde026d508bf",
+      "license_text": "MIT License\n\nCopyright (c) 2026 GAGBI123\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "electron",
+        "linux",
+        "rocket-league",
+        "stats",
+        "windows"
+      ],
+      "latest_version": "v1.10.2",
+      "release_url": "https://github.com/GAGBI123/rl-journal/releases/tag/v1.10.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gagbi123-rl-journal-v1.10.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gagbi123-rl-journal-v1.10.2/THIRD-PARTY-NOTICE-gagbi123-rl-journal.txt",
+      "artifacts": [
+        {
+          "id": "84e6dce105a4cce1e159e80f0b443ec5ae4e61d5bad55abb51295dec60a54bb0",
+          "filename": "RL-Journal-Setup-1.10.2.exe",
+          "original_filename": "RL-Journal-Setup-1.10.2.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.10.2",
+          "size_bytes": 126949413,
+          "sha256": "84e6dce105a4cce1e159e80f0b443ec5ae4e61d5bad55abb51295dec60a54bb0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gagbi123-rl-journal-v1.10.2/RL-Journal-Setup-1.10.2.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gagbi123-rl-journal-v1.10.2"
+        },
+        {
+          "id": "6b6b53f3cbee99f116d7c03a22b7bfad2674868e88fc5997ad77150367ff0ccf",
+          "filename": "RL-Journal-x86_64.AppImage",
+          "original_filename": "RL-Journal-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.10.2",
+          "size_bytes": 125022280,
+          "sha256": "6b6b53f3cbee99f116d7c03a22b7bfad2674868e88fc5997ad77150367ff0ccf",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-gagbi123-rl-journal-v1.10.2/RL-Journal-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-gagbi123-rl-journal-v1.10.2"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
