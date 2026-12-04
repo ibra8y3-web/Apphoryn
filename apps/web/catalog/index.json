@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T11:42:52.439859+00:00",
+  "generated_at": "2026-12-04T11:54:25.238594+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -89773,6 +89773,129 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "nao1215-jose",
+      "slug": "nao1215-jose",
+      "name": "jose",
+      "summary": "CLI tool for JOSE (JSON Object Signing and Encryption)",
+      "description": "CLI tool for JOSE (JSON Object Signing and Encryption)",
+      "translations": {
+        "en": {
+          "summary": "CLI tool for JOSE (JSON Object Signing and Encryption)",
+          "description": "CLI tool for JOSE (JSON Object Signing and Encryption)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/22737008?v=4",
+      "repository_url": "https://github.com/nao1215/jose",
+      "github_repo_id": "612568934",
+      "source_updated_at": "2026-11-27T02:39:18Z",
+      "homepage_url": null,
+      "owner": "nao1215",
+      "default_branch": "main",
+      "source_commit_sha": "0d8592e15148105e01b59dcdcf8d9a3c4ba0d834",
+      "license_text": "MIT License\n\nCopyright (c) 2023 CHIKAMATSU Naohiro\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "jose",
+        "json",
+        "jwa",
+        "jwe",
+        "jwk",
+        "jws",
+        "jwt"
+      ],
+      "latest_version": "v0.6.0",
+      "release_url": "https://github.com/nao1215/jose/releases/tag/v0.6.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-jose-v0.6.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-jose-v0.6.0/THIRD-PARTY-NOTICE-nao1215-jose.txt",
+      "artifacts": [
+        {
+          "id": "43664869497ab30928744dcc53a3b5a32bbc2aa833ef7a431a72f104163ec48b",
+          "filename": "jose_0.6.0_linux_amd64.deb",
+          "original_filename": "jose_0.6.0_linux_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 4808482,
+          "sha256": "43664869497ab30928744dcc53a3b5a32bbc2aa833ef7a431a72f104163ec48b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-jose-v0.6.0/jose_0.6.0_linux_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-jose-v0.6.0"
+        },
+        {
+          "id": "e5d75ba885d29371a4606670e9c7e856d43ce7bbdea3278906c8a0fb2a1cdeae",
+          "filename": "jose_0.6.0_linux_amd64.rpm",
+          "original_filename": "jose_0.6.0_linux_amd64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "x86_64",
+          "version": "v0.6.0",
+          "size_bytes": 4948350,
+          "sha256": "e5d75ba885d29371a4606670e9c7e856d43ce7bbdea3278906c8a0fb2a1cdeae",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-jose-v0.6.0/jose_0.6.0_linux_amd64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-jose-v0.6.0"
+        },
+        {
+          "id": "226c0fad126524eb293c0e561c726553d434267b5f18fa69890ed3d1c64a767a",
+          "filename": "jose_0.6.0_linux_arm64.deb",
+          "original_filename": "jose_0.6.0_linux_arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v0.6.0",
+          "size_bytes": 4301880,
+          "sha256": "226c0fad126524eb293c0e561c726553d434267b5f18fa69890ed3d1c64a767a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-jose-v0.6.0/jose_0.6.0_linux_arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-jose-v0.6.0"
+        },
+        {
+          "id": "5297ee7eaf691ee15e6cb242d6f104f0def1ad72c5b6f0e1014aa8da9f078c83",
+          "filename": "jose_0.6.0_linux_arm64.rpm",
+          "original_filename": "jose_0.6.0_linux_arm64.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": "arm64",
+          "version": "v0.6.0",
+          "size_bytes": 4425937,
+          "sha256": "5297ee7eaf691ee15e6cb242d6f104f0def1ad72c5b6f0e1014aa8da9f078c83",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-nao1215-jose-v0.6.0/jose_0.6.0_linux_arm64.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-nao1215-jose-v0.6.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
