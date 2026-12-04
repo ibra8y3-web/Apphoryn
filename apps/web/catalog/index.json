@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T03:01:14.454169+00:00",
+  "generated_at": "2026-12-04T10:59:33.951241+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -164612,6 +164612,86 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "luoyuda123-promptpersona",
+      "slug": "luoyuda123-promptpersona",
+      "name": "PromptPersona",
+      "summary": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter).",
+      "description": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter).",
+      "translations": {
+        "en": {
+          "summary": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter).",
+          "description": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter)."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/360278106?v=4",
+      "repository_url": "https://github.com/luoyuda123/PromptPersona",
+      "github_repo_id": "1471747429",
+      "source_updated_at": "2026-11-26T13:21:56Z",
+      "homepage_url": "https://luoyuda123.github.io/PromptPersona/",
+      "owner": "luoyuda123",
+      "default_branch": "main",
+      "source_commit_sha": "fbb42374f3cb443b70e377a2936a5b4f4908ca67",
+      "license_text": "MIT License\n\nCopyright (c) 2026 luoyuda123\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "ai-persona",
+        "ai-tools",
+        "chatgpt",
+        "claude",
+        "desktop-app",
+        "llm",
+        "local-first",
+        "multilingual",
+        "offline-first",
+        "ollama",
+        "openai",
+        "privacy",
+        "prompt-builder",
+        "prompt-engineering",
+        "python",
+        "rtl",
+        "system-prompt",
+        "tkinter"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/luoyuda123/PromptPersona/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-luoyuda123-promptpersona-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-luoyuda123-promptpersona-v1.2.0/THIRD-PARTY-NOTICE-luoyuda123-promptpersona.txt",
+      "artifacts": [
+        {
+          "id": "62914fa5102c0bcd805521334699586be70cb491bfa8b80e0a385a30f08cf276",
+          "filename": "PromptPersona.exe",
+          "original_filename": "PromptPersona.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.2.0",
+          "size_bytes": 13154906,
+          "sha256": "62914fa5102c0bcd805521334699586be70cb491bfa8b80e0a385a30f08cf276",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-luoyuda123-promptpersona-v1.2.0/PromptPersona.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-luoyuda123-promptpersona-v1.2.0"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "supscott-prosto",
