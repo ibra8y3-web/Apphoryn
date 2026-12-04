@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:16:22.788855+00:00",
+  "generated_at": "2026-12-04T22:46:52.356416+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -95764,6 +95764,95 @@
       "release_url": "https://github.com/Keyfactor/Keyfactor-CAgent/releases/tag/v3.0.0",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "myweihp-keylinger",
+      "slug": "myweihp-keylinger",
+      "name": "KeyLinger",
+      "summary": "A lightweight macOS menu bar utility that shows which keys the system currently considers pressed.",
+      "description": "A lightweight macOS menu bar utility that shows which keys the system currently considers pressed.",
+      "translations": {
+        "en": {
+          "summary": "A lightweight macOS menu bar utility that shows which keys the system currently considers pressed.",
+          "description": "A lightweight macOS menu bar utility that shows which keys the system currently considers pressed."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/37901842?v=4",
+      "repository_url": "https://github.com/myweihp/KeyLinger",
+      "github_repo_id": "1343459489",
+      "source_updated_at": "2026-08-24T01:31:05Z",
+      "homepage_url": "https://github.com/myweihp/KeyLinger/releases/latest",
+      "owner": "myweihp",
+      "default_branch": "main",
+      "source_commit_sha": "771870474f983ddd7debd1dfb9e13d6e821cff42",
+      "license_text": "MIT License\n\nCopyright (c) 2026 myweihp\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "input-monitor",
+        "keyboard-listeners",
+        "keyboards",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "swift",
+        "utility-app",
+        "utility-application",
+        "utility-tool"
+      ],
+      "latest_version": "v0.9.0",
+      "release_url": "https://github.com/myweihp/KeyLinger/releases/tag/v0.9.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-myweihp-keylinger-v0.9.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-myweihp-keylinger-v0.9.0/THIRD-PARTY-NOTICE-myweihp-keylinger.txt",
+      "artifacts": [
+        {
+          "id": "909bc468620edec8bc70750b8acd039a24b33cf2209d96892513c491bc27fdb4",
+          "filename": "KeyLinger-v0.9.0-macOS-Apple-Silicon.dmg",
+          "original_filename": "KeyLinger-v0.9.0-macOS-Apple-Silicon.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.9.0",
+          "size_bytes": 2560128,
+          "sha256": "909bc468620edec8bc70750b8acd039a24b33cf2209d96892513c491bc27fdb4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-myweihp-keylinger-v0.9.0/KeyLinger-v0.9.0-macOS-Apple-Silicon.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-myweihp-keylinger-v0.9.0"
+        },
+        {
+          "id": "118b3e7955929c298deec6acb5b439e463ebd5beeba87dfaddbb889896842315",
+          "filename": "KeyLinger-v0.9.0-macOS-Intel.dmg",
+          "original_filename": "KeyLinger-v0.9.0-macOS-Intel.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.9.0",
+          "size_bytes": 2797471,
+          "sha256": "118b3e7955929c298deec6acb5b439e463ebd5beeba87dfaddbb889896842315",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-myweihp-keylinger-v0.9.0/KeyLinger-v0.9.0-macOS-Intel.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-myweihp-keylinger-v0.9.0"
+        }
+      ],
+      "platforms": [
+        "macos"
+      ]
     },
     {
       "id": "keymapperorg-keymapper",
