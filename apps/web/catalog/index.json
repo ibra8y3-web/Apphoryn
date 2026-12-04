@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:06:35.787956+00:00",
+  "generated_at": "2026-12-04T22:16:01.998246+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -50862,6 +50862,76 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "bhupeshchauhanz-dotrackr",
+      "slug": "bhupeshchauhanz-dotrackr",
+      "name": "DoTrackr",
+      "summary": "A premium, beautifully designed Habit & Todo Tracker built in Flutter. Features smart push notifications, streaks, interactive heatmaps, and local data persistence.",
+      "description": "A premium, beautifully designed Habit & Todo Tracker built in Flutter. Features smart push notifications, streaks, interactive heatmaps, and local data persistence.",
+      "translations": {
+        "en": {
+          "summary": "A premium, beautifully designed Habit & Todo Tracker built in Flutter. Features smart push notifications, streaks, interactive heatmaps, and local data persistence.",
+          "description": "A premium, beautifully designed Habit & Todo Tracker built in Flutter. Features smart push notifications, streaks, interactive heatmaps, and local data persistence."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/bhupeshchauhanz/DoTrackr/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/bhupeshchauhanz/DoTrackr",
+      "github_repo_id": "1282630316",
+      "source_updated_at": "2026-07-18T12:27:28Z",
+      "homepage_url": null,
+      "owner": "bhupeshchauhanz",
+      "default_branch": "main",
+      "source_commit_sha": "7fe5ada05bbee9abb790c9bf8af1fdd44e12ff42",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Bhupesh\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "habit-tracker",
+        "open-source",
+        "productivity-app",
+        "todo-app",
+        "ui-ux"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/bhupeshchauhanz/DoTrackr/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bhupeshchauhanz-dotrackr-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bhupeshchauhanz-dotrackr-v1.0.0/THIRD-PARTY-NOTICE-bhupeshchauhanz-dotrackr.txt",
+      "artifacts": [
+        {
+          "id": "83ce373c9803fe66d53650a5ca60a3be232ec486458d250f82f471acff3f6eab",
+          "filename": "DoTrackr.apk",
+          "original_filename": "DoTrackr.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 58521764,
+          "sha256": "83ce373c9803fe66d53650a5ca60a3be232ec486458d250f82f471acff3f6eab",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "856a4914b101af605f8b68c8be38857bfdda9b2e5990aa8b0cf1b7df07ac5350",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-bhupeshchauhanz-dotrackr-v1.0.0/DoTrackr.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-bhupeshchauhanz-dotrackr-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "android"
       ]
     },
     {
