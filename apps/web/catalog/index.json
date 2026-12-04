@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T00:13:46.899295+00:00",
+  "generated_at": "2026-12-04T00:57:20.352485+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -219382,6 +219382,57 @@
       "platforms": [
         "linux"
       ]
+    },
+    {
+      "id": "abbassiddiqi-whoispk",
+      "slug": "abbassiddiqi-whoispk",
+      "artifacts": [],
+      "name": "whoispk",
+      "summary": "A terminal and Node.js tool that checks whether .pk domains are registered, available, or not registrable using PKNIC’s official lookup.",
+      "description": "whoispk checks whether .pk domains are registered, available, or not registrable by querying PKNIC’s public lookup page from the terminal or Node.js. It supports single names, multiple names, stdin input, all public .pk second-level extensions via --all, JSON output, and reliable exit codes for scripts. Results include registration status, creation date, expiry date, nameservers, and reasons for invalid names. The CLI is distributed with npm and can be run with npx or installed globally. The Node.js library exposes a promise-based lookup function with TypeScript types, timeouts, retries, cancellation, and custom fetch support. It has no runtime dependencies and uses Node’s built-in fetch. Tests run weekly against PKNIC to detect changes. The project is MIT licensed and not affiliated with PKNIC.",
+      "translations": {
+        "en": "A terminal and Node.js tool that checks whether .pk domains are registered, available, or not registrable using PKNIC’s official lookup.",
+        "ar": "أداة طرفية وNode.js للتحقق مما إذا كانت نطاقات .pk مسجلة أو متاحة أو غير قابلة للتسجيل باستخدام بحث PKNIC الرسمي."
+      },
+      "description_translations": {
+        "en": "whoispk checks whether .pk domains are registered, available, or not registrable by querying PKNIC’s public lookup page from the terminal or Node.js. It supports single names, multiple names, stdin input, all public .pk second-level extensions via --all, JSON output, and reliable exit codes for scripts. Results include registration status, creation date, expiry date, nameservers, and reasons for invalid names. The CLI is distributed with npm and can be run with npx or installed globally. The Node.js library exposes a promise-based lookup function with TypeScript types, timeouts, retries, cancellation, and custom fetch support. It has no runtime dependencies and uses Node’s built-in fetch. Tests run weekly against PKNIC to detect changes. The project is MIT licensed and not affiliated with PKNIC.",
+        "ar": "يتيح whoispk للمستخدمين فحص تسجيل نطاقات .pk من سطر الأوامر أو عبر Node.js، معتمداً على صفحة البحث العامة من PKNIC. يعرض الحالة بوضوح: مسجل أو متاح أو غير قابل للتسجيل، ويبين تواريخ الإنشاء والانتهاء وخوادم الأسماء عند توفرها. يدعم فحص نطاق واحد أو عدة نطاقات، وجميع امتدادات .pk العامة عبر الخيار --all، وقراءة قائمة من stdin، وإخراج JSON، ورموز خروج مناسبة للسكربتات. كحزمة npm، يمكن تشغيله عبر npx أو تثبيته عالمياً، ولا يتطلب تبعيات وقت تشغيل خارجية ويستخدم fetch المدمج في Node.js. كما يوفر واجهة Node.js قائمة على الوعود مع أنواع TypeScript ومهلات وإعادة محاولات وإلغاء. تعمل الاختبارات أسبوعياًAgainst PKNIC للكشف عن أي تغييرات. المشروع مرخص بموجب MIT وغير تابع لـ PKNIC."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/3588103?v=4",
+      "repository_url": "https://github.com/abbassiddiqi/whoispk",
+      "github_repo_id": "101451001",
+      "source_updated_at": "2026-11-13T22:22:23Z",
+      "homepage_url": "https://www.npmjs.com/package/whoispk",
+      "owner": "abbassiddiqi",
+      "default_branch": "master",
+      "source_commit_sha": "0e1ecf2acf7c134da34406e40361b71eede6f294",
+      "license_text": "Copyright 2017 Abbas Siddiqi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The repository provides a command-line executable and a Node.js library for checking .pk domain availability, with npm installation instructions, package metadata, and CI evidence, making it an executable developer tool.",
+      "category": "other",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "domain-availability",
+        "domain-checker",
+        "nodejs",
+        "npm-package",
+        "pakistan",
+        "pk-domains",
+        "pknic",
+        "whois"
+      ],
+      "latest_version": "v2.1.0",
+      "release_url": "https://github.com/abbassiddiqi/whoispk/releases/tag/v2.1.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "theheartbreakid-whozit",
