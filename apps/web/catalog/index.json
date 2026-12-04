@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T00:57:20.352485+00:00",
+  "generated_at": "2026-12-04T01:09:29.466377+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -71929,6 +71929,58 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "piecioshka-github-repo-stats",
+      "slug": "piecioshka-github-repo-stats",
+      "artifacts": [],
+      "name": "github-repo-stats",
+      "summary": "CLI to inspect GitHub repository statistics: popularity, activity, issues and PRs, releases, timeline and traffic. TypeScript, zero dependencies, JSON output, token, disk cache.",
+      "description": "github-repo-stats is a command-line tool that inspects GitHub repository statistics in the terminal. It reports an overview (language, license, size, topics, archived/fork flags), popularity (stars, forks, watchers), activity (last push, commits in the last 52 weeks, contributors), open issues with pull requests excluded, open pull requests, releases (count, latest tag, asset downloads), a computed timeline from repository creation through first commit, first release, latest release and last push with human-readable gaps, and traffic (views, clones, top referrers, top paths, which requires push access). Run it with `npx github-repo-stats <owner>/<repo>` or install it globally with npm. `--json` prints the same data as JSON for use with jq, cron jobs or dashboards; `--no-color` disables ANSI colors. Authentication is optional: without a GITHUB_TOKEN the anonymous rate limit applies, while a token raises the limit and unlocks traffic. GITHUB_API_URL points the tool at a GitHub Enterprise instance. Responses are cached for 12 hours (CACHE_TTL_HOURS); --no-cache skips the cache. It is a TypeScript CLI with zero runtime dependencies, MIT licensed.",
+      "translations": {
+        "en": "CLI to inspect GitHub repository statistics: popularity, activity, issues and PRs, releases, timeline and traffic. TypeScript, zero dependencies, JSON output, token, disk cache.",
+        "ar": "CLI to inspect GitHub repository statistics: popularity, activity, issues and PRs, releases, timeline and traffic. TypeScript, zero dependencies, JSON output, token, disk cache."
+      },
+      "description_translations": {
+        "en": "github-repo-stats is a command-line tool that inspects GitHub repository statistics in the terminal. It reports an overview (language, license, size, topics, archived/fork flags), popularity (stars, forks, watchers), activity (last push, commits in the last 52 weeks, contributors), open issues with pull requests excluded, open pull requests, releases (count, latest tag, asset downloads), a computed timeline from repository creation through first commit, first release, latest release and last push with human-readable gaps, and traffic (views, clones, top referrers, top paths, which requires push access). Run it with `npx github-repo-stats <owner>/<repo>` or install it globally with npm. `--json` prints the same data as JSON for use with jq, cron jobs or dashboards; `--no-color` disables ANSI colors. Authentication is optional: without a GITHUB_TOKEN the anonymous rate limit applies, while a token raises the limit and unlocks traffic. GITHUB_API_URL points the tool at a GitHub Enterprise instance. Responses are cached for 12 hours (CACHE_TTL_HOURS); --no-cache skips the cache. It is a TypeScript CLI with zero runtime dependencies, MIT licensed.",
+        "ar": "github-repo-stats أداة سطر أوامر لفحص إحصاءات مستودعات GitHub: الشعبية والنشاط والمشكلات والإصدارات والجدول الزمني وحركة المرور، مبنية بـ TypeScript وبلا تبعيات، مع إخراج JSON وذاكرة تخزين مؤقت."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/244935?v=4",
+      "repository_url": "https://github.com/piecioshka/github-repo-stats",
+      "github_repo_id": "1329815145",
+      "source_updated_at": "2026-11-10T21:31:26Z",
+      "homepage_url": "https://www.npmjs.com/package/github-repo-stats",
+      "owner": "piecioshka",
+      "default_branch": "main",
+      "source_commit_sha": "230dcd7ad7dd1dffa30b190a6bb991344ac1fc8e",
+      "license_text": "The MIT License @ 2026\n\nCopyright (c) 2026 Piotr Kowalski <piecioshka@gmail.com> (https://piecioshka.pl/)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "The README describes an end-user CLI run with 'npx github-repo-stats <owner>/<repo>' or installed globally via npm, not a library API, so it is a developer_tool. It is a TypeScript/Node.js project with a documented build command ('npm run build # TypeScript'), distribution through npx or a global npm install, and a CI badge, so build_recommended is true. Platform, zero runtime dependencies and cac",
+      "category": "developer",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "developer-tools",
+        "github",
+        "github-api",
+        "github-stats",
+        "nodejs",
+        "npx",
+        "repository-stats",
+        "statistics",
+        "typescript"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "sanders41-github-status",
