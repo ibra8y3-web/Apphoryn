@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:38:55.593342+00:00",
+  "generated_at": "2026-12-05T03:44:49.342509+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -197185,6 +197185,66 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-spelaion-dev-spelaiondb-v0.18.0",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-spelaion-dev-spelaiondb-v0.18.0/THIRD-PARTY-NOTICE-spelaion-dev-spelaiondb.txt"
+    },
+    {
+      "id": "haeryz-spicetify-notch-player",
+      "slug": "haeryz-spicetify-notch-player",
+      "artifacts": [],
+      "name": "spicetify-notch-player",
+      "summary": "Dynamic Island for Spotify on your MacBook notch: a now-playing mini player with live synced lyrics, a real audio visualizer and playback controls. Native macOS (SwiftUI) app + Spicetify extension.",
+      "description": "Dynamic Island for Spotify on your MacBook notch: a now-playing mini player with live synced lyrics, a real audio visualizer and playback controls. Native macOS (SwiftUI) app + Spicetify extension.",
+      "translations": {
+        "en": {
+          "summary": "Dynamic Island for Spotify on your MacBook notch: a now-playing mini player with live synced lyrics, a real audio visualizer and playback controls. Native macOS (SwiftUI) app + Spicetify extension.",
+          "description": "Dynamic Island for Spotify on your MacBook notch: a now-playing mini player with live synced lyrics, a real audio visualizer and playback controls. Native macOS (SwiftUI) app + Spicetify extension."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/177471129?v=4",
+      "repository_url": "https://github.com/Haeryz/spicetify-notch-player",
+      "github_repo_id": "1465117568",
+      "source_updated_at": "2026-11-20T08:40:06Z",
+      "homepage_url": null,
+      "owner": "Haeryz",
+      "default_branch": "main",
+      "source_commit_sha": "accfe0c2fce12dcff3576aa56e7189436624c0e9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Haeryz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "multimedia",
+      "topics": [
+        "audio-visualizer",
+        "dynamic-island",
+        "lyrics",
+        "macbook",
+        "macbook-notch",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "mini-player",
+        "music-player",
+        "notch",
+        "now-playing",
+        "spicetify",
+        "spicetify-extension",
+        "spicetify-extensions",
+        "spotify",
+        "spotify-lyrics",
+        "swift",
+        "swiftui",
+        "synced-lyrics"
+      ],
+      "latest_version": "v2.1.0",
+      "release_url": "https://github.com/Haeryz/spicetify-notch-player/releases/tag/v2.1.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "gfxgamerlab-spider-gfx-tool",
