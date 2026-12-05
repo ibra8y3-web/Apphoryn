@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:08:19.756726+00:00",
+  "generated_at": "2026-12-05T04:08:47.593539+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -158095,6 +158095,112 @@
         }
       ],
       "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "id": "joknarf-pgtreeawk",
+      "slug": "joknarf-pgtreeawk",
+      "name": "pgtreeawk",
+      "summary": "Interactive Unix process tree hierachy search/filter (bash/awk)",
+      "description": "Interactive Unix process tree hierachy search/filter (bash/awk)",
+      "translations": {
+        "en": {
+          "summary": "Interactive Unix process tree hierachy search/filter (bash/awk)",
+          "description": "Interactive Unix process tree hierachy search/filter (bash/awk)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/10117818?v=4",
+      "repository_url": "https://github.com/joknarf/pgtreeawk",
+      "github_repo_id": "291813619",
+      "source_updated_at": "2026-11-14T14:02:46Z",
+      "homepage_url": "https://joknarf.github.io/joknarf-tools/",
+      "owner": "joknarf",
+      "default_branch": "main",
+      "source_commit_sha": "69608494d86ee40b987d679c8b5a25783bb433b3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 joknarf\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "command-line-tool",
+        "linux",
+        "pgrep",
+        "pkill",
+        "process-tree",
+        "process-watcher",
+        "processes",
+        "ps",
+        "unix-command"
+      ],
+      "latest_version": "2.2.6",
+      "release_url": "https://github.com/joknarf/pgtreeawk/releases/tag/2.2.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-joknarf-pgtreeawk-2.2.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-joknarf-pgtreeawk-2.2.6/THIRD-PARTY-NOTICE-joknarf-pgtreeawk.txt",
+      "artifacts": [
+        {
+          "id": "ed36f0c16a4faeda204ba0471c3cf8ddd0c92a272994379e1658bc04cdc24689",
+          "filename": "pgtree-2.2.6-1.noarch.rpm",
+          "original_filename": "pgtree-2.2.6-1.noarch.rpm",
+          "platform": "linux",
+          "package_type": "RPM package",
+          "architecture": null,
+          "version": "2.2.6",
+          "size_bytes": 19899,
+          "sha256": "ed36f0c16a4faeda204ba0471c3cf8ddd0c92a272994379e1658bc04cdc24689",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-joknarf-pgtreeawk-2.2.6/pgtree-2.2.6-1.noarch.rpm",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-joknarf-pgtreeawk-2.2.6"
+        },
+        {
+          "id": "de0e741f3a70ce1bceb854e49e8822406f6baf263a6ed6f93ab9ac0bb43c824c",
+          "filename": "pgtree-2.2.6.pkg",
+          "original_filename": "pgtree-2.2.6.pkg",
+          "platform": "macos",
+          "package_type": "macOS installer",
+          "architecture": null,
+          "version": "2.2.6",
+          "size_bytes": 15262,
+          "sha256": "de0e741f3a70ce1bceb854e49e8822406f6baf263a6ed6f93ab9ac0bb43c824c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-joknarf-pgtreeawk-2.2.6/pgtree-2.2.6.pkg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-joknarf-pgtreeawk-2.2.6"
+        },
+        {
+          "id": "7787947cf86fb39e82e6bef6168b73b443a62175fc0a5ea84cb7f854ae36ff34",
+          "filename": "pgtree.deb",
+          "original_filename": "pgtree.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": null,
+          "version": "2.2.6",
+          "size_bytes": 14218,
+          "sha256": "7787947cf86fb39e82e6bef6168b73b443a62175fc0a5ea84cb7f854ae36ff34",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-joknarf-pgtreeawk-2.2.6/pgtree.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-joknarf-pgtreeawk-2.2.6"
+        }
+      ],
+      "platforms": [
+        "linux",
         "macos"
       ]
     },
