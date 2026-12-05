@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:11:04.154203+00:00",
+  "generated_at": "2026-12-05T04:15:41.422604+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -219818,6 +219818,97 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "yuluo-yx-typo",
+      "slug": "yuluo-yx-typo",
+      "name": "typo",
+      "summary": "Typo -- Auto-correct mistyped shell commands🛠️",
+      "description": "Typo -- Auto-correct mistyped shell commands🛠️",
+      "translations": {
+        "en": {
+          "summary": "Typo -- Auto-correct mistyped shell commands🛠️",
+          "description": "Typo -- Auto-correct mistyped shell commands🛠️"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/yuluo-yx/typo/main/docs/logo.svg",
+      "repository_url": "https://github.com/yuluo-yx/typo",
+      "github_repo_id": "1183126021",
+      "source_updated_at": "2026-12-02T14:19:22Z",
+      "homepage_url": "https://github.com/yuluo-yx/typo/blob/main/README.md",
+      "owner": "yuluo-yx",
+      "default_branch": "main",
+      "source_commit_sha": "a722a8a6f2f729be42c17bdfde493004c78e5106",
+      "license_text": "MIT License\n\nCopyright (c) 2026 shown\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "bash",
+        "command-line-tool",
+        "fish",
+        "go",
+        "linux",
+        "macos",
+        "powershell",
+        "shell",
+        "terminal",
+        "thefuck",
+        "typo",
+        "zsh"
+      ],
+      "latest_version": "v1.10.1",
+      "release_url": "https://github.com/yuluo-yx/typo/releases/tag/v1.10.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yuluo-yx-typo-v1.10.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yuluo-yx-typo-v1.10.1/THIRD-PARTY-NOTICE-yuluo-yx-typo.txt",
+      "artifacts": [
+        {
+          "id": "55c17b621b3eea86c566868587ecfe4c3965c253d4ffa4df79e49dff10a20c88",
+          "filename": "typo-windows-amd64.exe",
+          "original_filename": "typo-windows-amd64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.10.1",
+          "size_bytes": 4358144,
+          "sha256": "55c17b621b3eea86c566868587ecfe4c3965c253d4ffa4df79e49dff10a20c88",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yuluo-yx-typo-v1.10.1/typo-windows-amd64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yuluo-yx-typo-v1.10.1"
+        },
+        {
+          "id": "6df6039ab404a2b32f4a55116dd2fedd08ac0c0d6746a66a00ab586b335d72ec",
+          "filename": "typo-windows-arm64.exe",
+          "original_filename": "typo-windows-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v1.10.1",
+          "size_bytes": 4061184,
+          "sha256": "6df6039ab404a2b32f4a55116dd2fedd08ac0c0d6746a66a00ab586b335d72ec",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yuluo-yx-typo-v1.10.1/typo-windows-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yuluo-yx-typo-v1.10.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
