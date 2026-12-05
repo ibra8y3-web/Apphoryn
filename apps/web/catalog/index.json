@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:55:14.459623+00:00",
+  "generated_at": "2026-12-05T12:11:43.893438+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -223870,6 +223870,76 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "maplexrain-unyra",
+      "slug": "maplexrain-unyra",
+      "name": "unyra",
+      "summary": "归一 Unyra · 探索式学习：本地优先的 AI 学习辅助桌面应用（Electron + React）",
+      "description": "归一 Unyra · 探索式学习：本地优先的 AI 学习辅助桌面应用（Electron + React）",
+      "translations": {
+        "en": {
+          "summary": "归一 Unyra · 探索式学习：本地优先的 AI 学习辅助桌面应用（Electron + React）",
+          "description": "归一 Unyra · 探索式学习：本地优先的 AI 学习辅助桌面应用（Electron + React）"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/maplexrain/unyra/main/build/icon.png",
+      "repository_url": "https://github.com/maplexrain/unyra",
+      "github_repo_id": "1395875012",
+      "source_updated_at": "2026-12-02T10:45:53Z",
+      "homepage_url": null,
+      "owner": "maplexrain",
+      "default_branch": "main",
+      "source_commit_sha": "9d5caff9d3af16a88e627b18cb244ed992b88863",
+      "license_text": "MIT License\n\nCopyright (c) 2026 maplexrain\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "ai",
+        "desktop",
+        "education",
+        "electron",
+        "learning",
+        "react",
+        "typescript",
+        "windows"
+      ],
+      "latest_version": "v0.8.1",
+      "release_url": "https://github.com/maplexrain/unyra/releases/tag/v0.8.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maplexrain-unyra-v0.8.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maplexrain-unyra-v0.8.1/THIRD-PARTY-NOTICE-maplexrain-unyra.txt",
+      "artifacts": [
+        {
+          "id": "86bc567bfadfe959a57631c06883caf331d426b473993eb302893ef7fc31060d",
+          "filename": "Unyra-0.8.1-Setup.exe",
+          "original_filename": "Unyra-0.8.1-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.8.1",
+          "size_bytes": 99474973,
+          "sha256": "86bc567bfadfe959a57631c06883caf331d426b473993eb302893ef7fc31060d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-maplexrain-unyra-v0.8.1/Unyra-0.8.1-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-maplexrain-unyra-v0.8.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
