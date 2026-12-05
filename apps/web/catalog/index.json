@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:00:14.354282+00:00",
+  "generated_at": "2026-12-05T06:02:47.880471+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -229533,6 +229533,83 @@
       "release_url": "https://github.com/Bassetts/warp-cors/releases/tag/0.4.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "s4sxam-warrior",
+      "slug": "s4sxam-warrior",
+      "name": "warrior",
+      "summary": "An aggressive, military-themed habit tracker and dopamine detox Android app built with Jetpack Compose. Track daily battles, analyze relapse triggers, and build unbreakable discipline. ⚔️",
+      "description": "An aggressive, military-themed habit tracker and dopamine detox Android app built with Jetpack Compose. Track daily battles, analyze relapse triggers, and build unbreakable discipline. ⚔️",
+      "translations": {
+        "en": {
+          "summary": "An aggressive, military-themed habit tracker and dopamine detox Android app built with Jetpack Compose. Track daily battles, analyze relapse triggers, and build unbreakable discipline. ⚔️",
+          "description": "An aggressive, military-themed habit tracker and dopamine detox Android app built with Jetpack Compose. Track daily battles, analyze relapse triggers, and build unbreakable discipline. ⚔️"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/s4sxam/warrior/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/s4sxam/warrior",
+      "github_repo_id": "1207744802",
+      "source_updated_at": "2026-11-01T09:17:43Z",
+      "homepage_url": "https://warrior-jet.vercel.app",
+      "owner": "s4sxam",
+      "default_branch": "main",
+      "source_commit_sha": "06edbfd47099081ad612f0ce1c1edbc19e4f0a1b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Tanay ⌬\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "android",
+        "discipline",
+        "habit-tracker-app",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "mvvm",
+        "no-ads",
+        "nofap",
+        "offline-app",
+        "open-source",
+        "privacy-first",
+        "productivity-app",
+        "self-improvement",
+        "streak-tracker"
+      ],
+      "latest_version": "v4.0.4",
+      "release_url": "https://github.com/s4sxam/warrior/releases/tag/v4.0.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-s4sxam-warrior-v4.0.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-s4sxam-warrior-v4.0.4/THIRD-PARTY-NOTICE-s4sxam-warrior.txt",
+      "artifacts": [
+        {
+          "id": "e38c1d447dfa001e07227c40354c6f5ed0b2196636bb3869a9df0bb738037c5d",
+          "filename": "app-release.apk",
+          "original_filename": "app-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v4.0.4",
+          "size_bytes": 6027925,
+          "sha256": "e38c1d447dfa001e07227c40354c6f5ed0b2196636bb3869a9df0bb738037c5d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "72415a41352d7345ee1c242ff74a6ded5f3ca3199d4a9e9972a897b27fcb3136",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-s4sxam-warrior-v4.0.4/app-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-s4sxam-warrior-v4.0.4"
+        }
+      ],
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "ben-ranford-watt",
