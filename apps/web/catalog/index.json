@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:25:38.631147+00:00",
+  "generated_at": "2026-12-05T03:26:30.133403+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -163252,6 +163252,88 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "jasonilization-playdock",
+      "slug": "jasonilization-playdock",
+      "name": "Playdock",
+      "summary": "A free alternative to CrossOver. A Mac dashboard for the Windows games you already run with Wine, built on Sikarugir.",
+      "description": "A free alternative to CrossOver. A Mac dashboard for the Windows games you already run with Wine, built on Sikarugir.",
+      "translations": {
+        "en": {
+          "summary": "A free alternative to CrossOver. A Mac dashboard for the Windows games you already run with Wine, built on Sikarugir.",
+          "description": "A free alternative to CrossOver. A Mac dashboard for the Windows games you already run with Wine, built on Sikarugir."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Jasonilization/Playdock/main/Sources/ExeDock/Resources/AppIcon.iconset/icon_16x16.png",
+      "repository_url": "https://github.com/Jasonilization/Playdock",
+      "github_repo_id": "1313295594",
+      "source_updated_at": "2026-11-15T07:18:28Z",
+      "homepage_url": null,
+      "owner": "Jasonilization",
+      "default_branch": "main",
+      "source_commit_sha": "f58b8ef7fb70ffbb2756792266a829c6b090a83b",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Jason\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "games",
+      "topics": [
+        "apple-silicon",
+        "crossover",
+        "d3dmetal",
+        "dxvk",
+        "game-launcher",
+        "game-porting-toolkit",
+        "gaming",
+        "gaming-tools",
+        "macos",
+        "macos-app",
+        "macos-gaming",
+        "sikarugir",
+        "steam",
+        "steam-games",
+        "swift",
+        "swiftui",
+        "windows-games",
+        "wine",
+        "wine-wrapper",
+        "winetricks"
+      ],
+      "latest_version": "v1.4.0",
+      "release_url": "https://github.com/Jasonilization/Playdock/releases/tag/v1.4.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jasonilization-playdock-v1.4.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jasonilization-playdock-v1.4.0/THIRD-PARTY-NOTICE-jasonilization-playdock.txt",
+      "artifacts": [
+        {
+          "id": "8e1623ceb44269be1597b494872bc41ad95ac748882da892dc9abecc14f1fd53",
+          "filename": "Playdock-1.4.0.dmg",
+          "original_filename": "Playdock-1.4.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.4.0",
+          "size_bytes": 2751461,
+          "sha256": "8e1623ceb44269be1597b494872bc41ad95ac748882da892dc9abecc14f1fd53",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-jasonilization-playdock-v1.4.0/Playdock-1.4.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-jasonilization-playdock-v1.4.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
