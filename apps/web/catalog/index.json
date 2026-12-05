@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:23:38.140233+00:00",
+  "generated_at": "2026-12-05T00:34:41.212591+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -22651,6 +22651,58 @@
         "linux",
         "windows"
       ]
+    },
+    {
+      "id": "gabizoc-better-deezer",
+      "slug": "gabizoc-better-deezer",
+      "artifacts": [],
+      "name": "Better-Deezer",
+      "summary": "A cleaner, more modern Deezer: themes, Marketplace, synchronized lyrics, floating player. For the Windows app and the browser. An unofficial project, the Deezer equivalent of Spicetify.",
+      "description": "A cleaner, more modern Deezer: themes, Marketplace, synchronized lyrics, floating player. For the Windows app and the browser. An unofficial project, the Deezer equivalent of Spicetify.",
+      "translations": {
+        "en": {
+          "summary": "A cleaner, more modern Deezer: themes, Marketplace, synchronized lyrics, floating player. For the Windows app and the browser. An unofficial project, the Deezer equivalent of Spicetify.",
+          "description": "A cleaner, more modern Deezer: themes, Marketplace, synchronized lyrics, floating player. For the Windows app and the browser. An unofficial project, the Deezer equivalent of Spicetify."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "english_only",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/Gabizoc/Better-Deezer/main/store/icon.svg",
+      "repository_url": "https://github.com/Gabizoc/Better-Deezer",
+      "github_repo_id": "1448814396",
+      "source_updated_at": "2026-11-25T18:01:57Z",
+      "homepage_url": null,
+      "owner": "Gabizoc",
+      "default_branch": "main",
+      "source_commit_sha": "fad717175253a6edc1f6fbb4b0d02380664e2809",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gabizoc and Better Deezer contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "network",
+      "topics": [
+        "chrome-extension",
+        "deezer",
+        "deezer-desktop",
+        "electron",
+        "lyrics",
+        "powershell",
+        "skin",
+        "spicetify",
+        "theme",
+        "themes",
+        "userscript",
+        "windows"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/Gabizoc/Better-Deezer/releases/tag/v1.2.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "read-the-manual-bettercountdown",
