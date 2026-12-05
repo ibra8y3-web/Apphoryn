@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:09:36.024860+00:00",
+  "generated_at": "2026-12-05T05:11:19.048619+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -45692,6 +45692,56 @@
       ],
       "latest_version": null,
       "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "philoserf-cx",
+      "slug": "philoserf-cx",
+      "artifacts": [],
+      "name": "cx",
+      "summary": "macOS CLI for managing Apple Contacts via JXA, with full access to all properties including notes (no entitlements or signing required)",
+      "description": "macOS CLI for managing Apple Contacts via JXA, with full access to all properties including notes (no entitlements or signing required)",
+      "translations": {
+        "en": {
+          "summary": "macOS CLI for managing Apple Contacts via JXA, with full access to all properties including notes (no entitlements or signing required)",
+          "description": "macOS CLI for managing Apple Contacts via JXA, with full access to all properties including notes (no entitlements or signing required)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/1007647?v=4",
+      "repository_url": "https://github.com/philoserf/cx",
+      "github_repo_id": "1193204658",
+      "source_updated_at": "2026-11-08T02:27:01Z",
+      "homepage_url": null,
+      "owner": "philoserf",
+      "default_branch": "main",
+      "source_commit_sha": "4307170a1730d6e51d28d16c4b801b82f519f8e4",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Mark Ayers\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "apple-contacts",
+        "automation",
+        "cli",
+        "command-line-tool",
+        "contacts",
+        "javascript",
+        "javascript-for-automation",
+        "jxa",
+        "macos",
+        "osascript"
+      ],
+      "latest_version": "v2.1.1",
+      "release_url": "https://github.com/philoserf/cx/releases/tag/v2.1.1",
       "platforms": [],
       "project_status": "source_available"
     },
