@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:46:55.998219+00:00",
+  "generated_at": "2026-12-05T03:47:45.131251+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -78129,6 +78129,52 @@
         "linux",
         "windows"
       ]
+    },
+    {
+      "id": "habedi-gogg",
+      "slug": "habedi-gogg",
+      "artifacts": [],
+      "name": "gogg",
+      "summary": "A multiplatform game file downloader for GOG",
+      "description": "A multiplatform game file downloader for GOG",
+      "translations": {
+        "en": {
+          "summary": "A multiplatform game file downloader for GOG",
+          "description": "A multiplatform game file downloader for GOG"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/habedi/gogg/main/logo.jpeg",
+      "repository_url": "https://github.com/habedi/gogg",
+      "github_repo_id": "915385356",
+      "source_updated_at": "2026-11-09T17:03:23Z",
+      "homepage_url": null,
+      "owner": "habedi",
+      "default_branch": "main",
+      "source_commit_sha": "27ac59c8077dc22020a030decbb273fce881ffef",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Hassan Abedi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "command-line-tool",
+        "downloader",
+        "go",
+        "gog",
+        "golang",
+        "video-games"
+      ],
+      "latest_version": "v0.5.2",
+      "release_url": "https://github.com/habedi/gogg/releases/tag/v0.5.2",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "larsartmann-golangci-lint-auto-configure",
