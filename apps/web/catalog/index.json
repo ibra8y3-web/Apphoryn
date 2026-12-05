@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:07:21.443058+00:00",
+  "generated_at": "2026-12-05T04:08:19.756726+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -128823,6 +128823,98 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "drustheaxe-msixcli",
+      "slug": "drustheaxe-msixcli",
+      "name": "MSIXcli",
+      "summary": "MSIX command line tools and Shell Extension adding custom property sheet page",
+      "description": "MSIX command line tools and Shell Extension adding custom property sheet page",
+      "translations": {
+        "en": {
+          "summary": "MSIX command line tools and Shell Extension adding custom property sheet page",
+          "description": "MSIX command line tools and Shell Extension adding custom property sheet page"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/DrusTheAxe/MSIXcli/main/images/graphic-design/step1/MSIXcli-icon-family.png",
+      "repository_url": "https://github.com/DrusTheAxe/MSIXcli",
+      "github_repo_id": "1289456825",
+      "source_updated_at": "2026-11-24T00:53:29Z",
+      "homepage_url": null,
+      "owner": "DrusTheAxe",
+      "default_branch": "main",
+      "source_commit_sha": "1f7c8a3f70fcb5e9244e293f932fe60cb0ad97b9",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Howard Kapustein\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "admin",
+        "administration",
+        "command-line",
+        "command-line-tool",
+        "msix",
+        "msix-deployment",
+        "msix-packaging",
+        "msix-removal",
+        "msixbundle",
+        "package-development",
+        "package-management",
+        "package-manager",
+        "propertysheets"
+      ],
+      "latest_version": "0.9.7",
+      "release_url": "https://github.com/DrusTheAxe/MSIXcli/releases/tag/0.9.7",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-drustheaxe-msixcli-0.9.7",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-drustheaxe-msixcli-0.9.7/THIRD-PARTY-NOTICE-drustheaxe-msixcli.txt",
+      "artifacts": [
+        {
+          "id": "248c1e47a574c9e7795ea93e57796ba76019ac9fae87c956274ceba74724f708",
+          "filename": "MSIXcli-0.9.7-arm64.msix",
+          "original_filename": "MSIXcli-0.9.7-arm64.msix",
+          "platform": "windows",
+          "package_type": "Windows package",
+          "architecture": "arm64",
+          "version": "0.9.7",
+          "size_bytes": 541304,
+          "sha256": "248c1e47a574c9e7795ea93e57796ba76019ac9fae87c956274ceba74724f708",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-drustheaxe-msixcli-0.9.7/MSIXcli-0.9.7-arm64.msix",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-drustheaxe-msixcli-0.9.7"
+        },
+        {
+          "id": "9c70fac708adc35a3e2f0d15eac1854c775ee03d9cdf9383c7290acd354195bf",
+          "filename": "MSIXcli-0.9.7-x64.msix",
+          "original_filename": "MSIXcli-0.9.7-x64.msix",
+          "platform": "windows",
+          "package_type": "Windows package",
+          "architecture": "x86_64",
+          "version": "0.9.7",
+          "size_bytes": 561108,
+          "sha256": "9c70fac708adc35a3e2f0d15eac1854c775ee03d9cdf9383c7290acd354195bf",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-drustheaxe-msixcli-0.9.7/MSIXcli-0.9.7-x64.msix",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-drustheaxe-msixcli-0.9.7"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "amix29-multi-converter",
