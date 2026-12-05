@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:37:15.352877+00:00",
+  "generated_at": "2026-12-05T02:44:22.301201+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -125780,17 +125780,19 @@
       "id": "pgrono-monochat",
       "slug": "pgrono-monochat",
       "name": "monochat",
-      "summary": "MonoChat is an independent Electron app for Linux that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window with separate account sessions.",
-      "description": "MonoChat is a standalone Electron/TypeScript app for Linux x86_64 that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window. It supports multiple accounts per service, separate sign-in sessions, sidebar switching without reloading, per-account audio and notification controls, reordering, and pausing a service while keeping settings. Users can add, rename, enable, disable and remove accounts with confirmation; attachments use the system file picker, downloads go to a chosen location, and downloaded files are never run automatically. The interface supports automatic, English, Polish, German, French, Spanish and Italian. MonoChat remembers window size and position, prevents duplicate instances, and can optionally close to the tray. Service pages run in a Chromium sandbox without Node.js, app API or preload access; login uses the selected account session. Version 0.1.0 is provided as AppImage and deb packages; AppImage may need FUSE 2. MonoChat uses official provider sites, requires no MonoChat account, collects no telemetry, and does not send SMS itself. Google Messages depends on the user's phone/account; Instagram Direct opens after login re",
+      "summary": "Open-source other project maintained by pgrono.",
+      "description": "Open-source other project maintained by pgrono.",
       "translations": {
-        "en": "MonoChat is an independent Electron app for Linux that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window with separate account sessions.",
-        "ar": "MonoChat تطبيق Electron مستقل لنظام Linux يجمع WhatsApp وMessenger وGoogle Messages وInstagram Direct وSlack وGmail في نافذة واحدة مع جلسات مستقلة لكل حساب."
+        "en": {
+          "summary": "Open-source other project maintained by pgrono.",
+          "description": "Open-source other project maintained by pgrono."
+        }
       },
       "description_translations": {
         "en": "MonoChat is a standalone Electron/TypeScript app for Linux x86_64 that brings WhatsApp, Messenger, Google Messages, Instagram Direct, Slack and Gmail into one window. It supports multiple accounts per service, separate sign-in sessions, sidebar switching without reloading, per-account audio and notification controls, reordering, and pausing a service while keeping settings. Users can add, rename, enable, disable and remove accounts with confirmation; attachments use the system file picker, downloads go to a chosen location, and downloaded files are never run automatically. The interface supports automatic, English, Polish, German, French, Spanish and Italian. MonoChat remembers window size and position, prevents duplicate instances, and can optionally close to the tray. Service pages run in a Chromium sandbox without Node.js, app API or preload access; login uses the selected account session. Version 0.1.0 is provided as AppImage and deb packages; AppImage may need FUSE 2. MonoChat uses official provider sites, requires no MonoChat account, collects no telemetry, and does not send SMS itself. Google Messages depends on the user's phone/account; Instagram Direct opens after login re",
         "ar": "MonoChat تطبيق مستقل مكتوب بـTypeScript وElectron لنظام Linux x86_64، يتيح استخدام WhatsApp وMessenger وGoogle Messages وInstagram Direct وSlack وGmail في نافذة واحدة. يدعم حسابات متعددة لكل خدمة وجلسات تسجيل دخول منفصلة، والتبديل من الشريط الجانبي دون إعادة تحميل، وتحكمًا مستقلًا بالصوت والإشعارات لكل حساب، وإعادة الترتيب، وإيقاف خدمة مؤقتًا مع الاحتفاظ بالإعدادات. يمكن إضافة الحسابات وتسميتها وتفعيلها أو تعطيلها وإزالتها بعد التأكيد، ويستخدم منتقي ملفات النظام للمرفقات، ويُحدد مكان تنزيل الملفات، ولا تُشغَّل الملفات المنزلة تلقائيًا. تتوفر واجهة تلقائية وبالإنجليزية والبولندية والألمانية والفرنسية والإسبانية والإيطالية. يتذكر التطبيق حجم النافذة وموضعها، ويمنع تشغيل نسخة ثانية، ويمكن إغلاقه إلى علبة النظام إن دعم سطح المكتب ذلك. تعمل صفحات الخدمات في بيئة Chromium معزولة دون وصول إلى Node.js أو واجهة التطبيق أو preload، ويستخدم تسجيل الدخول جلسة الحساب المحدد. الإصدار 0.1.0 متاح بصيغتي AppImage وdeb، وقد يتطلب AppImage دعم FUSE 2. يستخدم MonoChat مواقع الخدمات الرسمية، ولا يتطلب حساب MonoChat، ولا يجمع بيانات قياس، ولا يرسل رسائل SMS بنفسه. يعتمد Google Messages على هاتف المستخدم وحسابه، ويُفتح Instagram Direct بعد إعادة التوجيه عند تسجيل الدخول."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://avatars.githubusercontent.com/u/12998489?v=4",
@@ -125804,10 +125806,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 Piotr Grono\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone Electron desktop application for Linux with documented AppImage and deb release packages, so it is an end-user app with a supported build/package path.",
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "other",
       "topics": [
