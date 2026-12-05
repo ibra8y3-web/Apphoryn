@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:47:45.875499+00:00",
+  "generated_at": "2026-12-05T04:49:30.901618+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -228939,6 +228939,96 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yohanesokta-webservices-gajah-v3.0/GajahwebSetup3.0-X64.exe",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yohanesokta-webservices-gajah-v3.0"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
+    },
+    {
+      "id": "vi-websocat",
+      "slug": "vi-websocat",
+      "name": "websocat",
+      "summary": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions",
+      "description": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions",
+      "translations": {
+        "en": {
+          "summary": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions",
+          "description": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/173219?v=4",
+      "repository_url": "https://github.com/vi/websocat",
+      "github_repo_id": "74579985",
+      "source_updated_at": "2026-12-04T08:18:43Z",
+      "homepage_url": null,
+      "owner": "vi",
+      "default_branch": "master",
+      "source_commit_sha": "c8d9185087cf6b607633147912bb2ccdc103b4b7",
+      "license_text": "MIT License\n\nCopyright (c) 2016 Vitaly Shukela\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "curl",
+        "netcat",
+        "proxy",
+        "rfc-6455",
+        "socat",
+        "websocket-client",
+        "websocket-server",
+        "websockets"
+      ],
+      "latest_version": "v1.14.2",
+      "release_url": "https://github.com/vi/websocat/releases/tag/v1.14.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vi-websocat-v1.14.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vi-websocat-v1.14.2/THIRD-PARTY-NOTICE-vi-websocat.txt",
+      "artifacts": [
+        {
+          "id": "ce350ce3b3206eb90f847d2e3a7af193c943806637373746df0dc925f3b8f793",
+          "filename": "websocat.i686-pc-windows-gnu.exe",
+          "original_filename": "websocat.i686-pc-windows-gnu.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86",
+          "version": "v1.14.2",
+          "size_bytes": 1915406,
+          "sha256": "ce350ce3b3206eb90f847d2e3a7af193c943806637373746df0dc925f3b8f793",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vi-websocat-v1.14.2/websocat.i686-pc-windows-gnu.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vi-websocat-v1.14.2"
+        },
+        {
+          "id": "90797ce63356c5d2acb2e295c62642d8d28e86dd12908eaa5c3d254370036acd",
+          "filename": "websocat.x86_64-pc-windows-gnu.exe",
+          "original_filename": "websocat.x86_64-pc-windows-gnu.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.14.2",
+          "size_bytes": 1950720,
+          "sha256": "90797ce63356c5d2acb2e295c62642d8d28e86dd12908eaa5c3d254370036acd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-vi-websocat-v1.14.2/websocat.x86_64-pc-windows-gnu.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-vi-websocat-v1.14.2"
         }
       ],
       "platforms": [
