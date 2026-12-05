@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:43:05.403213+00:00",
+  "generated_at": "2026-12-05T05:49:15.031183+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -69026,6 +69026,53 @@
       ],
       "latest_version": null,
       "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
+    },
+    {
+      "id": "davanstrien-flyswot",
+      "slug": "davanstrien-flyswot",
+      "artifacts": [],
+      "name": "flyswot",
+      "summary": "Command Line Interface for running 🤗 Transformers Image Classification locally",
+      "description": "Command Line Interface for running 🤗 Transformers Image Classification locally",
+      "translations": {
+        "en": {
+          "summary": "Command Line Interface for running 🤗 Transformers Image Classification locally",
+          "description": "Command Line Interface for running 🤗 Transformers Image Classification locally"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/8995957?v=4",
+      "repository_url": "https://github.com/davanstrien/flyswot",
+      "github_repo_id": "355990237",
+      "source_updated_at": "2026-11-09T10:50:31Z",
+      "homepage_url": "https://flyswot.readthedocs.io/en/latest/",
+      "owner": "davanstrien",
+      "default_branch": "main",
+      "source_commit_sha": "ded8565565a30cfbaf830ff58cb5ad68c20293c0",
+      "license_text": "MIT License\n===========\n\nCopyright (c) 2021 British Library Board\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\n**The software is provided \"as is\", without warranty of any kind, express or\nimplied, including but not limited to the warranties of merchantability,\nfitness for a particular purpose and noninfringement. In no event shall the\nauthors or copyright holders be liable for any claim, damages or other\nliability, whether in an action of contract, tort or otherwise, arising from,\nout of or in connection with the software or the use or other dealings in the\nsoftware.**\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "multimedia",
+      "topics": [
+        "cli",
+        "command-line-tool",
+        "computer-vision",
+        "glam",
+        "huggingface-transformers",
+        "image-classification",
+        "python"
+      ],
+      "latest_version": "v0.4.0",
+      "release_url": "https://github.com/davanstrien/flyswot/releases/tag/v0.4.0",
       "platforms": [],
       "project_status": "source_available"
     },
