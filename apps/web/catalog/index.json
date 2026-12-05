@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:27:25.242753+00:00",
+  "generated_at": "2026-12-05T02:28:25.969014+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -230970,6 +230970,118 @@
       "platforms": [
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "carlosbravoa-yatta",
+      "slug": "carlosbravoa-yatta",
+      "name": "yatta",
+      "summary": "Yatta is a fast, colorful desktop todo app built with Tauri and Svelte, storing every task as a plain markdown file with YAML frontmatter.",
+      "description": "Yatta (「やった」, “did it!”) is a desktop todo application whose database is a folder of markdown files. Each task is a .md file with optional YAML frontmatter, so tasks can be edited, grepped, versioned with git, or written by agents without the app running. The UI is built with Tauri 2 (Rust) and Svelte 5 + TypeScript. Features include quick-add parsing of dates, priorities and tags; list and kanban views; tag-based smart views; live external-edit sync; bulk import; tray quick-add popup and global hotkey; calendar; interactive checklists; deadline reminders; optional git auto-commit and cross-device sync; and an MCP server via `yatta --mcp`. Builds are documented for Linux (.deb/AppImage/Snap), macOS and Windows, with a portable Linux build that omits the tray dependency.",
+      "translations": {
+        "en": "Yatta is a fast, colorful desktop todo app built with Tauri and Svelte, storing every task as a plain markdown file with YAML frontmatter.",
+        "ar": "Yatta تطبيق مهام مكتبي سريع وملوّن مبني بـ Tauri وSvelte، يخزّن كل مهمة في ملف Markdown عادي مع ترويسة YAML."
+      },
+      "description_translations": {
+        "en": "Yatta (「やった」, “did it!”) is a desktop todo application whose database is a folder of markdown files. Each task is a .md file with optional YAML frontmatter, so tasks can be edited, grepped, versioned with git, or written by agents without the app running. The UI is built with Tauri 2 (Rust) and Svelte 5 + TypeScript. Features include quick-add parsing of dates, priorities and tags; list and kanban views; tag-based smart views; live external-edit sync; bulk import; tray quick-add popup and global hotkey; calendar; interactive checklists; deadline reminders; optional git auto-commit and cross-device sync; and an MCP server via `yatta --mcp`. Builds are documented for Linux (.deb/AppImage/Snap), macOS and Windows, with a portable Linux build that omits the tray dependency.",
+        "ar": "Yatta (「やった」， أي «أنجزتُها!») تطبيق مهام مكتبي قاعدته بياناته مجلد من ملفات Markdown. كل مهمة ملف .md بترويسة YAML اختيارية، ما يتيح تحرير المهام أو البحث فيها أو إدارتها بـ git أو كتابتها بواسطة وكلاء من دون تشغيل التطبيق. واجهته مبنية بـ Tauri 2 (Rust) وSvelte 5 + TypeScript. تشمل الميزات الإضافة السريعة مع تحليل التواريخ والأولويات والوسوم، وعرض القائمة وكانبان، وعروضًا ذكية حسب الوسم، ومزامنة حية للتعديلات الخارجية، واستيرادًا دفعيًا، ونافذة إضافة سريعة من شريط النظام واختصارًا عامًا، وتقويمًا، وقوائم تحقق تفاعلية، وتذكيرات بالمواعيد النهائية، والتزامًا تلقائيًا اختياريًا بـ git ومزامنة اختيارية بين الأجهزة، وخادم MCP عبر `yatta --mcp`. توثّق عمليات البناء لـ Linux (.deb/AppImage/Snap) وmacOS وWindows، مع بناء Linux محمول يستغني عن اعتماد شريط النظام."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/carlosbravoa/yatta/main/src-tauri/icons/icon.png",
+      "repository_url": "https://github.com/carlosbravoa/yatta",
+      "github_repo_id": "1352860231",
+      "source_updated_at": "2026-10-27T15:25:49Z",
+      "homepage_url": null,
+      "owner": "carlosbravoa",
+      "default_branch": "main",
+      "source_commit_sha": "f9dbc4aaa3ed0f63f80df2af6464db7292b98be3",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Carlos Bravo\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone desktop end-user application with documented build commands for Linux, macOS, and Windows, including .deb/AppImage and Snap packaging.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "linux",
+        "linux-app",
+        "mcp-apps",
+        "mcp-server",
+        "mcp-servers",
+        "mcp-tools",
+        "snap",
+        "snapcraft",
+        "todo",
+        "todo-app",
+        "todo-list",
+        "todoapp",
+        "todolist",
+        "todolist-application"
+      ],
+      "latest_version": "v0.9.4",
+      "release_url": "https://github.com/carlosbravoa/yatta/releases/tag/v0.9.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-carlosbravoa-yatta-v0.9.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-carlosbravoa-yatta-v0.9.4/THIRD-PARTY-NOTICE-carlosbravoa-yatta.txt",
+      "artifacts": [
+        {
+          "id": "182c3fb04b0f9aa08bb322746285a0b44aeb82d3467963496fb50e07c9ecb122",
+          "filename": "yatta_0.9.4_amd64.AppImage",
+          "original_filename": "yatta_0.9.4_amd64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.9.4",
+          "size_bytes": 81558008,
+          "sha256": "182c3fb04b0f9aa08bb322746285a0b44aeb82d3467963496fb50e07c9ecb122",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-carlosbravoa-yatta-v0.9.4/yatta_0.9.4_amd64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-carlosbravoa-yatta-v0.9.4"
+        },
+        {
+          "id": "d348f7f4283d011f2c5691ad8e8503d250af25345592648230ee378ab037461e",
+          "filename": "yatta_0.9.4_amd64.deb",
+          "original_filename": "yatta_0.9.4_amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.9.4",
+          "size_bytes": 2613694,
+          "sha256": "d348f7f4283d011f2c5691ad8e8503d250af25345592648230ee378ab037461e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-carlosbravoa-yatta-v0.9.4/yatta_0.9.4_amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-carlosbravoa-yatta-v0.9.4"
+        },
+        {
+          "id": "38688438f3db186218741f57b579e6e9d53cb6eac3d78cb445ccbbbbabb1cabb",
+          "filename": "yatta_0.9.4_x64-setup.exe",
+          "original_filename": "yatta_0.9.4_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.9.4",
+          "size_bytes": 1548323,
+          "sha256": "38688438f3db186218741f57b579e6e9d53cb6eac3d78cb445ccbbbbabb1cabb",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-carlosbravoa-yatta-v0.9.4/yatta_0.9.4_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-carlosbravoa-yatta-v0.9.4"
+        }
+      ],
+      "platforms": [
+        "linux",
         "windows"
       ]
     },
