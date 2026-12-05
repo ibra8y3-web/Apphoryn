@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:19:34.761945+00:00",
+  "generated_at": "2026-12-05T03:25:38.631147+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -82559,6 +82559,80 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "mikaelddavidd-hatchling",
+      "slug": "mikaelddavidd-hatchling",
+      "name": "hatchling",
+      "summary": "Your coding agents, in the notch. A macOS panel for Claude Code, Codex, Gemini, Cursor and 13 more CLIs: live status, approvals and questions in place, context and usage limits, and an iPhone companion.",
+      "description": "Your coding agents, in the notch. A macOS panel for Claude Code, Codex, Gemini, Cursor and 13 more CLIs: live status, approvals and questions in place, context and usage limits, and an iPhone companion.",
+      "translations": {
+        "en": {
+          "summary": "Your coding agents, in the notch. A macOS panel for Claude Code, Codex, Gemini, Cursor and 13 more CLIs: live status, approvals and questions in place, context and usage limits, and an iPhone companion.",
+          "description": "Your coding agents, in the notch. A macOS panel for Claude Code, Codex, Gemini, Cursor and 13 more CLIs: live status, approvals and questions in place, context and usage limits, and an iPhone companion."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/MikaelDDavidd/hatchling/main/logo.png",
+      "repository_url": "https://github.com/MikaelDDavidd/hatchling",
+      "github_repo_id": "1211699666",
+      "source_updated_at": "2026-11-13T03:29:12Z",
+      "homepage_url": "https://hatchling.mikaeldavid.dev",
+      "owner": "MikaelDDavidd",
+      "default_branch": "main",
+      "source_commit_sha": "5cd92c380d0c0e7cdd815c11b23665dad58b6c78",
+      "license_text": "MIT License\n\nCopyright (c) 2026 wxtsky\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "dynamic-island",
+        "macos",
+        "macos-app",
+        "menubar",
+        "notch",
+        "productivity",
+        "swift",
+        "swiftui"
+      ],
+      "latest_version": "v0.5.12",
+      "release_url": "https://github.com/MikaelDDavidd/hatchling/releases/tag/v0.5.12",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mikaelddavidd-hatchling-v0.5.12",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mikaelddavidd-hatchling-v0.5.12/THIRD-PARTY-NOTICE-mikaelddavidd-hatchling.txt",
+      "artifacts": [
+        {
+          "id": "550c1a5d9729cab1351adf6495efde380993a9f06a7897359321b11a0906b0b7",
+          "filename": "Hatchling-0.5.12.dmg",
+          "original_filename": "Hatchling-0.5.12.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v0.5.12",
+          "size_bytes": 8829554,
+          "sha256": "550c1a5d9729cab1351adf6495efde380993a9f06a7897359321b11a0906b0b7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-mikaelddavidd-hatchling-v0.5.12/Hatchling-0.5.12.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-mikaelddavidd-hatchling-v0.5.12"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
