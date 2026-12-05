@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:40:47.842529+00:00",
+  "generated_at": "2026-12-05T04:46:32.191487+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -137237,6 +137237,102 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "ig-shadow-walker-nmbrscli",
+      "slug": "ig-shadow-walker-nmbrscli",
+      "name": "nmbrsCLI",
+      "summary": "Unofficial CLI for the Nmbrs Reporting (Visionplanner) public API, with a Claude skill. Safe for AI agents: every change is a plan you apply.",
+      "description": "Unofficial CLI for the Nmbrs Reporting (Visionplanner) public API, with a Claude skill. Safe for AI agents: every change is a plan you apply.",
+      "translations": {
+        "en": {
+          "summary": "Unofficial CLI for the Nmbrs Reporting (Visionplanner) public API, with a Claude skill. Safe for AI agents: every change is a plan you apply.",
+          "description": "Unofficial CLI for the Nmbrs Reporting (Visionplanner) public API, with a Claude skill. Safe for AI agents: every change is a plan you apply."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/167516324?v=4",
+      "repository_url": "https://github.com/ig-shadow-walker/nmbrsCLI",
+      "github_repo_id": "1464043818",
+      "source_updated_at": "2026-11-19T12:42:37Z",
+      "homepage_url": null,
+      "owner": "ig-shadow-walker",
+      "default_branch": "main",
+      "source_commit_sha": "37b292b7cfe705b5c70e0171cd40c342449fab7e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Shadow Immortal\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "accounting",
+        "ai-agents",
+        "bun",
+        "claude",
+        "claude-code",
+        "claude-skill",
+        "cli",
+        "command-line-tool",
+        "financial-reporting",
+        "netherlands",
+        "nmbrs",
+        "nmbrs-reporting",
+        "oauth2",
+        "openapi",
+        "pkce",
+        "typescript",
+        "visionplanner"
+      ],
+      "latest_version": "v0.1.0",
+      "release_url": "https://github.com/ig-shadow-walker/nmbrsCLI/releases/tag/v0.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ig-shadow-walker-nmbrscli-v0.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ig-shadow-walker-nmbrscli-v0.1.0/THIRD-PARTY-NOTICE-ig-shadow-walker-nmbrscli.txt",
+      "artifacts": [
+        {
+          "id": "a7a072ef44d859a15e0d4b54295d9a5b887d690c3003226382e5b0833753d1b9",
+          "filename": "nmbrs-windows-arm64.exe",
+          "original_filename": "nmbrs-windows-arm64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "arm64",
+          "version": "v0.1.0",
+          "size_bytes": 77810688,
+          "sha256": "a7a072ef44d859a15e0d4b54295d9a5b887d690c3003226382e5b0833753d1b9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ig-shadow-walker-nmbrscli-v0.1.0/nmbrs-windows-arm64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ig-shadow-walker-nmbrscli-v0.1.0"
+        },
+        {
+          "id": "7a993dce4e87b7db03d2fab734fab7562fa030780b20d6d79cf100722d8a5ad4",
+          "filename": "nmbrs-windows-x64.exe",
+          "original_filename": "nmbrs-windows-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.1.0",
+          "size_bytes": 86318592,
+          "sha256": "7a993dce4e87b7db03d2fab734fab7562fa030780b20d6d79cf100722d8a5ad4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ig-shadow-walker-nmbrscli-v0.1.0/nmbrs-windows-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ig-shadow-walker-nmbrscli-v0.1.0"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "linktech-engineering-llc-nms-tools",
