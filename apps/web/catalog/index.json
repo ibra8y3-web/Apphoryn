@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:23:52.546680+00:00",
+  "generated_at": "2026-12-05T02:27:25.242753+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -111308,6 +111308,143 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "huanmeng-official-lumenflow",
+      "slug": "huanmeng-official-lumenflow",
+      "name": "LumenFlow",
+      "summary": "Cross-platform Flutter AI chat client supporting 13 provider types, streaming chat, tool calling with MCP, local SQLite storage, long-conversation memory, role cards, and PDF export.",
+      "description": "LumenFlow (流光) is a local-first AI chat application built with Flutter for Android, iOS, Windows, Linux, and macOS. It connects to 13 provider types, including OpenAI, Claude, Gemini, DeepSeek, Kimi, MiniMax, Zhipu AI, SiliconFlow, Xiaomi MiMo, Grok, OpenRouter, LM Studio, and OpenAI-compatible endpoints, with per-platform endpoints, API keys, and model lists. Features include streaming responses with reasoning output, a bounded tool-calling loop with built-in tools and Streamable HTTP MCP servers, and rolling memory that compresses long conversations into summaries, agreements, and recallable notes. Conversations are stored in SQLite with search, edit, regenerate, and attachments. Role cards support world info, avatars, and a character card generator. Exports include TXT, JSON, PDF with bundled CJK fonts, and .lumenflow archives. MIT licensed.",
+      "translations": {
+        "en": "Cross-platform Flutter AI chat client supporting 13 provider types, streaming chat, tool calling with MCP, local SQLite storage, long-conversation memory, role cards, and PDF export.",
+        "ar": "تطبيق دردشة ذكاء اصطناعي متعدد المنصات مبني على Flutter يدعم 13 نوعًا من مزوّدي الخدمة، والبثّ التدفقي، واستدعاء الأدوات مع MCP، وتخزينًا محليًا بـ SQLite، وذاكرة للمحادثات الطويلة، وبطاقات أدوار، وتصدير PDF."
+      },
+      "description_translations": {
+        "en": "LumenFlow (流光) is a local-first AI chat application built with Flutter for Android, iOS, Windows, Linux, and macOS. It connects to 13 provider types, including OpenAI, Claude, Gemini, DeepSeek, Kimi, MiniMax, Zhipu AI, SiliconFlow, Xiaomi MiMo, Grok, OpenRouter, LM Studio, and OpenAI-compatible endpoints, with per-platform endpoints, API keys, and model lists. Features include streaming responses with reasoning output, a bounded tool-calling loop with built-in tools and Streamable HTTP MCP servers, and rolling memory that compresses long conversations into summaries, agreements, and recallable notes. Conversations are stored in SQLite with search, edit, regenerate, and attachments. Role cards support world info, avatars, and a character card generator. Exports include TXT, JSON, PDF with bundled CJK fonts, and .lumenflow archives. MIT licensed.",
+        "ar": "LumenFlow (流光) تطبيق دردشة ذكاء اصطناعي يعمل محليًا أولًا، مبني بإطار Flutter لأنظمة Android وiOS وWindows وLinux وmacOS. يدعم 13 نوعًا من مزوّدي الخدمة، من بينهم OpenAI وClaude وGemini وDeepSeek وKimi وMiniMax وZhipu AI وSiliconFlow وXiaomi MiMo وGrok وOpenRouter وLM Studio وأي نقطة نهاية متوافقة مع OpenAI، مع إعدادات مستقلة لكل منصة: نقطة النهاية ومفتاح API وقائمة النماذج. تشمل الميزات ردودًا تدفقية مع إظهار خطوات التفكير، وحلقة محدودة لاستدعاء الأدوات مع أدوات مدمجة وخوادم MCP عبر Streamable HTTP، وذاكرة متجددة تختصر المحادثات الطويلة إلى ملخصات واتفاقات وملاحظات قابلة للاستدعاء. تُحفظ المحادثات في SQLite مع البحث والتحرير وإعادة التوليد والمرفقات. تدعم بطاقات الأدوار معلومات العالم والصور الرمزية ومولّد بطاقات. أما التصدير فيشمل TXT وJSON وPDF بخطوط CJK مضمّنة وأرشيفات .lumenflow. الترخيص MIT."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/HuanMeng-official/LumenFlow/main/assets/logo.png",
+      "repository_url": "https://github.com/HuanMeng-official/LumenFlow",
+      "github_repo_id": "1036137520",
+      "source_updated_at": "2026-11-11T21:35:21Z",
+      "homepage_url": null,
+      "owner": "HuanMeng-official",
+      "default_branch": "main",
+      "source_commit_sha": "5af06aa2dec1429f84fda49a34a819d6a5877f5a",
+      "license_text": "MIT License\n\nCopyright (c) 2025 HuanMeng-official\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone cross-platform Flutter chat application for end users, with a documented Flutter/Dart toolchain and explicit platform targets (Android, iOS, Windows, Linux, macOS), so a source build is feasible.",
+      "project_status": "installable",
+      "category": "system",
+      "topics": [
+        "ai",
+        "android-app",
+        "api",
+        "linux-app",
+        "win-app"
+      ],
+      "latest_version": "3.2.0",
+      "release_url": "https://github.com/HuanMeng-official/LumenFlow/releases/tag/3.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huanmeng-official-lumenflow-3.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huanmeng-official-lumenflow-3.2.0/THIRD-PARTY-NOTICE-huanmeng-official-lumenflow.txt",
+      "artifacts": [
+        {
+          "id": "f3327b8d1c90ce478dfafd687ae70c94d98e70667d134dfdfa20572456406c26",
+          "filename": "app-arm64-v8a-release.apk",
+          "original_filename": "app-arm64-v8a-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "arm64",
+          "version": "3.2.0",
+          "size_bytes": 51489118,
+          "sha256": "f3327b8d1c90ce478dfafd687ae70c94d98e70667d134dfdfa20572456406c26",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "0ca125276ac867b308d46481d0d24a1b95bfb1bbb55da6a07a4b8839cd6d94b6",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huanmeng-official-lumenflow-3.2.0/app-arm64-v8a-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huanmeng-official-lumenflow-3.2.0"
+        },
+        {
+          "id": "29efb4c2ec823b0d3863032034fff6648bf0ca8f080354d320e5f984526adbef",
+          "filename": "app-armeabi-v7a-release.apk",
+          "original_filename": "app-armeabi-v7a-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "3.2.0",
+          "size_bytes": 50376568,
+          "sha256": "29efb4c2ec823b0d3863032034fff6648bf0ca8f080354d320e5f984526adbef",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "0ca125276ac867b308d46481d0d24a1b95bfb1bbb55da6a07a4b8839cd6d94b6",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huanmeng-official-lumenflow-3.2.0/app-armeabi-v7a-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huanmeng-official-lumenflow-3.2.0"
+        },
+        {
+          "id": "2a73905e180600d38f351870c2d868cf8bbe1f4b94ce75c11f5f17be7a9d4101",
+          "filename": "app-universal-release.apk",
+          "original_filename": "app-universal-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "universal",
+          "version": "3.2.0",
+          "size_bytes": 108220821,
+          "sha256": "2a73905e180600d38f351870c2d868cf8bbe1f4b94ce75c11f5f17be7a9d4101",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "0ca125276ac867b308d46481d0d24a1b95bfb1bbb55da6a07a4b8839cd6d94b6",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huanmeng-official-lumenflow-3.2.0/app-universal-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huanmeng-official-lumenflow-3.2.0"
+        },
+        {
+          "id": "e0aeb55f0dd0590e002008fbeb54f1df8a940e81ba4bce4087c044a50791e230",
+          "filename": "app-x86_64-release.apk",
+          "original_filename": "app-x86_64-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "x86_64",
+          "version": "3.2.0",
+          "size_bytes": 53104279,
+          "sha256": "e0aeb55f0dd0590e002008fbeb54f1df8a940e81ba4bce4087c044a50791e230",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "0ca125276ac867b308d46481d0d24a1b95bfb1bbb55da6a07a4b8839cd6d94b6",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huanmeng-official-lumenflow-3.2.0/app-x86_64-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huanmeng-official-lumenflow-3.2.0"
+        },
+        {
+          "id": "60a802b44ba8993ca43667061dec28d6ff79caff0c1429c87a2ac349fb469ad1",
+          "filename": "app-x86_64-release.exe",
+          "original_filename": "app-x86_64-release.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "3.2.0",
+          "size_bytes": 73077248,
+          "sha256": "60a802b44ba8993ca43667061dec28d6ff79caff0c1429c87a2ac349fb469ad1",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-huanmeng-official-lumenflow-3.2.0/app-x86_64-release.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-huanmeng-official-lumenflow-3.2.0"
+        }
+      ],
+      "platforms": [
+        "android",
+        "windows"
       ]
     },
     {
