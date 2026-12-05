@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:34:41.212591+00:00",
+  "generated_at": "2026-12-05T00:38:52.902427+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -229394,6 +229394,98 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "cloudcorprecords-xod",
+      "slug": "cloudcorprecords-xod",
+      "name": "xod",
+      "summary": "Xod is a private, local-first AI agent for Mac and Windows, with browser and app control, 32+ connectors, MCP tools, voice, and an Android companion.",
+      "description": "Xod is a local-first AI agent application that runs on macOS (Apple Silicon, macOS 13+) and Windows 10/11, with an Android companion. It can control a signed-in browser and Mac apps, connect 32+ services and MCP servers, run voice interactions, research via You.com with BYOK, and coordinate multi-machine fleets. Local inference can use Underkeel, built-in MLX, LM Studio, or Ollama; cloud models are optional with user keys. Data is stored locally, secrets use OS credential stores or 1Password, and actions can require confirmation and be audited. The repository provides installers and source-build paths via run.sh, run.ps1, Electron scripts, and npm dist commands.",
+      "translations": {
+        "en": "Xod is a private, local-first AI agent for Mac and Windows, with browser and app control, 32+ connectors, MCP tools, voice, and an Android companion.",
+        "ar": "Xod هو وكيل ذكاء اصطناعي خاص يعمل محليًا على Mac وWindows، مع التحكم في المتصفح والتطبيقات، وأكثر من 32 موصلًا، وأدوات MCP، والصوت، وتطبيق مرافق لـ Android."
+      },
+      "description_translations": {
+        "en": "Xod is a local-first AI agent application that runs on macOS (Apple Silicon, macOS 13+) and Windows 10/11, with an Android companion. It can control a signed-in browser and Mac apps, connect 32+ services and MCP servers, run voice interactions, research via You.com with BYOK, and coordinate multi-machine fleets. Local inference can use Underkeel, built-in MLX, LM Studio, or Ollama; cloud models are optional with user keys. Data is stored locally, secrets use OS credential stores or 1Password, and actions can require confirmation and be audited. The repository provides installers and source-build paths via run.sh, run.ps1, Electron scripts, and npm dist commands.",
+        "ar": "Xod هو تطبيق وكيل ذكاء اصطناعي يعمل محليًا أولًا، ويعمل على macOS (Apple Silicon، macOS 13+) وWindows 10/11، مع تطبيق مرافق لـ Android. يمكنه التحكم في متصفح مسجّل الدخول وتطبيقات Mac، وربط أكثر من 32 خدمة وخوادم MCP، وإجراء تفاعلات صوتية، والبحث عبر You.com باستخدام مفتاح المستخدم، وتنسيق أساطيل متعددة الأجهزة. يمكن أن يستخدم الاستدلال المحلي Underkeel أو MLX المدمج أو LM Studio أو Ollama؛ وتُستخدم النماذج السحابية اختياريًا بمفاتيح المستخدم. تُخزَّن البيانات محليًا، وتُستخدم مخازن بيانات الاعتماد في نظام التشغيل أو 1Password للأسرار، ويمكن أن تتطلب الإجراءات تأكيدًا وتُسجَّل للتدقيق. يوفر المستودع مسارات تثبيت وبناء من المصدر عبر run.sh وrun.ps1 ونصوص Electron وأوامر npm dist."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/CloudCorpRecords/xod/main/electron/build/icon.png",
+      "repository_url": "https://github.com/CloudCorpRecords/xod",
+      "github_repo_id": "1414604338",
+      "source_updated_at": "2026-11-27T04:26:51Z",
+      "homepage_url": "https://github.com/CloudCorpRecords/xod/releases/latest",
+      "owner": "CloudCorpRecords",
+      "default_branch": "main",
+      "source_commit_sha": "c030f076f7e5869ca8c21205599ead2a3592d28d",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Xod Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone end-user desktop application with documented installers and source-build paths via run.sh, run.ps1, Electron scripts, and npm dist commands.",
+      "project_status": "installable",
+      "category": "security",
+      "topics": [
+        "ai-agent",
+        "apple-silicon",
+        "electron",
+        "lm-studio",
+        "local-llm",
+        "macos",
+        "mcp",
+        "mlx",
+        "ollama",
+        "open-source",
+        "privacy"
+      ],
+      "latest_version": "v1.1.70",
+      "release_url": "https://github.com/CloudCorpRecords/xod/releases/tag/v1.1.70",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cloudcorprecords-xod-v1.1.70",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cloudcorprecords-xod-v1.1.70/THIRD-PARTY-NOTICE-cloudcorprecords-xod.txt",
+      "artifacts": [
+        {
+          "id": "0d2ace0b7a6721ce71324e3aa2000896018bfcf7397d940b8caaab7bca99170b",
+          "filename": "Xod-1.1.70-arm64.dmg",
+          "original_filename": "Xod-1.1.70-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v1.1.70",
+          "size_bytes": 425954561,
+          "sha256": "0d2ace0b7a6721ce71324e3aa2000896018bfcf7397d940b8caaab7bca99170b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cloudcorprecords-xod-v1.1.70/Xod-1.1.70-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cloudcorprecords-xod-v1.1.70"
+        },
+        {
+          "id": "f6ce39eea44af84d90eb43f009c45d134fcc18d7e7666cb3ec375e0137fa3a59",
+          "filename": "Xod-1.1.70-x64-setup.exe",
+          "original_filename": "Xod-1.1.70-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v1.1.70",
+          "size_bytes": 251629967,
+          "sha256": "f6ce39eea44af84d90eb43f009c45d134fcc18d7e7666cb3ec375e0137fa3a59",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-cloudcorprecords-xod-v1.1.70/Xod-1.1.70-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-cloudcorprecords-xod-v1.1.70"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
