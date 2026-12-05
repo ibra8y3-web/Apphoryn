@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:35:03.202172+00:00",
+  "generated_at": "2026-12-05T03:35:57.273028+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -39953,6 +39953,74 @@
         "linux",
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "yonn2222-cmdx",
+      "slug": "yonn2222-cmdx",
+      "name": "cmdX",
+      "summary": "cmdX brings Cmd + X file-cut functionality to macOS, making file management fast and Windows-style simple on both Intel and Apple Silicon Macs.",
+      "description": "cmdX brings Cmd + X file-cut functionality to macOS, making file management fast and Windows-style simple on both Intel and Apple Silicon Macs.",
+      "translations": {
+        "en": {
+          "summary": "cmdX brings Cmd + X file-cut functionality to macOS, making file management fast and Windows-style simple on both Intel and Apple Silicon Macs.",
+          "description": "cmdX brings Cmd + X file-cut functionality to macOS, making file management fast and Windows-style simple on both Intel and Apple Silicon Macs."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/YONN2222/cmdX/main/assets/AppIcon.png",
+      "repository_url": "https://github.com/YONN2222/cmdX",
+      "github_repo_id": "1073142920",
+      "source_updated_at": "2026-12-05T02:51:51Z",
+      "homepage_url": "https://cmdx.yonn.online",
+      "owner": "YONN2222",
+      "default_branch": "main",
+      "source_commit_sha": "1a77a759f432f62440627eb5a6a180a4bebfd8e7",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Yonn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "cmdx",
+        "command-x",
+        "macos",
+        "macos-app",
+        "macos-application",
+        "macos-swift"
+      ],
+      "latest_version": "1.7.0",
+      "release_url": "https://github.com/YONN2222/cmdX/releases/tag/1.7.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yonn2222-cmdx-1.7.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yonn2222-cmdx-1.7.0/THIRD-PARTY-NOTICE-yonn2222-cmdx.txt",
+      "artifacts": [
+        {
+          "id": "201fef5db4d0c88651439c681e4a6c21a58b52d6afef3b2bd452f94a04ba5ad2",
+          "filename": "cmdX-1.7.0.dmg",
+          "original_filename": "cmdX-1.7.0.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "1.7.0",
+          "size_bytes": 2689057,
+          "sha256": "201fef5db4d0c88651439c681e4a6c21a58b52d6afef3b2bd452f94a04ba5ad2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-yonn2222-cmdx-1.7.0/cmdX-1.7.0.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-yonn2222-cmdx-1.7.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
