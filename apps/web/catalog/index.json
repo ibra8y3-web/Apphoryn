@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:15:41.422604+00:00",
+  "generated_at": "2026-12-05T04:18:20.251879+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -44866,6 +44866,80 @@
       "release_url": "https://github.com/maifeeulasad/cterm/releases/tag/v0.9.1",
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "felipeinoue0-cthrone",
+      "slug": "felipeinoue0-cthrone",
+      "name": "cthrone",
+      "summary": "Chat that needs no account, no server and no cloud. Two devices, one command, encrypted end to end",
+      "description": "Chat that needs no account, no server and no cloud. Two devices, one command, encrypted end to end",
+      "translations": {
+        "en": {
+          "summary": "Chat that needs no account, no server and no cloud. Two devices, one command, encrypted end to end",
+          "description": "Chat that needs no account, no server and no cloud. Two devices, one command, encrypted end to end"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/felipeinoue0/cthrone/dev/assets/logo.svg",
+      "repository_url": "https://github.com/felipeinoue0/cthrone",
+      "github_repo_id": "1120828196",
+      "source_updated_at": "2026-11-18T11:40:14Z",
+      "homepage_url": "https://github.com/fiwon123/cthrone/wiki",
+      "owner": "felipeinoue0",
+      "default_branch": "dev",
+      "source_commit_sha": "38ec8b46511c2aaaca4fccaa8d449426925be82a",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Felipe Inoue\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "chat",
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "commands",
+        "go",
+        "golang",
+        "message",
+        "nats",
+        "tcp",
+        "tool",
+        "websocket"
+      ],
+      "latest_version": "v0.19.1",
+      "release_url": "https://github.com/felipeinoue0/cthrone/releases/tag/v0.19.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-felipeinoue0-cthrone-v0.19.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-felipeinoue0-cthrone-v0.19.1/THIRD-PARTY-NOTICE-felipeinoue0-cthrone.txt",
+      "artifacts": [
+        {
+          "id": "27f43cc09cf5d769e1f86044cd90476ba343100b0af78dc6b2fec1228f2d54df",
+          "filename": "cthrone_v0.19.1_android_gui_arm64.apk",
+          "original_filename": "cthrone_v0.19.1_android_gui_arm64.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "arm64",
+          "version": "v0.19.1",
+          "size_bytes": 38462615,
+          "sha256": "27f43cc09cf5d769e1f86044cd90476ba343100b0af78dc6b2fec1228f2d54df",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "7406e14b77b33749bdd9a52204f99c25ba1e88563a75ebf9c9f4c853e6973846",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-felipeinoue0-cthrone-v0.19.1/cthrone_v0.19.1_android_gui_arm64.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-felipeinoue0-cthrone-v0.19.1"
+        }
+      ],
+      "platforms": [
+        "android"
+      ]
     },
     {
       "id": "chicks-net-ctm",
