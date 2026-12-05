@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:55:46.881833+00:00",
+  "generated_at": "2026-12-05T02:57:20.414198+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -217320,6 +217320,54 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "mevdschee-type-clipboard-sh",
+      "slug": "mevdschee-type-clipboard-sh",
+      "artifacts": [],
+      "name": "type-clipboard.sh",
+      "summary": "Type the contents of the clipboard into a selected window (Linux X11 only)",
+      "description": "Type the contents of the clipboard into a selected window (Linux X11 only)",
+      "translations": {
+        "en": {
+          "summary": "Type the contents of the clipboard into a selected window (Linux X11 only)",
+          "description": "Type the contents of the clipboard into a selected window (Linux X11 only)"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/1288217?v=4",
+      "repository_url": "https://github.com/mevdschee/type-clipboard.sh",
+      "github_repo_id": "1045899468",
+      "source_updated_at": "2025-08-31T12:34:01Z",
+      "homepage_url": null,
+      "owner": "mevdschee",
+      "default_branch": "main",
+      "source_commit_sha": "ff6e57e5ef2aa4cbfe3860b756bf76f398d453b0",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Maurits van der Schee\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "autokey",
+        "autokey-scripts",
+        "clipboard",
+        "keyboard-emulation",
+        "linux-app",
+        "typing",
+        "x11-automation",
+        "xdotool"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "mieraidihaimu-typingpall",
