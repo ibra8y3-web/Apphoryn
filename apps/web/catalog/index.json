@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:08:26.119527+00:00",
+  "generated_at": "2026-12-05T06:11:42.610986+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -169291,6 +169291,85 @@
         "java",
         "linux",
         "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "ldbiz-pompom",
+      "slug": "ldbiz-pompom",
+      "name": "pompom",
+      "summary": "Windows Pomodoro Timer",
+      "description": "Windows Pomodoro Timer",
+      "translations": {
+        "en": {
+          "summary": "Windows Pomodoro Timer",
+          "description": "Windows Pomodoro Timer"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/16339290?v=4",
+      "repository_url": "https://github.com/ldbiz/pompom",
+      "github_repo_id": "1336317538",
+      "source_updated_at": "2026-09-05T18:30:19Z",
+      "homepage_url": null,
+      "owner": "ldbiz",
+      "default_branch": "main",
+      "source_commit_sha": "736d2aae94af18da8e4e5ce158184f24540bbea8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 ldbiz\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "adhd",
+        "adhd-friendly",
+        "adhd-tools",
+        "countdown",
+        "pomodoro",
+        "pomodoro-app",
+        "pomodoro-session",
+        "pomodoro-technique",
+        "pomodoro-timer",
+        "productivity",
+        "productivity-app",
+        "productivity-timer",
+        "productivity-tool",
+        "productivity-tools",
+        "time-management",
+        "timer",
+        "timer-clock"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/ldbiz/pompom/releases/tag/v1.0.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ldbiz-pompom-v1.0.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ldbiz-pompom-v1.0.1/THIRD-PARTY-NOTICE-ldbiz-pompom.txt",
+      "artifacts": [
+        {
+          "id": "52be906a17f670161f3f8d6e84cbf90e69f87dfad9bcb790ba224791f2be4cd3",
+          "filename": "pompom-1.0.1-setup.exe",
+          "original_filename": "pompom-1.0.1-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.0.1",
+          "size_bytes": 41535768,
+          "sha256": "52be906a17f670161f3f8d6e84cbf90e69f87dfad9bcb790ba224791f2be4cd3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ldbiz-pompom-v1.0.1/pompom-1.0.1-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ldbiz-pompom-v1.0.1"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
