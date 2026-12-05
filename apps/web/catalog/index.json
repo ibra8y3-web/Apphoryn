@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:16:21.209404+00:00",
+  "generated_at": "2026-12-05T00:23:38.140233+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -13777,6 +13777,109 @@
       "platforms": [
         "android",
         "linux"
+      ]
+    },
+    {
+      "id": "laradumps-app",
+      "slug": "laradumps-app",
+      "name": "app",
+      "summary": "LaraDumps is a desktop debugging app for PHP and Laravel that displays dumps, queries, logs, exceptions, and other debug output outside the browser or CLI.",
+      "description": "LaraDumps is a free open-source desktop application for PHP development and debugging. Instead of showing debug dumps in the browser or command-line interface, it presents them in a separate desktop app so application flow remains uninterrupted. It offers dump/dd-like functions plus JSON validation, substring search, execution timing, and phpinfo output. It can help debug Laravel features such as Livewire/Volt components and inspect Eloquent models, collections, and Stringable classes, and integrates with Pest PHP. The app can monitor and display SQL and slow queries, logs, exceptions, mail, executed jobs, authorization gates, Artisan and scheduled commands, cache, and more. It is available for Windows, Linux, and macOS; installation details are in the documentation.",
+      "translations": {
+        "en": "LaraDumps is a desktop debugging app for PHP and Laravel that displays dumps, queries, logs, exceptions, and other debug output outside the browser or CLI.",
+        "ar": "LaraDumps تطبيق سطح مكتب لتصحيح أخطاء PHP وLaravel يعرض عمليات التفريغ والاستعلامات والسجلات والاستثناءات ومخرجات التصحيح الأخرى خارج المتصفح أو واجهة سطر الأوامر."
+      },
+      "description_translations": {
+        "en": "LaraDumps is a free open-source desktop application for PHP development and debugging. Instead of showing debug dumps in the browser or command-line interface, it presents them in a separate desktop app so application flow remains uninterrupted. It offers dump/dd-like functions plus JSON validation, substring search, execution timing, and phpinfo output. It can help debug Laravel features such as Livewire/Volt components and inspect Eloquent models, collections, and Stringable classes, and integrates with Pest PHP. The app can monitor and display SQL and slow queries, logs, exceptions, mail, executed jobs, authorization gates, Artisan and scheduled commands, cache, and more. It is available for Windows, Linux, and macOS; installation details are in the documentation.",
+        "ar": "LaraDumps تطبيق سطح مكتب مجاني ومفتوح المصدر لتطوير PHP وتصحيح الأخطاء. بدلاً من عرض مخرجات التصحيح في المتصفح أو واجهة سطر الأوامر، يعرضها في تطبيق سطح مكتب منفصل حتى يبقى سير التطبيق دون انقطاع. يوفر وظائف شبيهة بـ dump() وdd() إضافة إلى التحقق من JSON والبحث عن سلاسل فرعية وقياس زمن التنفيذ وعرض مخرجات phpinfo(). ويمكنه المساعدة في تصحيح ميزات Laravel مثل مكوّنات Livewire/Volt وفحص نماذج Eloquent والمجموعات وفئات Stringable، كما يتكامل مع Pest PHP. يستطيع التطبيق مراقبة وعرض استعلامات SQL والاستعلامات البطيئة والسجلات والاستثناءات والبريد والوظائف المنفذة وبوابات التفويض وأوامر Artisan والأوامر المجدولة والذاكرة المؤقتة وغير ذلك. وهو متاح لنظامي Windows وLinux وmacOS، وتوجد تفاصيل التثبيت في الوثائق."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/laradumps/app/4.x/build/icon.png",
+      "repository_url": "https://github.com/laradumps/app",
+      "github_repo_id": "504496548",
+      "source_updated_at": "2026-11-25T17:37:51Z",
+      "homepage_url": "https://laradumps.dev",
+      "owner": "laradumps",
+      "default_branch": "4.x",
+      "source_commit_sha": "151b7307abc921e2553b7ade8570fab4f5cf37d2",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Luan Freitas\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": false,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Electron desktop debugging application for PHP/Laravel; the README provides download and installation links but no source-build instructions, so automatic source build is not recommended.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "debug",
+        "electron",
+        "laravel",
+        "php"
+      ],
+      "latest_version": "v4.20.0",
+      "release_url": "https://github.com/laradumps/app/releases/tag/v4.20.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laradumps-app-v4.20.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laradumps-app-v4.20.0/THIRD-PARTY-NOTICE-laradumps-app.txt",
+      "artifacts": [
+        {
+          "id": "8104fa292673c5340e1b725583483ab966335b3444dc8219388267a62575bf5f",
+          "filename": "LaraDumps-4.20.0-universal.dmg",
+          "original_filename": "LaraDumps-4.20.0-universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "v4.20.0",
+          "size_bytes": 225078344,
+          "sha256": "8104fa292673c5340e1b725583483ab966335b3444dc8219388267a62575bf5f",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laradumps-app-v4.20.0/LaraDumps-4.20.0-universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laradumps-app-v4.20.0"
+        },
+        {
+          "id": "667db90f328e8b4c09a58c5c226488c5aaf65a48a0547c481c533cc47e4880b0",
+          "filename": "LaraDumps-4.20.0.AppImage",
+          "original_filename": "LaraDumps-4.20.0.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v4.20.0",
+          "size_bytes": 132565169,
+          "sha256": "667db90f328e8b4c09a58c5c226488c5aaf65a48a0547c481c533cc47e4880b0",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laradumps-app-v4.20.0/LaraDumps-4.20.0.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laradumps-app-v4.20.0"
+        },
+        {
+          "id": "c6f426f3ebeea9ae87a5e3da88fc666ba0d13fcf18d848d0eab7acec0b76f7a7",
+          "filename": "LaraDumps-Setup-4.20.0.exe",
+          "original_filename": "LaraDumps-Setup-4.20.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v4.20.0",
+          "size_bytes": 107064860,
+          "sha256": "c6f426f3ebeea9ae87a5e3da88fc666ba0d13fcf18d848d0eab7acec0b76f7a7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-laradumps-app-v4.20.0/LaraDumps-Setup-4.20.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-laradumps-app-v4.20.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
       ]
     },
     {
