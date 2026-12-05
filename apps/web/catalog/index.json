@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:17:57.682627+00:00",
+  "generated_at": "2026-12-05T05:20:10.830086+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -24660,6 +24660,56 @@
       "platforms": [
         "android"
       ]
+    },
+    {
+      "id": "aryan544-arch-bitwise-analysis-tool-c",
+      "slug": "aryan544-arch-bitwise-analysis-tool-c",
+      "artifacts": [],
+      "name": "bitwise-analysis-tool-c",
+      "summary": "A command-line application written in C11 for analysing 8-bit integer representations and performing bitwise operations, including AND, OR, XOR, complement, and individual bit manipulation.",
+      "description": "A command-line application written in C11 for analysing 8-bit integer representations and performing bitwise operations, including AND, OR, XOR, complement, and individual bit manipulation.",
+      "translations": {
+        "en": {
+          "summary": "A command-line application written in C11 for analysing 8-bit integer representations and performing bitwise operations, including AND, OR, XOR, complement, and individual bit manipulation.",
+          "description": "A command-line application written in C11 for analysing 8-bit integer representations and performing bitwise operations, including AND, OR, XOR, complement, and individual bit manipulation."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/212314611?v=4",
+      "repository_url": "https://github.com/Aryan544-arch/bitwise-analysis-tool-c",
+      "github_repo_id": "1456962396",
+      "source_updated_at": "2026-11-13T18:36:04Z",
+      "homepage_url": null,
+      "owner": "Aryan544-arch",
+      "default_branch": "main",
+      "source_commit_sha": "135c612d27e1a9e80d4bf1cab76ee37e24653c6e",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Aryan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "binary",
+        "bit-manipulation",
+        "bitwise-operations",
+        "bitwise-operators",
+        "c",
+        "c-programming",
+        "c11",
+        "command-line-tool",
+        "hexadecimal",
+        "low-level-programming"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "sh1ny-blackgrid",
