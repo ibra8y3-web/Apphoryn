@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:27:17.848315+00:00",
+  "generated_at": "2026-12-05T04:28:01.682872+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -185843,6 +185843,48 @@
       "project_status": "installable",
       "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-ctc-kernel-sentinel-agent-v4.0.61",
       "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-ctc-kernel-sentinel-agent-v4.0.61/THIRD-PARTY-NOTICE-ctc-kernel-sentinel-agent.txt"
+    },
+    {
+      "id": "goeselt-serial",
+      "slug": "goeselt-serial",
+      "artifacts": [],
+      "name": "serial",
+      "summary": "Command-line tool that scans a local directory for TV series and episodes.",
+      "description": "Command-line tool that scans a local directory for TV series and episodes.",
+      "translations": {
+        "en": {
+          "summary": "Command-line tool that scans a local directory for TV series and episodes.",
+          "description": "Command-line tool that scans a local directory for TV series and episodes."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/20228866?v=4",
+      "repository_url": "https://github.com/goeselt/serial",
+      "github_repo_id": "1254999564",
+      "source_updated_at": "2026-10-18T00:14:33Z",
+      "homepage_url": null,
+      "owner": "goeselt",
+      "default_branch": "main",
+      "source_commit_sha": "1b7b4f93668abb38db1597497955a7dbaebee5bd",
+      "license_text": "MIT License\n\nCopyright (c) 2026 goeselt\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "productivity",
+      "topics": [
+        "command-line-tool",
+        "productivity"
+      ],
+      "latest_version": "v1.0.1",
+      "release_url": "https://github.com/goeselt/serial/releases/tag/v1.0.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "devhardiyanto-servel",
