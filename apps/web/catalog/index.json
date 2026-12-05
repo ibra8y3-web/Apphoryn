@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:28:25.969014+00:00",
+  "generated_at": "2026-12-05T02:32:54.769741+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -132615,6 +132615,96 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "omanjusan-nekoviewer",
+      "slug": "omanjusan-nekoviewer",
+      "name": "Nekoviewer",
+      "summary": "Nekoviewer is a single-binary desktop image viewer for browsing folders and reading images inside ZIP, CBZ, 7z, TAR, and ZSTD archives, with tagging, scoring, and animated image support.",
+      "description": "Nekoviewer is a standalone desktop application for browsing image collections, especially comic and manga archives. It presents folders as a bookshelf and can open images inside ZIP, CBZ, 7z, CB7, TAR, CBT, tar.gz/tgz, and tar.zst/tzst archives, as well as standalone image files. It supports JPEG, PNG, WebP, GIF, BMP, AVIF, and TIFF images, with animated playback for AVIF, WebP, and GIF. The app includes automatic tagging from archive metadata such as Comicinfo.xml, meta.json, and info.txt; hash-based duplicate detection and tag tracking; compound sorting with view count and rating scores; SMB network-share browsing; per-archive spread and sort settings; favorite files; and a focused viewing mode without move, delete, or copy operations. It is available as a Windows executable, Linux AppImage and Flatpak files, and can be built from source with Rust and make.",
+      "translations": {
+        "en": "Nekoviewer is a single-binary desktop image viewer for browsing folders and reading images inside ZIP, CBZ, 7z, TAR, and ZSTD archives, with tagging, scoring, and animated image support.",
+        "ar": "Nekoviewer عارض صور مكتبي مستقل يتيح تصفح المجلدات وعرض الصور داخل أرشيفات ZIP وCBZ و7z وTAR وZSTD، مع الوسم والتقييم ودعم الصور المتحركة."
+      },
+      "description_translations": {
+        "en": "Nekoviewer is a standalone desktop application for browsing image collections, especially comic and manga archives. It presents folders as a bookshelf and can open images inside ZIP, CBZ, 7z, CB7, TAR, CBT, tar.gz/tgz, and tar.zst/tzst archives, as well as standalone image files. It supports JPEG, PNG, WebP, GIF, BMP, AVIF, and TIFF images, with animated playback for AVIF, WebP, and GIF. The app includes automatic tagging from archive metadata such as Comicinfo.xml, meta.json, and info.txt; hash-based duplicate detection and tag tracking; compound sorting with view count and rating scores; SMB network-share browsing; per-archive spread and sort settings; favorite files; and a focused viewing mode without move, delete, or copy operations. It is available as a Windows executable, Linux AppImage and Flatpak files, and can be built from source with Rust and make.",
+        "ar": "Nekoviewer تطبيق مكتبي مستقل لتصفح مجموعات الصور، وخاصة أرشيفات المانغا والكوميك. يعرض المجلدات كرفوف كتب، ويفتح الصور داخل أرشيفات ZIP وCBZ و7z وCB7 وTAR وCBT وtar.gz/tgz وtar.zst/tzst، إضافة إلى ملفات الصور المستقلة. يدعم صور JPEG وPNG وWebP وGIF وBMP وAVIF وTIFF، مع تشغيل الصور المتحركة AVIF وWebP وGIF. يتضمن الوسم التلقائي من بيانات الأرشيف مثل Comicinfo.xml وmeta.json وinfo.txt، والكشف عن التكرار وتتبع الوسم بالاعتماد على بصمة تجزئة، والفرز المركب حسب عدد المشاهدات والتقييم، وتصفح مشاركات SMB، وإعدادات تمدد وفرز خاصة بكل أرشيف، والملفات المفضلة، ووضع عرض مركز دون عمليات نقل أو حذف أو نسخ. يتوفر كملف تنفيذي لويندوز وملفات AppImage وFlatpak للينكس، ويمكن بناؤه من المصدر باستخدام Rust وmake."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://avatars.githubusercontent.com/u/296743785?v=4",
+      "repository_url": "https://github.com/Omanjusan/Nekoviewer",
+      "github_repo_id": "1279827652",
+      "source_updated_at": "2026-11-12T06:44:58Z",
+      "homepage_url": null,
+      "owner": "Omanjusan",
+      "default_branch": "develop",
+      "source_commit_sha": "2e9752331045599d055e6f661c57f64fe479e6d7",
+      "license_text": "MIT License\n\nCopyright (c) 2025 Omanjusan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "It is a standalone end-user desktop application with documented Windows and Linux distribution formats and a supported source build path using Rust and make.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "archive-viewer",
+        "cbz",
+        "comic-reader",
+        "image-viewer",
+        "linux-app",
+        "rust",
+        "vibe-coding",
+        "windows-app",
+        "zip"
+      ],
+      "latest_version": "v1.12.0",
+      "release_url": "https://github.com/Omanjusan/Nekoviewer/releases/tag/v1.12.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-omanjusan-nekoviewer-v1.12.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-omanjusan-nekoviewer-v1.12.0/THIRD-PARTY-NOTICE-omanjusan-nekoviewer.txt",
+      "artifacts": [
+        {
+          "id": "07c27092c4bf39f8821c2eb589c3cd10f8797edfc15bef4118972bb294c957cd",
+          "filename": "Nekoviewer-1.12.0-x86_64.AppImage",
+          "original_filename": "Nekoviewer-1.12.0-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v1.12.0",
+          "size_bytes": 14096888,
+          "sha256": "07c27092c4bf39f8821c2eb589c3cd10f8797edfc15bef4118972bb294c957cd",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-omanjusan-nekoviewer-v1.12.0/Nekoviewer-1.12.0-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-omanjusan-nekoviewer-v1.12.0"
+        },
+        {
+          "id": "bd4f4713cb330d4c65898c75d7e0a06b6b97dcdf99afac49a5bb259599c172ad",
+          "filename": "nekoviewer.exe",
+          "original_filename": "nekoviewer.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.12.0",
+          "size_bytes": 36749312,
+          "sha256": "bd4f4713cb330d4c65898c75d7e0a06b6b97dcdf99afac49a5bb259599c172ad",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-omanjusan-nekoviewer-v1.12.0/nekoviewer.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-omanjusan-nekoviewer-v1.12.0"
+        }
+      ],
+      "platforms": [
+        "linux",
+        "windows"
       ]
     },
     {
