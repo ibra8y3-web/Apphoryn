@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:58:49.598015+00:00",
+  "generated_at": "2026-12-05T03:04:57.220949+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -134922,6 +134922,77 @@
       ],
       "platforms": [
         "android"
+      ]
+    },
+    {
+      "id": "agustinbracamonte-nextdns-manager-wpf",
+      "slug": "agustinbracamonte-nextdns-manager-wpf",
+      "name": "NextDNS-Manager-WPF",
+      "summary": "Unofficial NextDNS manager for Windows: local profiles, allow/block lists, DNS activity and tray controls. Administrador independiente para Windows.",
+      "description": "Unofficial NextDNS manager for Windows: local profiles, allow/block lists, DNS activity and tray controls. Administrador independiente para Windows.",
+      "translations": {
+        "en": {
+          "summary": "Unofficial NextDNS manager for Windows: local profiles, allow/block lists, DNS activity and tray controls. Administrador independiente para Windows.",
+          "description": "Unofficial NextDNS manager for Windows: local profiles, allow/block lists, DNS activity and tray controls. Administrador independiente para Windows."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/129624713?v=4",
+      "repository_url": "https://github.com/agustinbracamonte/NextDNS-Manager-WPF",
+      "github_repo_id": "1110560152",
+      "source_updated_at": "2026-11-29T01:09:09Z",
+      "homepage_url": null,
+      "owner": "agustinbracamonte",
+      "default_branch": "main",
+      "source_commit_sha": "36778687b662e152ecb054bc6ed5261fc63ebf84",
+      "license_text": "MIT License\n\nCopyright (c) 2025-2026 Agustín Bracamonte\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "csharp",
+        "dns",
+        "dns-over-https",
+        "dotnet",
+        "nextdns",
+        "nextdns-client",
+        "windows",
+        "windows-app",
+        "wpf"
+      ],
+      "latest_version": "v2.3.5",
+      "release_url": "https://github.com/agustinbracamonte/NextDNS-Manager-WPF/releases/tag/v2.3.5",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-agustinbracamonte-nextdns-manager-wpf-v2.3.5",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-agustinbracamonte-nextdns-manager-wpf-v2.3.5/THIRD-PARTY-NOTICE-agustinbracamonte-nextdns-manager-wpf.txt",
+      "artifacts": [
+        {
+          "id": "999d18849537fc47b5c9e8a2de07dd4b88cfc2d3cc1341886d5b04351905af9e",
+          "filename": "NextDNS-Manager-2.3.5-Setup-x64.exe",
+          "original_filename": "NextDNS-Manager-2.3.5-Setup-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.3.5",
+          "size_bytes": 81433785,
+          "sha256": "999d18849537fc47b5c9e8a2de07dd4b88cfc2d3cc1341886d5b04351905af9e",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-agustinbracamonte-nextdns-manager-wpf-v2.3.5/NextDNS-Manager-2.3.5-Setup-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-agustinbracamonte-nextdns-manager-wpf-v2.3.5"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
