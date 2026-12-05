@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:04:33.182395+00:00",
+  "generated_at": "2026-12-05T00:15:23.832486+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -173835,6 +173835,124 @@
           "requested_at": "2026-12-03T01:39:44.379345+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "kavoryx-reqzen",
+      "slug": "kavoryx-reqzen",
+      "name": "reqzen",
+      "summary": "Reqzen is a local-first desktop API explorer and REST client that scans Java, JavaScript/TypeScript, Python, or GitHub OpenAPI 3, tests requests, and exports Postman collections with optional AI.",
+      "description": "Reqzen is a local-first desktop API explorer and REST client for developers. It statically scans Java, JavaScript/TypeScript, and Python projects, including Spring Boot, NestJS, Express-style routes, FastAPI, and Flask, or imports OpenAPI 3 definitions from GitHub repositories. Endpoints appear in a searchable catalog with methods, paths, parameters, and contract details. Users can configure environments, tokens, variables, headers, and bodies; review and send requests manually; compare responses; save reusable collections; and export Postman v2.1 collections. Optional AI with Ollama, Claude, or OpenAI-compatible providers such as Groq can rank operations, plan requests, and draft documentation, while core scanning and request building work without AI. Workspace data is stored locally, HTTPS API requests are restricted to enabled environments, and HTTP is available but unencrypted. Reqzen is distributed as Windows and macOS desktop installers.",
+      "translations": {
+        "en": "Reqzen is a local-first desktop API explorer and REST client that scans Java, JavaScript/TypeScript, Python, or GitHub OpenAPI 3, tests requests, and exports Postman collections with optional AI.",
+        "ar": "Reqzen هو مستكشف واجهات API وعميل REST لسطح المكتب يعتمد على التشغيل المحلي، يفحص مشاريع Java وJavaScript/TypeScript وPython أو تعريفات OpenAPI 3 على GitHub، ويدعم اختبار الطلبات وتصدير مجموعات Postman مع خيارات ذكاء اصطناعي اختيارية."
+      },
+      "description_translations": {
+        "en": "Reqzen is a local-first desktop API explorer and REST client for developers. It statically scans Java, JavaScript/TypeScript, and Python projects, including Spring Boot, NestJS, Express-style routes, FastAPI, and Flask, or imports OpenAPI 3 definitions from GitHub repositories. Endpoints appear in a searchable catalog with methods, paths, parameters, and contract details. Users can configure environments, tokens, variables, headers, and bodies; review and send requests manually; compare responses; save reusable collections; and export Postman v2.1 collections. Optional AI with Ollama, Claude, or OpenAI-compatible providers such as Groq can rank operations, plan requests, and draft documentation, while core scanning and request building work without AI. Workspace data is stored locally, HTTPS API requests are restricted to enabled environments, and HTTP is available but unencrypted. Reqzen is distributed as Windows and macOS desktop installers.",
+        "ar": "Reqzen هو مستكشف واجهات API وعميل REST لسطح المكتب يعتمد على التشغيل المحلي ومصمم للمطورين. يفحص بشكل ثابت مشاريع Java وJavaScript/TypeScript وPython، بما في ذلك Spring Boot وNestJS ومسارات Express وFastAPI وFlask، أو يستورد تعريفات OpenAPI 3 من مستودعات GitHub. تظهر نقاط النهاية في كتالوج قابل للبحث يتضمن الأساليب والمسارات والمعلمات وتفاصيل العقد. يمكن للمستخدمين إعداد البيئات والرموز والمتغيرات والرؤوس والأجسام؛ ومراجعة الطلبات وإرسالها يدويًا؛ ومقارنة الاستجابات؛ وحفظ مجموعات قابلة لإعادة الاستخدام؛ وتصدير مجموعات بصيغة Postman v2.1. يمكن أن يساعد الذكاء الاصطناعي الاختياري عبر Ollama أو Claude أو مزودي OpenAI المتوافقين مثل Groq في ترتيب العمليات وتخطيط الطلبات وصياغة الوثائق، بينما يعمل الفحص الأساسي وبناء الطلبات دون ذكاء اصطناعي. تُخزَّن بيانات مساحة العمل محليًا، وتُقيَّد طلبات HTTPS بالبيئات الممكنة، بينما يتاح HTTP لكنه غير مشفر. يُوزَّع Reqzen كمنشآت لسطح المكتب على Windows وmacOS."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/kavoryx/reqzen/main/build/icon.png",
+      "repository_url": "https://github.com/kavoryx/reqzen",
+      "github_repo_id": "1458504596",
+      "source_updated_at": "2026-11-28T04:59:24Z",
+      "homepage_url": "https://kavoryx.github.io/reqzen/",
+      "owner": "kavoryx",
+      "default_branch": "main",
+      "source_commit_sha": "3702b2cde038cc5aadcbfb3973ff788b731af41f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Manas Ranjan Mohanty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Reqzen is a standalone desktop application for developers, distributed as Windows and macOS installers, with local-first API exploration, request testing, and export workflows.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "ai",
+        "api-client",
+        "api-development",
+        "api-explorer",
+        "api-testing",
+        "claude",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "express",
+        "fastapi",
+        "groq",
+        "local-first",
+        "nestjs",
+        "ollama",
+        "openapi",
+        "postman",
+        "postman-alternative",
+        "rest-api",
+        "spring-boot"
+      ],
+      "latest_version": "v0.2.6",
+      "release_url": "https://github.com/kavoryx/reqzen/releases/tag/v0.2.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kavoryx-reqzen-v0.2.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kavoryx-reqzen-v0.2.6/THIRD-PARTY-NOTICE-kavoryx-reqzen.txt",
+      "artifacts": [
+        {
+          "id": "8f39530f7cd5ae11457c5cefd27d6275297e3238288d6b512d1c3b411b89e5a3",
+          "filename": "Reqzen-macOS-Apple-Silicon-0.2.6-arm64.dmg",
+          "original_filename": "Reqzen-macOS-Apple-Silicon-0.2.6-arm64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.2.6",
+          "size_bytes": 121800808,
+          "sha256": "8f39530f7cd5ae11457c5cefd27d6275297e3238288d6b512d1c3b411b89e5a3",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kavoryx-reqzen-v0.2.6/Reqzen-macOS-Apple-Silicon-0.2.6-arm64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kavoryx-reqzen-v0.2.6"
+        },
+        {
+          "id": "056da1b1e6cd5e60d052cf12bc1258fb1b64017c3c7afa81f9a07eea4d770624",
+          "filename": "Reqzen-macOS-Intel-0.2.6-x64.dmg",
+          "original_filename": "Reqzen-macOS-Intel-0.2.6-x64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "x86_64",
+          "version": "v0.2.6",
+          "size_bytes": 125893685,
+          "sha256": "056da1b1e6cd5e60d052cf12bc1258fb1b64017c3c7afa81f9a07eea4d770624",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kavoryx-reqzen-v0.2.6/Reqzen-macOS-Intel-0.2.6-x64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kavoryx-reqzen-v0.2.6"
+        },
+        {
+          "id": "1697b57b76e75fce8bdccb162f0de1f037641d7ccb89d264141f7d95566c4aba",
+          "filename": "Reqzen-Windows-0.2.6-x64.exe",
+          "original_filename": "Reqzen-Windows-0.2.6-x64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.2.6",
+          "size_bytes": 121865520,
+          "sha256": "1697b57b76e75fce8bdccb162f0de1f037641d7ccb89d264141f7d95566c4aba",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-kavoryx-reqzen-v0.2.6/Reqzen-Windows-0.2.6-x64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-kavoryx-reqzen-v0.2.6"
+        }
+      ],
+      "platforms": [
+        "macos",
+        "windows"
       ]
     },
     {
