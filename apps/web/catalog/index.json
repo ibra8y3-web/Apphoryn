@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:30:55.474827+00:00",
+  "generated_at": "2026-12-05T05:31:22.490085+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -179257,6 +179257,102 @@
       ],
       "platforms": [
         "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "id": "frontier-infra-roundtable",
+      "slug": "frontier-infra-roundtable",
+      "name": "roundtable",
+      "summary": "Convene a council of frontier models — Grok · Codex/OpenAI · GLM · MiniMax · Claude · Gemini — from the CLI or any MCP harness. A Frontier Infra project.",
+      "description": "Convene a council of frontier models — Grok · Codex/OpenAI · GLM · MiniMax · Claude · Gemini — from the CLI or any MCP harness. A Frontier Infra project.",
+      "translations": {
+        "en": {
+          "summary": "Convene a council of frontier models — Grok · Codex/OpenAI · GLM · MiniMax · Claude · Gemini — from the CLI or any MCP harness. A Frontier Infra project.",
+          "description": "Convene a council of frontier models — Grok · Codex/OpenAI · GLM · MiniMax · Claude · Gemini — from the CLI or any MCP harness. A Frontier Infra project."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/276834721?v=4",
+      "repository_url": "https://github.com/frontier-infra/roundtable",
+      "github_repo_id": "1272416852",
+      "source_updated_at": "2026-11-13T13:46:53Z",
+      "homepage_url": "https://roundtable.sh",
+      "owner": "frontier-infra",
+      "default_branch": "main",
+      "source_commit_sha": "397a1815a0e4d075eaf14041d3f9002b02833049",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Frontier Infra\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "ai",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "cli",
+        "command-line-tool",
+        "consensus",
+        "frontier-infra",
+        "gemini",
+        "grok",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-model",
+        "openai",
+        "second-opinion"
+      ],
+      "latest_version": "desktop-v0.1.2",
+      "release_url": "https://github.com/frontier-infra/roundtable/releases/tag/desktop-v0.1.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-frontier-infra-roundtable-desktop-v0.1.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-frontier-infra-roundtable-desktop-v0.1.2/THIRD-PARTY-NOTICE-frontier-infra-roundtable.txt",
+      "artifacts": [
+        {
+          "id": "db830fd2b819b9c8b1fc4a94d8c075cd0da4e3df31ad2e217eb96870a5b44454",
+          "filename": "Roundtable_0.1.2_universal.dmg",
+          "original_filename": "Roundtable_0.1.2_universal.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "universal",
+          "version": "desktop-v0.1.2",
+          "size_bytes": 13806596,
+          "sha256": "db830fd2b819b9c8b1fc4a94d8c075cd0da4e3df31ad2e217eb96870a5b44454",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-frontier-infra-roundtable-desktop-v0.1.2/Roundtable_0.1.2_universal.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-frontier-infra-roundtable-desktop-v0.1.2"
+        },
+        {
+          "id": "8e6b464ad69a45813d002b058c8cdb9dec1b317fc34485aacea4f41238784261",
+          "filename": "Roundtable_0.1.2_x64-setup.exe",
+          "original_filename": "Roundtable_0.1.2_x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "desktop-v0.1.2",
+          "size_bytes": 5074808,
+          "sha256": "8e6b464ad69a45813d002b058c8cdb9dec1b317fc34485aacea4f41238784261",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-frontier-infra-roundtable-desktop-v0.1.2/Roundtable_0.1.2_x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-frontier-infra-roundtable-desktop-v0.1.2"
+        }
+      ],
+      "platforms": [
         "macos",
         "windows"
       ]
