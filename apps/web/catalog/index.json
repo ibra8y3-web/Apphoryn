@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:54:28.012234+00:00",
+  "generated_at": "2026-12-05T00:55:54.083030+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -100185,6 +100185,92 @@
       ],
       "platforms": [
         "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "le0nxx-kvm-console",
+      "slug": "le0nxx-kvm-console",
+      "name": "kvm-console",
+      "summary": "Electron-based multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC, and Inspur BMCs, with scanning, broadcast input, virtual media, and power control.",
+      "description": "KVM Console is a TypeScript/Electron desktop application that consolidates web KVM sessions from Huawei/xFusion iBMC, Dell iDRAC, Inspur ISBMC, and generic BMCs into one window. It provides grid/focus layouts, quick connect, subnet scanning, automatic login, text and key broadcast, a CLI terminal for racadm/ipmitool commands, virtual media, and power actions with confirmation. The README documents running from source via npm install and npm start, a demo mode with mock BMCs, an Arch Linux package, and a Windows installer built with electron-builder/Inno Setup. It is MIT-licensed. Known limitations include heuristic vendor-page detection, possible embedded KVM failure on iDRAC 3.x, limited concurrent KVM sessions per BMC, and an unsigned Windows package.",
+      "translations": {
+        "en": "Electron-based multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC, and Inspur BMCs, with scanning, broadcast input, virtual media, and power control.",
+        "ar": "تطبيق سطح مكتب متعدد الجلسات مبني على Electron لوحات KVM عبر الويب لخوادم Huawei/xFusion iBMC وDell iDRAC وInspur BMC، مع المسح والبث والوسائط الافتراضية والتحكم بالطاقة."
+      },
+      "description_translations": {
+        "en": "KVM Console is a TypeScript/Electron desktop application that consolidates web KVM sessions from Huawei/xFusion iBMC, Dell iDRAC, Inspur ISBMC, and generic BMCs into one window. It provides grid/focus layouts, quick connect, subnet scanning, automatic login, text and key broadcast, a CLI terminal for racadm/ipmitool commands, virtual media, and power actions with confirmation. The README documents running from source via npm install and npm start, a demo mode with mock BMCs, an Arch Linux package, and a Windows installer built with electron-builder/Inno Setup. It is MIT-licensed. Known limitations include heuristic vendor-page detection, possible embedded KVM failure on iDRAC 3.x, limited concurrent KVM sessions per BMC, and an unsigned Windows package.",
+        "ar": "KVM Console تطبيق سطح مكتب مكتوب بـTypeScript ويعمل عبر Electron، يجمع جلسات KVM عبر الويب من Huawei/xFusion iBMC وDell iDRAC وInspur ISBMC وBMCs عامة في نافذة واحدة. يوفر تخطيطات شبكية ومركزة، واتصالاً سريعاً، ومسحاً لنطاقات الشبكة، وتسجيل دخول تلقائياً، وبث النصوص والمفاتيح، وطرفية CLI لتنفيذ أوامر racadm/ipmitool، ووسائط افتراضية، وإجراءات طاقة مع تأكيد. توثّق الوثائق التشغيل من المصدر عبر npm install وnpm start، ووضع عرض تجريبي، وحزمة Arch Linux، وبرنامج تثبيت Windows مبنيّاً بـelectron-builder/Inno Setup. الترخيص MIT. تشمل القيود المعروفة اكتشاف صفحات الشركات المصنعة بالاستدلال، واحتمال فشل KVM المدمج في iDRAC 3.x، ومحدودية جلسات KVM المتزامنة لكل BMC، وكون حزمة Windows غير موقعة."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/le0nxx/kvm-console/main/assets/icon.png",
+      "repository_url": "https://github.com/le0nxx/kvm-console",
+      "github_repo_id": "1468303087",
+      "source_updated_at": "2026-11-23T06:11:02Z",
+      "homepage_url": null,
+      "owner": "le0nxx",
+      "default_branch": "main",
+      "source_commit_sha": "dbf7211f222ce5625e6afb4f3841f447991f087a",
+      "license_text": "MIT License\n\nCopyright (c) 2026 KVM Console contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Electron desktop application with documented source build and packaging paths; not a library, framework, or service.",
+      "project_status": "installable",
+      "category": "other",
+      "topics": [
+        "bmc",
+        "electron",
+        "ibmc",
+        "idrac",
+        "kvm",
+        "typescript"
+      ],
+      "latest_version": "v2.3.14",
+      "release_url": "https://github.com/le0nxx/kvm-console/releases/tag/v2.3.14",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-le0nxx-kvm-console-v2.3.14",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-le0nxx-kvm-console-v2.3.14/THIRD-PARTY-NOTICE-le0nxx-kvm-console.txt",
+      "artifacts": [
+        {
+          "id": "27776d748c22441e7c9c8198df69e0e702a71327d884a59e1b587addb8652fd9",
+          "filename": "KVM-Console-2.3.14-win-x64-portable.exe",
+          "original_filename": "KVM-Console-2.3.14-win-x64-portable.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.3.14",
+          "size_bytes": 114222316,
+          "sha256": "27776d748c22441e7c9c8198df69e0e702a71327d884a59e1b587addb8652fd9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-le0nxx-kvm-console-v2.3.14/KVM-Console-2.3.14-win-x64-portable.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-le0nxx-kvm-console-v2.3.14"
+        },
+        {
+          "id": "fffd908579d945b474d48d71c058a19ee803627c77ef8512ee5b06ab61e96bf9",
+          "filename": "KVM-Console-2.3.14-win-x64-setup.exe",
+          "original_filename": "KVM-Console-2.3.14-win-x64-setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v2.3.14",
+          "size_bytes": 125851951,
+          "sha256": "fffd908579d945b474d48d71c058a19ee803627c77ef8512ee5b06ab61e96bf9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-le0nxx-kvm-console-v2.3.14/KVM-Console-2.3.14-win-x64-setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-le0nxx-kvm-console-v2.3.14"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
