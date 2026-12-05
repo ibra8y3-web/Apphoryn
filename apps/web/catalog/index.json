@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:26:27.051232+00:00",
+  "generated_at": "2026-12-05T04:27:17.848315+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -179259,6 +179259,50 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "yegor256-rumble",
+      "slug": "yegor256-rumble",
+      "artifacts": [],
+      "name": "rumble",
+      "summary": "Command Line Tool to Help You Send Newsletters by Email",
+      "description": "Command Line Tool to Help You Send Newsletters by Email",
+      "translations": {
+        "en": {
+          "summary": "Command Line Tool to Help You Send Newsletters by Email",
+          "description": "Command Line Tool to Help You Send Newsletters by Email"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/yegor256/rumble/master/logo.svg",
+      "repository_url": "https://github.com/yegor256/rumble",
+      "github_repo_id": "128912100",
+      "source_updated_at": "2026-11-11T10:39:43Z",
+      "homepage_url": "https://rubygems.org/gems/rumble",
+      "owner": "yegor256",
+      "default_branch": "master",
+      "source_commit_sha": "e887edb4d37c7c46e1e01203a93112b20984f820",
+      "license_text": "(The MIT License)\n\nCopyright (c) 2018-2026 Yegor Bugayenko\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the 'Software'), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "command-line-tool",
+        "email-sender",
+        "newsletter",
+        "ruby"
+      ],
+      "latest_version": "0.9.1",
+      "release_url": "https://github.com/yegor256/rumble/releases/tag/0.9.1",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "cognipilot-rumoca",
