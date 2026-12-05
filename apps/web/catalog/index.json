@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:13:51.924863+00:00",
+  "generated_at": "2026-12-05T06:20:07.792112+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -69086,6 +69086,89 @@
       "release_url": null,
       "platforms": [],
       "project_status": "source_available"
+    },
+    {
+      "id": "flyingcow31-flyingtodo",
+      "slug": "flyingcow31-flyingtodo",
+      "name": "FlyingToDo",
+      "summary": "A productivity app with a focus on being simple.",
+      "description": "A productivity app with a focus on being simple.",
+      "translations": {
+        "en": {
+          "summary": "A productivity app with a focus on being simple.",
+          "description": "A productivity app with a focus on being simple."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/FlyingCow31/FlyingToDo/main/img/icons8-check-mark-48.png",
+      "repository_url": "https://github.com/FlyingCow31/FlyingToDo",
+      "github_repo_id": "1127885694",
+      "source_updated_at": "2026-03-10T13:34:49Z",
+      "homepage_url": null,
+      "owner": "FlyingCow31",
+      "default_branch": "main",
+      "source_commit_sha": "e3a809f0da82a23acede47819570437094f83be1",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gaël Tournier\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "notion-clone",
+        "productivity-app",
+        "simple",
+        "todo-app"
+      ],
+      "latest_version": "v1.5.2",
+      "release_url": "https://github.com/FlyingCow31/FlyingToDo/releases/tag/v1.5.2",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-flyingcow31-flyingtodo-v1.5.2",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-flyingcow31-flyingtodo-v1.5.2/THIRD-PARTY-NOTICE-flyingcow31-flyingtodo.txt",
+      "artifacts": [
+        {
+          "id": "431a32e24672b36ad06d9403bbae954470579a3081932029c28cd26627e8c8a7",
+          "filename": "flyingtodo-1.5.1.Setup.exe",
+          "original_filename": "flyingtodo-1.5.1.Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.5.2",
+          "size_bytes": 134777344,
+          "sha256": "431a32e24672b36ad06d9403bbae954470579a3081932029c28cd26627e8c8a7",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-flyingcow31-flyingtodo-v1.5.2/flyingtodo-1.5.1.Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-flyingcow31-flyingtodo-v1.5.2"
+        },
+        {
+          "id": "3a638dbc71731560cde226e456cb997ab34cc86ca8ff4d4ec1200756b7e0c9f9",
+          "filename": "flyingtodo-1.5.2.Setup.exe",
+          "original_filename": "flyingtodo-1.5.2.Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.5.2",
+          "size_bytes": 134774272,
+          "sha256": "3a638dbc71731560cde226e456cb997ab34cc86ca8ff4d4ec1200756b7e0c9f9",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-flyingcow31-flyingtodo-v1.5.2/flyingtodo-1.5.2.Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-flyingcow31-flyingtodo-v1.5.2"
+        }
+      ],
+      "platforms": [
+        "windows"
+      ]
     },
     {
       "id": "davanstrien-flyswot",
