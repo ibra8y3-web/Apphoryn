@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:54:50.628160+00:00",
+  "generated_at": "2026-12-05T11:55:14.459623+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -115231,17 +115231,19 @@
       "id": "dhruvharani1-lyra",
       "slug": "dhruvharani1-lyra",
       "name": "lyra",
-      "summary": "Lyra is a free, open-source Windows and Android app that shows synced lyrics over the music video of what you play, with no account or tracking.",
-      "description": "Lyra is a free, MIT-licensed desktop and mobile application for Windows 10/11 and Android 8+ that displays synced lyrics over the music video of the current track. On Windows it reads the Spotify desktop app through Windows media controls; on Android it works with any media app. Lyrics come from LRCLIB, with line-level sync and word-level support where available. The app offers fullscreen lyrics, floating and lock-screen widgets, multiple visual looks, lyric-card sharing, lyric-video export on Windows, karaoke mode, and optional local-network Lyra Connect. It requires no account, ads, or analytics. Build from source with Node 20+ and npm; Windows uses Electron and produces an NSIS installer via npm run dist, while Android uses a Kotlin shell around the shared core. Spotify API support is optional and noted as implemented but not yet tested against a real account.",
+      "summary": "Word-by-word synced lyrics over the music video of what you play. Windows + Android. Free, open source, no account.",
+      "description": "Word-by-word synced lyrics over the music video of what you play. Windows + Android. Free, open source, no account.",
       "translations": {
-        "en": "Lyra is a free, open-source Windows and Android app that shows synced lyrics over the music video of what you play, with no account or tracking.",
-        "ar": "Lyra تطبيق مجاني مفتوح المصدر لنظامي Windows وAndroid يعرض كلمات الأغاني المتزامنة فوق فيديو الموسيقى لما تشغله، دون حساب أو تتبع."
+        "en": {
+          "summary": "Word-by-word synced lyrics over the music video of what you play. Windows + Android. Free, open source, no account.",
+          "description": "Word-by-word synced lyrics over the music video of what you play. Windows + Android. Free, open source, no account."
+        }
       },
       "description_translations": {
         "en": "Lyra is a free, MIT-licensed desktop and mobile application for Windows 10/11 and Android 8+ that displays synced lyrics over the music video of the current track. On Windows it reads the Spotify desktop app through Windows media controls; on Android it works with any media app. Lyrics come from LRCLIB, with line-level sync and word-level support where available. The app offers fullscreen lyrics, floating and lock-screen widgets, multiple visual looks, lyric-card sharing, lyric-video export on Windows, karaoke mode, and optional local-network Lyra Connect. It requires no account, ads, or analytics. Build from source with Node 20+ and npm; Windows uses Electron and produces an NSIS installer via npm run dist, while Android uses a Kotlin shell around the shared core. Spotify API support is optional and noted as implemented but not yet tested against a real account.",
         "ar": "Lyra تطبيق مجاني مرخّص بموجب MIT لنظامي Windows 10/11 وAndroid 8+، يعرض كلمات الأغاني المتزامنة فوق فيديو الموسيقى للمقطع الحالي. على Windows يقرأ تطبيق Spotify لسطح المكتب عبر عناصر التحكم بالوسائط في Windows؛ وعلى Android يعمل مع أي تطبيق وسائط. تأتي الكلمات من LRCLIB، مع تزامن على مستوى السطر ودعم على مستوى الكلمة حيث يتوفر. يوفر التطبيق كلمات بملء الشاشة، وأدوات واجهة عائمة وبطاقة على شاشة القفل، وأشكال عرض متعددة، ومشاركة بطاقات الكلمات، وتصدير فيديو الكلمات على Windows، ووضع الكاريوكي، وLyra Connect الاختياري عبر الشبكة المحلية. لا يتطلب حسابًا أو إعلانات أو تحليلات. يمكن البناء من المصدر باستخدام Node 20+ وnpm؛ يستخدم Windows تقنية Electron وينتج مثبّت NSIS عبر npm run dist، بينما يستخدم Android غلاف Kotlin حول النواة المشتركة. دعم Spotify API اختياري ومذكور بأنه منفّذ لكن لم يُختبر بعد مع حساب حقيقي."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://raw.githubusercontent.com/DhruvHarani1/lyra/main/resources/icon.png",
@@ -115255,10 +115257,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 Dhruv Harani\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone end-user application for Windows and Android with a documented Electron/npm build path and Windows NSIS installer; Android uses a Kotlin shell. Not a library or developer tool.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "developer",
       "topics": [
