@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:57:42.124962+00:00",
+  "generated_at": "2026-12-05T01:07:13.597950+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -16603,6 +16603,56 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "gregpat22-argent",
+      "slug": "gregpat22-argent",
+      "artifacts": [],
+      "name": "argent",
+      "summary": "Open-source Electron desktop prototype for running Claude Code in local Git worktrees, reviewing diffs, running exact-commit checks and opening GitHub draft pull requests.",
+      "description": "Argent is an early open-source desktop prototype for Apple Silicon Macs, available from source, that runs Claude Code in local Git worktrees. Each local workspace gets its own branch and worktree; users can follow sessions, review bounded diffs, run approved setup and test commands against an exact commit, and open a GitHub draft pull request with the reviewed evidence. It uses Claude Code CLI and GitHub CLI sign-in. The README states that local agents run as the user and that worktrees provide no sandbox; GitHub-URL workspaces and cloud execution are simulated. Build from source with npm ci and npm run desktop. Signed downloads are planned.",
+      "translations": {
+        "en": "Open-source Electron desktop prototype for running Claude Code in local Git worktrees, reviewing diffs, running exact-commit checks and opening GitHub draft pull requests.",
+        "ar": "نموذج أولي مفتوح المصدر لتطبيق سطح مكتب بإلكترون لتشغيل Claude Code في أشجار عمل Git محلية، ومراجعة الفروقات، وتشغيل فحوصات مرتبطة بـ commit محدد، وفتح مسودات طلبات سحب على GitHub."
+      },
+      "description_translations": {
+        "en": "Argent is an early open-source desktop prototype for Apple Silicon Macs, available from source, that runs Claude Code in local Git worktrees. Each local workspace gets its own branch and worktree; users can follow sessions, review bounded diffs, run approved setup and test commands against an exact commit, and open a GitHub draft pull request with the reviewed evidence. It uses Claude Code CLI and GitHub CLI sign-in. The README states that local agents run as the user and that worktrees provide no sandbox; GitHub-URL workspaces and cloud execution are simulated. Build from source with npm ci and npm run desktop. Signed downloads are planned.",
+        "ar": "Argent نموذج أولي مفتوح المصدر لتطبيق سطح مكتب على أجهزة Mac المزودة بـ Apple Silicon، ومتاح من المصدر. يشغّل Claude Code داخل أشجار عمل Git محلية، إذ يحصل كل مساحة عمل محلية على فرع وشجرة عمل خاصين. يمكن للمستخدم متابعة الجلسات، ومراجعة الفروقات المحدودة، وتشغيل أوامر الإعداد والاختبار المعتمدة على commit محدد بدقة، ثم فتح طلب سحب مسودة على GitHub مع الأدلة التي راجعها. يعتمد على تسجيل الدخول عبر Claude Code CLI وGitHub CLI. يوضح README أن الوكلاء المحليين يعملون بصلاحيات المستخدم وأن أشجار العمل لا توفر عزلًا، وأن مساحات عمل روابط GitHub والتنفيذ السحابي محاكاة. يمكن البناء من المصدر باستخدام npm ci وnpm run desktop. التنزيلات الموقعة مخطط لها."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
+      "icon_url": "https://raw.githubusercontent.com/GregPat22/argent/main/ui/Argent.icon/Assets/argent-app-icon.png",
+      "repository_url": "https://github.com/GregPat22/argent",
+      "github_repo_id": "1448302955",
+      "source_updated_at": "2026-11-26T17:33:40Z",
+      "homepage_url": "https://argent.build",
+      "owner": "GregPat22",
+      "default_branch": "main",
+      "source_commit_sha": "d8c4ac8cc5d6dbbbd8c17546e73e4ecb3bdbab9f",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Argent contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone Electron desktop application for developers with a documented source build path (npm ci; npm run desktop) on Apple Silicon Macs; early prototype, source-only.",
+      "category": "developer",
+      "topics": [
+        "agentic-development",
+        "ai-agents",
+        "coding-agents",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "open-source",
+        "self-hosted",
+        "typescript"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "y0uq-arke",
