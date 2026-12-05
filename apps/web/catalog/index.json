@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:24:05.442066+00:00",
+  "generated_at": "2026-12-05T11:54:50.628160+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -102560,17 +102560,19 @@
       "id": "le0nxx-kvm-console",
       "slug": "le0nxx-kvm-console",
       "name": "kvm-console",
-      "summary": "Electron-based multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC, and Inspur BMCs, with scanning, broadcast input, virtual media, and power control.",
-      "description": "KVM Console is a TypeScript/Electron desktop application that consolidates web KVM sessions from Huawei/xFusion iBMC, Dell iDRAC, Inspur ISBMC, and generic BMCs into one window. It provides grid/focus layouts, quick connect, subnet scanning, automatic login, text and key broadcast, a CLI terminal for racadm/ipmitool commands, virtual media, and power actions with confirmation. The README documents running from source via npm install and npm start, a demo mode with mock BMCs, an Arch Linux package, and a Windows installer built with electron-builder/Inno Setup. It is MIT-licensed. Known limitations include heuristic vendor-page detection, possible embedded KVM failure on iDRAC 3.x, limited concurrent KVM sessions per BMC, and an unsigned Windows package.",
+      "summary": "Multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC and Inspur BMCs",
+      "description": "Multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC and Inspur BMCs",
       "translations": {
-        "en": "Electron-based multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC, and Inspur BMCs, with scanning, broadcast input, virtual media, and power control.",
-        "ar": "تطبيق سطح مكتب متعدد الجلسات مبني على Electron لوحات KVM عبر الويب لخوادم Huawei/xFusion iBMC وDell iDRAC وInspur BMC، مع المسح والبث والوسائط الافتراضية والتحكم بالطاقة."
+        "en": {
+          "summary": "Multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC and Inspur BMCs",
+          "description": "Multi-session web KVM console for Huawei/xFusion iBMC, Dell iDRAC and Inspur BMCs"
+        }
       },
       "description_translations": {
         "en": "KVM Console is a TypeScript/Electron desktop application that consolidates web KVM sessions from Huawei/xFusion iBMC, Dell iDRAC, Inspur ISBMC, and generic BMCs into one window. It provides grid/focus layouts, quick connect, subnet scanning, automatic login, text and key broadcast, a CLI terminal for racadm/ipmitool commands, virtual media, and power actions with confirmation. The README documents running from source via npm install and npm start, a demo mode with mock BMCs, an Arch Linux package, and a Windows installer built with electron-builder/Inno Setup. It is MIT-licensed. Known limitations include heuristic vendor-page detection, possible embedded KVM failure on iDRAC 3.x, limited concurrent KVM sessions per BMC, and an unsigned Windows package.",
         "ar": "KVM Console تطبيق سطح مكتب مكتوب بـTypeScript ويعمل عبر Electron، يجمع جلسات KVM عبر الويب من Huawei/xFusion iBMC وDell iDRAC وInspur ISBMC وBMCs عامة في نافذة واحدة. يوفر تخطيطات شبكية ومركزة، واتصالاً سريعاً، ومسحاً لنطاقات الشبكة، وتسجيل دخول تلقائياً، وبث النصوص والمفاتيح، وطرفية CLI لتنفيذ أوامر racadm/ipmitool، ووسائط افتراضية، وإجراءات طاقة مع تأكيد. توثّق الوثائق التشغيل من المصدر عبر npm install وnpm start، ووضع عرض تجريبي، وحزمة Arch Linux، وبرنامج تثبيت Windows مبنيّاً بـelectron-builder/Inno Setup. الترخيص MIT. تشمل القيود المعروفة اكتشاف صفحات الشركات المصنعة بالاستدلال، واحتمال فشل KVM المدمج في iDRAC 3.x، ومحدودية جلسات KVM المتزامنة لكل BMC، وكون حزمة Windows غير موقعة."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://raw.githubusercontent.com/le0nxx/kvm-console/main/assets/icon.png",
@@ -102584,10 +102586,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 KVM Console contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone Electron desktop application with documented source build and packaging paths; not a library, framework, or service.",
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
       "project_status": "installable",
       "category": "other",
       "topics": [
