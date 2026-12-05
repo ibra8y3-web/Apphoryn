@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:45:34.078259+00:00",
+  "generated_at": "2026-12-05T07:48:37.406161+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -105071,17 +105071,19 @@
       "id": "lazy-xiaochen-learn-c",
       "slug": "lazy-xiaochen-learn-c",
       "name": "learn-c",
-      "summary": "Offline Windows desktop C-learning app for beginners with 129 knowledge points, 200 problems, sandboxed judge, XP motivation, progress dashboard, and code playground.",
-      "description": "learn-c is an Electron desktop app for learning C on Windows 10/11 x64. It targets beginners with a 7-stage curriculum of 129 knowledge points and 200 problems. Lessons contain editable, runnable code blocks with compiler errors mapped to editor lines. Practice uses CodeMirror 6 with highlighting, completion, line numbers, Ctrl+Enter to run, and Ctrl+Shift+Enter to submit. The built-in judge runs submissions in a Windows Job Object sandbox and reports AC, WA, TLE, MLE, RE, CE, UB, and LEAK, with AddressSanitizer/UBSan summaries, memory-leak locations, and static hazard scans. Motivation includes XP, streaks, badges, heatmap, and progress tracking; no leaderboard. It also has a compile playground, local-only progress, theme switching, and responsive layouts. The app runs offline and does not listen on ports. Build with Node.js 20+, npm.cmd install, an llvm-mingw UCRT x86_64 toolchain, build:native, content:build, then start; dist creates an unsigned Windows installer.",
+      "summary": "面向零基础学习者的 C 语言学习平台：129 个知识点、200 道题、内置判题器，装完即用、完全离线。",
+      "description": "面向零基础学习者的 C 语言学习平台：129 个知识点、200 道题、内置判题器，装完即用、完全离线。",
       "translations": {
-        "en": "Offline Windows desktop C-learning app for beginners with 129 knowledge points, 200 problems, sandboxed judge, XP motivation, progress dashboard, and code playground.",
-        "ar": "تطبيق تعليم C المكتبي الذي يعمل دون اتصال على ويندوز للمبتدئين: 129 نقطة تعلّم و200 مسألة، ومُقيِّم مدمج، ونظام نقاط، ولوحة تقدّم، وساحة برمجة."
+        "en": {
+          "summary": "面向零基础学习者的 C 语言学习平台：129 个知识点、200 道题、内置判题器，装完即用、完全离线。",
+          "description": "面向零基础学习者的 C 语言学习平台：129 个知识点、200 道题、内置判题器，装完即用、完全离线。"
+        }
       },
       "description_translations": {
         "en": "learn-c is an Electron desktop app for learning C on Windows 10/11 x64. It targets beginners with a 7-stage curriculum of 129 knowledge points and 200 problems. Lessons contain editable, runnable code blocks with compiler errors mapped to editor lines. Practice uses CodeMirror 6 with highlighting, completion, line numbers, Ctrl+Enter to run, and Ctrl+Shift+Enter to submit. The built-in judge runs submissions in a Windows Job Object sandbox and reports AC, WA, TLE, MLE, RE, CE, UB, and LEAK, with AddressSanitizer/UBSan summaries, memory-leak locations, and static hazard scans. Motivation includes XP, streaks, badges, heatmap, and progress tracking; no leaderboard. It also has a compile playground, local-only progress, theme switching, and responsive layouts. The app runs offline and does not listen on ports. Build with Node.js 20+, npm.cmd install, an llvm-mingw UCRT x86_64 toolchain, build:native, content:build, then start; dist creates an unsigned Windows installer.",
         "ar": "learn-c هو تطبيق مكتبي باستخدام Electron لتعلّم C على ويندوز 10/11 (x64). يستهدف المبتدئين بمنهج من 7 مراحل يضم 129 نقطة تعلّم و200 مسألة. الدروس تتضمن كتلًا برمجية قابلة للتحرير والتشغيل مع ربط أخطاء التصريف بأسطر المحرر. التمارين تستخدم CodeMirror 6 مع تلوين وإكمال وأرقام أسطر، وتشغيل عبر Ctrl+Enter، وإرسال عبر Ctrl+Shift+Enter. المُقيِّم المدمج يشغّل الحلول في صندوق Windows Job Object ويعرض AC وWA وTLE وMLE وRE وCE وUB وLEAK، مع ملخصات AddressSanitizer/UBSan ومواضع تسرب الذاكرة وفحص للمخاطر الثابتة. التحفيز يشمل نقاط الخبرة والأيام المتتالية والشارات وخريطة النشاط وتتبع التقدم دون لوحة صدارة. توجد ساحة برمجة وتقدم محفوظ محليًا فقط وتبديل مظهر وتخطيطات متجاوبة. يعمل التطبيق دون اتصال ولا يستمع إلى منافذ. للبناء: Node.js 20+ وnpm.cmd install وسلسلة أدوات llvm-mingw UCRT x86_64، ثم build:native وcontent:build، ثم التشغيل؛ يُنتج dist مثبت ويندوز غير موقّع."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/lazy-xiaochen/learn-c/main/build/icon.png",
@@ -105095,10 +105097,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 c-learn contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "The repository documents a standalone Electron desktop application for Windows with npm build, start, and packaging scripts. It is an end-user educational application, so source build is appropriate on supported Windows build environments.",
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
       "project_status": "installable",
       "category": "other",
       "topics": [
