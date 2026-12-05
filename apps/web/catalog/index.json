@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:25:17.611441+00:00",
+  "generated_at": "2026-12-05T06:43:35.740538+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -159935,6 +159935,88 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "poppabuzz-pgsharpchecker",
+      "slug": "poppabuzz-pgsharpchecker",
+      "name": "pgsharpchecker",
+      "summary": "A lightweight Android app that automatically compares your installed Pokemon Go version against the latest version supported by PGSharp, with customizable scheduling and notifications.",
+      "description": "A lightweight Android app that automatically compares your installed Pokemon Go version against the latest version supported by PGSharp, with customizable scheduling and notifications.",
+      "translations": {
+        "en": {
+          "summary": "A lightweight Android app that automatically compares your installed Pokemon Go version against the latest version supported by PGSharp, with customizable scheduling and notifications.",
+          "description": "A lightweight Android app that automatically compares your installed Pokemon Go version against the latest version supported by PGSharp, with customizable scheduling and notifications."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/PoppaBuzz/pgsharpchecker/main/app/src/main/res/drawable-night/logo.png",
+      "repository_url": "https://github.com/PoppaBuzz/pgsharpchecker",
+      "github_repo_id": "1094715850",
+      "source_updated_at": "2026-08-26T11:55:16Z",
+      "homepage_url": "https://jphat.net/pgchecker/",
+      "owner": "PoppaBuzz",
+      "default_branch": "main",
+      "source_commit_sha": "b77d00393d6d1892a621ea63309a97e589ded947",
+      "license_text": "MIT License\n\nCopyright (c) 2025 PGSharp Version Checker\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "android",
+        "android-development",
+        "apk",
+        "automation",
+        "background-tasks",
+        "dark-theme",
+        "gradle",
+        "kotlin",
+        "material-design",
+        "material3",
+        "mobile-app",
+        "notificaions",
+        "pgsharp",
+        "pokemon",
+        "pokemon-go",
+        "scheduled-tasks",
+        "utility-app",
+        "version-checker",
+        "version-comparison",
+        "workmanager"
+      ],
+      "latest_version": "v1.4",
+      "release_url": "https://github.com/PoppaBuzz/pgsharpchecker/releases/tag/v1.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-poppabuzz-pgsharpchecker-v1.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-poppabuzz-pgsharpchecker-v1.4/THIRD-PARTY-NOTICE-poppabuzz-pgsharpchecker.txt",
+      "artifacts": [
+        {
+          "id": "e3194319b011238485362345907dce118df8979bb85382010f4b5be5cc319af4",
+          "filename": "pgsharpchecker-v1.4.apk",
+          "original_filename": "pgsharpchecker-v1.4.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.4",
+          "size_bytes": 6319784,
+          "sha256": "e3194319b011238485362345907dce118df8979bb85382010f4b5be5cc319af4",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "e11c8613106c75c05543d6fc6eacaf37973553d1b8e6d18e3f9a60fc0a4d0e9d",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-poppabuzz-pgsharpchecker-v1.4/pgsharpchecker-v1.4.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-poppabuzz-pgsharpchecker-v1.4"
+        }
+      ],
+      "platforms": [
+        "android"
       ]
     },
     {
