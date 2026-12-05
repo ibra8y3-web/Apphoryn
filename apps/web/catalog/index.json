@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:44:22.301201+00:00",
+  "generated_at": "2026-12-05T02:53:36.215845+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -154760,6 +154760,86 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "arkady-emelyanov-pdf-preview",
+      "slug": "arkady-emelyanov-pdf-preview",
+      "name": "pdf-preview",
+      "summary": "Fast PDF viewer and editor for Linux, a macOS Preview alternative. Annotate, add text and shapes, fill PDF forms, rotate pages. Ships as a single AppImage.",
+      "description": "Fast PDF viewer and editor for Linux, a macOS Preview alternative. Annotate, add text and shapes, fill PDF forms, rotate pages. Ships as a single AppImage.",
+      "translations": {
+        "en": {
+          "summary": "Fast PDF viewer and editor for Linux, a macOS Preview alternative. Annotate, add text and shapes, fill PDF forms, rotate pages. Ships as a single AppImage.",
+          "description": "Fast PDF viewer and editor for Linux, a macOS Preview alternative. Annotate, add text and shapes, fill PDF forms, rotate pages. Ships as a single AppImage."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/arkady-emelyanov/pdf-preview/main/resources/icon.png",
+      "repository_url": "https://github.com/arkady-emelyanov/pdf-preview",
+      "github_repo_id": "1276399302",
+      "source_updated_at": "2026-10-01T21:36:33Z",
+      "homepage_url": null,
+      "owner": "arkady-emelyanov",
+      "default_branch": "main",
+      "source_commit_sha": "213f4a3e62c4ec6a28492e1c01d01408de1055a5",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Arkadii Emelianov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "annotation",
+        "appimage",
+        "desktop-app",
+        "document-viewer",
+        "electron",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "macos-preview",
+        "pdf",
+        "pdf-annotation",
+        "pdf-editor",
+        "pdf-forms",
+        "pdf-lib",
+        "pdf-viewer",
+        "preview-alternative",
+        "react",
+        "typescript"
+      ],
+      "latest_version": "v0.10.1",
+      "release_url": "https://github.com/arkady-emelyanov/pdf-preview/releases/tag/v0.10.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arkady-emelyanov-pdf-preview-v0.10.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arkady-emelyanov-pdf-preview-v0.10.1/THIRD-PARTY-NOTICE-arkady-emelyanov-pdf-preview.txt",
+      "artifacts": [
+        {
+          "id": "cb4314a4096edeba2e2e56f9bcef12ebf023e16cfeb435ea54a4fc4019bc459b",
+          "filename": "pdf-preview-0.10.1.AppImage",
+          "original_filename": "pdf-preview-0.10.1.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": null,
+          "version": "v0.10.1",
+          "size_bytes": 117939628,
+          "sha256": "cb4314a4096edeba2e2e56f9bcef12ebf023e16cfeb435ea54a4fc4019bc459b",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-arkady-emelyanov-pdf-preview-v0.10.1/pdf-preview-0.10.1.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-arkady-emelyanov-pdf-preview-v0.10.1"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
