@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:07:13.597950+00:00",
+  "generated_at": "2026-12-05T01:18:55.450938+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -192669,6 +192669,79 @@
       ],
       "platforms": [
         "linux",
+        "windows"
+      ]
+    },
+    {
+      "id": "atempel-sonic-obsidian",
+      "slug": "atempel-sonic-obsidian",
+      "name": "sonic-obsidian",
+      "summary": "MilkDrop-style audio visualizer for Windows that turns system audio into live WebGL visuals via Butterchurn and Electron, with 395 presets and a built-in preset editor.",
+      "description": "Sonic Obsidian is a Windows desktop app that turns whatever your system is playing (Spotify, YouTube, a game, a DAW) into live, music-reactive visuals, with no virtual cable or microphone. It runs Butterchurn, a WebGL 2 implementation of MilkDrop 2, inside an Electron shell with a Preact and TypeScript interface, and ships 395 community presets. Features include zero-setup capture via Windows loopback, a frameless Stage and fullscreen, quick search and a library with favorites, recents and collections, configurable transitions and auto-rotation, beat-synced preset switching, expressiveness and reaction controls, optional audio normalization, and a Preset Studio for editing and authoring .milk presets. Audio is analyzed in memory and never saved or uploaded, and there is no account or telemetry. The code is MIT licensed; the app is in active development (v0.8.0) and available for Windows 10/11 x64.",
+      "translations": {
+        "en": "MilkDrop-style audio visualizer for Windows that turns system audio into live WebGL visuals via Butterchurn and Electron, with 395 presets and a built-in preset editor.",
+        "ar": "مشغّل مرئيات صوتية لويندوز بنمط MilkDrop يحوّل صوت النظام إلى مرئيات WebGL حيّة عبر Butterchurn وElectron، مع 395 إعداداً ومحرّر إعدادات مدمج."
+      },
+      "description_translations": {
+        "en": "Sonic Obsidian is a Windows desktop app that turns whatever your system is playing (Spotify, YouTube, a game, a DAW) into live, music-reactive visuals, with no virtual cable or microphone. It runs Butterchurn, a WebGL 2 implementation of MilkDrop 2, inside an Electron shell with a Preact and TypeScript interface, and ships 395 community presets. Features include zero-setup capture via Windows loopback, a frameless Stage and fullscreen, quick search and a library with favorites, recents and collections, configurable transitions and auto-rotation, beat-synced preset switching, expressiveness and reaction controls, optional audio normalization, and a Preset Studio for editing and authoring .milk presets. Audio is analyzed in memory and never saved or uploaded, and there is no account or telemetry. The code is MIT licensed; the app is in active development (v0.8.0) and available for Windows 10/11 x64.",
+        "ar": "سونيك أوبسيديان هو تطبيق سطح مكتب لويندوز يحوّل أي صوت يشغّله نظامك (سبوتيفاي أو يوتيوب أو لعبة أو برنامج لإنتاج الموسيقى) إلى مرئيات حيّة تتفاعل مع الموسيقى، دون الحاجة إلى كابل افتراضي أو ميكروفون. يعمل التطبيق بمحرك Butterchurn، وهو تنفيذ لمعيار WebGL 2 لواجهة MilkDrop 2، داخل غلاف Electron بواجهة مبنية باستخدام Preact وTypeScript، ويضم 395 إعداداً مجتمعياً. تشمل ميزاته الالتقاط التلقائي لصوت النظام عبر Windows loopback، ووضع العرض الخالي من الإطار وملء الشاشة، والبحث السريع ومكتبة تضم المفضلة والأحدث والمجموعات، وانتقالات قابلة للضبط وتدويراً تلقائياً، وتبديل الإعدادات مع إيقاع الموسيقى، والتحكم في قوة التفاعل وأنماطه، وتطبيعاً اختيارياً للصوت، واستوديو Preset لتحرير إعدادات MilkDrop وإنشائها. يُحلَّل الصوت في الذاكرة فقط ولا يُحفظ ولا يُرفع أبداً، ولا يوجد حساب أو تتبّع. الشيفرة المصدرية مرخّصة بموجب MIT، والتطبيق في طور تطوير نشط (الإصدار 0.8.0) ومتاح لويندوز 10 و11 بنسخة x64."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "icon_url": "https://raw.githubusercontent.com/atempel/sonic-obsidian/main/resources/icon.png",
+      "repository_url": "https://github.com/atempel/sonic-obsidian",
+      "github_repo_id": "1193148999",
+      "source_updated_at": "2026-11-25T15:08:42Z",
+      "homepage_url": "https://atempel.github.io/sonic-obsidian/",
+      "owner": "atempel",
+      "default_branch": "main",
+      "source_commit_sha": "4544d908a1eed5863ab75ff5748377aaed55db88",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Alexandre Tempel\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Evidence: the repository description and README present sonic-obsidian as a standalone Windows desktop app for end users (an Electron shell with a Preact/TypeScript interface around Butterchurn). The app is distributed via the Microsoft Store, an installer, and a portable zip. It is MIT licensed, in active development (v0.8.0), and requires Windows 10/11 with a WebGL 2-capable GPU. The README docu",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio-visualizer",
+        "butterchurn",
+        "electron",
+        "milkdrop",
+        "music-visualizer",
+        "preact",
+        "typescript",
+        "webgl",
+        "winamp",
+        "windows"
+      ],
+      "latest_version": "v0.11.0",
+      "release_url": "https://github.com/atempel/sonic-obsidian/releases/tag/v0.11.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-atempel-sonic-obsidian-v0.11.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-atempel-sonic-obsidian-v0.11.0/THIRD-PARTY-NOTICE-atempel-sonic-obsidian.txt",
+      "artifacts": [
+        {
+          "id": "aaacdbb2e64e64895b53919a8a849f34c4942eea95d2f636171d69093db9a920",
+          "filename": "SonicObsidian-Setup.exe",
+          "original_filename": "SonicObsidian-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v0.11.0",
+          "size_bytes": 126645733,
+          "sha256": "aaacdbb2e64e64895b53919a8a849f34c4942eea95d2f636171d69093db9a920",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-atempel-sonic-obsidian-v0.11.0/SonicObsidian-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-atempel-sonic-obsidian-v0.11.0"
+        }
+      ],
+      "platforms": [
         "windows"
       ]
     },
