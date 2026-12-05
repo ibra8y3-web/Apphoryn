@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:35:57.273028+00:00",
+  "generated_at": "2026-12-05T03:36:48.037447+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -228559,6 +228559,80 @@
           "requested_at": "2026-12-04T23:30:27.293412+00:00",
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
+      ]
+    },
+    {
+      "id": "emresarikaya35-wisp",
+      "slug": "emresarikaya35-wisp",
+      "name": "wisp",
+      "summary": "Featherweight Windows-style Alt+Tab window switcher for macOS. Switch between every window, not just apps. 0% idle CPU, ~12 MB RAM, native Swift, no dependencies.",
+      "description": "Featherweight Windows-style Alt+Tab window switcher for macOS. Switch between every window, not just apps. 0% idle CPU, ~12 MB RAM, native Swift, no dependencies.",
+      "translations": {
+        "en": {
+          "summary": "Featherweight Windows-style Alt+Tab window switcher for macOS. Switch between every window, not just apps. 0% idle CPU, ~12 MB RAM, native Swift, no dependencies.",
+          "description": "Featherweight Windows-style Alt+Tab window switcher for macOS. Switch between every window, not just apps. 0% idle CPU, ~12 MB RAM, native Swift, no dependencies."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/252378442?v=4",
+      "repository_url": "https://github.com/EmreSarikaya35/wisp",
+      "github_repo_id": "1444952140",
+      "source_updated_at": "2026-11-12T14:22:22Z",
+      "homepage_url": null,
+      "owner": "EmreSarikaya35",
+      "default_branch": "main",
+      "source_commit_sha": "0cc45926f7196cea320ae341228391957cc9a177",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Emre Sarıkaya\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "alt-tab",
+        "alttab-alternative",
+        "appkit",
+        "cmd-tab",
+        "lightweight",
+        "macos",
+        "macos-app",
+        "menubar-app",
+        "productivity",
+        "swift",
+        "window-manager",
+        "window-switcher"
+      ],
+      "latest_version": "v1.2.0",
+      "release_url": "https://github.com/EmreSarikaya35/wisp/releases/tag/v1.2.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-emresarikaya35-wisp-v1.2.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-emresarikaya35-wisp-v1.2.0/THIRD-PARTY-NOTICE-emresarikaya35-wisp.txt",
+      "artifacts": [
+        {
+          "id": "b6593d0d246cc601cae5796a8cd36c989b46817399acabba611c363675577e17",
+          "filename": "Wisp.dmg",
+          "original_filename": "Wisp.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": null,
+          "version": "v1.2.0",
+          "size_bytes": 619891,
+          "sha256": "b6593d0d246cc601cae5796a8cd36c989b46817399acabba611c363675577e17",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-emresarikaya35-wisp-v1.2.0/Wisp.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-emresarikaya35-wisp-v1.2.0"
+        }
+      ],
+      "platforms": [
+        "macos"
       ]
     },
     {
