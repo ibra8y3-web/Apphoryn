@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:18:20.251879+00:00",
+  "generated_at": "2026-12-05T04:26:03.271151+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -207636,6 +207636,95 @@
       "platforms": [
         "macos",
         "windows"
+      ]
+    },
+    {
+      "id": "pouriyajamshidi-tcping",
+      "slug": "pouriyajamshidi-tcping",
+      "name": "tcping",
+      "summary": "Ping TCP ports using tcping. Inspired by Linux's ping utility. Written in Go",
+      "description": "Ping TCP ports using tcping. Inspired by Linux's ping utility. Written in Go",
+      "translations": {
+        "en": {
+          "summary": "Ping TCP ports using tcping. Inspired by Linux's ping utility. Written in Go",
+          "description": "Ping TCP ports using tcping. Inspired by Linux's ping utility. Written in Go"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/pouriyajamshidi/tcping/master/Artwork/tcping_logo.png",
+      "repository_url": "https://github.com/pouriyajamshidi/tcping",
+      "github_repo_id": "342373648",
+      "source_updated_at": "2026-12-05T02:02:40Z",
+      "homepage_url": null,
+      "owner": "pouriyajamshidi",
+      "default_branch": "master",
+      "source_commit_sha": "7de8f932f49b50ad9f3af93edc5e038d7d2b6c19",
+      "license_text": "MIT License\n\nCopyright (c) 2021 Pouriya Jamshidi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "network",
+      "topics": [
+        "command-line-tool",
+        "golang",
+        "latency-monitor",
+        "linux",
+        "macos",
+        "networking",
+        "ping",
+        "tcp",
+        "tcping",
+        "windows"
+      ],
+      "latest_version": "v2.8.0",
+      "release_url": "https://github.com/pouriyajamshidi/tcping/releases/tag/v2.8.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pouriyajamshidi-tcping-v2.8.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pouriyajamshidi-tcping-v2.8.0/THIRD-PARTY-NOTICE-pouriyajamshidi-tcping.txt",
+      "artifacts": [
+        {
+          "id": "324ba968bbafbb4802a6e38502d989fcbac32b71dcd0b1a6e1c38ad746e66f41",
+          "filename": "tcping-amd64.deb",
+          "original_filename": "tcping-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v2.8.0",
+          "size_bytes": 3772566,
+          "sha256": "324ba968bbafbb4802a6e38502d989fcbac32b71dcd0b1a6e1c38ad746e66f41",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pouriyajamshidi-tcping-v2.8.0/tcping-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pouriyajamshidi-tcping-v2.8.0"
+        },
+        {
+          "id": "649f057b03df0a5bae867ffcbbf067b5273f642d56d908559ff9614173285251",
+          "filename": "tcping-arm64.deb",
+          "original_filename": "tcping-arm64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "arm64",
+          "version": "v2.8.0",
+          "size_bytes": 3424500,
+          "sha256": "649f057b03df0a5bae867ffcbbf067b5273f642d56d908559ff9614173285251",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-pouriyajamshidi-tcping-v2.8.0/tcping-arm64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-pouriyajamshidi-tcping-v2.8.0"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
