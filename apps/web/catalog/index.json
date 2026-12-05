@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:01:14.052423+00:00",
+  "generated_at": "2026-12-05T04:05:24.498827+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -212239,6 +212239,51 @@
           "adapter_revision": "74b07567f3769f7ce1b7"
         }
       ]
+    },
+    {
+      "id": "gfaerny-tng",
+      "slug": "gfaerny-tng",
+      "artifacts": [],
+      "name": "tng",
+      "summary": "CLI tool for create ready to use programing files",
+      "description": "CLI tool for create ready to use programing files",
+      "translations": {
+        "en": {
+          "summary": "CLI tool for create ready to use programing files",
+          "description": "CLI tool for create ready to use programing files"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/120312426?v=4",
+      "repository_url": "https://github.com/Gfaerny/tng",
+      "github_repo_id": "804602634",
+      "source_updated_at": "2026-11-05T14:41:46Z",
+      "homepage_url": "https://gfaerny.cc/programing-projects/tng/",
+      "owner": "Gfaerny",
+      "default_branch": "main",
+      "source_commit_sha": "0ba58e82419eebf5d5569dc4f7a6879167ef7d53",
+      "license_text": "BSD 3-Clause License\n\nCopyright (c) 2026, Ilia Abolghasemy\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n\n1. Redistributions of source code must retain the above copyright\n   notice, this list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright\n   notice, this list of conditions and the following disclaimer in the\n   documentation and/or other materials provided with the distribution.\n\n3. Neither the name of Ilia Abolghasemi nor the names of other\n   contributors may be used to endorse or promote products derived\n   from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n",
+      "license_spdx": "BSD-3-Clause",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "other",
+      "topics": [
+        "cmake",
+        "command-line-tool",
+        "cpp",
+        "linux",
+        "text-generation"
+      ],
+      "latest_version": null,
+      "release_url": null,
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "n3rada-toboggan",
