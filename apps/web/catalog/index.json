@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:47:45.131251+00:00",
+  "generated_at": "2026-12-05T03:48:29.289991+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -198745,6 +198745,88 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "glincker-sslx",
+      "slug": "glincker-sslx",
+      "name": "sslx",
+      "summary": "A fast, modern alternative to OpenSSL's CLI - inspect, grade, and manage certificates from the terminal",
+      "description": "A fast, modern alternative to OpenSSL's CLI - inspect, grade, and manage certificates from the terminal",
+      "translations": {
+        "en": {
+          "summary": "A fast, modern alternative to OpenSSL's CLI - inspect, grade, and manage certificates from the terminal",
+          "description": "A fast, modern alternative to OpenSSL's CLI - inspect, grade, and manage certificates from the terminal"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/126224820?v=4",
+      "repository_url": "https://github.com/glincker/sslx",
+      "github_repo_id": "1211044261",
+      "source_updated_at": "2026-12-04T03:32:11Z",
+      "homepage_url": "https://crates.io/crates/sslx",
+      "owner": "glincker",
+      "default_branch": "main",
+      "source_commit_sha": "8a58a295604979b3fc58906b3018d70ac2829efb",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Gagan Deep Singh (thegdsks)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "unknown",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "certificate",
+        "certificate-management",
+        "cli",
+        "command-line-tool",
+        "cryptography",
+        "developer-tools",
+        "https",
+        "openssl",
+        "openssl-alternative",
+        "pem",
+        "pkcs12",
+        "pki",
+        "rust",
+        "rust-cli",
+        "security",
+        "ssl",
+        "terminal",
+        "tls",
+        "tls-certificate",
+        "x509"
+      ],
+      "latest_version": "v0.3.1",
+      "release_url": "https://github.com/glincker/sslx/releases/tag/v0.3.1",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-glincker-sslx-v0.3.1",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-glincker-sslx-v0.3.1/THIRD-PARTY-NOTICE-glincker-sslx.txt",
+      "artifacts": [
+        {
+          "id": "0d7ad6d3575673d3491e3b7bb99c525a8ca9a820c6cfafd1fd6325911cce127a",
+          "filename": "sslx-windows-x86_64.exe",
+          "original_filename": "sslx-windows-x86_64.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": "x86_64",
+          "version": "v0.3.1",
+          "size_bytes": 3599360,
+          "sha256": "0d7ad6d3575673d3491e3b7bb99c525a8ca9a820c6cfafd1fd6325911cce127a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-glincker-sslx-v0.3.1/sslx-windows-x86_64.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-glincker-sslx-v0.3.1"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
