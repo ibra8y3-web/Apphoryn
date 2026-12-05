@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:03:12.398201+00:00",
+  "generated_at": "2026-12-05T06:08:26.119527+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -208914,6 +208914,80 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "govindusasanka-task-nest",
+      "slug": "govindusasanka-task-nest",
+      "name": "task-nest",
+      "summary": "Free, open-source Notion-style task manager widget for the Windows desktop. Local JSON storage, no account.",
+      "description": "Free, open-source Notion-style task manager widget for the Windows desktop. Local JSON storage, no account.",
+      "translations": {
+        "en": {
+          "summary": "Free, open-source Notion-style task manager widget for the Windows desktop. Local JSON storage, no account.",
+          "description": "Free, open-source Notion-style task manager widget for the Windows desktop. Local JSON storage, no account."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/GovinduSasanka/task-nest/main/build/icon.png",
+      "repository_url": "https://github.com/GovinduSasanka/task-nest",
+      "github_repo_id": "1385146998",
+      "source_updated_at": "2026-11-21T23:09:53Z",
+      "homepage_url": "https://github.com/GovinduSasanka/task-nest#readme",
+      "owner": "GovinduSasanka",
+      "default_branch": "main",
+      "source_commit_sha": "f18c3abfdc7a4b852f838a02819882a55c39cd95",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Govindu Sasanka\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "desktop-widget",
+        "electron-app",
+        "notion-alternative",
+        "open-source",
+        "productivity-app",
+        "self-hosted",
+        "sticky-notes",
+        "task-manager",
+        "task-nest",
+        "todo-app",
+        "todo-list",
+        "windows-app"
+      ],
+      "latest_version": "v1.0.0",
+      "release_url": "https://github.com/GovinduSasanka/task-nest/releases/tag/v1.0.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-govindusasanka-task-nest-v1.0.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-govindusasanka-task-nest-v1.0.0/THIRD-PARTY-NOTICE-govindusasanka-task-nest.txt",
+      "artifacts": [
+        {
+          "id": "588f83d0a7067554ae4e62a87255ef7a421d6078525f22976b6c8aab7d6a670a",
+          "filename": "Task-Nest-Setup-1.0.0.exe",
+          "original_filename": "Task-Nest-Setup-1.0.0.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v1.0.0",
+          "size_bytes": 111473083,
+          "sha256": "588f83d0a7067554ae4e62a87255ef7a421d6078525f22976b6c8aab7d6a670a",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-govindusasanka-task-nest-v1.0.0/Task-Nest-Setup-1.0.0.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-govindusasanka-task-nest-v1.0.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
