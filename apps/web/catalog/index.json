@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:45:41.838803+00:00",
+  "generated_at": "2026-12-05T03:46:02.635335+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -62619,6 +62619,66 @@
         "linux",
         "windows"
       ]
+    },
+    {
+      "id": "lhfer-factory-switcher",
+      "slug": "lhfer-factory-switcher",
+      "artifacts": [],
+      "name": "factory-switcher",
+      "summary": "🔁 Native macOS menu-bar app to switch between your own Factory (Droid) accounts — quota at a glance, backup-first switching with auto-rollback. 菜单栏一键切换 Factory 多账号，额度一目了然，先备份再切换。",
+      "description": "🔁 Native macOS menu-bar app to switch between your own Factory (Droid) accounts — quota at a glance, backup-first switching with auto-rollback. 菜单栏一键切换 Factory 多账号，额度一目了然，先备份再切换。",
+      "translations": {
+        "en": {
+          "summary": "🔁 Native macOS menu-bar app to switch between your own Factory (Droid) accounts — quota at a glance, backup-first switching with auto-rollback. 菜单栏一键切换 Factory 多账号，额度一目了然，先备份再切换。",
+          "description": "🔁 Native macOS menu-bar app to switch between your own Factory (Droid) accounts — quota at a glance, backup-first switching with auto-rollback. 菜单栏一键切换 Factory 多账号，额度一目了然，先备份再切换。"
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/70016333?v=4",
+      "repository_url": "https://github.com/lhfer/factory-switcher",
+      "github_repo_id": "1399188233",
+      "source_updated_at": "2026-12-05T01:24:40Z",
+      "homepage_url": null,
+      "owner": "lhfer",
+      "default_branch": "main",
+      "source_commit_sha": "540f52ddc63577bd67761886d9450e893f9034ce",
+      "license_text": "MIT License\n\nCopyright (c) 2026 lhfer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "developer",
+      "topics": [
+        "account-manager",
+        "account-switcher",
+        "ai-agent",
+        "ai-coding",
+        "appkit",
+        "coding-agent",
+        "developer-tools",
+        "droid",
+        "droid-cli",
+        "factory-ai",
+        "factory-droid",
+        "keychain",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "multi-account",
+        "productivity",
+        "quota",
+        "swift"
+      ],
+      "latest_version": "v0.1.0",
+      "release_url": "https://github.com/lhfer/factory-switcher/releases/tag/v0.1.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "josusm-facturio",
