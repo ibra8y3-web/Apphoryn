@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:48:37.406161+00:00",
+  "generated_at": "2026-12-05T07:55:08.556574+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -49758,17 +49758,19 @@
       "id": "7omb2006-desktop-for-step-code",
       "slug": "7omb2006-desktop-for-step-code",
       "name": "desktop-for-step-code",
-      "summary": "Community-built Electron desktop client for Step Code, providing a workspace for projects, conversations, tools, and Step Code agents on Windows and macOS.",
-      "description": "Desktop for Step Code is a community-built desktop client for Step Code, not a StepFun product. It brings projects, conversations, tools, and agent workflows into one Electron workspace for Windows x64 and macOS Apple Silicon. It supports streaming conversations, model and thinking-level selection, custom providers (Beta), independent sessions and project workspaces, concurrent sessions, tool approvals, plan review and execution, a terminal, file previews, and a built-in browser with Playwright for agent-led web testing. It also includes a community plugin and theme marketplace, MiniChat, dictation, settings search, Chinese and English UI, light and dark themes, background tray operation, and in-app update checks. Step Code remains responsible for running the Agent and its execution permission policies. Build-from-source instructions are provided for Windows and macOS, with pinned dependencies and packaging steps.",
+      "summary": "Community Windows desktop client for Step Code",
+      "description": "Community Windows desktop client for Step Code",
       "translations": {
-        "en": "Community-built Electron desktop client for Step Code, providing a workspace for projects, conversations, tools, and Step Code agents on Windows and macOS.",
-        "ar": "عميل سطح مكتب مجتمعي مبني على Electron لـ Step Code، يوفر مساحة عمل للمشاريع والمحادثات والأدوات ووكلاء Step Code على Windows وmacOS."
+        "en": {
+          "summary": "Community Windows desktop client for Step Code",
+          "description": "Community Windows desktop client for Step Code"
+        }
       },
       "description_translations": {
         "en": "Desktop for Step Code is a community-built desktop client for Step Code, not a StepFun product. It brings projects, conversations, tools, and agent workflows into one Electron workspace for Windows x64 and macOS Apple Silicon. It supports streaming conversations, model and thinking-level selection, custom providers (Beta), independent sessions and project workspaces, concurrent sessions, tool approvals, plan review and execution, a terminal, file previews, and a built-in browser with Playwright for agent-led web testing. It also includes a community plugin and theme marketplace, MiniChat, dictation, settings search, Chinese and English UI, light and dark themes, background tray operation, and in-app update checks. Step Code remains responsible for running the Agent and its execution permission policies. Build-from-source instructions are provided for Windows and macOS, with pinned dependencies and packaging steps.",
         "ar": "Desktop for Step Code هو عميل سطح مكتب مجتمعي لـ Step Code، وليس منتجًا من StepFun. يجمع المشاريع والمحادثات والأدوات وسير عمل الوكيل في مساحة عمل واحدة مبنية على Electron لـ Windows x64 وmacOS Apple Silicon. يتضمن محادثات متدفقة، واختيار النموذج ومستوى التفكير، ومزوّدي نماذج مخصّصين (Beta)، وجلسات مستقلة ومساحات عمل للمشاريع، وجلسات متزامنة، والموافقة على الأدوات، ومراجعة الخطط وتنفيذها، وطرفية، ومعاينات ملفات، ومتصفحًا مدمجًا مع Playwright لاختبار الويب بقيادة الوكيل. يتوفر أيضًا سوق للمكونات الإضافية والسمات، وMiniChat، والإملاء المستمر، والبحث في الإعدادات، وواجهة بالصينية والإنجليزية، وسمات فاتحة وداكنة، وتشغيل في الخلفية، وفحص التحديثات داخل التطبيق. تظل Step Code مسؤولة عن تشغيل الوكيل وسياسات إذن التنفيذ. تتوفر تعليمات البناء من المصدر لـ Windows وmacOS مع تثبيت تبعيات مثبتة وخطوات حزمة."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/7oMB2006/desktop-for-step-code/main/Desktop/build/icon.png",
@@ -49778,14 +49780,14 @@
       "homepage_url": null,
       "owner": "7oMB2006",
       "default_branch": "main",
-      "source_commit_sha": "34c00d53850d05fc7f1da6554627584e8b287dfa",
+      "source_commit_sha": "954a1825c6cddc38a3473b4d1530c0b1b834043f",
       "license_text": "MIT License\n\nCopyright (c) 2026 Desktop for Step Code contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone Electron desktop application for end users with documented source build and packaging paths.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "other",
       "topics": [
