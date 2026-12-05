@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:18:55.450938+00:00",
+  "generated_at": "2026-12-05T02:23:52.546680+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -167423,18 +167423,19 @@
       "id": "luoyuda123-promptpersona",
       "slug": "luoyuda123-promptpersona",
       "name": "PromptPersona",
-      "summary": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter).",
-      "description": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter).",
+      "summary": "PromptPersona is a local, offline desktop app that turns a 12-question interview into a reusable AI persona and system prompt, with 10 UI languages and OpenAI-compatible model support.",
+      "description": "PromptPersona is a desktop application built with Python and Tkinter for creating a reusable AI persona and system prompt from a 12-question interview. It supports 10 interface languages, including Arabic with RTL layout, and connects to any OpenAI-compatible endpoint, including local Ollama models. Users can choose poll, parallel comparison, or primary-model execution strategies; append coding, writing, analysis, or teaching add-ons; export/import .personapack files; and review local run history with latency and token counts. The app stores answers in local JSON/TXT files and includes a CLI for generating prompts, packs, diffs, and history reports. It has no third-party runtime dependencies and provides Windows release executables plus source launch via main.py.",
       "translations": {
-        "en": {
-          "summary": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter).",
-          "description": "Answer 12 questions once and get a reusable AI persona + system prompt. 10 UI languages incl. Arabic RTL, any OpenAI-compatible model, 3 strategies, fully offline, zero dependencies (Python + Tkinter)."
-        }
+        "en": "PromptPersona is a local, offline desktop app that turns a 12-question interview into a reusable AI persona and system prompt, with 10 UI languages and OpenAI-compatible model support.",
+        "ar": "PromptPersona تطبيق سطح مكتب محلي يعمل دون اتصال ويحوّل مقابلة من 12 سؤالاً إلى شخصية ذكاء اصطناعي وموجّه نظام قابلين لإعادة الاستخدام، مع 10 لغات واجهة ودعم نماذج متوافقة مع OpenAI."
       },
-      "description_translations": {},
-      "translation_status": "pending",
-      "ai_provider": null,
-      "ai_model": null,
+      "description_translations": {
+        "en": "PromptPersona is a desktop application built with Python and Tkinter for creating a reusable AI persona and system prompt from a 12-question interview. It supports 10 interface languages, including Arabic with RTL layout, and connects to any OpenAI-compatible endpoint, including local Ollama models. Users can choose poll, parallel comparison, or primary-model execution strategies; append coding, writing, analysis, or teaching add-ons; export/import .personapack files; and review local run history with latency and token counts. The app stores answers in local JSON/TXT files and includes a CLI for generating prompts, packs, diffs, and history reports. It has no third-party runtime dependencies and provides Windows release executables plus source launch via main.py.",
+        "ar": "PromptPersona تطبيق سطح مكتب مبني بلغة Python وواجهة Tkinter لإنشاء شخصية ذكاء اصطناعي قابلة لإعادة الاستخدام وموجّه نظام من مقابلة من 12 سؤالاً. يدعم 10 لغات للواجهة، بما فيها العربية بتخطيط من اليمين إلى اليسار، ويتصل بأي نقطة نهاية متوافقة مع OpenAI، بما في ذلك نماذج Ollama المحلية. يمكن للمستخدم اختيار استراتيجيات التنفيذ: التناوب أو المقارنة المتوازية أو النموذج الأساسي؛ وإضافة إضافات للبرمجة والكتابة والتحليل والتعليم؛ وتصدير واستيراد ملفات .personapack؛ ومراجعة سجل تشغيل محلي يعرض زمن الاستجابة وعدد الرموز. يخزّن التطبيق الإجابات في ملفات JSON/TXT محلية، ويتضمن واجهة سطر أوامر لتوليد المطالبات والحزم والفروقات وتقارير السجل. لا توجد تبعيات تشغيل خارجية، ويتوفر كملف تنفيذي لنظام Windows أو التشغيل من المصدر عبر main.py."
+      },
+      "translation_status": "complete",
+      "ai_provider": "openrouter",
+      "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://avatars.githubusercontent.com/u/360278106?v=4",
       "repository_url": "https://github.com/luoyuda123/PromptPersona",
       "github_repo_id": "1471747429",
@@ -167446,10 +167447,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 luoyuda123\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "unknown",
-      "build_recommended": false,
-      "classification_source": "heuristic",
-      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "ai",
+      "classification_reason": "Standalone desktop end-user application with Python/Tkinter source and a documented Windows executable build/release path.",
       "project_status": "installable",
       "category": "security",
       "topics": [
