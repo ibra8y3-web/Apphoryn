@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:58:13.978445+00:00",
+  "generated_at": "2026-12-05T05:59:48.189776+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -222520,6 +222520,108 @@
       ],
       "platforms": [
         "macos"
+      ]
+    },
+    {
+      "id": "sudoguy47-uniro",
+      "slug": "sudoguy47-uniro",
+      "name": "Uniro",
+      "summary": "A free, open-source student planner and productivity app for managing tasks, class routines, assignments, notes, reminders, and focused study — fully offline.",
+      "description": "A free, open-source student planner and productivity app for managing tasks, class routines, assignments, notes, reminders, and focused study — fully offline.",
+      "translations": {
+        "en": {
+          "summary": "A free, open-source student planner and productivity app for managing tasks, class routines, assignments, notes, reminders, and focused study — fully offline.",
+          "description": "A free, open-source student planner and productivity app for managing tasks, class routines, assignments, notes, reminders, and focused study — fully offline."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/sudoguy47/Uniro/main/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "repository_url": "https://github.com/sudoguy47/Uniro",
+      "github_repo_id": "1409262738",
+      "source_updated_at": "2026-11-06T04:23:44Z",
+      "homepage_url": null,
+      "owner": "sudoguy47",
+      "default_branch": "main",
+      "source_commit_sha": "d2284e0036cf93fccebdf3745a6940182e8b99eb",
+      "license_text": "MIT License\n\nCopyright (c) 2026 sudoguy47\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
+      "project_status": "installable",
+      "category": "productivity",
+      "topics": [
+        "class-schedule",
+        "pomodoro-timer",
+        "productivity-app",
+        "student-planner",
+        "student-productivity-app",
+        "task-manager"
+      ],
+      "latest_version": "v1.0.6",
+      "release_url": "https://github.com/sudoguy47/Uniro/releases/tag/v1.0.6",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sudoguy47-uniro-v1.0.6",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sudoguy47-uniro-v1.0.6/THIRD-PARTY-NOTICE-sudoguy47-uniro.txt",
+      "artifacts": [
+        {
+          "id": "7f8b4440980f86566ed26793c0ad43323a2fab858df3dd2edf762037904a7961",
+          "filename": "app-arm64-v8a-release.apk",
+          "original_filename": "app-arm64-v8a-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "arm64",
+          "version": "v1.0.6",
+          "size_bytes": 20635915,
+          "sha256": "7f8b4440980f86566ed26793c0ad43323a2fab858df3dd2edf762037904a7961",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "d32eafb622fa3844ebe4eed90ed80a839a33345de2f700e115d23706af8868fd",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sudoguy47-uniro-v1.0.6/app-arm64-v8a-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sudoguy47-uniro-v1.0.6"
+        },
+        {
+          "id": "20418ee888dd27596d12b5d8bfa9abb3b58e61fe732f95c203ee199e2458045c",
+          "filename": "app-armeabi-v7a-release.apk",
+          "original_filename": "app-armeabi-v7a-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.0.6",
+          "size_bytes": 18485255,
+          "sha256": "20418ee888dd27596d12b5d8bfa9abb3b58e61fe732f95c203ee199e2458045c",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "d32eafb622fa3844ebe4eed90ed80a839a33345de2f700e115d23706af8868fd",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sudoguy47-uniro-v1.0.6/app-armeabi-v7a-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sudoguy47-uniro-v1.0.6"
+        },
+        {
+          "id": "8589408c98d60326c614fe461f5fe22bf7e36236df6536956466ad09e4094292",
+          "filename": "app-x86_64-release.apk",
+          "original_filename": "app-x86_64-release.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": "x86_64",
+          "version": "v1.0.6",
+          "size_bytes": 22002399,
+          "sha256": "8589408c98d60326c614fe461f5fe22bf7e36236df6536956466ad09e4094292",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "d32eafb622fa3844ebe4eed90ed80a839a33345de2f700e115d23706af8868fd",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-sudoguy47-uniro-v1.0.6/app-x86_64-release.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-sudoguy47-uniro-v1.0.6"
+        }
+      ],
+      "platforms": [
+        "android"
       ]
     },
     {
