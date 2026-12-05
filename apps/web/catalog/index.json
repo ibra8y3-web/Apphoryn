@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:09:08.252345+00:00",
+  "generated_at": "2026-12-05T04:09:53.992857+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -203654,6 +203654,66 @@
         "macos",
         "windows"
       ]
+    },
+    {
+      "id": "otfabric-sunspecctl",
+      "slug": "otfabric-sunspecctl",
+      "artifacts": [],
+      "name": "sunspecctl",
+      "summary": "SunSpec Modbus CLI for solar inverters, meters and batteries. Discover, read, poll and simulate devices over Modbus TCP and RTU.",
+      "description": "SunSpec Modbus CLI for solar inverters, meters and batteries. Discover, read, poll and simulate devices over Modbus TCP and RTU.",
+      "translations": {
+        "en": {
+          "summary": "SunSpec Modbus CLI for solar inverters, meters and batteries. Discover, read, poll and simulate devices over Modbus TCP and RTU.",
+          "description": "SunSpec Modbus CLI for solar inverters, meters and batteries. Discover, read, poll and simulate devices over Modbus TCP and RTU."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "pending",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/266219325?v=4",
+      "repository_url": "https://github.com/otfabric/sunspecctl",
+      "github_repo_id": "1416663902",
+      "source_updated_at": "2026-11-23T00:04:50Z",
+      "homepage_url": "https://otfabric.io",
+      "owner": "otfabric",
+      "default_branch": "main",
+      "source_commit_sha": "d7658cef2d9821fae850a2b2153c2c949da543f0",
+      "license_text": "MIT License\n\nCopyright (c) 2026 OT Fabric\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "developer_tool",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Executable developer tool indicated by repository evidence.",
+      "category": "multimedia",
+      "topics": [
+        "battery-storage",
+        "cli",
+        "command-line-tool",
+        "device-simulator",
+        "distributed-energy-resources",
+        "energy-management",
+        "energy-meter",
+        "golang",
+        "industrial-iot",
+        "modbus",
+        "modbus-rtu",
+        "modbus-tcp",
+        "photovoltaics",
+        "renewable-energy",
+        "rs485",
+        "smart-grid",
+        "solar",
+        "solar-inverter",
+        "sunspec",
+        "sunspec-modbus"
+      ],
+      "latest_version": "v0.13.0",
+      "release_url": "https://github.com/otfabric/sunspecctl/releases/tag/v0.13.0",
+      "platforms": [],
+      "project_status": "source_available"
     },
     {
       "id": "sacidsezgin-super-clipboard",
