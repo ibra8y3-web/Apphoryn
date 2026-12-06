@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:29:00.575376+00:00",
+  "generated_at": "2026-12-06T18:30:55.832692+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -178911,17 +178911,19 @@
       "id": "kavoryx-reqzen",
       "slug": "kavoryx-reqzen",
       "name": "reqzen",
-      "summary": "Reqzen is a local-first desktop API explorer and REST client that scans Java, JavaScript/TypeScript, Python, or GitHub OpenAPI 3, tests requests, and exports Postman collections with optional AI.",
-      "description": "Reqzen is a local-first desktop API explorer and REST client for developers. It statically scans Java, JavaScript/TypeScript, and Python projects, including Spring Boot, NestJS, Express-style routes, FastAPI, and Flask, or imports OpenAPI 3 definitions from GitHub repositories. Endpoints appear in a searchable catalog with methods, paths, parameters, and contract details. Users can configure environments, tokens, variables, headers, and bodies; review and send requests manually; compare responses; save reusable collections; and export Postman v2.1 collections. Optional AI with Ollama, Claude, or OpenAI-compatible providers such as Groq can rank operations, plan requests, and draft documentation, while core scanning and request building work without AI. Workspace data is stored locally, HTTPS API requests are restricted to enabled environments, and HTTP is available but unencrypted. Reqzen is distributed as Windows and macOS desktop installers.",
+      "summary": "Local-first, AI-assisted API explorer and REST API client: scan Java, TypeScript, Python, or GitHub OpenAPI 3; search APIs, plan and test requests, and export Postman collections.",
+      "description": "Local-first, AI-assisted API explorer and REST API client: scan Java, TypeScript, Python, or GitHub OpenAPI 3; search APIs, plan and test requests, and export Postman collections.",
       "translations": {
-        "en": "Reqzen is a local-first desktop API explorer and REST client that scans Java, JavaScript/TypeScript, Python, or GitHub OpenAPI 3, tests requests, and exports Postman collections with optional AI.",
-        "ar": "Reqzen هو مستكشف واجهات API وعميل REST لسطح المكتب يعتمد على التشغيل المحلي، يفحص مشاريع Java وJavaScript/TypeScript وPython أو تعريفات OpenAPI 3 على GitHub، ويدعم اختبار الطلبات وتصدير مجموعات Postman مع خيارات ذكاء اصطناعي اختيارية."
+        "en": {
+          "summary": "Local-first, AI-assisted API explorer and REST API client: scan Java, TypeScript, Python, or GitHub OpenAPI 3; search APIs, plan and test requests, and export Postman collections.",
+          "description": "Local-first, AI-assisted API explorer and REST API client: scan Java, TypeScript, Python, or GitHub OpenAPI 3; search APIs, plan and test requests, and export Postman collections."
+        }
       },
       "description_translations": {
         "en": "Reqzen is a local-first desktop API explorer and REST client for developers. It statically scans Java, JavaScript/TypeScript, and Python projects, including Spring Boot, NestJS, Express-style routes, FastAPI, and Flask, or imports OpenAPI 3 definitions from GitHub repositories. Endpoints appear in a searchable catalog with methods, paths, parameters, and contract details. Users can configure environments, tokens, variables, headers, and bodies; review and send requests manually; compare responses; save reusable collections; and export Postman v2.1 collections. Optional AI with Ollama, Claude, or OpenAI-compatible providers such as Groq can rank operations, plan requests, and draft documentation, while core scanning and request building work without AI. Workspace data is stored locally, HTTPS API requests are restricted to enabled environments, and HTTP is available but unencrypted. Reqzen is distributed as Windows and macOS desktop installers.",
         "ar": "Reqzen هو مستكشف واجهات API وعميل REST لسطح المكتب يعتمد على التشغيل المحلي ومصمم للمطورين. يفحص بشكل ثابت مشاريع Java وJavaScript/TypeScript وPython، بما في ذلك Spring Boot وNestJS ومسارات Express وFastAPI وFlask، أو يستورد تعريفات OpenAPI 3 من مستودعات GitHub. تظهر نقاط النهاية في كتالوج قابل للبحث يتضمن الأساليب والمسارات والمعلمات وتفاصيل العقد. يمكن للمستخدمين إعداد البيئات والرموز والمتغيرات والرؤوس والأجسام؛ ومراجعة الطلبات وإرسالها يدويًا؛ ومقارنة الاستجابات؛ وحفظ مجموعات قابلة لإعادة الاستخدام؛ وتصدير مجموعات بصيغة Postman v2.1. يمكن أن يساعد الذكاء الاصطناعي الاختياري عبر Ollama أو Claude أو مزودي OpenAI المتوافقين مثل Groq في ترتيب العمليات وتخطيط الطلبات وصياغة الوثائق، بينما يعمل الفحص الأساسي وبناء الطلبات دون ذكاء اصطناعي. تُخزَّن بيانات مساحة العمل محليًا، وتُقيَّد طلبات HTTPS بالبيئات الممكنة، بينما يتاح HTTP لكنه غير مشفر. يُوزَّع Reqzen كمنشآت لسطح المكتب على Windows وmacOS."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/kavoryx/reqzen/main/build/icon.png",
@@ -178931,14 +178933,14 @@
       "homepage_url": "https://kavoryx.github.io/reqzen/",
       "owner": "kavoryx",
       "default_branch": "main",
-      "source_commit_sha": "3702b2cde038cc5aadcbfb3973ff788b731af41f",
+      "source_commit_sha": "82316b838a12be64c0e68625ea791a4ee3034b08",
       "license_text": "MIT License\n\nCopyright (c) 2026 Manas Ranjan Mohanty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Reqzen is a standalone desktop application for developers, distributed as Windows and macOS installers, with local-first API exploration, request testing, and export workflows.",
+      "project_kind": "framework",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "developer",
       "topics": [
