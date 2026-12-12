@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T04:52:27.071627+00:00",
+  "generated_at": "2026-12-12T05:10:04.459707+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -106479,19 +106479,19 @@
       "slug": "azpepoze-light-launcher",
       "artifacts": [],
       "name": "light-launcher",
-      "summary": "Early-development Linux launcher for non-Steam Windows games via umu/Proton, with detached instances, per-game trays, logs, prefixes, Ozone, Gamescope, MangoHud, GameMode, LSFG.",
-      "description": "LightLauncher is an early-development Linux desktop application for launching and managing non-Steam Windows games through umu and Proton without keeping the Steam client running for each session. It runs games as detached instances, so closing the launcher does not close them, and supports multiple games concurrently with separate Proton versions and WINE prefixes. Each game can have its own system-tray icon for status and graceful exit. The companion light-launcher-instance binary supervises a game and supports live terminal logs, log rotation, isolated or shared prefixes, MangoHud, Feral GameMode, memory protection, Gamescope options, and LSFG-VK frame generation. The GUI also supports Ozone for native Wayland or X11/Xwayland. Prerequisites include umu-launcher, Steam, and Proton versions; ProtonPlus is recommended for managing Proton builds. Installation is available via an Arch Linux PKGBUILD or by building from source with bun. The project warns it is still in early development and may contain bugs or breaking changes.",
+      "summary": "LightLauncher is a Linux games launcher for running non-Steam Windows games via Proton and umu, with per-game prefixes, tray controls, and live logs.",
+      "description": "LightLauncher is a games launcher for Linux that runs non-Steam games and other Windows applications through Proton using umu (Unified Linux Runtime), without needing the Steam client to be active for each session. It supports running multiple games simultaneously with custom Proton versions and isolated or shared WINE prefixes, detached instances that keep running after the launcher closes, per-game tray icons for status monitoring and exit, live terminal logs, and automatic log rotation. Options include MangoHud, GameMode, Gamescope, Lossless Scaling (LSFG-VK), and memory protection, with Wayland or X11/Xwayland display support via Ozone. Prerequisites include umu-launcher and Steam; ProtonPlus is recommended for managing Proton versions. The project notes it is still in early development.",
       "translations": {
-        "en": "Early-development Linux launcher for non-Steam Windows games via umu/Proton, with detached instances, per-game trays, logs, prefixes, Ozone, Gamescope, MangoHud, GameMode, LSFG.",
-        "ar": "مُشغّل ألعاب لينكس في تطوير مبكر لتشغيل ألعاب ويندوز غير Steam عبر umu/Proton، مع عمليات مستقلة وأيقونات صينية النظام لكل لعبة وسجلات وبادئات WINE وOzone وGamescope وMangoHud وGameMode وLSFG."
+        "en": "LightLauncher is a Linux games launcher for running non-Steam Windows games via Proton and umu, with per-game prefixes, tray controls, and live logs.",
+        "ar": "LightLauncher هو مشغّل ألعاب لنظام Linux لتشغيل ألعاب Windows غير التابعة لـ Steam عبر Proton وumu، مع بيئات WINE مخصصة لكل لعبة وتحكم عبر علبة النظام وسجلات مباشرة."
       },
       "description_translations": {
-        "en": "LightLauncher is an early-development Linux desktop application for launching and managing non-Steam Windows games through umu and Proton without keeping the Steam client running for each session. It runs games as detached instances, so closing the launcher does not close them, and supports multiple games concurrently with separate Proton versions and WINE prefixes. Each game can have its own system-tray icon for status and graceful exit. The companion light-launcher-instance binary supervises a game and supports live terminal logs, log rotation, isolated or shared prefixes, MangoHud, Feral GameMode, memory protection, Gamescope options, and LSFG-VK frame generation. The GUI also supports Ozone for native Wayland or X11/Xwayland. Prerequisites include umu-launcher, Steam, and Proton versions; ProtonPlus is recommended for managing Proton builds. Installation is available via an Arch Linux PKGBUILD or by building from source with bun. The project warns it is still in early development and may contain bugs or breaking changes.",
-        "ar": "LightLauncher هو تطبيق سطح مكتب لينكس في مرحلة تطوير مبكر لتشغيل وإدارة ألعاب ويندوز غير المتوفرة على Steam عبر umu وProton دون الحاجة إلى إبقاء عميل Steam قيد التشغيل في كل جلسة. يعمل الألعاب كعمليات مستقلة، بحيث لا يؤدي إغلاق المشغّل إلى إغلاقها، ويدعم تشغيل ألعاب متعددة في آن واحد باستخدام إصدارات Proton وبادئات WINE منفصلة. ويمكن لكل لعبة أن تمتلك أيقونة مستقلة في صينية النظام لعرض الحالة والخروج السليم. ويشرف الملف التنفيذي المرافق light-launcher-instance على دورة حياة اللعبة، ويدعم السجلات المباشرة في الطرفية، وتدوير السجلات، والبادئات المعزولة أو المشتركة، وMangoHud، وFeral GameMode، وحماية الذاكرة، وخيارات Gamescope، وتوليد الإطارات LSFG-VK. كما تدعم الواجهة Ozone للتشغيل الأصلي على Wayland أو X11/Xwayland. تتطلب المتطلبات الأساسية umu-launcher وSteam وإصدارات Proton؛ ويُوصى باستخدام ProtonPlus لإدارة إصدارات Proton. يتوفر التثبيت عبر PKGBUILD لأرش لينكس أو بالبناء من المصدر باستخدام bun. ويحذّر المشروع من أنه لا يزال في مرحلة تطوير مبكر وقد يحتوي على أخطاء أو تغييرات كاسرة."
+        "en": "LightLauncher is a games launcher for Linux that runs non-Steam games and other Windows applications through Proton using umu (Unified Linux Runtime), without needing the Steam client to be active for each session. It supports running multiple games simultaneously with custom Proton versions and isolated or shared WINE prefixes, detached instances that keep running after the launcher closes, per-game tray icons for status monitoring and exit, live terminal logs, and automatic log rotation. Options include MangoHud, GameMode, Gamescope, Lossless Scaling (LSFG-VK), and memory protection, with Wayland or X11/Xwayland display support via Ozone. Prerequisites include umu-launcher and Steam; ProtonPlus is recommended for managing Proton versions. The project notes it is still in early development.",
+        "ar": "LightLauncher هو مشغّل ألعاب لنظام Linux يشغّل الألعاب غير التابعة لـ Steam وتطبيقات Windows الأخرى عبر Proton باستخدام umu (Unified Linux Runtime)، دون الحاجة إلى بقاء عميل Steam نشطًا في كل جلسة. يدعم تشغيل عدة ألعاب في وقت واحد بإصدارات Proton مخصصة وبيئات WINE معزولة أو مشتركة، ومثيلات مستقلة تستمر في العمل بعد إغلاق المشغّل، وأيقونات مخصصة لكل لعبة في علبة النظام لمراقبة الحالة والخروج، وسجلات مباشرة في الطرفية، وتدويرًا تلقائيًا للسجلات. تشمل الخيارات MangoHud وGameMode وGamescope وLossless Scaling (LSFG-VK) وحماية الذاكرة، مع دعم العرض عبر Wayland أو X11/Xwayland باستخدام Ozone. تشمل المتطلبات الأساسية umu-launcher وSteam، ويُوصى باستخدام ProtonPlus لإدارة إصدارات Proton. ويشير المشروع إلى أنه ما يزال في مرحلة تطوير مبكرة."
       },
       "translation_status": "complete",
       "ai_provider": "openrouter",
-      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "ai_model": "meta/muse-ember-1.1:free",
       "icon_url": "https://raw.githubusercontent.com/AzPepoze/light-launcher/main/build/icons/icon.png",
       "repository_url": "https://github.com/AzPepoze/light-launcher",
       "github_repo_id": "1145559323",
@@ -106506,7 +106506,7 @@
       "project_kind": "application",
       "build_recommended": true,
       "classification_source": "ai",
-      "classification_reason": "Standalone Linux desktop application with GUI and CLI; README documents an Arch Linux PKGBUILD and source build via bun; early-development status does not remove the supported build path.",
+      "classification_reason": "Standalone end-user Linux games launcher providing light-launcher and light-launcher-instance executables, with documented build paths via bun install and bun run build and an Arch Linux PKGBUILD using makepkg.",
       "category": "games",
       "topics": [
         "golang",
