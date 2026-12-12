@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:46:23.474013+00:00",
+  "generated_at": "2026-12-12T04:52:27.071627+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -235767,19 +235767,19 @@
       "id": "bare7a-xensql",
       "slug": "bare7a-xensql",
       "name": "XenSQL",
-      "summary": "Local-first desktop SQL workbench for SQLite, PostgreSQL, MySQL/MariaDB with schema-aware editing, SSH tunnels, query plans, and import/export.",
-      "description": "XenSQL is a local-first desktop SQL workbench built with Go, Wails, and React for Windows, macOS, and Linux. It supports SQLite, PostgreSQL, MySQL, and MariaDB. It includes a Monaco SQL editor with schema-aware autocomplete, snippets, run/stop controls, streaming results, multi-statement scripts, result tabs, and pinned transactions. The schema explorer shows tables, views, columns, indexes, constraints, triggers, functions, and procedures, with copy/open DDL. The results grid is virtualized, sortable, editable, exportable, and supports JSON viewing. Other features include CSV/SQL import, saved queries, connection folders, tab colors, read-only mode, PostgreSQL SSL, MySQL/MariaDB TLS, SSH tunnels with private key, password, or ssh-agent, and EXPLAIN/EXPLAIN ANALYZE plan viewing. The README states no cloud, accounts, or telemetry, and documents builds via wails3 task build or wails3 dev.",
+      "summary": "Fast local-first desktop SQL workbench for SQLite, PostgreSQL, and MySQL/MariaDB, built with Go, Wails, and React.",
+      "description": "XenSQL is a local-first desktop SQL client for developers to work with SQLite, PostgreSQL, MySQL, and MariaDB in a single application for Windows, macOS, and Linux. It provides a Monaco-based SQL editor with schema-aware autocomplete, snippets, multi-statement execution, streaming results, and multiple result tabs. Manage connections with folders, read-only mode, SSL/TLS options, and SSH tunnels. Explore schemas including tables, views, columns, indexes, constraints, triggers, functions, and procedures, copy DDL, and view query plans. The results grid supports sorting, cell editing, and JSON viewing. Import CSV or SQL files, export results, and save queries for reuse. Built with Go, Wails, and React/TypeScript.",
       "translations": {
-        "en": "Local-first desktop SQL workbench for SQLite, PostgreSQL, MySQL/MariaDB with schema-aware editing, SSH tunnels, query plans, and import/export.",
-        "ar": "XenSQL مساحة عمل محلية لفحص SQL على سطح المكتب تدعم SQLite وPostgreSQL وMySQL/MariaDB مع تحرير مدرك للمخطط وأنفاق SSH وخطط الاستعلام والاستيراد والتصدير."
+        "en": "Fast local-first desktop SQL workbench for SQLite, PostgreSQL, and MySQL/MariaDB, built with Go, Wails, and React.",
+        "ar": "بيئة عمل SQL سريعة لسطح المكتب تعمل محليًا أولًا، تدعم SQLite وPostgreSQL وMySQL/MariaDB، ومبنية باستخدام Go وWails وReact."
       },
       "description_translations": {
-        "en": "XenSQL is a local-first desktop SQL workbench built with Go, Wails, and React for Windows, macOS, and Linux. It supports SQLite, PostgreSQL, MySQL, and MariaDB. It includes a Monaco SQL editor with schema-aware autocomplete, snippets, run/stop controls, streaming results, multi-statement scripts, result tabs, and pinned transactions. The schema explorer shows tables, views, columns, indexes, constraints, triggers, functions, and procedures, with copy/open DDL. The results grid is virtualized, sortable, editable, exportable, and supports JSON viewing. Other features include CSV/SQL import, saved queries, connection folders, tab colors, read-only mode, PostgreSQL SSL, MySQL/MariaDB TLS, SSH tunnels with private key, password, or ssh-agent, and EXPLAIN/EXPLAIN ANALYZE plan viewing. The README states no cloud, accounts, or telemetry, and documents builds via wails3 task build or wails3 dev.",
-        "ar": "XenSQL هو مساحة عمل محلية لفحص قواعد البيانات على سطح المكتب، مبنية باستخدام Go وWails وReact وتعمل على Windows وmacOS وLinux. يدعم SQLite وPostgreSQL وMySQL وMariaDB. يتضمن محرر Monaco بعلامات تبويب مع إكمال تلقائي مدرك للمخطط ومقتطفات وأوامر تشغيل وإيقاف ونتائج متدفقة ونصوص متعددة العبارات وعلامات نتائج ومعاملات ثابتة. يوضح مستكشف المخطط الجداول والعروض والأعمدة والفهارس والقيود والمشغلات والدوال والإجراءات، مع نسخ وفتح DDL. توفر شبكة النتائج تمريرًا افتراضيًا وأعمدة قابلة للفرز وتحرير الخلايا والتصدير وعرض JSON. تتضمن الميزات الأخرى استيراد CSV/SQL والاستعلامات المحفوظة ومجلدات الاتصال وألوان علامات التبويب والوضع للقراءة فقط وSSL لـ PostgreSQL وTLS لـ MySQL/MariaDB وأنفاق SSH باستخدام مفتاح خاص أو كلمة مرور أو ssh-agent وعرض خطط EXPLAIN/EXPLAIN ANALYZE. يذكر README أن التطبيق لا يعتمد على السحابة أو الحسابات أو التتبع، ويوثق البناء باستخدام wails3 task build أو wails3 dev."
+        "en": "XenSQL is a local-first desktop SQL client for developers to work with SQLite, PostgreSQL, MySQL, and MariaDB in a single application for Windows, macOS, and Linux. It provides a Monaco-based SQL editor with schema-aware autocomplete, snippets, multi-statement execution, streaming results, and multiple result tabs. Manage connections with folders, read-only mode, SSL/TLS options, and SSH tunnels. Explore schemas including tables, views, columns, indexes, constraints, triggers, functions, and procedures, copy DDL, and view query plans. The results grid supports sorting, cell editing, and JSON viewing. Import CSV or SQL files, export results, and save queries for reuse. Built with Go, Wails, and React/TypeScript.",
+        "ar": "XenSQL هو عميل SQL لسطح المكتب يعمل محليًا أولًا، مصمم للمطورين للعمل مع SQLite وPostgreSQL وMySQL وMariaDB في تطبيق واحد لأنظمة Windows وmacOS وLinux. يوفر محرر SQL قائمًا على Monaco مع إكمال تلقائي يراعي المخطط، ومقتطفات، وتنفيذ متعدد العبارات، ونتائج متدفقة، وعلامات تبويب متعددة للنتائج. أدر الاتصالات باستخدام مجلدات، ووضع القراءة فقط، وخيارات SSL/TLS، وأنفاق SSH. استكشف المخططات بما في ذلك الجداول وطرق العرض والأعمدة والفهارس والقيود والمشغلات والدوال والإجراءات، وانسخ DDL، واعرض خطط الاستعلام. تدعم شبكة النتائج الفرز وتحرير الخلايا وعرض JSON. استورد ملفات CSV أو SQL، وصدّر النتائج، واحفظ الاستعلامات لإعادة استخدامها. بُني باستخدام Go وWails وReact/TypeScript."
       },
       "translation_status": "complete",
       "ai_provider": "openrouter",
-      "ai_model": "baidu/ernie-5.5-flash-preview:free",
+      "ai_model": "meta/muse-ember-1.1:free",
       "icon_url": "https://raw.githubusercontent.com/Bare7a/XenSQL/master/build/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
       "repository_url": "https://github.com/Bare7a/XenSQL",
       "github_repo_id": "1259437414",
@@ -235794,7 +235794,7 @@
       "project_kind": "application",
       "build_recommended": true,
       "classification_source": "ai",
-      "classification_reason": "The repository describes a standalone desktop application with platform release assets and documented build instructions using wails3 task build or wails3 dev.",
+      "classification_reason": "Standalone desktop SQL workbench application for Windows, macOS, and Linux with a documented build command 'wails3 task build', supporting SQLite, PostgreSQL, MySQL, and MariaDB.",
       "project_status": "installable",
       "category": "other",
       "topics": [
