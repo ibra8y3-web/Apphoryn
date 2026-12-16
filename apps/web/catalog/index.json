@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:32:43.762237+00:00",
+  "generated_at": "2026-12-16T23:26:58.209270+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -144172,7 +144172,7 @@
         }
       },
       "description_translations": {},
-      "translation_status": "english_only",
+      "translation_status": "pending",
       "ai_provider": null,
       "ai_model": null,
       "icon_url": "https://raw.githubusercontent.com/tricatch/oeHostsApp/master/src/main/resources/icon/oe_logo_favicon.svg",
@@ -144182,7 +144182,7 @@
       "homepage_url": null,
       "owner": "tricatch",
       "default_branch": "master",
-      "source_commit_sha": "3bb07990668d13c8f7f5122a6590ffa4981eb66d",
+      "source_commit_sha": "32c8ce305da2b6a37735475a7a0fef11367834a8",
       "license_text": "MIT License\n\nCopyright (c) 2026 tricatch\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -144205,10 +144205,10 @@
         "ssl",
         "swing"
       ],
-      "latest_version": "0.5.3",
-      "release_url": "https://github.com/tricatch/oeHostsApp/releases/tag/0.5.3",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tricatch-oehostsapp-0.5.3",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tricatch-oehostsapp-0.5.3/THIRD-PARTY-NOTICE-tricatch-oehostsapp.txt",
+      "latest_version": "0.5.4",
+      "release_url": "https://github.com/tricatch/oeHostsApp/releases/tag/0.5.4",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tricatch-oehostsapp-0.5.4",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tricatch-oehostsapp-0.5.4/THIRD-PARTY-NOTICE-tricatch-oehostsapp.txt",
       "artifacts": [
         {
           "id": "38d1f66da574626a3c318f86db5f4bb82b031087acb0c675bb5ac774740c0a01",
@@ -144243,6 +144243,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tricatch-oehostsapp-0.5.3/oehostsapp.jar",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tricatch-oehostsapp-0.5.3"
+        },
+        {
+          "id": "fe33912903049c4c8bb596bd417abded9604fe72b5d4e21ec0e8aca77fc49230",
+          "filename": "oehostsapp.jar",
+          "original_filename": "oehostsapp.jar",
+          "platform": "java",
+          "package_type": "Java archive",
+          "architecture": null,
+          "version": "0.5.4",
+          "size_bytes": 25767698,
+          "sha256": "fe33912903049c4c8bb596bd417abded9604fe72b5d4e21ec0e8aca77fc49230",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-tricatch-oehostsapp-0.5.4/oehostsapp.jar",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-tricatch-oehostsapp-0.5.4"
         }
       ],
       "platforms": [
