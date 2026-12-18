@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:57:37.566121+00:00",
+  "generated_at": "2026-12-18T15:31:56.304745+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -209242,34 +209242,36 @@
       "id": "iamandelib-tally-android",
       "slug": "iamandelib-tally-android",
       "name": "Tally-android",
-      "summary": "Tally is an offline Android expense tracker with multi-currency accounts, loans, backups, CSV export, and no ads, tracking, or internet permission.",
-      "description": "Tally is a standalone Android personal-finance app that works like a pocket notebook. It records expenses with one tap, keeps separate accounts in their own currencies, and supports transfers, balance fixes, loans and lendings, spending summaries, history search, archiving, reminders, a home-screen widget, and Material You theming. Data stays on the phone, with JSON backup and restore plus CSV export. The README states no ads, no analytics, no network requests, and no internet permission. Tally requires Android 7.0 or newer and Android System WebView 87 or newer. It is distributed through F-Droid and GitHub releases, and the repository includes a GitHub Actions build-apk workflow.",
+      "summary": "A pocket notebook for your money: one tap per expense, every currency, fully offline. No ads, no tracking, no internet permission.",
+      "description": "A pocket notebook for your money: one tap per expense, every currency, fully offline. No ads, no tracking, no internet permission.",
       "translations": {
-        "en": "Tally is an offline Android expense tracker with multi-currency accounts, loans, backups, CSV export, and no ads, tracking, or internet permission.",
-        "ar": "Tally تطبيق أندرويد لتتبع المصروفات يعمل دون اتصال، ويدعم حسابات متعددة العملات والقروض والنسخ الاحتياطي والتصدير إلى CSV، من دون إعلانات أو تتبع أو إذن إنترنت."
+        "en": {
+          "summary": "A pocket notebook for your money: one tap per expense, every currency, fully offline. No ads, no tracking, no internet permission.",
+          "description": "A pocket notebook for your money: one tap per expense, every currency, fully offline. No ads, no tracking, no internet permission."
+        }
       },
       "description_translations": {
         "en": "Tally is a standalone Android personal-finance app that works like a pocket notebook. It records expenses with one tap, keeps separate accounts in their own currencies, and supports transfers, balance fixes, loans and lendings, spending summaries, history search, archiving, reminders, a home-screen widget, and Material You theming. Data stays on the phone, with JSON backup and restore plus CSV export. The README states no ads, no analytics, no network requests, and no internet permission. Tally requires Android 7.0 or newer and Android System WebView 87 or newer. It is distributed through F-Droid and GitHub releases, and the repository includes a GitHub Actions build-apk workflow.",
         "ar": "Tally تطبيق مستقل لإدارة المال الشخصي على أندرويد، يعمل كدفتر جيب. يسجّل المصروفات بنقرة واحدة، ويحتفظ بحسابات منفصلة كل منها بعملتها، ويدعم التحويلات وتصحيح الأرصدة والقروض والإقراض وملخصات الإنفاق والبحث في السجل والأرشفة والتذكيرات وودجت الشاشة الرئيسية وتنسيق Material You. تبقى البيانات على الهاتف، مع نسخ احتياطي واستعادة بصيغة JSON وتصدير CSV. يذكر ملف README عدم وجود إعلانات أو تحليلات أو طلبات شبكة أو إذن إنترنت. يتطلب Tally أندرويد 7.0 أو أحدث وAndroid System WebView 87 أو أحدث. وهو متاح عبر F-Droid وإصدارات GitHub، ويتضمن المستودع سير عمل build-apk في GitHub Actions."
       },
-      "translation_status": "complete",
+      "translation_status": "pending",
       "ai_provider": "openrouter",
       "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "repository_url": "https://github.com/IamAndelib/Tally-android",
       "github_repo_id": "1381162334",
-      "source_updated_at": "2026-11-24T05:57:09Z",
+      "source_updated_at": "2026-12-18T06:46:23Z",
       "homepage_url": null,
       "owner": "IamAndelib",
       "default_branch": "main",
-      "source_commit_sha": "9fa59f674605c164cd9b4db6be2ad3bf6313df04",
+      "source_commit_sha": "787249f0e4c7a8e1acdf45762353b18aaeb305d2",
       "license_text": "MIT License\n\nCopyright (c) 2026 IamAndelib\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
-      "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "Standalone Android end-user expense tracker; README documents Android 7.0+ support, F-Droid and GitHub APK releases, and a GitHub Actions build-apk workflow, so a supported source build path is evidenced.",
+      "project_kind": "library",
+      "build_recommended": false,
+      "classification_source": "heuristic",
+      "classification_reason": "Reusable code/package; not identified as a standalone application.",
       "project_status": "installable",
       "category": "security",
       "topics": [
@@ -209283,10 +209285,10 @@
         "personal-finance",
         "privacy"
       ],
-      "latest_version": "v1.5.1",
-      "release_url": "https://github.com/IamAndelib/Tally-android/releases/tag/v1.5.1",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-iamandelib-tally-android-v1.5.1",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-iamandelib-tally-android-v1.5.1/THIRD-PARTY-NOTICE-iamandelib-tally-android.txt",
+      "latest_version": "v1.5.8",
+      "release_url": "https://github.com/IamAndelib/Tally-android/releases/tag/v1.5.8",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-iamandelib-tally-android-v1.5.8",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-iamandelib-tally-android-v1.5.8/THIRD-PARTY-NOTICE-iamandelib-tally-android.txt",
       "artifacts": [
         {
           "id": "78f436a26745228546e604b6eda6b57c5bf937ccd2ed20d7842247889a620b72",
@@ -209304,6 +209306,23 @@
           "signer_certificate_sha256": "9db8c89c59480ed9c673d9b96ec3f082b2836b1ced0e07a7dd418bd18d2fac88",
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-iamandelib-tally-android-v1.5.1/Tally-v1.5.1.apk",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-iamandelib-tally-android-v1.5.1"
+        },
+        {
+          "id": "d0be5b08d8a77ab9713a315d9e438988172b278fc12e394d4a30313e25e10f3d",
+          "filename": "Tally-v1.5.8.apk",
+          "original_filename": "Tally-v1.5.8.apk",
+          "platform": "android",
+          "package_type": "Android package",
+          "architecture": null,
+          "version": "v1.5.8",
+          "size_bytes": 948372,
+          "sha256": "d0be5b08d8a77ab9713a315d9e438988172b278fc12e394d4a30313e25e10f3d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "verified",
+          "signer_certificate_sha256": "9db8c89c59480ed9c673d9b96ec3f082b2836b1ced0e07a7dd418bd18d2fac88",
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-iamandelib-tally-android-v1.5.8/Tally-v1.5.8.apk",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-iamandelib-tally-android-v1.5.8"
         }
       ],
       "platforms": [
