@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T20:16:30.108902+00:00",
+  "generated_at": "2027-01-02T20:18:57.160304+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -22763,17 +22763,19 @@
       "id": "gingerbreadfork-bedsheet",
       "slug": "gingerbreadfork-bedsheet",
       "name": "bedsheet",
-      "summary": "Bedsheet is a fast, focused open-source CSV/TSV editor and viewer for Linux and Windows, preserving delimiters, encodings, line endings, and values.",
-      "description": "Bedsheet is an open-source desktop CSV editor and viewer for Linux and Windows. It opens CSV, TSV, and other single-character-delimited files, detecting delimiter, line endings, and encoding (UTF-8 with/without BOM, UTF-16, Windows-1252 fallback). The grid renders only visible cells for speed and supports cell, row, column, and multi-range selection; editing; undo; copy/paste; fill; row/column insertion, duplication, movement, deletion, and renaming; type-aware sorting; and find/replace with case, whole-cell, regex, and selection-only options. It preserves values, delimiter, line endings, encoding, and quoting on save, offers crash recovery and atomic writes, and includes a command palette, keyboard reference, light/dark themes, recent files, drag-and-drop, and update checks. Distributed via Linux packages and Windows installers.",
+      "summary": "Open-source CSV editor and viewer for Linux and Windows. Opens instantly, stays out of your way, and never mangles your data.",
+      "description": "Open-source CSV editor and viewer for Linux and Windows. Opens instantly, stays out of your way, and never mangles your data.",
       "translations": {
-        "en": "Bedsheet is a fast, focused open-source CSV/TSV editor and viewer for Linux and Windows, preserving delimiters, encodings, line endings, and values.",
-        "ar": "Bedsheet هو محرر وعارض ملفات CSV/TSV مفتوح المصدر وسريع ومركّز لنظامي Linux وWindows، يحافظ على الفواصل والترميزات ونهايات الأسطر والقيم."
+        "en": {
+          "summary": "Open-source CSV editor and viewer for Linux and Windows. Opens instantly, stays out of your way, and never mangles your data.",
+          "description": "Open-source CSV editor and viewer for Linux and Windows. Opens instantly, stays out of your way, and never mangles your data."
+        }
       },
       "description_translations": {
         "en": "Bedsheet is an open-source desktop CSV editor and viewer for Linux and Windows. It opens CSV, TSV, and other single-character-delimited files, detecting delimiter, line endings, and encoding (UTF-8 with/without BOM, UTF-16, Windows-1252 fallback). The grid renders only visible cells for speed and supports cell, row, column, and multi-range selection; editing; undo; copy/paste; fill; row/column insertion, duplication, movement, deletion, and renaming; type-aware sorting; and find/replace with case, whole-cell, regex, and selection-only options. It preserves values, delimiter, line endings, encoding, and quoting on save, offers crash recovery and atomic writes, and includes a command palette, keyboard reference, light/dark themes, recent files, drag-and-drop, and update checks. Distributed via Linux packages and Windows installers.",
         "ar": "Bedsheet تطبيق سطح مكتب مفتوح المصدر لتحرير وعرض ملفات CSV على Linux وWindows. يفتح ملفات CSV وTSV وغيرها من الملفات المفصولة بمحرف واحد، ويكتشف الفاصل ونهايات الأسطر والترميز (UTF-8 مع أو بدون BOM، وUTF-16، وWindows-1252 كخيار احتياطي). تعرض الشبكة الخلايا المرئية فقط لتحقيق السرعة، وتدعم تحديد الخلايا والصفوف والأعمدة والنطاقات المتعددة، والتحرير، والتراجع، والنسخ واللصق، والتعبئة، وإدراج الصفوف والأعمدة وتكرارها ونقلها وحذفها وإعادة تسميتها، والفرز الواعي بالنوع، والبحث والاستبدال مع خيارات مطابقة الحالة والخلايا الكاملة والتعبيرات النمطية والبحث ضمن التحديد فقط. يحافظ على القيم والفاصل ونهايات الأسطر والترميز والاقتباس عند الحفظ، ويوفر استعادة بعد الأعطال وكتابة ذرية، ويتضمن لوحة أوامر ومرجع لوحة مفاتيح وسمات فاتحة/داكنة وملفات حديثة وسحب وإفلات وفحص التحديثات. يُوزَّع عبر حزم Linux ومثبتات Windows."
       },
-      "translation_status": "complete",
+      "translation_status": "english_only",
       "ai_provider": "openrouter",
       "ai_model": "particle-ai/particle-1:free",
       "icon_url": "https://raw.githubusercontent.com/Gingerbreadfork/bedsheet/main/src-tauri/icons/icon.png",
@@ -22787,10 +22789,10 @@
       "license_text": "MIT License\n\nCopyright (c) 2026 gingerbreadfork\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
-      "project_kind": "application",
+      "project_kind": "unknown",
       "build_recommended": false,
-      "classification_source": "ai",
-      "classification_reason": "Standalone desktop CSV editor/viewer for Linux and Windows; README documents release installers but no source build instructions, so automatic source-build is not recommended.",
+      "classification_source": "heuristic",
+      "classification_reason": "Insufficient evidence to classify this repository as an installable application.",
       "project_status": "installable",
       "category": "developer",
       "topics": [
