@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T05:39:46.155724+00:00",
+  "generated_at": "2027-01-02T05:45:20.771259+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -182435,6 +182435,105 @@
       "platforms": [
         "linux",
         "windows"
+      ]
+    },
+    {
+      "id": "masihmoafi-rustidian",
+      "slug": "masihmoafi-rustidian",
+      "name": "rustidian",
+      "summary": "A native Markdown editor and local-first note-taking app built with Rust and egui. Open Obsidian vaults in place, follow wikilinks and backlinks, and explore the graph. Linux and macOS preview. Independent of Obsidian.",
+      "description": "A native Markdown editor and local-first note-taking app built with Rust and egui. Open Obsidian vaults in place, follow wikilinks and backlinks, and explore the graph. Linux and macOS preview. Independent of Obsidian.",
+      "translations": {
+        "en": {
+          "summary": "A native Markdown editor and local-first note-taking app built with Rust and egui. Open Obsidian vaults in place, follow wikilinks and backlinks, and explore the graph. Linux and macOS preview. Independent of Obsidian.",
+          "description": "A native Markdown editor and local-first note-taking app built with Rust and egui. Open Obsidian vaults in place, follow wikilinks and backlinks, and explore the graph. Linux and macOS preview. Independent of Obsidian."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "english_only",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/MasihMoafi/rustidian/main/docs/brand/store-icon.png",
+      "repository_url": "https://github.com/MasihMoafi/rustidian",
+      "github_repo_id": "1427618646",
+      "source_updated_at": "2027-01-01T23:59:50Z",
+      "homepage_url": "https://masihmoafi.com/projects/rustidian",
+      "owner": "MasihMoafi",
+      "default_branch": "main",
+      "source_commit_sha": "c2bcd0c540126423d4bc10b08dc79bf026c064ab",
+      "license_text": "MIT License\n\nCopyright (c) 2026 Masih Moafi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "developer",
+      "topics": [
+        "backlinks",
+        "debian",
+        "desktop-app",
+        "egui",
+        "knowledge-base",
+        "knowledge-graph",
+        "linux",
+        "local-first",
+        "macos",
+        "markdown",
+        "markdown-editor",
+        "markdown-notes",
+        "note-taking",
+        "obsidian",
+        "obsidian-alternative",
+        "personal-knowledge-management",
+        "rust",
+        "text-editor",
+        "wikilinks",
+        "zettelkasten"
+      ],
+      "latest_version": "v0.1.17",
+      "release_url": "https://github.com/MasihMoafi/rustidian/releases/tag/v0.1.17",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masihmoafi-rustidian-v0.1.17",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masihmoafi-rustidian-v0.1.17/THIRD-PARTY-NOTICE-masihmoafi-rustidian.txt",
+      "artifacts": [
+        {
+          "id": "de2a9da03534845c28a8e02038114a5de6817b590c117cbfc89d6ee189dd62a6",
+          "filename": "Rustidian-0.1.17-x86_64.AppImage",
+          "original_filename": "Rustidian-0.1.17-x86_64.AppImage",
+          "platform": "linux",
+          "package_type": "Linux AppImage",
+          "architecture": "x86_64",
+          "version": "v0.1.17",
+          "size_bytes": 75459064,
+          "sha256": "de2a9da03534845c28a8e02038114a5de6817b590c117cbfc89d6ee189dd62a6",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masihmoafi-rustidian-v0.1.17/Rustidian-0.1.17-x86_64.AppImage",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masihmoafi-rustidian-v0.1.17"
+        },
+        {
+          "id": "5bb1d65f93f979422d73667cb97b5f957f7f5e52ae45f5616f62d209d7a09614",
+          "filename": "rustidian-linux-amd64.deb",
+          "original_filename": "rustidian-linux-amd64.deb",
+          "platform": "linux",
+          "package_type": "Debian package",
+          "architecture": "x86_64",
+          "version": "v0.1.17",
+          "size_bytes": 81491154,
+          "sha256": "5bb1d65f93f979422d73667cb97b5f957f7f5e52ae45f5616f62d209d7a09614",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-masihmoafi-rustidian-v0.1.17/rustidian-linux-amd64.deb",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-masihmoafi-rustidian-v0.1.17"
+        }
+      ],
+      "platforms": [
+        "linux"
       ]
     },
     {
