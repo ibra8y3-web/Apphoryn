@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T05:57:29.391752+00:00",
+  "generated_at": "2027-01-02T05:59:41.484415+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -228387,17 +228387,17 @@
         }
       },
       "description_translations": {},
-      "translation_status": "pending",
+      "translation_status": "english_only",
       "ai_provider": null,
       "ai_model": null,
       "icon_url": "https://raw.githubusercontent.com/Davin-X/visto-gallery/main/src-tauri/icons/icon.png",
       "repository_url": "https://github.com/Davin-X/visto-gallery",
       "github_repo_id": "1432627080",
-      "source_updated_at": "2026-11-26T09:45:06Z",
-      "homepage_url": "https://github.com/Davin-X/visto-gallery/releases",
+      "source_updated_at": "2026-12-26T04:49:09Z",
+      "homepage_url": "https://davin-x.github.io/visto-gallery/",
       "owner": "Davin-X",
       "default_branch": "main",
-      "source_commit_sha": "568ac13afca720e5d6253466a78d2d50918b1669",
+      "source_commit_sha": "3b158fce67b9875908e7d41a1f9fd3335344168d",
       "license_text": "MIT License\n\nCopyright (c) 2026 Devendra Kumar\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
       "license_spdx": "MIT",
       "license_eligible": true,
@@ -228429,10 +228429,10 @@
         "video-gallery",
         "vite"
       ],
-      "latest_version": "v0.6.0",
-      "release_url": "https://github.com/Davin-X/visto-gallery/releases/tag/v0.6.0",
-      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-davin-x-visto-gallery-v0.6.0",
-      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-davin-x-visto-gallery-v0.6.0/THIRD-PARTY-NOTICE-davin-x-visto-gallery.txt",
+      "latest_version": "v0.10.0",
+      "release_url": "https://github.com/Davin-X/visto-gallery/releases/tag/v0.10.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-davin-x-visto-gallery-v0.10.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-davin-x-visto-gallery-v0.10.0/THIRD-PARTY-NOTICE-davin-x-visto-gallery.txt",
       "artifacts": [
         {
           "id": "72305da2be96c12536b336bfb0b56d948482a375893739487870a29d6324af34",
@@ -228450,6 +228450,23 @@
           "signer_certificate_sha256": null,
           "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-davin-x-visto-gallery-v0.6.0/VistoGallery_0.6.0_aarch64.dmg",
           "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-davin-x-visto-gallery-v0.6.0"
+        },
+        {
+          "id": "fb34ae7870d48d410339f4ed712d8f19c7e8af2425b57ccb7085739d01a80824",
+          "filename": "VistoGallery_0.10.0_aarch64.dmg",
+          "original_filename": "VistoGallery_0.10.0_aarch64.dmg",
+          "platform": "macos",
+          "package_type": "macOS disk image",
+          "architecture": "arm64",
+          "version": "v0.10.0",
+          "size_bytes": 19119985,
+          "sha256": "fb34ae7870d48d410339f4ed712d8f19c7e8af2425b57ccb7085739d01a80824",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-davin-x-visto-gallery-v0.10.0/VistoGallery_0.10.0_aarch64.dmg",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-davin-x-visto-gallery-v0.10.0"
         }
       ],
       "platforms": [
