@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T05:45:20.771259+00:00",
+  "generated_at": "2027-01-02T05:49:08.866978+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -3459,6 +3459,96 @@
       ],
       "platforms": [
         "linux"
+      ]
+    },
+    {
+      "id": "klavinws-star-adshh",
+      "slug": "klavinws-star-adshh",
+      "name": "AdShh",
+      "summary": "More music. Less noise. A native Windows audio companion.",
+      "description": "More music. Less noise. A native Windows audio companion.",
+      "translations": {
+        "en": {
+          "summary": "More music. Less noise. A native Windows audio companion.",
+          "description": "More music. Less noise. A native Windows audio companion."
+        }
+      },
+      "description_translations": {},
+      "translation_status": "english_only",
+      "ai_provider": null,
+      "ai_model": null,
+      "icon_url": "https://raw.githubusercontent.com/klavinws-star/AdShh/main/cmd/adshh/icon.png",
+      "repository_url": "https://github.com/klavinws-star/AdShh",
+      "github_repo_id": "1477648184",
+      "source_updated_at": "2026-12-03T11:47:10Z",
+      "homepage_url": "https://klavinws-star.github.io/AdShh/",
+      "owner": "klavinws-star",
+      "default_branch": "main",
+      "source_commit_sha": "f52320d7bc6f4c1ca06820dbf154e4ce8c1015a8",
+      "license_text": "MIT License\n\nCopyright (c) 2026 AdShh contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+      "license_spdx": "MIT",
+      "license_eligible": true,
+      "project_kind": "application",
+      "build_recommended": true,
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
+      "project_status": "installable",
+      "category": "multimedia",
+      "topics": [
+        "audio",
+        "audio-muting",
+        "chromium-extension",
+        "core-audio",
+        "desktop-app",
+        "golang",
+        "media-player",
+        "spotify",
+        "spotify-desktop",
+        "win32",
+        "windows"
+      ],
+      "latest_version": "v2.1.0",
+      "release_url": "https://github.com/klavinws-star/AdShh/releases/tag/v2.1.0",
+      "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-klavinws-star-adshh-v2.1.0",
+      "license_notice_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-klavinws-star-adshh-v2.1.0/THIRD-PARTY-NOTICE-klavinws-star-adshh.txt",
+      "artifacts": [
+        {
+          "id": "a9087af4b8ee4c577a2b00c3ca2271eea5498cc6cb8cfdd44a10f9ced9297f3d",
+          "filename": "AdShh-Setup.exe",
+          "original_filename": "AdShh-Setup.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.1.0",
+          "size_bytes": 8437248,
+          "sha256": "a9087af4b8ee4c577a2b00c3ca2271eea5498cc6cb8cfdd44a10f9ced9297f3d",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-klavinws-star-adshh-v2.1.0/AdShh-Setup.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-klavinws-star-adshh-v2.1.0"
+        },
+        {
+          "id": "b1707d12a26d6c2d8f335e24309a76903e74746269144d83043e8944cb8a15e2",
+          "filename": "AdShh.exe",
+          "original_filename": "AdShh.exe",
+          "platform": "windows",
+          "package_type": "Windows executable",
+          "architecture": null,
+          "version": "v2.1.0",
+          "size_bytes": 12143104,
+          "sha256": "b1707d12a26d6c2d8f335e24309a76903e74746269144d83043e8944cb8a15e2",
+          "upstream_digest_verified": true,
+          "validation_status": "validated",
+          "signature_status": "not_checked",
+          "signer_certificate_sha256": null,
+          "download_url": "https://github.com/ibra8y3-web/Apphoryn/releases/download/apphoryn-klavinws-star-adshh-v2.1.0/AdShh.exe",
+          "mirror_release_url": "https://github.com/ibra8y3-web/Apphoryn/releases/tag/apphoryn-klavinws-star-adshh-v2.1.0"
+        }
+      ],
+      "platforms": [
+        "windows"
       ]
     },
     {
