@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T21:18:17.350976+00:00",
+  "generated_at": "2027-01-02T21:26:33.633538+00:00",
   "apps": [
     {
       "id": "tiledesk-github",
@@ -115784,23 +115784,25 @@
       "id": "marioded-lyricsdisplay",
       "slug": "marioded-lyricsdisplay",
       "name": "lyricsdisplay",
-      "summary": "LyricsDisplay is a free, cross-platform lyrics overlay app for Android, Windows and Linux with synchronized word-by-word karaoke lyrics for Spotify, Apple Music, YouTube Music and other players.",
-      "description": "LyricsDisplay is a free, open-source (MIT) lyrics overlay app for Android, Windows and Linux. It automatically detects the music playing on your device — Spotify, Apple Music, YouTube Music, Chrome and other media players — and shows synchronized lyrics in a floating, draggable, always-on-top window. Karaoke mode provides smooth word-by-word or line-by-line highlighting, with dynamic color themes and animations. On Android, install the latest .apk from the Releases page and grant the permissions needed to read the currently playing song. On desktop, download the installer for your OS; open the settings window by clicking the middle mouse button on any text shown by the app. The project is an npm workspaces monorepo: apps/desktop (Tauri + React + Vite), apps/mobile (React Native) and shared packages for business logic and UI utilities. Building from source requires Node.js 18+, Rust (desktop) and Android Studio (mobile); run npm install, then npm run tauri dev or npm run android, or build an APK with gradlew assembleDebug/assembleRelease.",
+      "summary": "LyricsDisplay is a free, cross-platform lyrics overlay app for Spotify, Apple Music, YouTube Music and other media players. It displays synchronized lyrics with word-by-word karaoke highlighting in a floating, always-on-top overlay.",
+      "description": "LyricsDisplay is a free, cross-platform lyrics overlay app for Spotify, Apple Music, YouTube Music and other media players. It displays synchronized lyrics with word-by-word karaoke highlighting in a floating, always-on-top overlay.",
       "translations": {
-        "en": "LyricsDisplay is a free, cross-platform lyrics overlay app for Android, Windows and Linux with synchronized word-by-word karaoke lyrics for Spotify, Apple Music, YouTube Music and other players.",
-        "ar": "LyricsDisplay تطبيق مجاني متعدد المنصات على أندرويد وويندوز ولينكس يعرض كلمات الأغاني المتزامنة مع تظليل بأسلوب الكاريوكي كلمة بكلمة فوق سبوتيفاي وأبل ميوزيك ويوتيوب ميوزيك ومشغلات أخرى."
+        "en": {
+          "summary": "LyricsDisplay is a free, cross-platform lyrics overlay app for Spotify, Apple Music, YouTube Music and other media players. It displays synchronized lyrics with word-by-word karaoke highlighting in a floating, always-on-top overlay.",
+          "description": "LyricsDisplay is a free, cross-platform lyrics overlay app for Spotify, Apple Music, YouTube Music and other media players. It displays synchronized lyrics with word-by-word karaoke highlighting in a floating, always-on-top overlay."
+        }
       },
       "description_translations": {
         "en": "LyricsDisplay is a free, open-source (MIT) lyrics overlay app for Android, Windows and Linux. It automatically detects the music playing on your device — Spotify, Apple Music, YouTube Music, Chrome and other media players — and shows synchronized lyrics in a floating, draggable, always-on-top window. Karaoke mode provides smooth word-by-word or line-by-line highlighting, with dynamic color themes and animations. On Android, install the latest .apk from the Releases page and grant the permissions needed to read the currently playing song. On desktop, download the installer for your OS; open the settings window by clicking the middle mouse button on any text shown by the app. The project is an npm workspaces monorepo: apps/desktop (Tauri + React + Vite), apps/mobile (React Native) and shared packages for business logic and UI utilities. Building from source requires Node.js 18+, Rust (desktop) and Android Studio (mobile); run npm install, then npm run tauri dev or npm run android, or build an APK with gradlew assembleDebug/assembleRelease.",
         "ar": "LyricsDisplay تطبيق مجاني مفتوح المصدر (بترخيص MIT) لنافذة كلمات الأغاني على أندرويد وويندوز ولينكس. يكتشف تلقائيًا الموسيقى قيد التشغيل على جهازك — سبوتيفاي وأبل ميوزيك ويوتيوب ميوزيك وChrome ومشغلات وسائط أخرى — ويعرض كلمات متزامنة في نافذة عائمة قابلة للسحب تبقى دائمًا في المقدمة. يوفر وضع الكاريوكي تظليلًا سلسًا كلمة بكلمة أو سطرًا بسطر، مع سمات ألوان ديناميكية وحركات سلسة. على أندرويد، ثبّت أحدث ملف .apk من صفحة Releases وامنح الأذونات اللازمة لقراءة الأغنية قيد التشغيل. على الحاسوب، نزّل المثبّت المناسب لنظامك؛ ولفتح نافذة الإعدادات انقر بالزر الأوسط للفأرة على أي نص يعرضه التطبيق. المشروع مستودع أحادي (monorepo) بمساحات عمل npm يضم apps/desktop (Tauri + React + Vite) وapps/mobile (React Native) وحزمًا مشتركة لمنطق العمل وأدوات الواجهة. يتطلب البناء من المصدر Node.js 18+ وRust للحاسوب وAndroid Studio للهاتف؛ شغّل npm install ثم npm run tauri dev أو npm run android، أو ابنِ ملف APK باستخدام gradlew assembleDebug/assembleRelease."
       },
-      "translation_status": "complete",
+      "translation_status": "english_only",
       "ai_provider": "openrouter",
       "ai_model": "baidu/ernie-5.5-flash-preview:free",
       "icon_url": "https://raw.githubusercontent.com/marioded/lyricsdisplay/main/.github/assets/icon.png",
       "repository_url": "https://github.com/marioded/lyricsdisplay",
       "github_repo_id": "1309777830",
-      "source_updated_at": "2026-11-19T00:16:57Z",
+      "source_updated_at": "2026-12-22T17:31:47Z",
       "homepage_url": null,
       "owner": "marioded",
       "default_branch": "main",
@@ -115810,8 +115812,8 @@
       "license_eligible": true,
       "project_kind": "application",
       "build_recommended": true,
-      "classification_source": "ai",
-      "classification_reason": "The repository description and README present LyricsDisplay as a standalone end-user application: a lyrics overlay app distributed as an .apk and desktop installers via the GitHub Releases page for Android, Windows and Linux, not as a library, framework, service or documentation project. build_recommended is true because the README documents a supported build path for this end-user application: an",
+      "classification_source": "heuristic",
+      "classification_reason": "Standalone application indicated by repository evidence.",
       "project_status": "installable",
       "category": "multimedia",
       "topics": [
